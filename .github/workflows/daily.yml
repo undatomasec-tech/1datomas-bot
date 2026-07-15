@@ -1,12 +1,11 @@
 # workflow: publica shorts varias veces al dia en horarios pico de Ecuador
+# El disparo real viene de 3 cronjobs externos en cron-job.org (mas confiable
+# que el "schedule" nativo de GitHub, que puede tardar horas en activarse en
+# cuentas/repos nuevos). No agregar "schedule" aqui para evitar disparos dobles.
 name: Video diario 1Dato+
 
 on:
-  schedule:
-    - cron: "0 17 * * *"   # 17:00 UTC = 12:00 Ecuador (almuerzo)
-    - cron: "0 22 * * *"   # 22:00 UTC = 17:00 Ecuador (salida de trabajo/estudio)
-    - cron: "0 1 * * *"    # 01:00 UTC = 20:00 Ecuador (prime time noche)
-  workflow_dispatch: {}      # boton para correrlo manualmente desde GitHub
+  workflow_dispatch: {}      # disparado por cron-job.org (o manual desde GitHub)
 
 permissions:
   contents: write
