@@ -7,7 +7,7 @@ Corre solo en GitHub Actions: cero servidores, cero intervención manual.
 ## Arquitectura
 
 ```
-GitHub Actions (cron diario 18:00 Ecuador)
+GitHub Actions (cron 3x/dia: 12:00, 17:00, 20:00 Ecuador)
   └─ main.py
       ├─ queue.json ........... siguiente guion pendiente
       ├─ tts.py ............... voz es-MX + subtítulos SRT (edge-tts, GRATIS)
@@ -56,8 +56,9 @@ generate_scripts.py (semanal, manual o programado) -> 7 guiones nuevos con la AP
    `PEXELS_API_KEY`, `ANTHROPIC_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN`,
    `YT_CLIENT_SECRETS` (el contenido del client_secrets.json),
    `YT_TOKEN` (el contenido del token.json generado en tu prueba local).
-3. Listo: cada día a las 18:00 (Ecuador) se publica un video solo.
-   Para generar guiones nuevos: pestaña Actions -> "Video diario 1Dato+" -> Run workflow.
+3. Listo: cada día a las 12:00, 17:00 y 20:00 (Ecuador) se publica un video solo.
+   Los guiones nuevos se generan automáticamente cada domingo (workflow "Guiones
+   semanales 1Dato+"), o manualmente desde la pestaña Actions -> Run workflow.
 
 ## TikTok (nota honesta)
 
@@ -73,8 +74,9 @@ La API oficial de publicación de TikTok exige registrar una app y pasar una aud
 
 ## Mantenimiento semanal (10 min, domingo)
 
-1. Corre el workflow "guiones-semanales" (o `python src/generate_scripts.py` local).
-2. Abre `data/queue.json` y LEE los 7 guiones nuevos: verifica que los datos sean
+1. El workflow "Guiones semanales 1Dato+" corre solo los domingos (o dispáralo manual
+   desde Actions, o corre `python src/generate_scripts.py` local).
+2. Abre `data/queue.json` y LEE los ~21 guiones nuevos: verifica que los datos sean
    ciertos (la IA puede equivocarse) y corrige o borra el que no te convenza.
    Publicar datos falsos mata el canal. Este es tu único trabajo real.
 

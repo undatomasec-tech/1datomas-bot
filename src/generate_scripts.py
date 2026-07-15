@@ -1,7 +1,9 @@
-"""Rellena la cola con 7 guiones nuevos usando la API de Claude. Correr 1 vez por semana.
+"""Rellena la cola con guiones nuevos usando la API de Claude. Correr 1 vez por semana.
+
+Con 3 publicaciones al dia hacen falta ~21 guiones por semana (no 7).
 
 Requiere ANTHROPIC_API_KEY en el entorno (console.anthropic.com -> API Keys).
-Costo aproximado: menos de $0.05 por semana.
+Costo aproximado: menos de $0.15 por semana.
 """
 import os
 import json
@@ -40,7 +42,7 @@ Responde SOLO con un array JSON valido (sin markdown, sin texto extra), cada ite
 "hashtags" (5 hashtags en espanol incluyendo #curiosidades y #shorts)."""
 
 
-def generar(n: int = 7):
+def generar(n: int = 21):
     usados = []
     if os.path.exists(HISTORIAL):
         usados = json.load(open(HISTORIAL, encoding="utf-8"))
@@ -48,7 +50,7 @@ def generar(n: int = 7):
     client = anthropic.Anthropic()  # usa ANTHROPIC_API_KEY del entorno
     msg = client.messages.create(
         model="claude-sonnet-4-6",
-        max_tokens=4000,
+        max_tokens=12000,
         messages=[{"role": "user", "content": PROMPT.format(n=n, usados=", ".join(usados[-60:]) or "ninguno")}],
     )
     nuevos = json.loads(msg.content[0].text)

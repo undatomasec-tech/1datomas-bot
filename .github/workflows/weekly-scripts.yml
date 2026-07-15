@@ -1,0 +1,31 @@
+# workflow: genera guiones nuevos para reponer la cola. Con 3 publicaciones/dia
+# hacen falta ~21 guiones por semana, no 7.
+name: Guiones semanales 1Dato+
+
+on:
+  schedule:
+    - cron: "0 12 * * 0"   # domingos 12:00 UTC = 07:00 Ecuador
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  guiones-semanales:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install anthropic
+      - name: Generar guiones nuevos
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python src/generate_scripts.py
+      - run: |
+          git config user.name "1datomas-bot"
+          git config user.email "bot@1datomas"
+          git add data/
+          git commit -m "cola: guiones nuevos de la semana" || echo "sin cambios"
+          git push

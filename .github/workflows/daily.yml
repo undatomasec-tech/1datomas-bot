@@ -1,9 +1,11 @@
-# workflow: publica el short diario y regenera guiones semanales
+# workflow: publica shorts varias veces al dia en horarios pico de Ecuador
 name: Video diario 1Dato+
 
 on:
   schedule:
-    - cron: "0 23 * * *"   # 23:00 UTC = 18:00 Ecuador, hora pico de consumo
+    - cron: "0 17 * * *"   # 17:00 UTC = 12:00 Ecuador (almuerzo)
+    - cron: "0 22 * * *"   # 22:00 UTC = 17:00 Ecuador (salida de trabajo/estudio)
+    - cron: "0 1 * * *"    # 01:00 UTC = 20:00 Ecuador (prime time noche)
   workflow_dispatch: {}      # boton para correrlo manualmente desde GitHub
 
 permissions:
@@ -52,25 +54,5 @@ jobs:
           git config user.email "bot@1datomas"
           git add data/queue.json
           [ -f data/temas_usados.json ] && git add data/temas_usados.json
-          git commit -m "cola: video del dia publicado" || echo "sin cambios"
-          git push
-
-  guiones-semanales:
-    runs-on: ubuntu-latest
-    if: github.event_name == 'workflow_dispatch'
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install anthropic
-      - name: Generar 7 guiones nuevos
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python src/generate_scripts.py
-      - run: |
-          git config user.name "1datomas-bot"
-          git config user.email "bot@1datomas"
-          git add data/
-          git commit -m "cola: 7 guiones nuevos" || echo "sin cambios"
+          git commit -m "cola: video publicado" || echo "sin cambios"
           git push
