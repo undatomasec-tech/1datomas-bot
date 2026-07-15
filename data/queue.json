@@ -78,7 +78,7 @@
   },
   {
     "id": "004",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Los tiburones son más viejos que los árboles",
     "guion": "Aquí va un dato... Los tiburones existen desde antes que los árboles. Los tiburones llevan unos cuatrocientos cincuenta millones de años nadando en los océanos. Los primeros árboles verdaderos aparecieron cincuenta millones de años después. Los tiburones también son más antiguos que los anillos de Saturno... y sobrevivieron a cinco extinciones masivas. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -99,7 +99,8 @@
         "keyword_pexels": "shark deep ocean"
       }
     ],
-    "hashtags": "#curiosidades #tiburones #naturaleza #sabiasque #shorts"
+    "hashtags": "#curiosidades #tiburones #naturaleza #sabiasque #shorts",
+    "fecha": "2026-07-15T20:40"
   },
   {
     "id": "005",
@@ -333,10 +334,22 @@
     "titulo": "Los flamencos no nacen rosados",
     "guion": "Aquí va un dato... Los flamencos no nacen rosados, nacen grises. Su color rosa viene de los camarones y algas que comen, ricos en unos pigmentos llamados carotenoides. Si un flamenco dejara de comer ese tipo de alimento, con el tiempo su plumaje se volvería blanco otra vez. Literalmente son lo que comen. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Los flamencos no nacen rosados, nacen grises.", "keyword_pexels": "flamingo grey chick"},
-      {"texto": "Su color rosa viene de los camarones y algas que comen, ricos en unos pigmentos llamados carotenoides.", "keyword_pexels": "flamingo eating shrimp"},
-      {"texto": "Si un flamenco dejara de comer ese tipo de alimento, con el tiempo su plumaje se volvería blanco otra vez.", "keyword_pexels": "pink flamingo flock"},
-      {"texto": "Literalmente son lo que comen. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "flamingo lake wildlife"}
+      {
+        "texto": "Aquí va un dato... Los flamencos no nacen rosados, nacen grises.",
+        "keyword_pexels": "flamingo grey chick"
+      },
+      {
+        "texto": "Su color rosa viene de los camarones y algas que comen, ricos en unos pigmentos llamados carotenoides.",
+        "keyword_pexels": "flamingo eating shrimp"
+      },
+      {
+        "texto": "Si un flamenco dejara de comer ese tipo de alimento, con el tiempo su plumaje se volvería blanco otra vez.",
+        "keyword_pexels": "pink flamingo flock"
+      },
+      {
+        "texto": "Literalmente son lo que comen. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "flamingo lake wildlife"
+      }
     ],
     "hashtags": "#curiosidades #naturaleza #animales #sabiasque #shorts"
   },
@@ -346,10 +359,22 @@
     "titulo": "En Venus un día dura más que un año",
     "guion": "Aquí va un dato... En Venus, un día dura más que un año. Venus gira tan lento sobre su propio eje que completar un solo día toma doscientos cuarenta y tres días terrestres, mientras que su órbita completa alrededor del Sol dura solo doscientos veinticinco días. Además, gira al revés que casi todos los demás planetas. En Venus, envejecerías más rápido en años que en días. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... En Venus, un día dura más que un año.", "keyword_pexels": "venus planet space"},
-      {"texto": "Venus gira tan lento sobre su propio eje que completar un solo día toma doscientos cuarenta y tres días terrestres, mientras que su órbita completa alrededor del Sol dura solo doscientos veinticinco días.", "keyword_pexels": "solar system planets space"},
-      {"texto": "Además, gira al revés que casi todos los demás planetas.", "keyword_pexels": "planet rotation space"},
-      {"texto": "En Venus, envejecerías más rápido en años que en días. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "venus surface space telescope"}
+      {
+        "texto": "Aquí va un dato... En Venus, un día dura más que un año.",
+        "keyword_pexels": "venus planet space"
+      },
+      {
+        "texto": "Venus gira tan lento sobre su propio eje que completar un solo día toma doscientos cuarenta y tres días terrestres, mientras que su órbita completa alrededor del Sol dura solo doscientos veinticinco días.",
+        "keyword_pexels": "solar system planets space"
+      },
+      {
+        "texto": "Además, gira al revés que casi todos los demás planetas.",
+        "keyword_pexels": "planet rotation space"
+      },
+      {
+        "texto": "En Venus, envejecerías más rápido en años que en días. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "venus surface space telescope"
+      }
     ],
     "hashtags": "#curiosidades #espacio #universo #sabiasque #shorts"
   },
@@ -359,10 +384,22 @@
     "titulo": "Las abejas reconocen rostros humanos",
     "guion": "Aquí va un dato... Las abejas pueden reconocer rostros humanos. Científicos entrenaron abejas para asociar fotos de caras con una recompensa de azúcar, y las abejas aprendieron a distinguir un rostro de otro, incluso memorizándolos por días. Usan el mismo tipo de reconocimiento de patrones que usarías tú para identificar un panal. Un cerebro del tamaño de una semilla haciendo lo que hace el tuyo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Las abejas pueden reconocer rostros humanos.", "keyword_pexels": "bee closeup macro"},
-      {"texto": "Científicos entrenaron abejas para asociar fotos de caras con una recompensa de azúcar, y las abejas aprendieron a distinguir un rostro de otro, incluso memorizándolos por días.", "keyword_pexels": "bee flower garden"},
-      {"texto": "Usan el mismo tipo de reconocimiento de patrones que usarías tú para identificar un panal.", "keyword_pexels": "honeycomb bees hive"},
-      {"texto": "Un cerebro del tamaño de una semilla haciendo lo que hace el tuyo. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "bee flying slow motion"}
+      {
+        "texto": "Aquí va un dato... Las abejas pueden reconocer rostros humanos.",
+        "keyword_pexels": "bee closeup macro"
+      },
+      {
+        "texto": "Científicos entrenaron abejas para asociar fotos de caras con una recompensa de azúcar, y las abejas aprendieron a distinguir un rostro de otro, incluso memorizándolos por días.",
+        "keyword_pexels": "bee flower garden"
+      },
+      {
+        "texto": "Usan el mismo tipo de reconocimiento de patrones que usarías tú para identificar un panal.",
+        "keyword_pexels": "honeycomb bees hive"
+      },
+      {
+        "texto": "Un cerebro del tamaño de una semilla haciendo lo que hace el tuyo. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "bee flying slow motion"
+      }
     ],
     "hashtags": "#curiosidades #ciencia #naturaleza #sabiasque #shorts"
   },
@@ -372,10 +409,22 @@
     "titulo": "Compartes 60% de tu ADN con un plátano",
     "guion": "Aquí va un dato... Compartes casi el sesenta por ciento de tu ADN con un plátano. Ambos son seres vivos hechos de células, así que compartimos genes básicos para funciones como producir energía o dividir células. La diferencia está en cómo se organiza y activa ese código genético, no tanto en qué genes existen. La próxima vez que comas un plátano, técnicamente estás comiendo a un pariente lejano. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Compartes casi el sesenta por ciento de tu ADN con un plátano.", "keyword_pexels": "banana fruit closeup"},
-      {"texto": "Ambos son seres vivos hechos de células, así que compartimos genes básicos para funciones como producir energía o dividir células.", "keyword_pexels": "science dna laboratory"},
-      {"texto": "La diferencia está en cómo se organiza y activa ese código genético, no tanto en qué genes existen.", "keyword_pexels": "microscope dna research"},
-      {"texto": "La próxima vez que comas un plátano, técnicamente estás comiendo a un pariente lejano. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "banana market fruit"}
+      {
+        "texto": "Aquí va un dato... Compartes casi el sesenta por ciento de tu ADN con un plátano.",
+        "keyword_pexels": "banana fruit closeup"
+      },
+      {
+        "texto": "Ambos son seres vivos hechos de células, así que compartimos genes básicos para funciones como producir energía o dividir células.",
+        "keyword_pexels": "science dna laboratory"
+      },
+      {
+        "texto": "La diferencia está en cómo se organiza y activa ese código genético, no tanto en qué genes existen.",
+        "keyword_pexels": "microscope dna research"
+      },
+      {
+        "texto": "La próxima vez que comas un plátano, técnicamente estás comiendo a un pariente lejano. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "banana market fruit"
+      }
     ],
     "hashtags": "#curiosidades #ciencia #genetica #sabiasque #shorts"
   },
@@ -385,10 +434,22 @@
     "titulo": "Groenlandia es más pequeña de lo que ves",
     "guion": "Aquí va un dato... Groenlandia se ve casi del tamaño de África en los mapas, pero es catorce veces más pequeña. El mapa que usamos casi siempre, el de Mercator, distorsiona el tamaño real de los países mientras más lejos están del ecuador. Groenlandia mide unos dos millones de kilómetros cuadrados; África mide treinta millones. Todo lo que aprendiste mirando un mapa del mundo está un poco deformado. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Groenlandia se ve casi del tamaño de África en los mapas, pero es catorce veces más pequeña.", "keyword_pexels": "greenland map globe"},
-      {"texto": "El mapa que usamos casi siempre, el de Mercator, distorsiona el tamaño real de los países mientras más lejos están del ecuador.", "keyword_pexels": "world map atlas"},
-      {"texto": "Groenlandia mide unos dos millones de kilómetros cuadrados; África mide treinta millones.", "keyword_pexels": "greenland ice landscape aerial"},
-      {"texto": "Todo lo que aprendiste mirando un mapa del mundo está un poco deformado. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "world globe spinning"}
+      {
+        "texto": "Aquí va un dato... Groenlandia se ve casi del tamaño de África en los mapas, pero es catorce veces más pequeña.",
+        "keyword_pexels": "greenland map globe"
+      },
+      {
+        "texto": "El mapa que usamos casi siempre, el de Mercator, distorsiona el tamaño real de los países mientras más lejos están del ecuador.",
+        "keyword_pexels": "world map atlas"
+      },
+      {
+        "texto": "Groenlandia mide unos dos millones de kilómetros cuadrados; África mide treinta millones.",
+        "keyword_pexels": "greenland ice landscape aerial"
+      },
+      {
+        "texto": "Todo lo que aprendiste mirando un mapa del mundo está un poco deformado. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "world globe spinning"
+      }
     ],
     "hashtags": "#curiosidades #geografia #mapas #sabiasque #shorts"
   },
@@ -398,10 +459,22 @@
     "titulo": "La Gran Muralla no se ve desde el espacio",
     "guion": "Aquí va un dato... La Gran Muralla China no se puede ver desde el espacio a simple vista. Es un mito repetido desde hace décadas, pero varios astronautas lo confirmaron: la muralla es demasiado angosta, apenas unos metros de ancho, comparada con la altura desde la que orbitan. Desde el espacio sí se ven ciudades y carreteras grandes, pero no esa muralla específica. A veces los mitos se repiten tanto que se vuelven 'de sentido común' sin serlo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... La Gran Muralla China no se puede ver desde el espacio a simple vista.", "keyword_pexels": "great wall of china"},
-      {"texto": "Es un mito repetido desde hace décadas, pero varios astronautas lo confirmaron: la muralla es demasiado angosta, apenas unos metros de ancho, comparada con la altura desde la que orbitan.", "keyword_pexels": "astronaut space station window"},
-      {"texto": "Desde el espacio sí se ven ciudades y carreteras grandes, pero no esa muralla específica.", "keyword_pexels": "earth from space night city lights"},
-      {"texto": "A veces los mitos se repiten tanto que se vuelven 'de sentido común' sin serlo. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "great wall china mountains"}
+      {
+        "texto": "Aquí va un dato... La Gran Muralla China no se puede ver desde el espacio a simple vista.",
+        "keyword_pexels": "great wall of china"
+      },
+      {
+        "texto": "Es un mito repetido desde hace décadas, pero varios astronautas lo confirmaron: la muralla es demasiado angosta, apenas unos metros de ancho, comparada con la altura desde la que orbitan.",
+        "keyword_pexels": "astronaut space station window"
+      },
+      {
+        "texto": "Desde el espacio sí se ven ciudades y carreteras grandes, pero no esa muralla específica.",
+        "keyword_pexels": "earth from space night city lights"
+      },
+      {
+        "texto": "A veces los mitos se repiten tanto que se vuelven 'de sentido común' sin serlo. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "great wall china mountains"
+      }
     ],
     "hashtags": "#curiosidades #historia #mitos #sabiasque #shorts"
   },
@@ -411,10 +484,22 @@
     "titulo": "Los astronautas crecen en el espacio",
     "guion": "Aquí va un dato... Los astronautas pueden crecer hasta cinco centímetros en el espacio. Sin la gravedad empujando hacia abajo, la columna vertebral se estira y los espacios entre las vértebras se expanden. El efecto es temporal: al volver a la Tierra, el cuerpo recupera su altura normal en cuestión de meses. Por un tiempo, literalmente ganas altura por salir de este planeta. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Los astronautas pueden crecer hasta cinco centímetros en el espacio.", "keyword_pexels": "astronaut space station"},
-      {"texto": "Sin la gravedad empujando hacia abajo, la columna vertebral se estira y los espacios entre las vértebras se expanden.", "keyword_pexels": "human spine anatomy science"},
-      {"texto": "El efecto es temporal: al volver a la Tierra, el cuerpo recupera su altura normal en cuestión de meses.", "keyword_pexels": "astronaut earth landing"},
-      {"texto": "Por un tiempo, literalmente ganas altura por salir de este planeta. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "space station orbit earth"}
+      {
+        "texto": "Aquí va un dato... Los astronautas pueden crecer hasta cinco centímetros en el espacio.",
+        "keyword_pexels": "astronaut space station"
+      },
+      {
+        "texto": "Sin la gravedad empujando hacia abajo, la columna vertebral se estira y los espacios entre las vértebras se expanden.",
+        "keyword_pexels": "human spine anatomy science"
+      },
+      {
+        "texto": "El efecto es temporal: al volver a la Tierra, el cuerpo recupera su altura normal en cuestión de meses.",
+        "keyword_pexels": "astronaut earth landing"
+      },
+      {
+        "texto": "Por un tiempo, literalmente ganas altura por salir de este planeta. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "space station orbit earth"
+      }
     ],
     "hashtags": "#curiosidades #espacio #cuerpohumano #sabiasque #shorts"
   },
@@ -424,10 +509,22 @@
     "titulo": "Un rayo es más caliente que el Sol",
     "guion": "Aquí va un dato... Un rayo es más caliente que la superficie del Sol. Un relámpago puede alcanzar unos treinta mil grados centígrados, mientras que la superficie del Sol ronda los cinco mil quinientos grados. Ese calor extremo es lo que hace que el aire se expanda de golpe y produzca el sonido del trueno. Dura una fracción de segundo, pero por un instante es lo más caliente cerca de la Tierra. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Un rayo es más caliente que la superficie del Sol.", "keyword_pexels": "lightning storm night"},
-      {"texto": "Un relámpago puede alcanzar unos treinta mil grados centígrados, mientras que la superficie del Sol ronda los cinco mil quinientos grados.", "keyword_pexels": "sun surface solar"},
-      {"texto": "Ese calor extremo es lo que hace que el aire se expanda de golpe y produzca el sonido del trueno.", "keyword_pexels": "thunderstorm lightning strike"},
-      {"texto": "Dura una fracción de segundo, pero por un instante es lo más caliente cerca de la Tierra. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "lightning bolt sky dark"}
+      {
+        "texto": "Aquí va un dato... Un rayo es más caliente que la superficie del Sol.",
+        "keyword_pexels": "lightning storm night"
+      },
+      {
+        "texto": "Un relámpago puede alcanzar unos treinta mil grados centígrados, mientras que la superficie del Sol ronda los cinco mil quinientos grados.",
+        "keyword_pexels": "sun surface solar"
+      },
+      {
+        "texto": "Ese calor extremo es lo que hace que el aire se expanda de golpe y produzca el sonido del trueno.",
+        "keyword_pexels": "thunderstorm lightning strike"
+      },
+      {
+        "texto": "Dura una fracción de segundo, pero por un instante es lo más caliente cerca de la Tierra. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "lightning bolt sky dark"
+      }
     ],
     "hashtags": "#curiosidades #ciencia #naturaleza #sabiasque #shorts"
   },
@@ -437,10 +534,22 @@
     "titulo": "El primer correo se envió en 1971",
     "guion": "Aquí va un dato... El primer correo electrónico de la historia se envió en 1971. Lo mandó un ingeniero llamado Ray Tomlinson, entre dos computadoras que estaban una junto a la otra en la misma sala. Ni siquiera recordaba qué decía el mensaje; probablemente fue algo como 'QWERTYUIOP'. Pero fue él quien decidió usar el símbolo arroba para separar el usuario del servidor, el mismo que sigues usando hoy. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... El primer correo electrónico de la historia se envió en 1971.", "keyword_pexels": "vintage computer 1970s"},
-      {"texto": "Lo mandó un ingeniero llamado Ray Tomlinson, entre dos computadoras que estaban una junto a la otra en la misma sala.", "keyword_pexels": "old computer room technology"},
-      {"texto": "Ni siquiera recordaba qué decía el mensaje; probablemente fue algo como 'QWERTYUIOP'.", "keyword_pexels": "typewriter keyboard vintage"},
-      {"texto": "Pero fue él quien decidió usar el símbolo arroba para separar el usuario del servidor, el mismo que sigues usando hoy. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "email technology laptop"}
+      {
+        "texto": "Aquí va un dato... El primer correo electrónico de la historia se envió en 1971.",
+        "keyword_pexels": "vintage computer 1970s"
+      },
+      {
+        "texto": "Lo mandó un ingeniero llamado Ray Tomlinson, entre dos computadoras que estaban una junto a la otra en la misma sala.",
+        "keyword_pexels": "old computer room technology"
+      },
+      {
+        "texto": "Ni siquiera recordaba qué decía el mensaje; probablemente fue algo como 'QWERTYUIOP'.",
+        "keyword_pexels": "typewriter keyboard vintage"
+      },
+      {
+        "texto": "Pero fue él quien decidió usar el símbolo arroba para separar el usuario del servidor, el mismo que sigues usando hoy. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "email technology laptop"
+      }
     ],
     "hashtags": "#curiosidades #tecnologia #historia #sabiasque #shorts"
   },
@@ -450,10 +559,22 @@
     "titulo": "El ojo del avestruz es más grande que su cerebro",
     "guion": "Aquí va un dato... El ojo de un avestruz es más grande que su propio cerebro. Cada ojo mide unos cinco centímetros de diámetro, el más grande de cualquier animal terrestre, mientras que su cerebro es apenas del tamaño de una nuez. Esos ojos enormes le permiten detectar depredadores desde muy lejos en la sabana africana. A veces ver bien importa más que pensar rápido. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... El ojo de un avestruz es más grande que su propio cerebro.", "keyword_pexels": "ostrich closeup face"},
-      {"texto": "Cada ojo mide unos cinco centímetros de diámetro, el más grande de cualquier animal terrestre, mientras que su cerebro es apenas del tamaño de una nuez.", "keyword_pexels": "ostrich eye macro"},
-      {"texto": "Esos ojos enormes le permiten detectar depredadores desde muy lejos en la sabana africana.", "keyword_pexels": "ostrich savanna africa"},
-      {"texto": "A veces ver bien importa más que pensar rápido. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "ostrich running savanna"}
+      {
+        "texto": "Aquí va un dato... El ojo de un avestruz es más grande que su propio cerebro.",
+        "keyword_pexels": "ostrich closeup face"
+      },
+      {
+        "texto": "Cada ojo mide unos cinco centímetros de diámetro, el más grande de cualquier animal terrestre, mientras que su cerebro es apenas del tamaño de una nuez.",
+        "keyword_pexels": "ostrich eye macro"
+      },
+      {
+        "texto": "Esos ojos enormes le permiten detectar depredadores desde muy lejos en la sabana africana.",
+        "keyword_pexels": "ostrich savanna africa"
+      },
+      {
+        "texto": "A veces ver bien importa más que pensar rápido. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "ostrich running savanna"
+      }
     ],
     "hashtags": "#curiosidades #naturaleza #animales #sabiasque #shorts"
   },
@@ -463,10 +584,22 @@
     "titulo": "La primera programadora vivió en 1843",
     "guion": "Aquí va un dato... La primera programadora de la historia vivió casi cien años antes de que existiera la primera computadora moderna. Se llamaba Ada Lovelace, y en 1843 escribió instrucciones detalladas para una máquina de cálculo que nunca llegó a construirse por completo. Ese algoritmo se considera el primer programa de computadora de la historia. El código existió antes que la máquina capaz de correrlo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... La primera programadora de la historia vivió casi cien años antes de que existiera la primera computadora moderna.", "keyword_pexels": "vintage manuscript writing"},
-      {"texto": "Se llamaba Ada Lovelace, y en 1843 escribió instrucciones detalladas para una máquina de cálculo que nunca llegó a construirse por completo.", "keyword_pexels": "old mechanical machine gears"},
-      {"texto": "Ese algoritmo se considera el primer programa de computadora de la historia.", "keyword_pexels": "code programming screen"},
-      {"texto": "El código existió antes que la máquina capaz de correrlo. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "antique technology invention"}
+      {
+        "texto": "Aquí va un dato... La primera programadora de la historia vivió casi cien años antes de que existiera la primera computadora moderna.",
+        "keyword_pexels": "vintage manuscript writing"
+      },
+      {
+        "texto": "Se llamaba Ada Lovelace, y en 1843 escribió instrucciones detalladas para una máquina de cálculo que nunca llegó a construirse por completo.",
+        "keyword_pexels": "old mechanical machine gears"
+      },
+      {
+        "texto": "Ese algoritmo se considera el primer programa de computadora de la historia.",
+        "keyword_pexels": "code programming screen"
+      },
+      {
+        "texto": "El código existió antes que la máquina capaz de correrlo. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "antique technology invention"
+      }
     ],
     "hashtags": "#curiosidades #historia #tecnologia #sabiasque #shorts"
   },
@@ -476,10 +609,22 @@
     "titulo": "La Luna se aleja de la Tierra",
     "guion": "Aquí va un dato... La Luna se aleja de la Tierra unos cuatro centímetros cada año. Los astronautas del Apolo dejaron espejos especiales en la superficie lunar, y los científicos todavía disparan láseres hacia ellos para medir la distancia exacta. A ese ritmo, dentro de millones de años los días en la Tierra serán más largos, porque la Luna frena nuestra rotación. La Luna que ves hoy no es la misma distancia que veían los dinosaurios. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... La Luna se aleja de la Tierra unos cuatro centímetros cada año.", "keyword_pexels": "moon night sky"},
-      {"texto": "Los astronautas del Apolo dejaron espejos especiales en la superficie lunar, y los científicos todavía disparan láseres hacia ellos para medir la distancia exacta.", "keyword_pexels": "apollo moon landing nasa"},
-      {"texto": "A ese ritmo, dentro de millones de años los días en la Tierra serán más largos, porque la Luna frena nuestra rotación.", "keyword_pexels": "earth moon space"},
-      {"texto": "La Luna que ves hoy no es la misma distancia que veían los dinosaurios. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "full moon closeup"}
+      {
+        "texto": "Aquí va un dato... La Luna se aleja de la Tierra unos cuatro centímetros cada año.",
+        "keyword_pexels": "moon night sky"
+      },
+      {
+        "texto": "Los astronautas del Apolo dejaron espejos especiales en la superficie lunar, y los científicos todavía disparan láseres hacia ellos para medir la distancia exacta.",
+        "keyword_pexels": "apollo moon landing nasa"
+      },
+      {
+        "texto": "A ese ritmo, dentro de millones de años los días en la Tierra serán más largos, porque la Luna frena nuestra rotación.",
+        "keyword_pexels": "earth moon space"
+      },
+      {
+        "texto": "La Luna que ves hoy no es la misma distancia que veían los dinosaurios. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "full moon closeup"
+      }
     ],
     "hashtags": "#curiosidades #espacio #luna #sabiasque #shorts"
   },
@@ -489,10 +634,22 @@
     "titulo": "Tu cerebro consume 20% de tu energía",
     "guion": "Aquí va un dato... Tu cerebro consume el veinte por ciento de toda la energía de tu cuerpo, aunque pesa solo el dos por ciento de tu peso total. Necesita ese combustible constante para mantener billones de conexiones neuronales funcionando, incluso mientras duermes. Por eso pensar mucho puede dejarte agotado, literalmente le exigiste más energía a tu cuerpo. Tu órgano más hambriento no es el estómago. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Tu cerebro consume el veinte por ciento de toda la energía de tu cuerpo, aunque pesa solo el dos por ciento de tu peso total.", "keyword_pexels": "human brain science"},
-      {"texto": "Necesita ese combustible constante para mantener billones de conexiones neuronales funcionando, incluso mientras duermes.", "keyword_pexels": "brain scan neurons science"},
-      {"texto": "Por eso pensar mucho puede dejarte agotado, literalmente le exigiste más energía a tu cuerpo.", "keyword_pexels": "person thinking tired"},
-      {"texto": "Tu órgano más hambriento no es el estómago. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "brain illustration medical"}
+      {
+        "texto": "Aquí va un dato... Tu cerebro consume el veinte por ciento de toda la energía de tu cuerpo, aunque pesa solo el dos por ciento de tu peso total.",
+        "keyword_pexels": "human brain science"
+      },
+      {
+        "texto": "Necesita ese combustible constante para mantener billones de conexiones neuronales funcionando, incluso mientras duermes.",
+        "keyword_pexels": "brain scan neurons science"
+      },
+      {
+        "texto": "Por eso pensar mucho puede dejarte agotado, literalmente le exigiste más energía a tu cuerpo.",
+        "keyword_pexels": "person thinking tired"
+      },
+      {
+        "texto": "Tu órgano más hambriento no es el estómago. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "brain illustration medical"
+      }
     ],
     "hashtags": "#curiosidades #cuerpohumano #ciencia #sabiasque #shorts"
   },
@@ -502,10 +659,22 @@
     "titulo": "Los perros detectan cáncer con el olfato",
     "guion": "Aquí va un dato... Los perros pueden detectar cáncer con el olfato antes que muchos exámenes médicos. Su nariz tiene hasta trescientos millones de receptores olfativos, contra apenas seis millones en la nuestra, y pueden notar cambios químicos microscópicos que libera un tumor. En varios estudios, perros entrenados identificaron muestras con cáncer con una precisión de más del noventa por ciento. El mejor amigo del hombre también podría salvarle la vida. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Los perros pueden detectar cáncer con el olfato antes que muchos exámenes médicos.", "keyword_pexels": "dog sniffing closeup"},
-      {"texto": "Su nariz tiene hasta trescientos millones de receptores olfativos, contra apenas seis millones en la nuestra, y pueden notar cambios químicos microscópicos que libera un tumor.", "keyword_pexels": "dog nose macro"},
-      {"texto": "En varios estudios, perros entrenados identificaron muestras con cáncer con una precisión de más del noventa por ciento.", "keyword_pexels": "medical laboratory research"},
-      {"texto": "El mejor amigo del hombre también podría salvarle la vida. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "dog with person outdoors"}
+      {
+        "texto": "Aquí va un dato... Los perros pueden detectar cáncer con el olfato antes que muchos exámenes médicos.",
+        "keyword_pexels": "dog sniffing closeup"
+      },
+      {
+        "texto": "Su nariz tiene hasta trescientos millones de receptores olfativos, contra apenas seis millones en la nuestra, y pueden notar cambios químicos microscópicos que libera un tumor.",
+        "keyword_pexels": "dog nose macro"
+      },
+      {
+        "texto": "En varios estudios, perros entrenados identificaron muestras con cáncer con una precisión de más del noventa por ciento.",
+        "keyword_pexels": "medical laboratory research"
+      },
+      {
+        "texto": "El mejor amigo del hombre también podría salvarle la vida. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "dog with person outdoors"
+      }
     ],
     "hashtags": "#curiosidades #ciencia #animales #sabiasque #shorts"
   },
@@ -515,10 +684,22 @@
     "titulo": "Marte tiene el volcán más grande",
     "guion": "Aquí va un dato... Marte tiene el volcán más grande de todo el sistema solar. Se llama Monte Olimpo, mide unos veintidós kilómetros de altura, casi tres veces más alto que el Everest, y su base es del tamaño aproximado de Arizona. Es tan grande porque Marte no tiene placas tectónicas que muevan la corteza, así que el volcán simplemente siguió creciendo en el mismo lugar por millones de años. Todo es más grande cuando nadie se mueve para detenerlo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Marte tiene el volcán más grande de todo el sistema solar.", "keyword_pexels": "mars planet surface"},
-      {"texto": "Se llama Monte Olimpo, mide unos veintidós kilómetros de altura, casi tres veces más alto que el Everest, y su base es del tamaño aproximado de Arizona.", "keyword_pexels": "mars volcano landscape"},
-      {"texto": "Es tan grande porque Marte no tiene placas tectónicas que muevan la corteza, así que el volcán simplemente siguió creciendo en el mismo lugar por millones de años.", "keyword_pexels": "mars red planet space"},
-      {"texto": "Todo es más grande cuando nadie se mueve para detenerlo. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "mars rover exploration"}
+      {
+        "texto": "Aquí va un dato... Marte tiene el volcán más grande de todo el sistema solar.",
+        "keyword_pexels": "mars planet surface"
+      },
+      {
+        "texto": "Se llama Monte Olimpo, mide unos veintidós kilómetros de altura, casi tres veces más alto que el Everest, y su base es del tamaño aproximado de Arizona.",
+        "keyword_pexels": "mars volcano landscape"
+      },
+      {
+        "texto": "Es tan grande porque Marte no tiene placas tectónicas que muevan la corteza, así que el volcán simplemente siguió creciendo en el mismo lugar por millones de años.",
+        "keyword_pexels": "mars red planet space"
+      },
+      {
+        "texto": "Todo es más grande cuando nadie se mueve para detenerlo. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "mars rover exploration"
+      }
     ],
     "hashtags": "#curiosidades #espacio #marte #sabiasque #shorts"
   },
@@ -528,10 +709,22 @@
     "titulo": "Caen 8 millones de rayos al día en la Tierra",
     "guion": "Aquí va un dato... En la Tierra caen alrededor de ocho millones de rayos cada día. Eso equivale a unos cien rayos por segundo en algún punto del planeta, la mayoría concentrados en zonas tropicales húmedas como el lago Maracaibo en Venezuela, donde hay tormentas eléctricas casi todas las noches del año. Mientras lees esto, probablemente ya cayeron varios rayos en algún lugar del mundo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... En la Tierra caen alrededor de ocho millones de rayos cada día.", "keyword_pexels": "lightning storm aerial"},
-      {"texto": "Eso equivale a unos cien rayos por segundo en algún punto del planeta,", "keyword_pexels": "lightning strike night sky"},
-      {"texto": "la mayoría concentrados en zonas tropicales húmedas como el lago Maracaibo en Venezuela, donde hay tormentas eléctricas casi todas las noches del año.", "keyword_pexels": "tropical storm lightning"},
-      {"texto": "Mientras lees esto, probablemente ya cayeron varios rayos en algún lugar del mundo. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "lightning bolt storm clouds"}
+      {
+        "texto": "Aquí va un dato... En la Tierra caen alrededor de ocho millones de rayos cada día.",
+        "keyword_pexels": "lightning storm aerial"
+      },
+      {
+        "texto": "Eso equivale a unos cien rayos por segundo en algún punto del planeta,",
+        "keyword_pexels": "lightning strike night sky"
+      },
+      {
+        "texto": "la mayoría concentrados en zonas tropicales húmedas como el lago Maracaibo en Venezuela, donde hay tormentas eléctricas casi todas las noches del año.",
+        "keyword_pexels": "tropical storm lightning"
+      },
+      {
+        "texto": "Mientras lees esto, probablemente ya cayeron varios rayos en algún lugar del mundo. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "lightning bolt storm clouds"
+      }
     ],
     "hashtags": "#curiosidades #naturaleza #ciencia #sabiasque #shorts"
   },
@@ -541,10 +734,22 @@
     "titulo": "La jirafa tiene tus mismos huesos en el cuello",
     "guion": "Aquí va un dato... Una jirafa tiene el mismo número de huesos en el cuello que tú: siete. La diferencia es que cada uno de esos huesos puede medir hasta veinticinco centímetros de largo, mientras que los tuyos miden apenas unos milímetros. Ese cuello gigante le sirve para alcanzar hojas altas, pero también le complica bajar la cabeza para beber agua. La misma anatomía, a otra escala completamente distinta. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Una jirafa tiene el mismo número de huesos en el cuello que tú: siete.", "keyword_pexels": "giraffe closeup neck"},
-      {"texto": "La diferencia es que cada uno de esos huesos puede medir hasta veinticinco centímetros de largo, mientras que los tuyos miden apenas unos milímetros.", "keyword_pexels": "giraffe savanna africa"},
-      {"texto": "Ese cuello gigante le sirve para alcanzar hojas altas, pero también le complica bajar la cabeza para beber agua.", "keyword_pexels": "giraffe eating trees"},
-      {"texto": "La misma anatomía, a otra escala completamente distinta. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "giraffe walking wildlife"}
+      {
+        "texto": "Aquí va un dato... Una jirafa tiene el mismo número de huesos en el cuello que tú: siete.",
+        "keyword_pexels": "giraffe closeup neck"
+      },
+      {
+        "texto": "La diferencia es que cada uno de esos huesos puede medir hasta veinticinco centímetros de largo, mientras que los tuyos miden apenas unos milímetros.",
+        "keyword_pexels": "giraffe savanna africa"
+      },
+      {
+        "texto": "Ese cuello gigante le sirve para alcanzar hojas altas, pero también le complica bajar la cabeza para beber agua.",
+        "keyword_pexels": "giraffe eating trees"
+      },
+      {
+        "texto": "La misma anatomía, a otra escala completamente distinta. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "giraffe walking wildlife"
+      }
     ],
     "hashtags": "#curiosidades #naturaleza #animales #sabiasque #shorts"
   },
@@ -554,10 +759,22 @@
     "titulo": "El Sahara fue alguna vez una sabana verde",
     "guion": "Aquí va un dato... El desierto del Sahara fue alguna vez una sabana verde llena de lagos y animales. Hace unos seis mil años, la región tenía lluvias regulares, ríos y hasta hipopótamos, según lo confirman pinturas rupestres y fósiles encontrados bajo la arena. Un cambio gradual en la órbita de la Tierra alteró el clima y convirtió esa tierra fértil en el desierto más grande del mundo. Lo que hoy es arena, antes fue selva. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... El desierto del Sahara fue alguna vez una sabana verde llena de lagos y animales.", "keyword_pexels": "sahara desert dunes"},
-      {"texto": "Hace unos seis mil años, la región tenía lluvias regulares, ríos y hasta hipopótamos, según lo confirman pinturas rupestres y fósiles encontrados bajo la arena.", "keyword_pexels": "ancient cave paintings rock art"},
-      {"texto": "Un cambio gradual en la órbita de la Tierra alteró el clima y convirtió esa tierra fértil en el desierto más grande del mundo.", "keyword_pexels": "desert landscape aerial"},
-      {"texto": "Lo que hoy es arena, antes fue selva. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "sahara desert sunset"}
+      {
+        "texto": "Aquí va un dato... El desierto del Sahara fue alguna vez una sabana verde llena de lagos y animales.",
+        "keyword_pexels": "sahara desert dunes"
+      },
+      {
+        "texto": "Hace unos seis mil años, la región tenía lluvias regulares, ríos y hasta hipopótamos, según lo confirman pinturas rupestres y fósiles encontrados bajo la arena.",
+        "keyword_pexels": "ancient cave paintings rock art"
+      },
+      {
+        "texto": "Un cambio gradual en la órbita de la Tierra alteró el clima y convirtió esa tierra fértil en el desierto más grande del mundo.",
+        "keyword_pexels": "desert landscape aerial"
+      },
+      {
+        "texto": "Lo que hoy es arena, antes fue selva. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "sahara desert sunset"
+      }
     ],
     "hashtags": "#curiosidades #historia #naturaleza #sabiasque #shorts"
   },
@@ -567,10 +784,22 @@
     "titulo": "Estás hecho de polvo de estrellas",
     "guion": "Aquí va un dato... Los átomos de tu cuerpo se formaron dentro de estrellas que explotaron hace miles de millones de años. El carbono, el calcio y el hierro que te forman no existían en el Big Bang; se crearon en el núcleo de estrellas y se esparcieron por el universo cuando esas estrellas murieron como supernovas. Literalmente estás hecho de restos de estrellas que ya no existen. Eres polvo de estrellas, y no es solo una frase bonita. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Los átomos de tu cuerpo se formaron dentro de estrellas que explotaron hace miles de millones de años.", "keyword_pexels": "supernova explosion space"},
-      {"texto": "El carbono, el calcio y el hierro que te forman no existían en el Big Bang; se crearon en el núcleo de estrellas y se esparcieron por el universo cuando esas estrellas murieron como supernovas.", "keyword_pexels": "galaxy stars nebula"},
-      {"texto": "Literalmente estás hecho de restos de estrellas que ya no existen.", "keyword_pexels": "starry sky night space"},
-      {"texto": "Eres polvo de estrellas, y no es solo una frase bonita. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "milky way galaxy"}
+      {
+        "texto": "Aquí va un dato... Los átomos de tu cuerpo se formaron dentro de estrellas que explotaron hace miles de millones de años.",
+        "keyword_pexels": "supernova explosion space"
+      },
+      {
+        "texto": "El carbono, el calcio y el hierro que te forman no existían en el Big Bang; se crearon en el núcleo de estrellas y se esparcieron por el universo cuando esas estrellas murieron como supernovas.",
+        "keyword_pexels": "galaxy stars nebula"
+      },
+      {
+        "texto": "Literalmente estás hecho de restos de estrellas que ya no existen.",
+        "keyword_pexels": "starry sky night space"
+      },
+      {
+        "texto": "Eres polvo de estrellas, y no es solo una frase bonita. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "milky way galaxy"
+      }
     ],
     "hashtags": "#curiosidades #espacio #ciencia #sabiasque #shorts"
   },
@@ -580,10 +809,22 @@
     "titulo": "Un corazón puede latir fuera del cuerpo",
     "guion": "Aquí va un dato... Un corazón humano puede seguir latiendo incluso fuera del cuerpo. Tiene su propio sistema eléctrico interno que genera los impulsos necesarios para contraerse, así que no depende directamente del cerebro para latir. Por eso los corazones para trasplante se mantienen latiendo en soluciones especiales mientras viajan hacia el paciente que los recibirá. Tu corazón, en cierto modo, no necesita el resto de ti para hacer su trabajo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... Un corazón humano puede seguir latiendo incluso fuera del cuerpo.", "keyword_pexels": "human heart anatomy model"},
-      {"texto": "Tiene su propio sistema eléctrico interno que genera los impulsos necesarios para contraerse, así que no depende directamente del cerebro para latir.", "keyword_pexels": "heartbeat medical science"},
-      {"texto": "Por eso los corazones para trasplante se mantienen latiendo en soluciones especiales mientras viajan hacia el paciente que los recibirá.", "keyword_pexels": "hospital surgery medical"},
-      {"texto": "Tu corazón, en cierto modo, no necesita el resto de ti para hacer su trabajo. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "heart pulse monitor medical"}
+      {
+        "texto": "Aquí va un dato... Un corazón humano puede seguir latiendo incluso fuera del cuerpo.",
+        "keyword_pexels": "human heart anatomy model"
+      },
+      {
+        "texto": "Tiene su propio sistema eléctrico interno que genera los impulsos necesarios para contraerse, así que no depende directamente del cerebro para latir.",
+        "keyword_pexels": "heartbeat medical science"
+      },
+      {
+        "texto": "Por eso los corazones para trasplante se mantienen latiendo en soluciones especiales mientras viajan hacia el paciente que los recibirá.",
+        "keyword_pexels": "hospital surgery medical"
+      },
+      {
+        "texto": "Tu corazón, en cierto modo, no necesita el resto de ti para hacer su trabajo. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "heart pulse monitor medical"
+      }
     ],
     "hashtags": "#curiosidades #cuerpohumano #ciencia #sabiasque #shorts"
   },
@@ -593,10 +834,22 @@
     "titulo": "Una actriz de Hollywood ayudó a inventar el wifi",
     "guion": "Aquí va un dato... La tecnología detrás del wifi y el bluetooth la inventó en parte una actriz de Hollywood. Se llamaba Hedy Lamarr, una estrella de cine de los años cuarenta que en su tiempo libre patentó junto a un compositor un sistema de comunicación por radio que cambiaba de frecuencia constantemente para evitar interferencias. Décadas después, esa idea se volvió la base de tecnologías inalámbricas modernas. Nadie la tomó en serio como inventora en su época, solo por ser actriz. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
-      {"texto": "Aquí va un dato... La tecnología detrás del wifi y el bluetooth la inventó en parte una actriz de Hollywood.", "keyword_pexels": "vintage hollywood actress 1940s"},
-      {"texto": "Se llamaba Hedy Lamarr, una estrella de cine de los años cuarenta que en su tiempo libre patentó junto a un compositor un sistema de comunicación por radio que cambiaba de frecuencia constantemente para evitar interferencias.", "keyword_pexels": "old radio technology vintage"},
-      {"texto": "Décadas después, esa idea se volvió la base de tecnologías inalámbricas modernas.", "keyword_pexels": "wifi technology wireless signal"},
-      {"texto": "Nadie la tomó en serio como inventora en su época, solo por ser actriz. ¿Quieres un dato más? Sígueme.", "keyword_pexels": "smartphone wireless connection"}
+      {
+        "texto": "Aquí va un dato... La tecnología detrás del wifi y el bluetooth la inventó en parte una actriz de Hollywood.",
+        "keyword_pexels": "vintage hollywood actress 1940s"
+      },
+      {
+        "texto": "Se llamaba Hedy Lamarr, una estrella de cine de los años cuarenta que en su tiempo libre patentó junto a un compositor un sistema de comunicación por radio que cambiaba de frecuencia constantemente para evitar interferencias.",
+        "keyword_pexels": "old radio technology vintage"
+      },
+      {
+        "texto": "Décadas después, esa idea se volvió la base de tecnologías inalámbricas modernas.",
+        "keyword_pexels": "wifi technology wireless signal"
+      },
+      {
+        "texto": "Nadie la tomó en serio como inventora en su época, solo por ser actriz. ¿Quieres un dato más? Sígueme.",
+        "keyword_pexels": "smartphone wireless connection"
+      }
     ],
     "hashtags": "#curiosidades #historia #tecnologia #sabiasque #shorts"
   }
