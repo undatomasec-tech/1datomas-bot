@@ -1,0 +1,6 @@
+edge-tts>=7.0
+requests
+google-api-python-client
+google-auth-oauthlib
+anthropic
+python-dotenv

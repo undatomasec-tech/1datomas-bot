@@ -1,0 +1,67 @@
+name: Video diario 1Dato+
+
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 23:00 UTC = 18:00 Ecuador, hora pico de consumo
+  workflow_dispatch: {}      # boton para correrlo manualmente desde GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar FFmpeg y fuente Poppins
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-poppins
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Restaurar credenciales desde secretos
+        run: |
+          echo "${{ secrets.YT_CLIENT_SECRETS }}" > client_secrets.json
+          echo "${{ secrets.YT_TOKEN }}" > token.json
+
+      - name: Producir y publicar el video del dia
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python src/main.py
+
+      - name: Guardar estado de la cola
+        run: |
+          git config user.name "1datomas-bot"
+          git config user.email "bot@1datomas"
+          git add data/queue.json data/temas_usados.json || true
+          git commit -m "cola: video del dia publicado" || echo "sin cambios"
+          git push
+
+  guiones-semanales:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install anthropic
+      - name: Generar 7 guiones nuevos
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python src/generate_scripts.py
+      - run: |
+          git config user.name "1datomas-bot"
+          git config user.email "bot@1datomas"
+          git add data/
+          git commit -m "cola: 7 guiones nuevos" || echo "sin cambios"
+          git push
