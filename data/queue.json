@@ -104,7 +104,7 @@
   },
   {
     "id": "005",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Tu cuerpo brilla",
     "guion": "Aquí va un dato... Tu cuerpo emite luz. Literalmente brillas. Las reacciones químicas de tus células producen una luz mil veces más débil de lo que el ojo humano puede detectar. Científicos japoneses la fotografiaron con cámaras ultrasensibles y descubrieron que brillas más por la tarde... y menos por la mañana. Eres bioluminiscente y nunca lo sabías. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -125,7 +125,8 @@
         "keyword_pexels": "glowing particles bioluminescence"
       }
     ],
-    "hashtags": "#curiosidades #ciencia #cuerpohumano #sabiasque #shorts"
+    "hashtags": "#curiosidades #ciencia #cuerpohumano #sabiasque #shorts",
+    "fecha": "2026-07-15T23:33"
   },
   {
     "id": "006",
