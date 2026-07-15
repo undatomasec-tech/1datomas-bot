@@ -1,10 +1,12 @@
-# workflow: genera guiones nuevos para reponer la cola. Con 3 publicaciones/dia
-# hacen falta ~21 guiones por semana, no 7.
+# workflow: genera guiones nuevos usando la API de Anthropic (de pago).
+# Desactivado por ahora: los guiones se piden manualmente en el chat (costo cero).
+# Para reactivar la generacion automatica semanal, agrega el secreto ANTHROPIC_API_KEY
+# y descomenta el "schedule" de abajo.
 name: Guiones semanales 1Dato+
 
 on:
-  schedule:
-    - cron: "0 12 * * 0"   # domingos 12:00 UTC = 07:00 Ecuador
+  # schedule:
+  #   - cron: "0 12 * * 0"   # domingos 12:00 UTC = 07:00 Ecuador
   workflow_dispatch: {}
 
 permissions:
