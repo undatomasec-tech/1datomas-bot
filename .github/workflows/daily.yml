@@ -1,3 +1,4 @@
+# workflow: publica el short diario y regenera guiones semanales
 name: Video diario 1Dato+
 
 on:
