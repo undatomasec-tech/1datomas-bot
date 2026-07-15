@@ -50,7 +50,8 @@ jobs:
         run: |
           git config user.name "1datomas-bot"
           git config user.email "bot@1datomas"
-          git add data/queue.json data/temas_usados.json || true
+          git add data/queue.json
+          [ -f data/temas_usados.json ] && git add data/temas_usados.json
           git commit -m "cola: video del dia publicado" || echo "sin cambios"
           git push
 

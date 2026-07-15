@@ -27,7 +27,7 @@
   },
   {
     "id": "002",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Los pulpos tienen 3 corazones",
     "guion": "Aquí va un dato... Los pulpos tienen tres corazones y su sangre es azul. Dos corazones bombean sangre a las branquias, y el tercero al resto del cuerpo. Pero aquí lo raro: cuando el pulpo nada, el corazón principal se detiene. Por eso prefieren arrastrarse por el fondo del mar... nadar literalmente los agota el corazón. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
