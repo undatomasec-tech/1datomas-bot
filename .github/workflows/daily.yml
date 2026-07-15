@@ -22,7 +22,11 @@ jobs:
       - name: Instalar FFmpeg y fuente Poppins
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q ffmpeg fonts-poppins
+          sudo apt-get install -y -q ffmpeg
+          mkdir -p ~/.fonts
+          curl -sL -o ~/.fonts/Poppins-Regular.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Regular.ttf"
+          curl -sL -o ~/.fonts/Poppins-Bold.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf"
+          fc-cache -f ~/.fonts
 
       - name: Instalar dependencias
         run: pip install -r requirements.txt

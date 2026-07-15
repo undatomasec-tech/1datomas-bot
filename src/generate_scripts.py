@@ -35,7 +35,7 @@ coincide el clip con la idea, ej. "honey jar pouring" en vez de solo "honey").
 
 Responde SOLO con un array JSON valido (sin markdown, sin texto extra), cada item con:
 "titulo" (max 8 palabras), "guion" (el texto completo),
-"segmentos" (lista de {"texto": tramo exacto del guion, "keyword_pexels": keyword en ingles},
+"segmentos" (lista de {{"texto": tramo exacto del guion, "keyword_pexels": keyword en ingles}},
   donde unir todos los "texto" con un espacio reproduce el "guion" completo),
 "hashtags" (5 hashtags en espanol incluyendo #curiosidades y #shorts)."""
 
