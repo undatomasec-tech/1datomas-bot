@@ -130,7 +130,7 @@
   },
   {
     "id": "006",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "La Torre Eiffel crece en verano",
     "guion": "Aquí va un dato... La Torre Eiffel es más alta en verano que en invierno. El calor dilata el hierro de su estructura, y la torre puede crecer hasta quince centímetros en los días más calurosos. Cuando llega el frío... se encoge de nuevo. Es decir, la altura oficial de la Torre Eiffel depende del clima del día en que la midas. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -151,7 +151,8 @@
         "keyword_pexels": "eiffel tower paris skyline"
       }
     ],
-    "hashtags": "#curiosidades #paris #torreeiffel #sabiasque #shorts"
+    "hashtags": "#curiosidades #paris #torreeiffel #sabiasque #shorts",
+    "fecha": "2026-07-16T01:02"
   },
   {
     "id": "007",
