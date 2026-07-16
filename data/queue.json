@@ -286,7 +286,7 @@
   },
   {
     "id": "012",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Hay más planetas que estrellas",
     "guion": "Aquí va un dato... En nuestra galaxia hay más planetas que estrellas. Los telescopios espaciales ya confirmaron más de cinco mil exoplanetas fuera de nuestro sistema solar, y los astrónomos calculan que la Vía Láctea podría tener cien mil millones más esperando ser descubiertos. Algunos orbitan en la 'zona habitable' de su estrella, donde podría existir agua líquida. Con tantos mundos posibles, muchos científicos creen que no estamos solos... solo que aún no los encontramos. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -307,7 +307,8 @@
         "keyword_pexels": "milky way galaxy night sky"
       }
     ],
-    "hashtags": "#curiosidades #espacio #extraterrestres #universo #shorts"
+    "hashtags": "#curiosidades #espacio #extraterrestres #universo #shorts",
+    "fecha": "2026-07-16T22:03"
   },
   {
     "id": "013",
