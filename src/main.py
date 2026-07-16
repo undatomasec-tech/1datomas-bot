@@ -57,7 +57,7 @@ def main(publicar: bool = True):
         # que se suba a mano desde el celular/PC.
         try:
             from send_telegram import enviar_video_telegram
-            enviar_video_telegram(mp4, descripcion)
+            enviar_video_telegram(mp4, descripcion, guion["id"])
         except Exception as e:
             print(f"[main] Telegram fallo: {e}")
 
