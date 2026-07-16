@@ -1,22 +1,29 @@
 # 1Dato+ Bot — Fábrica automática de shorts
 
 Pipeline que cada día toma un guion de la cola, genera la voz, ensambla el video
-vertical con clips de stock y subtítulos, y lo publica en YouTube Shorts y Facebook Reels.
-Corre solo en GitHub Actions: cero servidores, cero intervención manual.
+vertical con clips de stock y subtítulos, y lo publica en YouTube Shorts. Facebook
+queda manual por ahora (ver sección "Facebook" más abajo) mientras la app espera
+la revisión de Meta. Corre en GitHub Actions: cero servidores, cero PC prendida.
 
 ## Arquitectura
 
 ```
-GitHub Actions (cron 3x/dia: 12:00, 17:00, 20:00 Ecuador)
+GitHub Actions (disparado por 3 cronjobs externos en cron-job.org: 12:00, 17:00, 20:00 Ecuador)
   └─ main.py
       ├─ queue.json ........... siguiente guion pendiente
       ├─ tts.py ............... voz es-MX + subtítulos SRT (edge-tts, GRATIS)
       ├─ build_video.py ....... clips Pexels + FFmpeg -> 1080x1920 con subtítulos y marca de agua
       ├─ upload_youtube.py .... YouTube Data API v3 (oficial)
-      └─ upload_facebook.py ... Graph API reels (oficial)
+      ├─ send_telegram.py ..... manda el video a Telegram para subirlo a Facebook a mano
+      └─ upload_facebook.py ... Graph API reels (oficial, en pausa hasta pasar App Review)
 
-generate_scripts.py (semanal, manual o programado) -> 7 guiones nuevos con la API de Claude
+generate_scripts.py (semanal, manual) -> guiones nuevos con la API de Claude (o pedidos en el chat, gratis)
 ```
+
+**Nota sobre el cron**: el `schedule` nativo de GitHub Actions resultó poco confiable
+en esta cuenta (tardaba horas en dispararse). Los 3 horarios diarios los maneja
+cron-job.org llamando a la API de `workflow_dispatch` — más info en la sección
+"Cron externo" más abajo.
 
 ## Costos mensuales
 
@@ -45,20 +52,47 @@ generate_scripts.py (semanal, manual o programado) -> 7 guiones nuevos con la AP
 - **YouTube**: console.cloud.google.com -> proyecto nuevo -> habilitar "YouTube Data API v3"
   -> pantalla de consentimiento OAuth (Externo, tu Gmail como test user) -> credencial
   "OAuth client ID" tipo Desktop -> descargar como `client_secrets.json` en la raíz. (15 min)
-- **Facebook** (cuando la página exista): developers.facebook.com -> app tipo Business ->
-  Graph API Explorer -> Page Access Token con permisos pages_manage_posts + publish_video ->
-  intercambiar por token de larga duración. FB_PAGE_ID está en la info de tu página. (15 min)
+- **Facebook** (en pausa, ver sección "Facebook" más abajo): developers.facebook.com -> app tipo
+  Business -> Graph API Explorer -> Page Access Token con permisos pages_manage_posts +
+  pages_read_engagement -> intercambiar por token de larga duración. FB_PAGE_ID está en
+  la info de tu página. (15 min)
+- **Telegram**: habla con @BotFather en Telegram, `/newbot`, copia el token. Tu chat ID
+  se obtiene mandándole un mensaje a tu bot y consultando `api.telegram.org/bot<TOKEN>/getUpdates`.
 
 ## Pasar a automático (GitHub Actions)
 
 1. Crea un repo PRIVADO en GitHub y sube este proyecto.
 2. En el repo: Settings -> Secrets and variables -> Actions -> agrega:
-   `PEXELS_API_KEY`, `ANTHROPIC_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN`,
-   `YT_CLIENT_SECRETS` (el contenido del client_secrets.json),
-   `YT_TOKEN` (el contenido del token.json generado en tu prueba local).
-3. Listo: cada día a las 12:00, 17:00 y 20:00 (Ecuador) se publica un video solo.
-   Los guiones nuevos se generan automáticamente cada domingo (workflow "Guiones
-   semanales 1Dato+"), o manualmente desde la pestaña Actions -> Run workflow.
+   `PEXELS_API_KEY`, `YT_CLIENT_SECRETS` (contenido de client_secrets.json),
+   `YT_TOKEN` (contenido de token.json), `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
+   (`ANTHROPIC_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN` solo si reactivas esas partes.)
+3. Configura 3 cronjobs en cron-job.org (gratis) que hagan `POST` a
+   `https://api.github.com/repos/<usuario>/<repo>/actions/workflows/daily.yml/dispatches`
+   con header `Authorization: Bearer <personal access token con permiso Actions: Read and write>`
+   y body `{"ref":"master"}`, a las 12:00, 17:00 y 20:00 (Ecuador). El `schedule` nativo de
+   GitHub Actions no se usa (ver nota arriba).
+4. Listo: cada corrida produce el video, lo publica en YouTube, y te lo manda por
+   Telegram para que lo subas tú mismo a Facebook. Los guiones nuevos se piden
+   manualmente (en el chat con Claude, o corriendo `generate_scripts.py` si tienes
+   la API key de Anthropic).
+
+## Facebook (nota honesta)
+
+Los reels publicados por la API de Graph mientras la app siga en modo "Desarrollo"
+(sin pasar la revisión/App Review de Meta) quedan técnicamente públicos, pero Meta
+restringe su alcance real a solo los administradores del app/página — nadie más los ve,
+aunque digan "público". Lo confirmamos comparando un reel subido a mano (sí se veía
+para terceros) contra uno subido por API (no se veía).
+
+Por eso, mientras no se complete la revisión de Meta:
+
+1. `main.py` publica en YouTube normal, y manda el video + descripción a tu Telegram
+   (`send_telegram.py`) en vez de intentar a Facebook.
+2. Tú lo subes manualmente a Facebook desde el celular (2 min), igual que TikTok.
+3. Cuando quieras automatizar Facebook de nuevo: completa la App Review en
+   developers.facebook.com (verificación de negocio + política de privacidad +
+   video de demostración; Meta tarda de días a semanas en aprobar), y reactiva
+   la llamada a `upload_facebook.py` en `main.py`.
 
 ## TikTok (nota honesta)
 

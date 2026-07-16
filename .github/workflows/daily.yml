@@ -43,8 +43,8 @@ jobs:
       - name: Producir y publicar el video del dia
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python src/main.py
 
       - name: Guardar estado de la cola

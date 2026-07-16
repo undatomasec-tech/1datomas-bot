@@ -1,5 +1,6 @@
 """Pipeline diario de 1Dato+: toma el siguiente guion pendiente, genera voz,
-ensambla el video y lo publica en YouTube y Facebook.
+ensambla el video, lo publica en YouTube y lo manda a Telegram (Facebook
+queda manual por ahora, mientras la app espera la revision de Meta -- ver README).
 
 Uso:
   python src/main.py                 -> produce y publica el video del dia
@@ -50,11 +51,15 @@ def main(publicar: bool = True):
         except Exception as e:
             print(f"[main] YouTube fallo: {e}")
 
+        # Facebook queda manual mientras la app espera la revision de Meta:
+        # el alcance de los reels publicados por API queda restringido hasta
+        # que la app pase a modo "Live". Mandamos el video a Telegram para
+        # que se suba a mano desde el celular/PC.
         try:
-            from upload_facebook import subir_facebook_reel
-            subir_facebook_reel(mp4, descripcion)
+            from send_telegram import enviar_video_telegram
+            enviar_video_telegram(mp4, descripcion)
         except Exception as e:
-            print(f"[main] Facebook fallo: {e}")
+            print(f"[main] Telegram fallo: {e}")
 
     # 4. Marcar como publicado (solo si de verdad se publico)
     if publicar:
