@@ -234,7 +234,7 @@
   },
   {
     "id": "010",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "La Gran Pirámide fue la más alta 3800 años",
     "guion": "Aquí va un dato... La Gran Pirámide de Guiza fue el edificio más alto del mundo durante casi tres mil ochocientos años. Se terminó alrededor del año dos mil quinientos sesenta antes de Cristo, con ciento cuarenta y seis metros de altura. Nadie logró superarla hasta mil trescientos once, cuando se construyó la catedral de Lincoln en Inglaterra. Ningún otro récord de la historia humana duró tanto tiempo sin romperse. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -255,7 +255,8 @@
         "keyword_pexels": "pyramids sunset egypt"
       }
     ],
-    "hashtags": "#curiosidades #piramides #egipto #historia #shorts"
+    "hashtags": "#curiosidades #piramides #egipto #historia #shorts",
+    "fecha": "2026-07-16T17:02"
   },
   {
     "id": "011",
