@@ -47,6 +47,19 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python src/main.py
 
+      - name: Leer id del guion producido
+        id: guion
+        if: always()
+        run: echo "id=$(cat output/current_id.txt 2>/dev/null || echo '')" >> "$GITHUB_OUTPUT"
+
+      - name: Subir video como artifact (para el boton de Facebook en Telegram)
+        if: steps.guion.outputs.id != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ steps.guion.outputs.id }}
+          path: output/${{ steps.guion.outputs.id }}.mp4
+          retention-days: 3
+
       - name: Guardar estado de la cola
         run: |
           git config user.name "1datomas-bot"

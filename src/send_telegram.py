@@ -1,6 +1,6 @@
 """Envia el video generado a Telegram con un boton "Subir a Facebook".
-Guarda el file_id en data/telegram_pending.json para que telegram_bot_poll.py
-pueda recuperar el video cuando el usuario presione el boton."""
+Guarda la descripcion en data/telegram_pending.json (keyed por id de guion)
+para que telegram_bot_poll.py sepa que caption usar cuando se presione el boton."""
 import os
 import json
 import requests
@@ -22,11 +22,8 @@ def enviar_video_telegram(video_path: str, caption: str, guion_id: str):
             "reply_markup": json.dumps(keyboard),
         }, files={"video": f})
     r.raise_for_status()
-    resultado = r.json()["result"]
-    file_id = resultado["video"]["file_id"]
-    message_id = resultado["message_id"]
 
     pendientes = json.load(open(PENDING, encoding="utf-8")) if os.path.exists(PENDING) else {}
-    pendientes[guion_id] = {"file_id": file_id, "caption": caption, "message_id": message_id}
+    pendientes[guion_id] = {"caption": caption}
     json.dump(pendientes, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print("[telegram] video enviado con boton de Facebook")

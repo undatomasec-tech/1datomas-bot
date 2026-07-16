@@ -39,6 +39,8 @@ def main(publicar: bool = True):
 
     # 2. Video
     construir_video(guion, mp3, srt, mp4)
+    with open(os.path.join(OUT, "current_id.txt"), "w") as f:
+        f.write(guion["id"])
 
     # 3. Publicar
     if publicar:
