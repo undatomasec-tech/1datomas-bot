@@ -156,7 +156,7 @@
   },
   {
     "id": "007",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Los plátanos son radiactivos",
     "guion": "Aquí va un dato... Los plátanos son ligeramente radiactivos. Contienen potasio cuarenta, un isótopo natural que emite radiación. Es tan poco que necesitarías comer diez millones de plátanos de golpe para que fuera peligroso. De hecho, los físicos usan la 'dosis equivalente a un plátano' como unidad informal para medir radiación pequeña. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -177,7 +177,8 @@
         "keyword_pexels": "science laboratory physics"
       }
     ],
-    "hashtags": "#curiosidades #ciencia #comida #sabiasque #shorts"
+    "hashtags": "#curiosidades #ciencia #comida #sabiasque #shorts",
+    "fecha": "2026-07-16T04:44"
   },
   {
     "id": "008",
