@@ -208,7 +208,7 @@
   },
   {
     "id": "009",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Hay más pirámides en Sudán que en Egipto",
     "guion": "Aquí va un dato... Hay más pirámides en Sudán que en Egipto. El antiguo reino de Kush construyó cerca de 255 pirámides a orillas del Nilo, casi el triple que las egipcias. Son más pequeñas y de lados más inclinados, pero cumplían la misma función: tumbas para la realeza. Durante siglos quedaron olvidadas por el mundo, escondidas en pleno desierto de Nubia. Hoy siguen ahí, casi sin turistas. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -229,7 +229,8 @@
         "keyword_pexels": "desert ruins abandoned"
       }
     ],
-    "hashtags": "#curiosidades #piramides #sudan #historia #shorts"
+    "hashtags": "#curiosidades #piramides #sudan #historia #shorts",
+    "fecha": "2026-07-16T05:03"
   },
   {
     "id": "010",
