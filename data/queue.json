@@ -182,7 +182,7 @@
   },
   {
     "id": "008",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Las pirámides no las construyeron esclavos",
     "guion": "Aquí va un dato... Las pirámides de Egipto no las construyeron esclavos. Arqueólogos encontraron el pueblo completo donde vivían los obreros, junto a panaderías, cervecerías y sus propias tumbas cerca de las pirámides. Eran trabajadores egipcios libres, pagados con comida y cerveza, organizados en cuadrillas con nombres como 'Los Amigos de Keops'. Hasta tenían acceso a atención médica. El mito de los esclavos viene de Hollywood, no de la arqueología. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -203,7 +203,8 @@
         "keyword_pexels": "pyramids desert egypt"
       }
     ],
-    "hashtags": "#curiosidades #egipto #piramides #historia #shorts"
+    "hashtags": "#curiosidades #egipto #piramides #historia #shorts",
+    "fecha": "2026-07-16T04:55"
   },
   {
     "id": "009",
