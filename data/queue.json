@@ -312,7 +312,7 @@
   },
   {
     "id": "013",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El animal que sobrevive en el espacio",
     "guion": "Aquí va un dato... Existe un animal capaz de sobrevivir en el vacío del espacio exterior, sin traje ni oxígeno. Se llama tardígrado, mide menos de un milímetro, y en 2007 la Agencia Espacial Europea lo expuso directamente al espacio abierto durante diez días. Sobrevivió a la radiación cósmica, al vacío total y a temperaturas extremas... y siguió reproduciéndose después. Es la criatura más resistente conocida en todo el planeta Tierra. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -333,7 +333,8 @@
         "keyword_pexels": "space station orbit earth"
       }
     ],
-    "hashtags": "#curiosidades #espacio #ciencia #extraterrestres #shorts"
+    "hashtags": "#curiosidades #espacio #ciencia #extraterrestres #shorts",
+    "fecha": "2026-07-17T01:02"
   },
   {
     "id": "014",
