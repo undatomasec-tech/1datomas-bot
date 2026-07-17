@@ -364,7 +364,7 @@
   },
   {
     "id": "015",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "En Venus un día dura más que un año",
     "guion": "Aquí va un dato... En Venus, un día dura más que un año. Venus gira tan lento sobre su propio eje que completar un solo día toma doscientos cuarenta y tres días terrestres, mientras que su órbita completa alrededor del Sol dura solo doscientos veinticinco días. Además, gira al revés que casi todos los demás planetas. En Venus, envejecerías más rápido en años que en días. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -385,7 +385,8 @@
         "keyword_pexels": "venus surface space telescope"
       }
     ],
-    "hashtags": "#curiosidades #espacio #universo #sabiasque #shorts"
+    "hashtags": "#curiosidades #espacio #universo #sabiasque #shorts",
+    "fecha": "2026-07-17T22:02"
   },
   {
     "id": "016",
