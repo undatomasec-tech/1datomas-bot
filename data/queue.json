@@ -338,7 +338,7 @@
   },
   {
     "id": "014",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Los flamencos no nacen rosados",
     "guion": "Aquí va un dato... Los flamencos no nacen rosados, nacen grises. Su color rosa viene de los camarones y algas que comen, ricos en unos pigmentos llamados carotenoides. Si un flamenco dejara de comer ese tipo de alimento, con el tiempo su plumaje se volvería blanco otra vez. Literalmente son lo que comen. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -359,7 +359,8 @@
         "keyword_pexels": "flamingo lake wildlife"
       }
     ],
-    "hashtags": "#curiosidades #naturaleza #animales #sabiasque #shorts"
+    "hashtags": "#curiosidades #naturaleza #animales #sabiasque #shorts",
+    "fecha": "2026-07-17T17:02"
   },
   {
     "id": "015",
