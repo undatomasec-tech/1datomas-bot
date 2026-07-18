@@ -390,7 +390,7 @@
   },
   {
     "id": "016",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Las abejas reconocen rostros humanos",
     "guion": "Aquí va un dato... Las abejas pueden reconocer rostros humanos. Científicos entrenaron abejas para asociar fotos de caras con una recompensa de azúcar, y las abejas aprendieron a distinguir un rostro de otro, incluso memorizándolos por días. Usan el mismo tipo de reconocimiento de patrones que usarías tú para identificar un panal. Un cerebro del tamaño de una semilla haciendo lo que hace el tuyo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -411,7 +411,8 @@
         "keyword_pexels": "bee flying slow motion"
       }
     ],
-    "hashtags": "#curiosidades #ciencia #naturaleza #sabiasque #shorts"
+    "hashtags": "#curiosidades #ciencia #naturaleza #sabiasque #shorts",
+    "fecha": "2026-07-18T01:02"
   },
   {
     "id": "017",
