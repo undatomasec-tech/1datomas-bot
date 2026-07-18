@@ -442,7 +442,7 @@
   },
   {
     "id": "018",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Groenlandia es más pequeña de lo que ves",
     "guion": "Aquí va un dato... Groenlandia se ve casi del tamaño de África en los mapas, pero es catorce veces más pequeña. El mapa que usamos casi siempre, el de Mercator, distorsiona el tamaño real de los países mientras más lejos están del ecuador. Groenlandia mide unos dos millones de kilómetros cuadrados; África mide treinta millones. Todo lo que aprendiste mirando un mapa del mundo está un poco deformado. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -463,7 +463,8 @@
         "keyword_pexels": "world globe spinning"
       }
     ],
-    "hashtags": "#curiosidades #geografia #mapas #sabiasque #shorts"
+    "hashtags": "#curiosidades #geografia #mapas #sabiasque #shorts",
+    "fecha": "2026-07-18T22:02"
   },
   {
     "id": "019",
