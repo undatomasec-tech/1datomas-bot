@@ -416,7 +416,7 @@
   },
   {
     "id": "017",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Compartes 60% de tu ADN con un plátano",
     "guion": "Aquí va un dato... Compartes casi el sesenta por ciento de tu ADN con un plátano. Ambos son seres vivos hechos de células, así que compartimos genes básicos para funciones como producir energía o dividir células. La diferencia está en cómo se organiza y activa ese código genético, no tanto en qué genes existen. La próxima vez que comas un plátano, técnicamente estás comiendo a un pariente lejano. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -437,7 +437,8 @@
         "keyword_pexels": "banana market fruit"
       }
     ],
-    "hashtags": "#curiosidades #ciencia #genetica #sabiasque #shorts"
+    "hashtags": "#curiosidades #ciencia #genetica #sabiasque #shorts",
+    "fecha": "2026-07-18T17:02"
   },
   {
     "id": "018",
