@@ -468,7 +468,7 @@
   },
   {
     "id": "019",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "La Gran Muralla no se ve desde el espacio",
     "guion": "Aquí va un dato... La Gran Muralla China no se puede ver desde el espacio a simple vista. Es un mito repetido desde hace décadas, pero varios astronautas lo confirmaron: la muralla es demasiado angosta, apenas unos metros de ancho, comparada con la altura desde la que orbitan. Desde el espacio sí se ven ciudades y carreteras grandes, pero no esa muralla específica. A veces los mitos se repiten tanto que se vuelven 'de sentido común' sin serlo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -489,7 +489,8 @@
         "keyword_pexels": "great wall china mountains"
       }
     ],
-    "hashtags": "#curiosidades #historia #mitos #sabiasque #shorts"
+    "hashtags": "#curiosidades #historia #mitos #sabiasque #shorts",
+    "fecha": "2026-07-19T01:02"
   },
   {
     "id": "020",
