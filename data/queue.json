@@ -494,7 +494,7 @@
   },
   {
     "id": "020",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Los astronautas crecen en el espacio",
     "guion": "Aquí va un dato... Los astronautas pueden crecer hasta cinco centímetros en el espacio. Sin la gravedad empujando hacia abajo, la columna vertebral se estira y los espacios entre las vértebras se expanden. El efecto es temporal: al volver a la Tierra, el cuerpo recupera su altura normal en cuestión de meses. Por un tiempo, literalmente ganas altura por salir de este planeta. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -515,7 +515,8 @@
         "keyword_pexels": "space station orbit earth"
       }
     ],
-    "hashtags": "#curiosidades #espacio #cuerpohumano #sabiasque #shorts"
+    "hashtags": "#curiosidades #espacio #cuerpohumano #sabiasque #shorts",
+    "fecha": "2026-07-19T17:01"
   },
   {
     "id": "021",
