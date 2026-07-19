@@ -520,7 +520,7 @@
   },
   {
     "id": "021",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Un rayo es más caliente que el Sol",
     "guion": "Aquí va un dato... Un rayo es más caliente que la superficie del Sol. Un relámpago puede alcanzar unos treinta mil grados centígrados, mientras que la superficie del Sol ronda los cinco mil quinientos grados. Ese calor extremo es lo que hace que el aire se expanda de golpe y produzca el sonido del trueno. Dura una fracción de segundo, pero por un instante es lo más caliente cerca de la Tierra. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -541,7 +541,8 @@
         "keyword_pexels": "lightning bolt sky dark"
       }
     ],
-    "hashtags": "#curiosidades #ciencia #naturaleza #sabiasque #shorts"
+    "hashtags": "#curiosidades #ciencia #naturaleza #sabiasque #shorts",
+    "fecha": "2026-07-19T22:02"
   },
   {
     "id": "022",
