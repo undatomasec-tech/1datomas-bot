@@ -546,7 +546,7 @@
   },
   {
     "id": "022",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El primer correo se envió en 1971",
     "guion": "Aquí va un dato... El primer correo electrónico de la historia se envió en 1971. Lo mandó un ingeniero llamado Ray Tomlinson, entre dos computadoras que estaban una junto a la otra en la misma sala. Ni siquiera recordaba qué decía el mensaje; probablemente fue algo como 'QWERTYUIOP'. Pero fue él quien decidió usar el símbolo arroba para separar el usuario del servidor, el mismo que sigues usando hoy. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -567,7 +567,8 @@
         "keyword_pexels": "email technology laptop"
       }
     ],
-    "hashtags": "#curiosidades #tecnologia #historia #sabiasque #shorts"
+    "hashtags": "#curiosidades #tecnologia #historia #sabiasque #shorts",
+    "fecha": "2026-07-20T01:02"
   },
   {
     "id": "023",
