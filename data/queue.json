@@ -572,7 +572,7 @@
   },
   {
     "id": "023",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El ojo del avestruz es más grande que su cerebro",
     "guion": "Aquí va un dato... El ojo de un avestruz es más grande que su propio cerebro. Cada ojo mide unos cinco centímetros de diámetro, el más grande de cualquier animal terrestre, mientras que su cerebro es apenas del tamaño de una nuez. Esos ojos enormes le permiten detectar depredadores desde muy lejos en la sabana africana. A veces ver bien importa más que pensar rápido. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -593,7 +593,8 @@
         "keyword_pexels": "ostrich running savanna"
       }
     ],
-    "hashtags": "#curiosidades #naturaleza #animales #sabiasque #shorts"
+    "hashtags": "#curiosidades #naturaleza #animales #sabiasque #shorts",
+    "fecha": "2026-07-20T17:02"
   },
   {
     "id": "024",
