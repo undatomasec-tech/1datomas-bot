@@ -676,7 +676,7 @@
   },
   {
     "id": "027",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Los perros detectan cáncer con el olfato",
     "guion": "Aquí va un dato... Los perros pueden detectar cáncer con el olfato antes que muchos exámenes médicos. Su nariz tiene hasta trescientos millones de receptores olfativos, contra apenas seis millones en la nuestra, y pueden notar cambios químicos microscópicos que libera un tumor. En varios estudios, perros entrenados identificaron muestras con cáncer con una precisión de más del noventa por ciento. El mejor amigo del hombre también podría salvarle la vida. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -697,7 +697,8 @@
         "keyword_pexels": "dog with person outdoors"
       }
     ],
-    "hashtags": "#curiosidades #ciencia #animales #sabiasque #shorts"
+    "hashtags": "#curiosidades #ciencia #animales #sabiasque #shorts",
+    "fecha": "2026-07-21T22:02"
   },
   {
     "id": "028",
