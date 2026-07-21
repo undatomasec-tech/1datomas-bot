@@ -624,7 +624,7 @@
   },
   {
     "id": "025",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "La Luna se aleja de la Tierra",
     "guion": "Aquí va un dato... La Luna se aleja de la Tierra unos cuatro centímetros cada año. Los astronautas del Apolo dejaron espejos especiales en la superficie lunar, y los científicos todavía disparan láseres hacia ellos para medir la distancia exacta. A ese ritmo, dentro de millones de años los días en la Tierra serán más largos, porque la Luna frena nuestra rotación. La Luna que ves hoy no es la misma distancia que veían los dinosaurios. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -645,7 +645,8 @@
         "keyword_pexels": "full moon closeup"
       }
     ],
-    "hashtags": "#curiosidades #espacio #luna #sabiasque #shorts"
+    "hashtags": "#curiosidades #espacio #luna #sabiasque #shorts",
+    "fecha": "2026-07-21T01:02"
   },
   {
     "id": "026",
