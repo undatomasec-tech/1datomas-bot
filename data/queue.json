@@ -702,7 +702,7 @@
   },
   {
     "id": "028",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Marte tiene el volcán más grande",
     "guion": "Aquí va un dato... Marte tiene el volcán más grande de todo el sistema solar. Se llama Monte Olimpo, mide unos veintidós kilómetros de altura, casi tres veces más alto que el Everest, y su base es del tamaño aproximado de Arizona. Es tan grande porque Marte no tiene placas tectónicas que muevan la corteza, así que el volcán simplemente siguió creciendo en el mismo lugar por millones de años. Todo es más grande cuando nadie se mueve para detenerlo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -723,7 +723,8 @@
         "keyword_pexels": "mars rover exploration"
       }
     ],
-    "hashtags": "#curiosidades #espacio #marte #sabiasque #shorts"
+    "hashtags": "#curiosidades #espacio #marte #sabiasque #shorts",
+    "fecha": "2026-07-22T01:02"
   },
   {
     "id": "029",
