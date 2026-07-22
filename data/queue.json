@@ -754,7 +754,7 @@
   },
   {
     "id": "030",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "La jirafa tiene tus mismos huesos en el cuello",
     "guion": "Aquí va un dato... Una jirafa tiene el mismo número de huesos en el cuello que tú: siete. La diferencia es que cada uno de esos huesos puede medir hasta veinticinco centímetros de largo, mientras que los tuyos miden apenas unos milímetros. Ese cuello gigante le sirve para alcanzar hojas altas, pero también le complica bajar la cabeza para beber agua. La misma anatomía, a otra escala completamente distinta. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -775,7 +775,8 @@
         "keyword_pexels": "giraffe walking wildlife"
       }
     ],
-    "hashtags": "#curiosidades #naturaleza #animales #sabiasque #shorts"
+    "hashtags": "#curiosidades #naturaleza #animales #sabiasque #shorts",
+    "fecha": "2026-07-22T22:02"
   },
   {
     "id": "031",
