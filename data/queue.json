@@ -832,7 +832,7 @@
   },
   {
     "id": "033",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Un corazón puede latir fuera del cuerpo",
     "guion": "Aquí va un dato... Un corazón humano puede seguir latiendo incluso fuera del cuerpo. Tiene su propio sistema eléctrico interno que genera los impulsos necesarios para contraerse, así que no depende directamente del cerebro para latir. Por eso los corazones para trasplante se mantienen latiendo en soluciones especiales mientras viajan hacia el paciente que los recibirá. Tu corazón, en cierto modo, no necesita el resto de ti para hacer su trabajo. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -853,7 +853,8 @@
         "keyword_pexels": "heart pulse monitor medical"
       }
     ],
-    "hashtags": "#curiosidades #cuerpohumano #ciencia #sabiasque #shorts"
+    "hashtags": "#curiosidades #cuerpohumano #ciencia #sabiasque #shorts",
+    "fecha": "2026-07-23T22:02"
   },
   {
     "id": "034",
