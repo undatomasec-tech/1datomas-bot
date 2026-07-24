@@ -858,7 +858,7 @@
   },
   {
     "id": "034",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Una actriz de Hollywood ayudó a inventar el wifi",
     "guion": "Aquí va un dato... La tecnología detrás del wifi y el bluetooth la inventó en parte una actriz de Hollywood. Se llamaba Hedy Lamarr, una estrella de cine de los años cuarenta que en su tiempo libre patentó junto a un compositor un sistema de comunicación por radio que cambiaba de frecuencia constantemente para evitar interferencias. Décadas después, esa idea se volvió la base de tecnologías inalámbricas modernas. Nadie la tomó en serio como inventora en su época, solo por ser actriz. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -879,6 +879,7 @@
         "keyword_pexels": "smartphone wireless connection"
       }
     ],
-    "hashtags": "#curiosidades #historia #tecnologia #sabiasque #shorts"
+    "hashtags": "#curiosidades #historia #tecnologia #sabiasque #shorts",
+    "fecha": "2026-07-24T01:02"
   }
 ]
