@@ -47,9 +47,11 @@ def main(publicar: bool = True):
         descripcion = f"{guion['titulo']}\n\nSiempre hay un dato más. Sígueme: @soy1datomas\n\n{guion['hashtags']}"
         tags = [h.strip("#") for h in guion["hashtags"].split()]
 
+        youtube_ok = False
         try:
             from upload_youtube import subir_youtube
             subir_youtube(mp4, guion["titulo"], descripcion, tags)
+            youtube_ok = True
         except Exception as e:
             print(f"[main] YouTube fallo: {e}")
 
@@ -63,8 +65,14 @@ def main(publicar: bool = True):
         except Exception as e:
             print(f"[main] Telegram fallo: {e}")
 
-    # 4. Marcar como publicado (solo si de verdad se publico)
+    # 4. Marcar como publicado (solo si de verdad se publico en YouTube;
+    # si no, el guion se queda "pendiente" para reintentar en la siguiente
+    # corrida, en vez de perderse silenciosamente de la cola).
     if publicar:
+        if not youtube_ok:
+            print("[main] No se publico en YouTube, el guion se queda pendiente para reintentar.")
+            sys.exit(1)
+
         guion["estado"] = "publicado"
         guion["fecha"] = datetime.now().isoformat(timespec="minutes")
         json.dump(cola, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
