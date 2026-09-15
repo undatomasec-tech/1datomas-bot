@@ -149,8 +149,9 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
            "-filter_complex", ";".join(filtros),
            "-map", "[vfinal]", "-map", f"{n + 1}:a",
            "-t", str(dur_audio + 0.3),
-           "-c:v", "libx264", "-preset", "medium", "-crf", "21",
-           "-c:a", "aac", "-b:a", "192k",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "26",
+           "-maxrate", "3000k", "-bufsize", "6000k",
+           "-c:a", "aac", "-b:a", "128k",
            salida]
     subprocess.run(cmd, check=True)
     _verificar_video(salida, srt, cues, dur_audio)
