@@ -67,6 +67,7 @@ jobs:
           git add data/queue.json
           [ -f data/temas_usados.json ] && git add data/temas_usados.json
           [ -f data/telegram_pending.json ] && git add data/telegram_pending.json
+          [ -f data/avisos.json ] && git add data/avisos.json
           git commit -m "cola: video publicado" || echo "sin cambios"
           git pull --rebase
           git push

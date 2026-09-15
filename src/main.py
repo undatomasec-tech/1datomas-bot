@@ -19,13 +19,48 @@ from tts import texto_a_voz
 from build_video import construir_video
 
 QUEUE = "data/queue.json"
+AVISOS = "data/avisos.json"
 OUT = "output"
+
+
+def _avisar_telegram(texto: str):
+    try:
+        from send_telegram import enviar_mensaje_telegram
+        enviar_mensaje_telegram(texto)
+    except Exception as e:
+        print(f"[main] Aviso telegram fallo: {e}")
+
+
+def _avisar_una_vez_por_dia(avisos: dict, clave: str, texto: str):
+    """Manda el aviso por Telegram solo si no se mando ya hoy (para no repetirlo
+    en las 3 corridas diarias)."""
+    hoy = datetime.now().date().isoformat()
+    if avisos.get(clave) != hoy:
+        _avisar_telegram(texto)
+        avisos[clave] = hoy
 
 
 def main(publicar: bool = True):
     cola = json.load(open(QUEUE, encoding="utf-8"))
+    avisos = json.load(open(AVISOS, encoding="utf-8")) if os.path.exists(AVISOS) else {}
+
+    # Aviso preventivo: el token de YouTube (app en modo Prueba) caduca solo
+    # a los 7 dias sin renovar.
+    regenerado = avisos.get("yt_token_regenerado")
+    if regenerado:
+        dias = (datetime.now().date() - datetime.fromisoformat(regenerado).date()).days
+        if dias >= 5:
+            _avisar_una_vez_por_dia(
+                avisos, "ultimo_aviso_token",
+                f"⚠️ 1Dato+: el token de YouTube tiene {dias} dias. Google lo vence a los 7 "
+                "dias sin renovar (app en modo Prueba) y el bot deja de publicar. Hay que regenerarlo.")
+
     guion = next((g for g in cola if g["estado"] == "pendiente"), None)
     if not guion:
+        _avisar_una_vez_por_dia(
+            avisos, "ultimo_aviso_cola_vacia",
+            "🚨 1Dato+: la cola de guiones esta vacia. Agrega guiones nuevos para que sigan las publicaciones.")
+        json.dump(avisos, open(AVISOS, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         print("[main] La cola esta vacia. Corre: python src/generate_scripts.py")
         sys.exit(1)
 
@@ -70,6 +105,7 @@ def main(publicar: bool = True):
     # corrida, en vez de perderse silenciosamente de la cola).
     if publicar:
         if not youtube_ok:
+            json.dump(avisos, open(AVISOS, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
             print("[main] No se publico en YouTube, el guion se queda pendiente para reintentar.")
             sys.exit(1)
 
@@ -80,9 +116,14 @@ def main(publicar: bool = True):
         pendientes = sum(1 for g in cola if g["estado"] == "pendiente")
         print(f"[main] Listo. Quedan {pendientes} guiones en cola.")
         if pendientes <= 2:
+            _avisar_una_vez_por_dia(
+                avisos, "ultimo_aviso_guiones",
+                f"⚠️ 1Dato+: quedan solo {pendientes} guiones pendientes en la cola. Hay que agregar mas pronto.")
             print("[main] AVISO: quedan pocos guiones, corre generate_scripts.py")
     else:
         print(f"[main] Video de prueba listo en {mp4}. La cola no se modifico (--solo-video).")
+
+    json.dump(avisos, open(AVISOS, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":

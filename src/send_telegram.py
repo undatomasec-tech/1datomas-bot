@@ -27,3 +27,9 @@ def enviar_video_telegram(video_path: str, caption: str, guion_id: str):
     pendientes[guion_id] = {"caption": caption}
     json.dump(pendientes, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print("[telegram] video enviado con boton de Facebook")
+
+
+def enviar_mensaje_telegram(texto: str):
+    """Manda un aviso de texto simple (sin video) al chat de Telegram configurado."""
+    r = requests.post(f"{API}/sendMessage", data={"chat_id": TELEGRAM_CHAT_ID, "text": texto})
+    r.raise_for_status()
