@@ -201,3 +201,6 @@ pipeline, pensado como embudo: **los Shorts atraen, el video largo convierte**.
 
 El Page Token de larga duración expira cada ~60 días. Ponte un recordatorio para
 renovarlo (5 min) o implementa la renovación automática más adelante.
+
+## Aviso de guiones por agotarse
+`src/revisar_colas.py` corre a diario (monitor.yml) y avisa por Telegram cuando quedan <=12 guiones de Shorts (~4 dias) o <=2 largos (~1 semana); urgente a <=6 / <=1. Los guiones los redacta y verifica Claude en el chat.
