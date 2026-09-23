@@ -1781,70 +1781,133 @@
     "tema": "animales"
   },
   {
-    "id": "103",
+    "id": "121",
     "estado": "pendiente",
-    "tema": "mascotas",
-    "titulo": "Tu gato no puede saborear lo dulce",
-    "hook_tipo": "cifra",
-    "hook_texto": "NO SABOREA LO DULCE",
-    "guion": "Tu gato no puede saborear lo dulce. Los gatos perdieron un gen que se necesita para detectar el sabor dulce, así que un pastel para ellos no sabe a nada especial. La razón está en su evolución: son carnívoros estrictos y no necesitaban distinguir azúcares. En cambio, sí detectan el amargo y el umami, que les ayudan a reconocer la carne. Así que, la próxima vez que tu gato ignore tu postre, recuerda esto:",
+    "tema": "listas",
+    "titulo": "¿Cuánto duermen estos animales?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿QUIÉN DUERME MÁS?",
+    "guion": "¿Cuánto duerme cada uno de estos animales? Un koala duerme entre veinte y veintidós horas al día. Un murciélago, entre dieciséis y veinte. Un gato, entre doce y dieciséis horas. Un adulto humano, unas siete u ocho. Una jirafa, en libertad, apenas unas cuatro horas y media. Y un elefante puede dormir solo entre dos y cuatro horas. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
-        "texto": "Tu gato no puede saborear lo dulce.",
-        "keyword_pexels": "cat closeup"
+        "texto": "¿Cuánto duerme cada uno de estos animales? Un koala duerme entre veinte y veintidós horas al día.",
+        "keyword_pexels": "koala sleeping"
       },
       {
-        "texto": "Los gatos perdieron un gen que se necesita para detectar el sabor dulce, así que un pastel para ellos no sabe a nada especial.",
-        "keyword_pexels": "cat looking food"
+        "texto": "Un murciélago, entre dieciséis y veinte.",
+        "keyword_pexels": "bat hanging"
       },
       {
-        "texto": "La razón está en su evolución: son carnívoros estrictos y no necesitaban distinguir azúcares.",
-        "keyword_pexels": "cake dessert"
-      },
-      {
-        "texto": "En cambio, sí detectan el amargo y el umami, que les ayudan a reconocer la carne.",
-        "keyword_pexels": "cat eating"
-      },
-      {
-        "texto": "Así que, la próxima vez que tu gato ignore tu postre, recuerda esto:",
+        "texto": "Un gato, entre doce y dieciséis horas.",
         "keyword_pexels": "cat sleeping"
+      },
+      {
+        "texto": "Un adulto humano, unas siete u ocho.",
+        "keyword_pexels": "person sleeping bed"
+      },
+      {
+        "texto": "Una jirafa, en libertad, apenas unas cuatro horas y media.",
+        "keyword_pexels": "giraffe"
+      },
+      {
+        "texto": "Y un elefante puede dormir solo entre dos y cuatro horas.",
+        "keyword_pexels": "elephant"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "elephant walking"
       }
     ],
-    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
   },
   {
-    "id": "109",
+    "id": "126",
     "estado": "pendiente",
-    "tema": "cuerpo",
-    "titulo": "Naciste con más huesos de los que tienes",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "NACISTE CON MÁS HUESOS",
-    "guion": "Naciste con más huesos de los que tienes ahora. Un bebé nace con unos trescientos huesos, y un adulto tiene doscientos seis. No se pierden: muchos huesos pequeños se fusionan mientras creces. El cráneo de un recién nacido tiene placas separadas que se unen con los años, y por eso su cabeza puede deformarse un poco al nacer. Y ahora que lo sabes, recuerda esto:",
+    "tema": "trucos",
+    "titulo": "Tu brazo puede levantarse solo (pruébalo)",
+    "hook_tipo": "pregunta",
+    "hook_texto": "TU BRAZO SE LEVANTA SOLO",
+    "guion": "Tu brazo puede levantarse solo, sin que tú lo muevas. Párate junto a una pared y presiona el dorso de tu mano contra ella, como si quisieras empujarla hacia el costado, durante treinta segundos. Ahora aléjate de la pared y deja caer el brazo, relajado. Verás cómo sube lentamente por sí solo. Se llama efecto Kohnstamm: tu cerebro sigue mandando la orden aunque tú ya soltaste. ¿Te funcionó? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
-        "texto": "Naciste con más huesos de los que tienes ahora.",
-        "keyword_pexels": "skeleton anatomy"
+        "texto": "Tu brazo puede levantarse solo, sin que tú lo muevas.",
+        "keyword_pexels": "hand closeup"
       },
       {
-        "texto": "Un bebé nace con unos trescientos huesos, y un adulto tiene doscientos seis.",
-        "keyword_pexels": "baby newborn"
+        "texto": "Párate junto a una pared y presiona el dorso de tu mano contra ella, como si quisieras empujarla hacia el costado, durante treinta segundos.",
+        "keyword_pexels": "wall"
       },
       {
-        "texto": "No se pierden: muchos huesos pequeños se fusionan mientras creces.",
-        "keyword_pexels": "xray bones"
+        "texto": "Ahora aléjate de la pared y deja caer el brazo, relajado.",
+        "keyword_pexels": "hand relaxing"
       },
       {
-        "texto": "El cráneo de un recién nacido tiene placas separadas que se unen con los años, y por eso su cabeza puede deformarse un poco al nacer.",
-        "keyword_pexels": "baby head"
+        "texto": "Verás cómo sube lentamente por sí solo. Se llama efecto Kohnstamm: tu cerebro sigue mandando la orden aunque tú ya soltaste.",
+        "keyword_pexels": "brain scan"
       },
       {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "human skeleton"
+        "texto": "¿Te funcionó? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "surprised man"
       }
     ],
-    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "132",
+    "estado": "pendiente",
+    "tema": "narradas",
+    "titulo": "El ave que se disfrazó de mamífero",
+    "hook_tipo": "pregunta",
+    "hook_texto": "EL AVE QUE PARECE MAMÍFERO",
+    "guion": "¿Por qué dicen que el kiwi es un ave que se disfrazó de mamífero? Porque este bicho de Nueva Zelanda no se comporta como pájaro. Para empezar, no vuela. Ni siquiera tiene alas de verdad: las suyas miden unos tres centímetros y están escondidas bajo el plumaje. Sus plumas parecen pelo, y sus huesos no son huecos como los de casi todas las aves, sino rellenos de médula, como los tuyos. Sale de noche, y como ve muy mal, se guía con el olfato. Y aquí viene lo más raro: tiene las fosas nasales en la punta del pico, algo que ninguna otra ave hace. Con ese pico largo husmea el suelo buscando lombrices, como un perro con una aspiradora. Pero lo mejor está en sus huevos. La hembra pone uno que puede pesar hasta una quinta parte de su propio cuerpo. Imagínate que una persona diera a luz a un bebé de doce kilos. Y después de semejante hazaña, ¿quién se ocupa del huevo? Casi siempre el macho, que lo incuba entre diez y once semanas. Hoy quedan unos sesenta y ocho mil kiwis en libertad, y varios están amenazados. Pero en Nueva Zelanda son un símbolo nacional. Tanto que los propios neozelandeses se llaman kiwis a sí mismos. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué dicen que el kiwi es un ave que se disfrazó de mamífero? Porque este bicho de Nueva Zelanda no se comporta como pájaro.",
+        "keyword_pexels": "kiwi bird",
+        "imagen": "wiki:Apteryx"
+      },
+      {
+        "texto": "Para empezar, no vuela. Ni siquiera tiene alas de verdad: las suyas miden unos tres centímetros y están escondidas bajo el plumaje.",
+        "keyword_pexels": "new zealand forest",
+        "imagen": "wiki:Apteryx"
+      },
+      {
+        "texto": "Sus plumas parecen pelo, y sus huesos no son huecos como los de casi todas las aves, sino rellenos de médula, como los tuyos.",
+        "keyword_pexels": "bird feathers closeup",
+        "imagen": "wiki:Apteryx"
+      },
+      {
+        "texto": "Sale de noche, y como ve muy mal, se guía con el olfato. Y aquí viene lo más raro: tiene las fosas nasales en la punta del pico, algo que ninguna otra ave hace.",
+        "keyword_pexels": "night forest",
+        "imagen": "wiki:Apteryx kiwi"
+      },
+      {
+        "texto": "Con ese pico largo husmea el suelo buscando lombrices, como un perro con una aspiradora.",
+        "keyword_pexels": "bird beak ground",
+        "imagen": "wiki:kiwi bird"
+      },
+      {
+        "texto": "Pero lo mejor está en sus huevos. La hembra pone uno que puede pesar hasta una quinta parte de su propio cuerpo. Imagínate que una persona diera a luz a un bebé de doce kilos.",
+        "keyword_pexels": "egg nest"
+      },
+      {
+        "texto": "Y después de semejante hazaña, ¿quién se ocupa del huevo? Casi siempre el macho, que lo incuba entre diez y once semanas.",
+        "keyword_pexels": "bird nest forest"
+      },
+      {
+        "texto": "Hoy quedan unos sesenta y ocho mil kiwis en libertad, y varios están amenazados. Pero en Nueva Zelanda son un símbolo nacional. Tanto que los propios neozelandeses se llaman kiwis a sí mismos.",
+        "keyword_pexels": "new zealand landscape"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "kiwi bird night",
+        "imagen": "wiki:Apteryx"
+      }
+    ],
+    "hashtags": "#animales #curiosidades #historia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA"
   },
   {
     "id": "115",
@@ -1857,19 +1920,23 @@
     "segmentos": [
       {
         "texto": "Un perro esperó a su dueño en la misma estación durante casi diez años.",
-        "keyword_pexels": "akita dog"
+        "keyword_pexels": "akita dog",
+        "imagen": "wiki:Hachiko"
       },
       {
         "texto": "Se llamaba Hachiko, y su dueño, un profesor de Tokio, murió en mil novecientos veinticinco sin volver a casa.",
-        "keyword_pexels": "japan train station"
+        "keyword_pexels": "japan train station",
+        "imagen": "wiki:Hachiko"
       },
       {
         "texto": "Pero cada tarde, Hachiko regresaba a la estación de Shibuya a la hora exacta en que llegaba el tren.",
-        "keyword_pexels": "dog waiting"
+        "keyword_pexels": "dog waiting",
+        "imagen": "wiki:Hachiko"
       },
       {
         "texto": "Lo hizo hasta su muerte, en mil novecientos treinta y cinco. Hoy hay una estatua suya en esa misma estación.",
-        "keyword_pexels": "dog statue tokyo"
+        "keyword_pexels": "dog statue tokyo",
+        "imagen": "wiki:Hachiko"
       },
       {
         "texto": "Y ahora que la conoces, recuerda esta historia:",
@@ -1878,42 +1945,6 @@
     ],
     "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
-  },
-  {
-    "id": "097",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Qué pasaría si la Luna desapareciera?",
-    "hook_tipo": "pregunta",
-    "hook_texto": "¿Y SI DESAPARECE LA LUNA?",
-    "guion": "¿Qué pasaría si la Luna desapareciera mañana? Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol. Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados. Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica. Y ahora que lo sabes, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si la Luna desapareciera mañana?",
-        "keyword_pexels": "full moon night sky",
-        "imagen": "nasa:full moon"
-      },
-      {
-        "texto": "Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol.",
-        "keyword_pexels": "ocean tide waves"
-      },
-      {
-        "texto": "Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados.",
-        "keyword_pexels": "dark forest night"
-      },
-      {
-        "texto": "Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica.",
-        "keyword_pexels": "earth from space",
-        "imagen": "nasa:earth moon"
-      },
-      {
-        "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "moon closeup",
-        "imagen": "nasa:moon"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "id": "078",
@@ -1949,70 +1980,133 @@
     "tema": "animales"
   },
   {
-    "id": "104",
+    "id": "122",
     "estado": "pendiente",
-    "tema": "mascotas",
-    "titulo": "Ronronear no siempre significa felicidad",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "RONRONEAR NO ES FELICIDAD",
-    "guion": "Tu gato también ronronea cuando está asustado o herido. Ronronear no siempre significa felicidad: también lo hacen con miedo, dolor o enfermedad, como una forma de calmarse. Su ronroneo vibra entre veinticinco y ciento cincuenta veces por segundo. Algunos investigadores creen que esas frecuencias podrían ayudar a sanar huesos, aunque aún no está probado. Así que, cuando tu gato ronronee, recuerda esto:",
+    "tema": "listas",
+    "titulo": "¿Qué tan rápidos son estos animales?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿QUIÉN CORRE MÁS?",
+    "guion": "¿Qué tan rápido corre cada uno de estos animales? Un gato doméstico alcanza unos cuarenta y ocho kilómetros por hora. Un delfín, hasta unos cincuenta y cinco. Una liebre y un avestruz, unos setenta. Un guepardo llega a más de cien. Y el halcón peregrino, cuando se lanza en picada, supera los trescientos kilómetros por hora. ¿Y el humano más rápido de la historia? Unos cuarenta y cuatro. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
-        "texto": "Tu gato también ronronea cuando está asustado o herido.",
-        "keyword_pexels": "cat purring"
+        "texto": "¿Qué tan rápido corre cada uno de estos animales? Un gato doméstico alcanza unos cuarenta y ocho kilómetros por hora.",
+        "keyword_pexels": "cat running"
       },
       {
-        "texto": "Ronronear no siempre significa felicidad: también lo hacen con miedo, dolor o enfermedad, como una forma de calmarse.",
-        "keyword_pexels": "cat lying down"
+        "texto": "Un delfín, hasta unos cincuenta y cinco.",
+        "keyword_pexels": "dolphin swimming"
       },
       {
-        "texto": "Su ronroneo vibra entre veinticinco y ciento cincuenta veces por segundo.",
-        "keyword_pexels": "cat closeup face"
+        "texto": "Una liebre y un avestruz, unos setenta.",
+        "keyword_pexels": "ostrich running"
       },
       {
-        "texto": "Algunos investigadores creen que esas frecuencias podrían ayudar a sanar huesos, aunque aún no está probado.",
-        "keyword_pexels": "veterinarian cat"
+        "texto": "Un guepardo llega a más de cien.",
+        "keyword_pexels": "cheetah running"
       },
       {
-        "texto": "Así que, cuando tu gato ronronee, recuerda esto:",
-        "keyword_pexels": "cat owner petting"
+        "texto": "Y el halcón peregrino, cuando se lanza en picada, supera los trescientos kilómetros por hora.",
+        "keyword_pexels": "falcon flying"
+      },
+      {
+        "texto": "¿Y el humano más rápido de la historia? Unos cuarenta y cuatro.",
+        "keyword_pexels": "sprinter running track"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "cheetah closeup"
       }
     ],
-    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
   },
   {
-    "id": "110",
+    "id": "127",
     "estado": "pendiente",
-    "tema": "cuerpo",
-    "titulo": "Tu corazón late 100.000 veces al día",
-    "hook_tipo": "cifra",
-    "hook_texto": "100.000 LATIDOS AL DÍA",
-    "guion": "Tu corazón late unas cien mil veces al día. En una vida larga, eso puede superar los tres mil millones de latidos. Bombea unos siete mil litros de sangre cada día, sin un solo minuto de descanso. Y lo hace sin que tú se lo pidas. Así que, cuando sientas tu pulso, recuerda esto:",
+    "tema": "trucos",
+    "titulo": "Tienes un punto ciego (compruébalo ahora)",
+    "hook_tipo": "pregunta",
+    "hook_texto": "TIENES UN PUNTO CIEGO",
+    "guion": "Tienes un punto ciego, y puedes comprobarlo ahora mismo. Dibuja una cruz y, a unos quince centímetros a la derecha, un punto. Cierra el ojo izquierdo, mira la cruz con el derecho y acerca y aleja lentamente la hoja. A cierta distancia, el punto desaparece. Es el lugar de tu retina donde el nervio óptico sale del ojo, y ahí no hay células para ver. Tu cerebro rellena ese hueco, y por eso nunca lo notas. ¿Te funcionó? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
-        "texto": "Tu corazón late unas cien mil veces al día.",
-        "keyword_pexels": "heart beating"
+        "texto": "Tienes un punto ciego, y puedes comprobarlo ahora mismo.",
+        "keyword_pexels": "eye closeup"
       },
       {
-        "texto": "En una vida larga, eso puede superar los tres mil millones de latidos.",
-        "keyword_pexels": "heartbeat monitor"
+        "texto": "Dibuja una cruz y, a unos quince centímetros a la derecha, un punto.",
+        "keyword_pexels": "drawing paper pen"
       },
       {
-        "texto": "Bombea unos siete mil litros de sangre cada día, sin un solo minuto de descanso.",
-        "keyword_pexels": "blood cells"
+        "texto": "Cierra el ojo izquierdo, mira la cruz con el derecho y acerca y aleja lentamente la hoja. A cierta distancia, el punto desaparece.",
+        "keyword_pexels": "man looking paper"
       },
       {
-        "texto": "Y lo hace sin que tú se lo pidas.",
-        "keyword_pexels": "person sleeping"
+        "texto": "Es el lugar de tu retina donde el nervio óptico sale del ojo, y ahí no hay células para ver. Tu cerebro rellena ese hueco, y por eso nunca lo notas.",
+        "keyword_pexels": "retina eye anatomy"
       },
       {
-        "texto": "Así que, cuando sientas tu pulso, recuerda esto:",
-        "keyword_pexels": "pulse wrist"
+        "texto": "¿Te funcionó? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "man smiling"
       }
     ],
-    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "133",
+    "estado": "pendiente",
+    "tema": "narradas",
+    "titulo": "El pez que parece una cabeza nadando",
+    "hook_tipo": "pregunta",
+    "hook_texto": "UNA CABEZA CON ALETAS",
+    "guion": "¿Por qué el pez luna parece una cabeza nadando sin cuerpo? Porque, en cierto modo, eso es lo que es. El pez luna nació sin cola. En su lugar tiene un muñón plano llamado clavus, y de ahí su aspecto de cabeza gigante con aletas. Y gigante es la palabra: es el pez óseo más pesado del mundo, con ejemplares de más de dos toneladas. Lo más gracioso es lo que come: medusas, casi puro agua. Para llegar a esas toneladas, tiene que comer muchísimas. ¿Y cómo las consigue? Con una técnica muy sofisticada: abrir la boca y dejarse llevar por las corrientes. No es precisamente veloz. Y cuando se enfría tras bucear en aguas heladas, sube a la superficie, se tumba de lado y toma el sol, como un turista, mientras las aves le quitan los parásitos. Ahora lo más increíble: la hembra puede poner hasta trescientos millones de huevos, más que cualquier otro vertebrado conocido. Cada larva mide apenas unos milímetros, y aun así, algunas terminarán pesando más de una tonelada. Si eso no es un plan de crecimiento ambicioso, ¿qué lo es? Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué el pez luna parece una cabeza nadando sin cuerpo? Porque, en cierto modo, eso es lo que es.",
+        "keyword_pexels": "sunfish mola",
+        "imagen": "wiki:Mola mola"
+      },
+      {
+        "texto": "El pez luna nació sin cola. En su lugar tiene un muñón plano llamado clavus, y de ahí su aspecto de cabeza gigante con aletas.",
+        "keyword_pexels": "fish ocean",
+        "imagen": "wiki:Mola mola"
+      },
+      {
+        "texto": "Y gigante es la palabra: es el pez óseo más pesado del mundo, con ejemplares de más de dos toneladas.",
+        "keyword_pexels": "big fish ocean",
+        "imagen": "wiki:Ocean sunfish"
+      },
+      {
+        "texto": "Lo más gracioso es lo que come: medusas, casi puro agua. Para llegar a esas toneladas, tiene que comer muchísimas.",
+        "keyword_pexels": "jellyfish"
+      },
+      {
+        "texto": "¿Y cómo las consigue? Con una técnica muy sofisticada: abrir la boca y dejarse llevar por las corrientes. No es precisamente veloz.",
+        "keyword_pexels": "ocean current"
+      },
+      {
+        "texto": "Y cuando se enfría tras bucear en aguas heladas, sube a la superficie, se tumba de lado y toma el sol, como un turista, mientras las aves le quitan los parásitos.",
+        "keyword_pexels": "sunbathing ocean surface",
+        "imagen": "wiki:Mola mola"
+      },
+      {
+        "texto": "Ahora lo más increíble: la hembra puede poner hasta trescientos millones de huevos, más que cualquier otro vertebrado conocido.",
+        "keyword_pexels": "fish eggs"
+      },
+      {
+        "texto": "Cada larva mide apenas unos milímetros, y aun así, algunas terminarán pesando más de una tonelada. Si eso no es un plan de crecimiento ambicioso, ¿qué lo es?",
+        "keyword_pexels": "ocean deep blue",
+        "imagen": "wiki:Ocean sunfish"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "sunfish closeup",
+        "imagen": "wiki:Mola mola"
+      }
+    ],
+    "hashtags": "#animales #curiosidades #historia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA"
   },
   {
     "id": "116",
@@ -2048,39 +2142,6 @@
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
   },
   {
-    "id": "098",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Qué pasaría si nunca durmieras?",
-    "hook_tipo": "pregunta",
-    "hook_texto": "¿Y SI NO DUERMES?",
-    "guion": "¿Qué pasaría si dejaras de dormir por completo? Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol. Tras unos tres días empiezan los microsueños y las alucinaciones. En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención. Y ahora que lo sabes, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si dejaras de dormir por completo?",
-        "keyword_pexels": "tired person night"
-      },
-      {
-        "texto": "Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol.",
-        "keyword_pexels": "person yawning desk"
-      },
-      {
-        "texto": "Tras unos tres días empiezan los microsueños y las alucinaciones.",
-        "keyword_pexels": "blurry vision lights"
-      },
-      {
-        "texto": "En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención.",
-        "keyword_pexels": "clock time night"
-      },
-      {
-        "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "bed sleeping"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
-  },
-  {
     "titulo": "La medusa que puede volver a ser bebé",
     "guion": "Existe una medusa que puede volver a ser bebé. Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven. Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal. Eso sí, en la naturaleza casi todas terminan siendo devoradas antes. Y ahora que lo sabes, recuerda esto:",
     "segmentos": [
@@ -2114,70 +2175,129 @@
     "tema": "animales"
   },
   {
-    "id": "105",
+    "id": "123",
     "estado": "pendiente",
-    "tema": "mascotas",
-    "titulo": "Los gatos tienen 32 músculos en cada oreja",
-    "hook_tipo": "cifra",
-    "hook_texto": "32 MÚSCULOS EN CADA OREJA",
-    "guion": "Tu gato tiene treinta y dos músculos en cada oreja. Por eso puede girarlas casi ciento ochenta grados y moverlas de forma independiente, para localizar un sonido con enorme precisión. Además, oye frecuencias mucho más altas que tú: hasta unos sesenta y cinco mil hercios, contra unos veinte mil de una persona. Así que ese sonido que tú no oyes, tu gato sí. Y ahora que lo sabes, recuerda esto:",
+    "tema": "listas",
+    "titulo": "¿Cuánto aguantan sin respirar estos animales?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿CUÁNTO AGUANTAN?",
+    "guion": "¿Cuánto tiempo aguanta sin respirar cada uno de estos animales? Una persona común, uno o dos minutos. Un delfín, hasta unos diez. Una foca de Weddell, cerca de ochenta. Una tortuga laúd, más de ochenta. Un elefante marino, hasta dos horas. Y una ballena picuda de Cuvier, casi cuatro horas: el récord conocido entre los mamíferos. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
-        "texto": "Tu gato tiene treinta y dos músculos en cada oreja.",
-        "keyword_pexels": "cat ears closeup"
+        "texto": "¿Cuánto tiempo aguanta sin respirar cada uno de estos animales? Una persona común, uno o dos minutos.",
+        "keyword_pexels": "person swimming underwater"
       },
       {
-        "texto": "Por eso puede girarlas casi ciento ochenta grados y moverlas de forma independiente, para localizar un sonido con enorme precisión.",
-        "keyword_pexels": "cat listening"
+        "texto": "Un delfín, hasta unos diez.",
+        "keyword_pexels": "dolphin underwater"
       },
       {
-        "texto": "Además, oye frecuencias mucho más altas que tú: hasta unos sesenta y cinco mil hercios, contra unos veinte mil de una persona.",
-        "keyword_pexels": "cat looking up"
+        "texto": "Una foca de Weddell, cerca de ochenta.",
+        "keyword_pexels": "seal underwater"
       },
       {
-        "texto": "Así que ese sonido que tú no oyes, tu gato sí.",
-        "keyword_pexels": "cat alert"
+        "texto": "Una tortuga laúd, más de ochenta.",
+        "keyword_pexels": "sea turtle"
       },
       {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "cat window"
+        "texto": "Un elefante marino, hasta dos horas.",
+        "keyword_pexels": "elephant seal"
+      },
+      {
+        "texto": "Y una ballena picuda de Cuvier, casi cuatro horas: el récord conocido entre los mamíferos.",
+        "keyword_pexels": "whale deep ocean"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "ocean deep blue"
       }
     ],
-    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
   },
   {
-    "id": "111",
+    "id": "128",
     "estado": "pendiente",
-    "tema": "cuerpo",
-    "titulo": "Tu lengua es única como tu huella",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "TU LENGUA ES ÚNICA",
-    "guion": "Tu lengua es única, como tu huella dactilar. Su forma, su textura y las grietas de su superficie son distintas en cada persona. Hay investigaciones que exploran usarla para identificar personas. Y no es un solo músculo: son ocho músculos que trabajan juntos. Así que, cuando saques la lengua, recuerda esto:",
+    "tema": "trucos",
+    "titulo": "Puedes ver una salchicha flotando entre tus dedos",
+    "hook_tipo": "pregunta",
+    "hook_texto": "UN DEDO FLOTANTE",
+    "guion": "Puedes ver una salchicha flotando entre tus dedos. Mira a lo lejos y junta tus dos dedos índices frente a tus ojos, separados unos dos centímetros. Sin dejar de mirar al fondo, verás aparecer un dedo extra flotando en el medio, como un pequeño trozo de salchicha. Ocurre porque cada ojo ve una imagen distinta, y tu cerebro mezcla las dos. ¿Te funcionó? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
-        "texto": "Tu lengua es única, como tu huella dactilar.",
-        "keyword_pexels": "tongue closeup"
+        "texto": "Puedes ver una salchicha flotando entre tus dedos.",
+        "keyword_pexels": "hands closeup"
       },
       {
-        "texto": "Su forma, su textura y las grietas de su superficie son distintas en cada persona.",
-        "keyword_pexels": "mouth closeup"
+        "texto": "Mira a lo lejos y junta tus dos dedos índices frente a tus ojos, separados unos dos centímetros.",
+        "keyword_pexels": "man pointing"
       },
       {
-        "texto": "Hay investigaciones que exploran usarla para identificar personas.",
-        "keyword_pexels": "biometric scan"
+        "texto": "Sin dejar de mirar al fondo, verás aparecer un dedo extra flotando en el medio, como un pequeño trozo de salchicha.",
+        "keyword_pexels": "hands closeup"
       },
       {
-        "texto": "Y no es un solo músculo: son ocho músculos que trabajan juntos.",
-        "keyword_pexels": "person eating"
+        "texto": "Ocurre porque cada ojo ve una imagen distinta, y tu cerebro mezcla las dos.",
+        "keyword_pexels": "eyes looking"
       },
       {
-        "texto": "Así que, cuando saques la lengua, recuerda esto:",
-        "keyword_pexels": "person smiling"
+        "texto": "¿Te funcionó? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "friends laughing"
       }
     ],
-    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "134",
+    "estado": "pendiente",
+    "tema": "narradas",
+    "titulo": "El animal que da miedo por ser demasiado raro",
+    "hook_tipo": "pregunta",
+    "hook_texto": "EL LÉMUR DE LA MALA SUERTE",
+    "guion": "¿Por qué en Madagascar hay quien cree que este animal trae mala suerte? Se llama aye-aye, y es un lémur que parece salido de una película de terror y de una de dibujos a la vez. Tiene ojos enormes, orejas de murciélago, pelaje desordenado y un dedo medio larguísimo, flaco y en forma de gancho. Y ese dedo es su herramienta. De noche, recorre los troncos golpeándolos con él y escuchando el eco con esas orejas enormes. Así detecta larvas escondidas dentro de la madera. Luego rompe la corteza con sus dientes, que, como los de una rata, nunca dejan de crecer, mete el dedo por el agujero y saca la larva, como quien pesca un fideo con un tenedor. Ningún otro primate consigue su comida así. Lo triste es que, en algunas zonas de Madagascar, existe la creencia de que ver uno trae mala suerte, y por miedo, a veces los matan. Hoy está en peligro de extinción. Es el ejemplo perfecto de lo que pasa cuando algo es demasiado raro para que lo entendamos: lo tememos. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué en Madagascar hay quien cree que este animal trae mala suerte? Se llama aye-aye, y es un lémur que parece salido de una película de terror y de una de dibujos a la vez.",
+        "keyword_pexels": "lemur madagascar",
+        "imagen": "wiki:Aye-aye"
+      },
+      {
+        "texto": "Tiene ojos enormes, orejas de murciélago, pelaje desordenado y un dedo medio larguísimo, flaco y en forma de gancho.",
+        "keyword_pexels": "lemur closeup",
+        "imagen": "wiki:Aye-aye"
+      },
+      {
+        "texto": "Y ese dedo es su herramienta. De noche, recorre los troncos golpeándolos con él y escuchando el eco con esas orejas enormes. Así detecta larvas escondidas dentro de la madera.",
+        "keyword_pexels": "tree trunk night",
+        "imagen": "wiki:Aye-aye"
+      },
+      {
+        "texto": "Luego rompe la corteza con sus dientes, que, como los de una rata, nunca dejan de crecer, mete el dedo por el agujero y saca la larva, como quien pesca un fideo con un tenedor.",
+        "keyword_pexels": "insect larva",
+        "imagen": "wiki:Aye-aye"
+      },
+      {
+        "texto": "Ningún otro primate consigue su comida así.",
+        "keyword_pexels": "monkey forest",
+        "imagen": "wiki:Aye-aye"
+      },
+      {
+        "texto": "Lo triste es que, en algunas zonas de Madagascar, existe la creencia de que ver uno trae mala suerte, y por miedo, a veces los matan. Hoy está en peligro de extinción.",
+        "keyword_pexels": "madagascar forest"
+      },
+      {
+        "texto": "Es el ejemplo perfecto de lo que pasa cuando algo es demasiado raro para que lo entendamos: lo tememos.",
+        "keyword_pexels": "lemur eyes night"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "lemur tree",
+        "imagen": "wiki:Aye-aye"
+      }
+    ],
+    "hashtags": "#animales #curiosidades #historia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA"
   },
   {
     "id": "117",
@@ -2213,42 +2333,6 @@
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
   },
   {
-    "id": "099",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Qué pasa si caes en un agujero negro?",
-    "hook_tipo": "pregunta",
-    "hook_texto": "CAER EN UN AGUJERO NEGRO",
-    "guion": "¿Qué pasaría si cayeras en un agujero negro? En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti. Los físicos lo llaman espaguetización. En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio. Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si cayeras en un agujero negro?",
-        "keyword_pexels": "black hole space",
-        "imagen": "nasa:black hole"
-      },
-      {
-        "texto": "En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti.",
-        "keyword_pexels": "galaxy space stars",
-        "imagen": "nasa:black hole"
-      },
-      {
-        "texto": "Los físicos lo llaman espaguetización.",
-        "keyword_pexels": "spaghetti pasta"
-      },
-      {
-        "texto": "En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio.",
-        "keyword_pexels": "nebula space",
-        "imagen": "nasa:black hole accretion"
-      },
-      {
-        "texto": "Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
-        "keyword_pexels": "astronaut space"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
-  },
-  {
     "id": "079",
     "estado": "pendiente",
     "titulo": "El camarón que rompe el vidrio",
@@ -2282,74 +2366,127 @@
     "tema": "animales"
   },
   {
-    "id": "106",
+    "id": "124",
     "estado": "pendiente",
-    "tema": "mascotas",
-    "titulo": "La nariz de tu perro es como una huella dactilar",
-    "hook_tipo": "cifra",
-    "hook_texto": "SU NARIZ ES ÚNICA",
-    "guion": "La nariz de tu perro es única, como tu huella dactilar. El patrón de surcos y crestas de su nariz no se repite entre perros, y se ha usado para identificarlos. Además, su olfato es entre diez mil y cien mil veces más sensible que el nuestro, según la raza. Tienen unos trescientos millones de receptores olfativos, contra unos seis millones en una persona. Así que, cuando tu perro huela todo, recuerda esto:",
+    "tema": "listas",
+    "titulo": "¿Qué tan fuerte muerden estos animales?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿QUIÉN MUERDE MÁS FUERTE?",
+    "guion": "¿Qué tan fuerte muerde cada uno de estos animales? Una persona, unas ciento sesenta libras por pulgada cuadrada. Un perro grande, cerca de doscientas cincuenta. Un león, unas seiscientas cincuenta. Un hipopótamo, más de mil setecientas. Y un cocodrilo marino, unas tres mil setecientas: la mordida más fuerte medida en un animal vivo. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
-        "texto": "La nariz de tu perro es única, como tu huella dactilar.",
-        "keyword_pexels": "dog nose closeup"
+        "texto": "¿Qué tan fuerte muerde cada uno de estos animales? Una persona, unas ciento sesenta libras por pulgada cuadrada.",
+        "keyword_pexels": "person biting apple"
       },
       {
-        "texto": "El patrón de surcos y crestas de su nariz no se repite entre perros, y se ha usado para identificarlos.",
-        "keyword_pexels": "dog face closeup"
+        "texto": "Un perro grande, cerca de doscientas cincuenta.",
+        "keyword_pexels": "large dog"
       },
       {
-        "texto": "Además, su olfato es entre diez mil y cien mil veces más sensible que el nuestro, según la raza.",
-        "keyword_pexels": "dog sniffing ground"
+        "texto": "Un león, unas seiscientas cincuenta.",
+        "keyword_pexels": "lion"
       },
       {
-        "texto": "Tienen unos trescientos millones de receptores olfativos, contra unos seis millones en una persona.",
-        "keyword_pexels": "dog smelling outdoors"
+        "texto": "Un hipopótamo, más de mil setecientas.",
+        "keyword_pexels": "hippo mouth"
       },
       {
-        "texto": "Así que, cuando tu perro huela todo, recuerda esto:",
-        "keyword_pexels": "dog walk park"
+        "texto": "Y un cocodrilo marino, unas tres mil setecientas: la mordida más fuerte medida en un animal vivo.",
+        "keyword_pexels": "crocodile"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "crocodile closeup"
       }
     ],
-    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
   },
   {
-    "id": "112",
+    "id": "129",
     "estado": "pendiente",
-    "tema": "cuerpo",
-    "titulo": "Tus huellas se formaron antes de nacer",
-    "hook_tipo": "cifra",
-    "hook_texto": "TUS HUELLAS YA EXISTÍAN",
-    "guion": "Tus huellas dactilares se formaron antes de que nacieras. Aparecen entre la semana diez y la diecisiete del embarazo. Ni siquiera los gemelos idénticos tienen las mismas. Y se quedan contigo toda la vida, salvo cambios por heridas profundas. Es la firma más antigua que tienes, y nadie te la enseñó a hacer. Y ahora que lo sabes, recuerda esto:",
+    "tema": "trucos",
+    "titulo": "Puedes sentir que tienes dos narices",
+    "hook_tipo": "pregunta",
+    "hook_texto": "TIENES DOS NARICES",
+    "guion": "Puedes sentir que tienes dos narices. Cruza tus dedos índice y medio, y toca la punta de tu nariz con el lugar donde se cruzan. Cierra los ojos y sentirás dos narices. Se llama la ilusión de Aristóteles: tu cerebro espera que esos dos lados de los dedos toquen cosas distintas, y no una sola. ¿Te funcionó? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
-        "texto": "Tus huellas dactilares se formaron antes de que nacieras.",
-        "keyword_pexels": "fingerprint"
+        "texto": "Puedes sentir que tienes dos narices.",
+        "keyword_pexels": "nose closeup"
       },
       {
-        "texto": "Aparecen entre la semana diez y la diecisiete del embarazo.",
-        "keyword_pexels": "pregnant woman"
+        "texto": "Cruza tus dedos índice y medio, y toca la punta de tu nariz con el lugar donde se cruzan.",
+        "keyword_pexels": "fingers crossed"
       },
       {
-        "texto": "Ni siquiera los gemelos idénticos tienen las mismas.",
-        "keyword_pexels": "twins"
+        "texto": "Cierra los ojos y sentirás dos narices.",
+        "keyword_pexels": "eyes closed"
       },
       {
-        "texto": "Y se quedan contigo toda la vida, salvo cambios por heridas profundas.",
-        "keyword_pexels": "hand closeup"
+        "texto": "Se llama la ilusión de Aristóteles: tu cerebro espera que esos dos lados de los dedos toquen cosas distintas, y no una sola.",
+        "keyword_pexels": "brain illustration"
       },
       {
-        "texto": "Es la firma más antigua que tienes, y nadie te la enseñó a hacer.",
-        "keyword_pexels": "hands detail"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "fingerprint scanner"
+        "texto": "¿Te funcionó? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "man surprised"
       }
     ],
-    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "135",
+    "estado": "pendiente",
+    "tema": "narradas",
+    "titulo": "El unicornio que era una ballena",
+    "hook_tipo": "pregunta",
+    "hook_texto": "EL UNICORNIO DEL MAR",
+    "guion": "¿Por qué durante siglos se vendieron colmillos de narval como si fueran cuernos de unicornio? Porque en la Edad Media nadie había visto un narval vivo. Los comerciantes traían de los mares del Ártico un largo colmillo en espiral, retorcido como una barra de helado, y lo vendían como el cuerno de un unicornio. Llegó a costar muchísimo, más que el oro según algunos relatos, y lo compraban reyes y reinas que creían que protegía del veneno. Spoiler: no funcionaba. Lo que en realidad era: un diente. El colmillo del narval es un canino que atraviesa el labio y puede medir hasta tres metros. Y no es un adorno: los científicos encontraron que tiene millones de terminaciones nerviosas, y creen que le sirve para detectar cambios en la temperatura y la salinidad del agua. Es, básicamente, un diente con sentidos. Así que el unicornio del mar sí existe, pero no era un caballo, ni cumplía deseos: era una ballena con un diente muy raro. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué durante siglos se vendieron colmillos de narval como si fueran cuernos de unicornio? Porque en la Edad Media nadie había visto un narval vivo.",
+        "keyword_pexels": "narwhal",
+        "imagen": "wiki:Narwhal"
+      },
+      {
+        "texto": "Los comerciantes traían de los mares del Ártico un largo colmillo en espiral, retorcido como una barra de helado, y lo vendían como el cuerno de un unicornio.",
+        "keyword_pexels": "medieval market",
+        "imagen": "wiki:Narwhal sea unicorn"
+      },
+      {
+        "texto": "Llegó a costar muchísimo, más que el oro según algunos relatos, y lo compraban reyes y reinas que creían que protegía del veneno. Spoiler: no funcionaba.",
+        "keyword_pexels": "medieval king castle",
+        "imagen": "wiki:Narwhal"
+      },
+      {
+        "texto": "Lo que en realidad era: un diente. El colmillo del narval es un canino que atraviesa el labio y puede medir hasta tres metros.",
+        "keyword_pexels": "arctic ice ocean",
+        "imagen": "wiki:Narwhal"
+      },
+      {
+        "texto": "Y no es un adorno: los científicos encontraron que tiene millones de terminaciones nerviosas, y creen que le sirve para detectar cambios en la temperatura y la salinidad del agua.",
+        "keyword_pexels": "whale underwater arctic",
+        "imagen": "wiki:Narwhal"
+      },
+      {
+        "texto": "Es, básicamente, un diente con sentidos.",
+        "keyword_pexels": "ice arctic whale",
+        "imagen": "wiki:Narwhal"
+      },
+      {
+        "texto": "Así que el unicornio del mar sí existe, pero no era un caballo, ni cumplía deseos: era una ballena con un diente muy raro.",
+        "keyword_pexels": "arctic sea",
+        "imagen": "wiki:Narwhal"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "narwhal ice",
+        "imagen": "wiki:Narwhal"
+      }
+    ],
+    "hashtags": "#animales #curiosidades #historia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA"
   },
   {
     "id": "118",
@@ -2362,7 +2499,8 @@
     "segmentos": [
       {
         "texto": "Una paloma herida salvó a casi doscientos soldados.",
-        "keyword_pexels": "pigeon flying"
+        "keyword_pexels": "pigeon flying",
+        "imagen": "wiki:Cher Ami pigeon"
       },
       {
         "texto": "En octubre de mil novecientos dieciocho, en la Primera Guerra Mundial, un batallón estadounidense quedó atrapado y bajo fuego de su propio ejército por error.",
@@ -2370,11 +2508,13 @@
       },
       {
         "texto": "Solo les quedaba una paloma mensajera, Cher Ami. Herida por las balas, ciega de un ojo y con una pata colgando, voló unos cuarenta kilómetros.",
-        "keyword_pexels": "pigeon closeup"
+        "keyword_pexels": "pigeon closeup",
+        "imagen": "wiki:Cher Ami"
       },
       {
         "texto": "Entregó el mensaje, el fuego cesó y unos ciento noventa y cuatro soldados se salvaron.",
-        "keyword_pexels": "military medal"
+        "keyword_pexels": "military medal",
+        "imagen": "wiki:Cher Ami"
       },
       {
         "texto": "Y ahora que la conoces, recuerda esta historia:",
@@ -2383,42 +2523,6 @@
     ],
     "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
-  },
-  {
-    "id": "100",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "Si el Sol se apagara, tardarías 8 minutos en notarlo",
-    "hook_tipo": "cifra",
-    "hook_texto": "8 MINUTOS SIN SOL",
-    "guion": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos. Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad. Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían. Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo. Así que, mañana cuando salga el Sol, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos.",
-        "keyword_pexels": "sun sunset sky",
-        "imagen": "nasa:sun"
-      },
-      {
-        "texto": "Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad.",
-        "keyword_pexels": "sun space closeup",
-        "imagen": "nasa:sun solar flare"
-      },
-      {
-        "texto": "Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían.",
-        "keyword_pexels": "earth from space dark",
-        "imagen": "nasa:earth from space"
-      },
-      {
-        "texto": "Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo.",
-        "keyword_pexels": "deep ocean underwater"
-      },
-      {
-        "texto": "Así que, mañana cuando salga el Sol, recuerda esto:",
-        "keyword_pexels": "sunrise morning"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "id": "080",
@@ -2454,72 +2558,6 @@
     "tema": "animales"
   },
   {
-    "id": "107",
-    "estado": "pendiente",
-    "tema": "mascotas",
-    "titulo": "Los gatos maúllan solo para los humanos",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "MAÚLLAN SOLO PARA TI",
-    "guion": "Los gatos casi no se maúllan entre ellos: maúllan para ti. Los gatitos maúllan para llamar a su madre, pero al crecer casi dejan de hacerlo con otros gatos. Entre ellos se comunican con el olor, la postura del cuerpo y la cola. El maullido lo conservan sobre todo para las personas, y algunos investigadores creen que lo han adaptado para que les hagamos caso. Así que, cuando tu gato te maúlle, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Los gatos casi no se maúllan entre ellos: maúllan para ti.",
-        "keyword_pexels": "cat meowing"
-      },
-      {
-        "texto": "Los gatitos maúllan para llamar a su madre, pero al crecer casi dejan de hacerlo con otros gatos.",
-        "keyword_pexels": "kitten"
-      },
-      {
-        "texto": "Entre ellos se comunican con el olor, la postura del cuerpo y la cola.",
-        "keyword_pexels": "two cats together"
-      },
-      {
-        "texto": "El maullido lo conservan sobre todo para las personas, y algunos investigadores creen que lo han adaptado para que les hagamos caso.",
-        "keyword_pexels": "cat asking food"
-      },
-      {
-        "texto": "Así que, cuando tu gato te maúlle, recuerda esto:",
-        "keyword_pexels": "cat human home"
-      }
-    ],
-    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
-  },
-  {
-    "id": "113",
-    "estado": "pendiente",
-    "tema": "cuerpo",
-    "titulo": "Tienes tantas bacterias como células",
-    "hook_tipo": "mito",
-    "hook_texto": "TANTAS BACTERIAS COMO CÉLULAS",
-    "guion": "Tienes tantas bacterias en tu cuerpo como células propias. Durante años se dijo que eran diez veces más, pero estudios recientes calculan una bacteria por cada célula humana. Casi todas viven en tu intestino y pesan unos doscientos gramos en total. No son invasoras: te ayudan a digerir la comida y a entrenar tu sistema inmunológico. Así que, la próxima vez que te sientas solo, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Tienes tantas bacterias en tu cuerpo como células propias.",
-        "keyword_pexels": "bacteria microscope"
-      },
-      {
-        "texto": "Durante años se dijo que eran diez veces más, pero estudios recientes calculan una bacteria por cada célula humana.",
-        "keyword_pexels": "microscope cells"
-      },
-      {
-        "texto": "Casi todas viven en tu intestino y pesan unos doscientos gramos en total.",
-        "keyword_pexels": "digestive system"
-      },
-      {
-        "texto": "No son invasoras: te ayudan a digerir la comida y a entrenar tu sistema inmunológico.",
-        "keyword_pexels": "healthy food"
-      },
-      {
-        "texto": "Así que, la próxima vez que te sientas solo, recuerda esto:",
-        "keyword_pexels": "person alone window"
-      }
-    ],
-    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
-  },
-  {
     "id": "119",
     "estado": "pendiente",
     "tema": "historias",
@@ -2551,39 +2589,6 @@
     ],
     "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
-  },
-  {
-    "id": "101",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Y si desaparecieran las abejas?",
-    "hook_tipo": "mito",
-    "hook_texto": "¿Y SI NO HAY ABEJAS?",
-    "guion": "¿Qué pasaría si desaparecieran todas las abejas? No, no moriríamos de hambre en unos años, como dice el mito. Cereales como el arroz, el trigo y el maíz se polinizan con el viento. Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara. Y ahora que lo sabes, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si desaparecieran todas las abejas?",
-        "keyword_pexels": "bee flower"
-      },
-      {
-        "texto": "No, no moriríamos de hambre en unos años, como dice el mito.",
-        "keyword_pexels": "bees beehive"
-      },
-      {
-        "texto": "Cereales como el arroz, el trigo y el maíz se polinizan con el viento.",
-        "keyword_pexels": "wheat field wind"
-      },
-      {
-        "texto": "Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara.",
-        "keyword_pexels": "fruit market colorful"
-      },
-      {
-        "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "honey bee closeup"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "titulo": "El único animal que hace popó cuadrado",
@@ -2619,72 +2624,6 @@
     "tema": "animales"
   },
   {
-    "id": "108",
-    "estado": "pendiente",
-    "tema": "mascotas",
-    "titulo": "Tu perro sabe cuánto tiempo estuviste fuera",
-    "hook_tipo": "pregunta",
-    "hook_texto": "SABE CUÁNTO TARDASTE",
-    "guion": "Tu perro sabe cuánto tiempo estuviste fuera. Un estudio encontró que los perros saludan con mucho más entusiasmo a su dueño después de dos horas de ausencia que después de media hora. No cuentan los minutos como tú, pero parecen notar la diferencia, quizá guiándose por cómo cambian los olores de la casa. Y eso explica por qué tu perro no se emociona igual cuando solo sales un momento. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Tu perro sabe cuánto tiempo estuviste fuera.",
-        "keyword_pexels": "dog waiting door"
-      },
-      {
-        "texto": "Un estudio encontró que los perros saludan con mucho más entusiasmo a su dueño después de dos horas de ausencia que después de media hora.",
-        "keyword_pexels": "dog greeting owner"
-      },
-      {
-        "texto": "No cuentan los minutos como tú, pero parecen notar la diferencia, quizá guiándose por cómo cambian los olores de la casa.",
-        "keyword_pexels": "dog sniffing home"
-      },
-      {
-        "texto": "Y eso explica por qué tu perro no se emociona igual cuando solo sales un momento.",
-        "keyword_pexels": "dog happy"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "dog owner hug"
-      }
-    ],
-    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
-  },
-  {
-    "id": "114",
-    "estado": "pendiente",
-    "tema": "cuerpo",
-    "titulo": "Pasas casi 10% del día con los ojos cerrados",
-    "hook_tipo": "cifra",
-    "hook_texto": "OJOS CERRADOS SIN SABERLO",
-    "guion": "Pasas cerca del diez por ciento del tiempo despierto con los ojos cerrados, y no te das cuenta. Parpadeas entre quince y veinte veces por minuto, y cada parpadeo dura una fracción de segundo. Sumados, equivalen a ese diez por ciento. Tu cerebro rellena esos huecos, y por eso no ves oscuridad cada vez que parpadeas. Así que, cuando parpadees, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Pasas cerca del diez por ciento del tiempo despierto con los ojos cerrados, y no te das cuenta.",
-        "keyword_pexels": "eye blinking closeup"
-      },
-      {
-        "texto": "Parpadeas entre quince y veinte veces por minuto, y cada parpadeo dura una fracción de segundo.",
-        "keyword_pexels": "blink slow motion"
-      },
-      {
-        "texto": "Sumados, equivalen a ese diez por ciento.",
-        "keyword_pexels": "eye closeup"
-      },
-      {
-        "texto": "Tu cerebro rellena esos huecos, y por eso no ves oscuridad cada vez que parpadeas.",
-        "keyword_pexels": "brain scan"
-      },
-      {
-        "texto": "Así que, cuando parpadees, recuerda esto:",
-        "keyword_pexels": "woman eyes"
-      }
-    ],
-    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
-  },
-  {
     "id": "120",
     "estado": "pendiente",
     "tema": "historias",
@@ -2718,142 +2657,6 @@
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
   },
   {
-    "id": "102",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Qué pasa si la Tierra deja de girar?",
-    "hook_tipo": "pregunta",
-    "hook_texto": "SI LA TIERRA SE DETIENE",
-    "guion": "¿Qué pasaría si la Tierra dejara de girar de golpe? En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora. Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera. Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos. Y ahora que lo sabes, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
-        "keyword_pexels": "earth planet space",
-        "imagen": "nasa:earth from space"
-      },
-      {
-        "texto": "En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora.",
-        "keyword_pexels": "earth rotation timelapse",
-        "imagen": "nasa:earth rotation"
-      },
-      {
-        "texto": "Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera.",
-        "keyword_pexels": "tsunami wave ocean"
-      },
-      {
-        "texto": "Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos.",
-        "keyword_pexels": "desert heat sun"
-      },
-      {
-        "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "night sky stars timelapse"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
-  },
-  {
-    "titulo": "El desierto más grande está hecho de hielo",
-    "guion": "El desierto más grande del mundo está cubierto de hielo. Es la Antártida, y mide una vez y media el tamaño del Sahara. Un desierto no se define por el calor, sino por lo poco que llueve o nieva. En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta. Así que, cuando alguien te hable de desiertos, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "El desierto más grande del mundo está cubierto de hielo.",
-        "keyword_pexels": "antarctica ice landscape"
-      },
-      {
-        "texto": "Es la Antártida, y mide una vez y media el tamaño del Sahara.",
-        "keyword_pexels": "antarctica glacier snow"
-      },
-      {
-        "texto": "Un desierto no se define por el calor, sino por lo poco que llueve o nieva.",
-        "keyword_pexels": "sahara desert dunes"
-      },
-      {
-        "texto": "En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta.",
-        "keyword_pexels": "snow blizzard polar"
-      },
-      {
-        "texto": "Así que, cuando alguien te hable de desiertos, recuerda esto:",
-        "keyword_pexels": "antarctica aerial ice"
-      }
-    ],
-    "hashtags": "#curiosidades #geografia #datoscuriosos #shorts #naturaleza",
-    "id": "073",
-    "estado": "pendiente",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "EL DESIERTO MÁS GRANDE ES DE HIELO",
-    "tema": "ciencia"
-  },
-  {
-    "titulo": "¿A qué huele el espacio?",
-    "guion": "Según los astronautas, el espacio huele a carne a la parrilla. Y no debería oler a nada, porque en el vacío no hay aire. Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado. Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto. Y así es como describen el olor del espacio:",
-    "segmentos": [
-      {
-        "texto": "Según los astronautas, el espacio huele a carne a la parrilla.",
-        "keyword_pexels": "astronaut spacewalk",
-        "imagen": "nasa:astronaut spacewalk"
-      },
-      {
-        "texto": "Y no debería oler a nada, porque en el vacío no hay aire.",
-        "keyword_pexels": "space vacuum earth orbit"
-      },
-      {
-        "texto": "Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado.",
-        "keyword_pexels": "space station astronaut",
-        "imagen": "nasa:astronaut spacewalk"
-      },
-      {
-        "texto": "Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto.",
-        "keyword_pexels": "astronaut suit closeup",
-        "imagen": "nasa:space suit"
-      },
-      {
-        "texto": "Y así es como describen el olor del espacio:",
-        "keyword_pexels": "astronaut floating space"
-      }
-    ],
-    "hashtags": "#curiosidades #espacio #datoscuriosos #shorts #astronomia",
-    "id": "062",
-    "estado": "pendiente",
-    "hook_tipo": "pregunta",
-    "hook_texto": "EL ESPACIO TIENE OLOR",
-    "tema": "espacio"
-  },
-  {
-    "titulo": "Tus días se están alargando",
-    "guion": "Los días en la Tierra se están haciendo más largos, y la culpa es de la Luna. Su gravedad frena poco a poco la rotación del planeta, casi dos milisegundos por siglo. Hace mil cuatrocientos millones de años, un día duraba solo dieciocho horas. Y dentro de unos doscientos millones de años, podríamos tener días de veinticinco horas. Así que, cuando sientas que el día no te alcanza, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Los días en la Tierra se están haciendo más largos, y la culpa es de la Luna.",
-        "keyword_pexels": "moon night sky",
-        "imagen": "nasa:moon"
-      },
-      {
-        "texto": "Su gravedad frena poco a poco la rotación del planeta, casi dos milisegundos por siglo.",
-        "keyword_pexels": "earth from space rotating"
-      },
-      {
-        "texto": "Hace mil cuatrocientos millones de años, un día duraba solo dieciocho horas.",
-        "keyword_pexels": "sunrise earth horizon",
-        "imagen": "nasa:earth from space"
-      },
-      {
-        "texto": "Y dentro de unos doscientos millones de años, podríamos tener días de veinticinco horas.",
-        "keyword_pexels": "clock time ticking"
-      },
-      {
-        "texto": "Así que, cuando sientas que el día no te alcanza, recuerda esto:",
-        "keyword_pexels": "planet earth space"
-      }
-    ],
-    "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #espacio",
-    "id": "075",
-    "estado": "pendiente",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "LOS DÍAS SE ALARGAN",
-    "tema": "espacio"
-  },
-  {
     "id": "081",
     "estado": "pendiente",
     "titulo": "Los delfines duermen con medio cerebro",
@@ -2885,38 +2688,6 @@
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
     "tema": "animales"
-  },
-  {
-    "titulo": "El plátano es una baya, la fresa no",
-    "guion": "El plátano es una baya, pero la fresa no. Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto. La fresa lleva sus semillas por fuera, así que no califica. Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado. Así que, la próxima vez que comas fresas, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "El plátano es una baya, pero la fresa no.",
-        "keyword_pexels": "banana peeled closeup"
-      },
-      {
-        "texto": "Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto.",
-        "keyword_pexels": "banana fruit tree"
-      },
-      {
-        "texto": "La fresa lleva sus semillas por fuera, así que no califica.",
-        "keyword_pexels": "strawberry macro seeds"
-      },
-      {
-        "texto": "Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado.",
-        "keyword_pexels": "watermelon cucumber fruit market"
-      },
-      {
-        "texto": "Así que, la próxima vez que comas fresas, recuerda esto:",
-        "keyword_pexels": "eating strawberries"
-      }
-    ],
-    "hashtags": "#curiosidades #datoscuriosos #shorts #ciencia #comida",
-    "id": "060",
-    "estado": "pendiente",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "EL PLÁTANO ES UNA BAYA",
-    "tema": "ciencia"
   },
   {
     "id": "082",
@@ -3115,6 +2886,855 @@
     "hook_texto": "¿CÓMO SE LLAMA UN GRUPO DE FLAMENCOS?",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
     "tema": "animales"
+  },
+  {
+    "id": "125",
+    "estado": "pendiente",
+    "tema": "listas",
+    "titulo": "¿Cuánto viven estos animales?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿QUIÉN VIVE MÁS?",
+    "guion": "¿Cuánto vive cada uno de estos animales? Un ratón, alrededor de dos años. Un perro, entre diez y quince. Un caballo, entre veinticinco y treinta. Un elefante, cerca de setenta. Una tortuga gigante, más de ciento cincuenta. Y un tiburón de Groenlandia, más de doscientos setenta. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "¿Cuánto vive cada uno de estos animales? Un ratón, alrededor de dos años.",
+        "keyword_pexels": "mouse"
+      },
+      {
+        "texto": "Un perro, entre diez y quince.",
+        "keyword_pexels": "dog"
+      },
+      {
+        "texto": "Un caballo, entre veinticinco y treinta.",
+        "keyword_pexels": "horse"
+      },
+      {
+        "texto": "Un elefante, cerca de setenta.",
+        "keyword_pexels": "elephant"
+      },
+      {
+        "texto": "Una tortuga gigante, más de ciento cincuenta.",
+        "keyword_pexels": "giant tortoise"
+      },
+      {
+        "texto": "Y un tiburón de Groenlandia, más de doscientos setenta.",
+        "keyword_pexels": "shark deep sea"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "shark underwater"
+      }
+    ],
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
+  },
+  {
+    "id": "130",
+    "estado": "pendiente",
+    "tema": "trucos",
+    "titulo": "Puedes ver luz atravesando tu mano",
+    "hook_tipo": "pregunta",
+    "hook_texto": "LUZ A TRAVÉS DE TU MANO",
+    "guion": "Puedes ver luz atravesando tu propia mano. Apaga las luces, enciende la linterna de tu celular y pégala por detrás de tu mano, con los dedos abiertos. Verás tu mano brillar en rojo. La luz roja atraviesa mejor la piel y los tejidos, y por eso los bordes se ven rojizos y los huesos se ven más oscuros. ¿Te funcionó? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Puedes ver luz atravesando tu propia mano.",
+        "keyword_pexels": "hand flashlight dark"
+      },
+      {
+        "texto": "Apaga las luces, enciende la linterna de tu celular y pégala por detrás de tu mano, con los dedos abiertos.",
+        "keyword_pexels": "smartphone flashlight"
+      },
+      {
+        "texto": "Verás tu mano brillar en rojo.",
+        "keyword_pexels": "hand glowing red light"
+      },
+      {
+        "texto": "La luz roja atraviesa mejor la piel y los tejidos, y por eso los bordes se ven rojizos y los huesos se ven más oscuros.",
+        "keyword_pexels": "xray hand"
+      },
+      {
+        "texto": "¿Te funcionó? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "man smiling dark"
+      }
+    ],
+    "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "131",
+    "estado": "pendiente",
+    "tema": "trucos",
+    "titulo": "Mide tu velocidad de reacción con una regla",
+    "hook_tipo": "pregunta",
+    "hook_texto": "MIDE TU REACCIÓN",
+    "guion": "Puedes medir qué tan rápido reacciona tu cerebro con una regla. Pídele a un amigo que la sostenga en vertical y que la suelte sin avisar, mientras tú tienes los dedos abiertos abajo. Atrápala lo más rápido que puedas. Si la agarras a unos veinte centímetros, tu reacción es de unas dos décimas de segundo, lo normal. Por debajo de quince centímetros, eres muy rápido. ¿Cuánto te salió? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Puedes medir qué tan rápido reacciona tu cerebro con una regla.",
+        "keyword_pexels": "ruler"
+      },
+      {
+        "texto": "Pídele a un amigo que la sostenga en vertical y que la suelte sin avisar, mientras tú tienes los dedos abiertos abajo.",
+        "keyword_pexels": "friends hands ruler"
+      },
+      {
+        "texto": "Atrápala lo más rápido que puedas. Si la agarras a unos veinte centímetros, tu reacción es de unas dos décimas de segundo, lo normal.",
+        "keyword_pexels": "hand catching"
+      },
+      {
+        "texto": "Por debajo de quince centímetros, eres muy rápido.",
+        "keyword_pexels": "reflex reaction"
+      },
+      {
+        "texto": "¿Cuánto te salió? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "friends laughing"
+      }
+    ],
+    "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "103",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Tu gato no puede saborear lo dulce",
+    "hook_tipo": "cifra",
+    "hook_texto": "NO SABOREA LO DULCE",
+    "guion": "Tu gato no puede saborear lo dulce. Los gatos perdieron un gen que se necesita para detectar el sabor dulce, así que un pastel para ellos no sabe a nada especial. La razón está en su evolución: son carnívoros estrictos y no necesitaban distinguir azúcares. En cambio, sí detectan el amargo y el umami, que les ayudan a reconocer la carne. Así que, la próxima vez que tu gato ignore tu postre, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu gato no puede saborear lo dulce.",
+        "keyword_pexels": "cat closeup"
+      },
+      {
+        "texto": "Los gatos perdieron un gen que se necesita para detectar el sabor dulce, así que un pastel para ellos no sabe a nada especial.",
+        "keyword_pexels": "cat looking food"
+      },
+      {
+        "texto": "La razón está en su evolución: son carnívoros estrictos y no necesitaban distinguir azúcares.",
+        "keyword_pexels": "cake dessert"
+      },
+      {
+        "texto": "En cambio, sí detectan el amargo y el umami, que les ayudan a reconocer la carne.",
+        "keyword_pexels": "cat eating"
+      },
+      {
+        "texto": "Así que, la próxima vez que tu gato ignore tu postre, recuerda esto:",
+        "keyword_pexels": "cat sleeping"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "109",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Naciste con más huesos de los que tienes",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "NACISTE CON MÁS HUESOS",
+    "guion": "Naciste con más huesos de los que tienes ahora. Un bebé nace con unos trescientos huesos, y un adulto tiene doscientos seis. No se pierden: muchos huesos pequeños se fusionan mientras creces. El cráneo de un recién nacido tiene placas separadas que se unen con los años, y por eso su cabeza puede deformarse un poco al nacer. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Naciste con más huesos de los que tienes ahora.",
+        "keyword_pexels": "skeleton anatomy"
+      },
+      {
+        "texto": "Un bebé nace con unos trescientos huesos, y un adulto tiene doscientos seis.",
+        "keyword_pexels": "baby newborn"
+      },
+      {
+        "texto": "No se pierden: muchos huesos pequeños se fusionan mientras creces.",
+        "keyword_pexels": "xray bones"
+      },
+      {
+        "texto": "El cráneo de un recién nacido tiene placas separadas que se unen con los años, y por eso su cabeza puede deformarse un poco al nacer.",
+        "keyword_pexels": "baby head"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "human skeleton"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "097",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasaría si la Luna desapareciera?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿Y SI DESAPARECE LA LUNA?",
+    "guion": "¿Qué pasaría si la Luna desapareciera mañana? Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol. Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados. Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si la Luna desapareciera mañana?",
+        "keyword_pexels": "full moon night sky",
+        "imagen": "nasa:full moon"
+      },
+      {
+        "texto": "Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol.",
+        "keyword_pexels": "ocean tide waves"
+      },
+      {
+        "texto": "Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados.",
+        "keyword_pexels": "dark forest night"
+      },
+      {
+        "texto": "Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica.",
+        "keyword_pexels": "earth from space",
+        "imagen": "nasa:earth moon"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "moon closeup",
+        "imagen": "nasa:moon"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "id": "104",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Ronronear no siempre significa felicidad",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "RONRONEAR NO ES FELICIDAD",
+    "guion": "Tu gato también ronronea cuando está asustado o herido. Ronronear no siempre significa felicidad: también lo hacen con miedo, dolor o enfermedad, como una forma de calmarse. Su ronroneo vibra entre veinticinco y ciento cincuenta veces por segundo. Algunos investigadores creen que esas frecuencias podrían ayudar a sanar huesos, aunque aún no está probado. Así que, cuando tu gato ronronee, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu gato también ronronea cuando está asustado o herido.",
+        "keyword_pexels": "cat purring"
+      },
+      {
+        "texto": "Ronronear no siempre significa felicidad: también lo hacen con miedo, dolor o enfermedad, como una forma de calmarse.",
+        "keyword_pexels": "cat lying down"
+      },
+      {
+        "texto": "Su ronroneo vibra entre veinticinco y ciento cincuenta veces por segundo.",
+        "keyword_pexels": "cat closeup face"
+      },
+      {
+        "texto": "Algunos investigadores creen que esas frecuencias podrían ayudar a sanar huesos, aunque aún no está probado.",
+        "keyword_pexels": "veterinarian cat"
+      },
+      {
+        "texto": "Así que, cuando tu gato ronronee, recuerda esto:",
+        "keyword_pexels": "cat owner petting"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "110",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Tu corazón late 100.000 veces al día",
+    "hook_tipo": "cifra",
+    "hook_texto": "100.000 LATIDOS AL DÍA",
+    "guion": "Tu corazón late unas cien mil veces al día. En una vida larga, eso puede superar los tres mil millones de latidos. Bombea unos siete mil litros de sangre cada día, sin un solo minuto de descanso. Y lo hace sin que tú se lo pidas. Así que, cuando sientas tu pulso, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu corazón late unas cien mil veces al día.",
+        "keyword_pexels": "heart beating"
+      },
+      {
+        "texto": "En una vida larga, eso puede superar los tres mil millones de latidos.",
+        "keyword_pexels": "heartbeat monitor"
+      },
+      {
+        "texto": "Bombea unos siete mil litros de sangre cada día, sin un solo minuto de descanso.",
+        "keyword_pexels": "blood cells"
+      },
+      {
+        "texto": "Y lo hace sin que tú se lo pidas.",
+        "keyword_pexels": "person sleeping"
+      },
+      {
+        "texto": "Así que, cuando sientas tu pulso, recuerda esto:",
+        "keyword_pexels": "pulse wrist"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "098",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasaría si nunca durmieras?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿Y SI NO DUERMES?",
+    "guion": "¿Qué pasaría si dejaras de dormir por completo? Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol. Tras unos tres días empiezan los microsueños y las alucinaciones. En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si dejaras de dormir por completo?",
+        "keyword_pexels": "tired person night"
+      },
+      {
+        "texto": "Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol.",
+        "keyword_pexels": "person yawning desk"
+      },
+      {
+        "texto": "Tras unos tres días empiezan los microsueños y las alucinaciones.",
+        "keyword_pexels": "blurry vision lights"
+      },
+      {
+        "texto": "En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención.",
+        "keyword_pexels": "clock time night"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "bed sleeping"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "id": "105",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Los gatos tienen 32 músculos en cada oreja",
+    "hook_tipo": "cifra",
+    "hook_texto": "32 MÚSCULOS EN CADA OREJA",
+    "guion": "Tu gato tiene treinta y dos músculos en cada oreja. Por eso puede girarlas casi ciento ochenta grados y moverlas de forma independiente, para localizar un sonido con enorme precisión. Además, oye frecuencias mucho más altas que tú: hasta unos sesenta y cinco mil hercios, contra unos veinte mil de una persona. Así que ese sonido que tú no oyes, tu gato sí. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu gato tiene treinta y dos músculos en cada oreja.",
+        "keyword_pexels": "cat ears closeup"
+      },
+      {
+        "texto": "Por eso puede girarlas casi ciento ochenta grados y moverlas de forma independiente, para localizar un sonido con enorme precisión.",
+        "keyword_pexels": "cat listening"
+      },
+      {
+        "texto": "Además, oye frecuencias mucho más altas que tú: hasta unos sesenta y cinco mil hercios, contra unos veinte mil de una persona.",
+        "keyword_pexels": "cat looking up"
+      },
+      {
+        "texto": "Así que ese sonido que tú no oyes, tu gato sí.",
+        "keyword_pexels": "cat alert"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "cat window"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "111",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Tu lengua es única como tu huella",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "TU LENGUA ES ÚNICA",
+    "guion": "Tu lengua es única, como tu huella dactilar. Su forma, su textura y las grietas de su superficie son distintas en cada persona. Hay investigaciones que exploran usarla para identificar personas. Y no es un solo músculo: son ocho músculos que trabajan juntos. Así que, cuando saques la lengua, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu lengua es única, como tu huella dactilar.",
+        "keyword_pexels": "tongue closeup"
+      },
+      {
+        "texto": "Su forma, su textura y las grietas de su superficie son distintas en cada persona.",
+        "keyword_pexels": "mouth closeup"
+      },
+      {
+        "texto": "Hay investigaciones que exploran usarla para identificar personas.",
+        "keyword_pexels": "biometric scan"
+      },
+      {
+        "texto": "Y no es un solo músculo: son ocho músculos que trabajan juntos.",
+        "keyword_pexels": "person eating"
+      },
+      {
+        "texto": "Así que, cuando saques la lengua, recuerda esto:",
+        "keyword_pexels": "person smiling"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "099",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasa si caes en un agujero negro?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "CAER EN UN AGUJERO NEGRO",
+    "guion": "¿Qué pasaría si cayeras en un agujero negro? En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti. Los físicos lo llaman espaguetización. En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio. Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si cayeras en un agujero negro?",
+        "keyword_pexels": "black hole space",
+        "imagen": "nasa:black hole"
+      },
+      {
+        "texto": "En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti.",
+        "keyword_pexels": "galaxy space stars",
+        "imagen": "nasa:black hole"
+      },
+      {
+        "texto": "Los físicos lo llaman espaguetización.",
+        "keyword_pexels": "spaghetti pasta"
+      },
+      {
+        "texto": "En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio.",
+        "keyword_pexels": "nebula space",
+        "imagen": "nasa:black hole accretion"
+      },
+      {
+        "texto": "Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
+        "keyword_pexels": "astronaut space"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "id": "106",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "La nariz de tu perro es como una huella dactilar",
+    "hook_tipo": "cifra",
+    "hook_texto": "SU NARIZ ES ÚNICA",
+    "guion": "La nariz de tu perro es única, como tu huella dactilar. El patrón de surcos y crestas de su nariz no se repite entre perros, y se ha usado para identificarlos. Además, su olfato es entre diez mil y cien mil veces más sensible que el nuestro, según la raza. Tienen unos trescientos millones de receptores olfativos, contra unos seis millones en una persona. Así que, cuando tu perro huela todo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "La nariz de tu perro es única, como tu huella dactilar.",
+        "keyword_pexels": "dog nose closeup"
+      },
+      {
+        "texto": "El patrón de surcos y crestas de su nariz no se repite entre perros, y se ha usado para identificarlos.",
+        "keyword_pexels": "dog face closeup"
+      },
+      {
+        "texto": "Además, su olfato es entre diez mil y cien mil veces más sensible que el nuestro, según la raza.",
+        "keyword_pexels": "dog sniffing ground"
+      },
+      {
+        "texto": "Tienen unos trescientos millones de receptores olfativos, contra unos seis millones en una persona.",
+        "keyword_pexels": "dog smelling outdoors"
+      },
+      {
+        "texto": "Así que, cuando tu perro huela todo, recuerda esto:",
+        "keyword_pexels": "dog walk park"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "112",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Tus huellas se formaron antes de nacer",
+    "hook_tipo": "cifra",
+    "hook_texto": "TUS HUELLAS YA EXISTÍAN",
+    "guion": "Tus huellas dactilares se formaron antes de que nacieras. Aparecen entre la semana diez y la diecisiete del embarazo. Ni siquiera los gemelos idénticos tienen las mismas. Y se quedan contigo toda la vida, salvo cambios por heridas profundas. Es la firma más antigua que tienes, y nadie te la enseñó a hacer. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tus huellas dactilares se formaron antes de que nacieras.",
+        "keyword_pexels": "fingerprint"
+      },
+      {
+        "texto": "Aparecen entre la semana diez y la diecisiete del embarazo.",
+        "keyword_pexels": "pregnant woman"
+      },
+      {
+        "texto": "Ni siquiera los gemelos idénticos tienen las mismas.",
+        "keyword_pexels": "twins"
+      },
+      {
+        "texto": "Y se quedan contigo toda la vida, salvo cambios por heridas profundas.",
+        "keyword_pexels": "hand closeup"
+      },
+      {
+        "texto": "Es la firma más antigua que tienes, y nadie te la enseñó a hacer.",
+        "keyword_pexels": "hands detail"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "fingerprint scanner"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "100",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "Si el Sol se apagara, tardarías 8 minutos en notarlo",
+    "hook_tipo": "cifra",
+    "hook_texto": "8 MINUTOS SIN SOL",
+    "guion": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos. Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad. Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían. Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo. Así que, mañana cuando salga el Sol, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos.",
+        "keyword_pexels": "sun sunset sky",
+        "imagen": "nasa:sun"
+      },
+      {
+        "texto": "Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad.",
+        "keyword_pexels": "sun space closeup",
+        "imagen": "nasa:sun solar flare"
+      },
+      {
+        "texto": "Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían.",
+        "keyword_pexels": "earth from space dark",
+        "imagen": "nasa:earth from space"
+      },
+      {
+        "texto": "Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo.",
+        "keyword_pexels": "deep ocean underwater"
+      },
+      {
+        "texto": "Así que, mañana cuando salga el Sol, recuerda esto:",
+        "keyword_pexels": "sunrise morning"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "id": "107",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Los gatos maúllan solo para los humanos",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "MAÚLLAN SOLO PARA TI",
+    "guion": "Los gatos casi no se maúllan entre ellos: maúllan para ti. Los gatitos maúllan para llamar a su madre, pero al crecer casi dejan de hacerlo con otros gatos. Entre ellos se comunican con el olor, la postura del cuerpo y la cola. El maullido lo conservan sobre todo para las personas, y algunos investigadores creen que lo han adaptado para que les hagamos caso. Así que, cuando tu gato te maúlle, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Los gatos casi no se maúllan entre ellos: maúllan para ti.",
+        "keyword_pexels": "cat meowing"
+      },
+      {
+        "texto": "Los gatitos maúllan para llamar a su madre, pero al crecer casi dejan de hacerlo con otros gatos.",
+        "keyword_pexels": "kitten"
+      },
+      {
+        "texto": "Entre ellos se comunican con el olor, la postura del cuerpo y la cola.",
+        "keyword_pexels": "two cats together"
+      },
+      {
+        "texto": "El maullido lo conservan sobre todo para las personas, y algunos investigadores creen que lo han adaptado para que les hagamos caso.",
+        "keyword_pexels": "cat asking food"
+      },
+      {
+        "texto": "Así que, cuando tu gato te maúlle, recuerda esto:",
+        "keyword_pexels": "cat human home"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "113",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Tienes tantas bacterias como células",
+    "hook_tipo": "mito",
+    "hook_texto": "TANTAS BACTERIAS COMO CÉLULAS",
+    "guion": "Tienes tantas bacterias en tu cuerpo como células propias. Durante años se dijo que eran diez veces más, pero estudios recientes calculan una bacteria por cada célula humana. Casi todas viven en tu intestino y pesan unos doscientos gramos en total. No son invasoras: te ayudan a digerir la comida y a entrenar tu sistema inmunológico. Así que, la próxima vez que te sientas solo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tienes tantas bacterias en tu cuerpo como células propias.",
+        "keyword_pexels": "bacteria microscope"
+      },
+      {
+        "texto": "Durante años se dijo que eran diez veces más, pero estudios recientes calculan una bacteria por cada célula humana.",
+        "keyword_pexels": "microscope cells"
+      },
+      {
+        "texto": "Casi todas viven en tu intestino y pesan unos doscientos gramos en total.",
+        "keyword_pexels": "digestive system"
+      },
+      {
+        "texto": "No son invasoras: te ayudan a digerir la comida y a entrenar tu sistema inmunológico.",
+        "keyword_pexels": "healthy food"
+      },
+      {
+        "texto": "Así que, la próxima vez que te sientas solo, recuerda esto:",
+        "keyword_pexels": "person alone window"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "101",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Y si desaparecieran las abejas?",
+    "hook_tipo": "mito",
+    "hook_texto": "¿Y SI NO HAY ABEJAS?",
+    "guion": "¿Qué pasaría si desaparecieran todas las abejas? No, no moriríamos de hambre en unos años, como dice el mito. Cereales como el arroz, el trigo y el maíz se polinizan con el viento. Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si desaparecieran todas las abejas?",
+        "keyword_pexels": "bee flower"
+      },
+      {
+        "texto": "No, no moriríamos de hambre en unos años, como dice el mito.",
+        "keyword_pexels": "bees beehive"
+      },
+      {
+        "texto": "Cereales como el arroz, el trigo y el maíz se polinizan con el viento.",
+        "keyword_pexels": "wheat field wind"
+      },
+      {
+        "texto": "Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara.",
+        "keyword_pexels": "fruit market colorful"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "honey bee closeup"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "id": "108",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Tu perro sabe cuánto tiempo estuviste fuera",
+    "hook_tipo": "pregunta",
+    "hook_texto": "SABE CUÁNTO TARDASTE",
+    "guion": "Tu perro sabe cuánto tiempo estuviste fuera. Un estudio encontró que los perros saludan con mucho más entusiasmo a su dueño después de dos horas de ausencia que después de media hora. No cuentan los minutos como tú, pero parecen notar la diferencia, quizá guiándose por cómo cambian los olores de la casa. Y eso explica por qué tu perro no se emociona igual cuando solo sales un momento. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu perro sabe cuánto tiempo estuviste fuera.",
+        "keyword_pexels": "dog waiting door"
+      },
+      {
+        "texto": "Un estudio encontró que los perros saludan con mucho más entusiasmo a su dueño después de dos horas de ausencia que después de media hora.",
+        "keyword_pexels": "dog greeting owner"
+      },
+      {
+        "texto": "No cuentan los minutos como tú, pero parecen notar la diferencia, quizá guiándose por cómo cambian los olores de la casa.",
+        "keyword_pexels": "dog sniffing home"
+      },
+      {
+        "texto": "Y eso explica por qué tu perro no se emociona igual cuando solo sales un momento.",
+        "keyword_pexels": "dog happy"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "dog owner hug"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "114",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Pasas casi 10% del día con los ojos cerrados",
+    "hook_tipo": "cifra",
+    "hook_texto": "OJOS CERRADOS SIN SABERLO",
+    "guion": "Pasas cerca del diez por ciento del tiempo despierto con los ojos cerrados, y no te das cuenta. Parpadeas entre quince y veinte veces por minuto, y cada parpadeo dura una fracción de segundo. Sumados, equivalen a ese diez por ciento. Tu cerebro rellena esos huecos, y por eso no ves oscuridad cada vez que parpadeas. Así que, cuando parpadees, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Pasas cerca del diez por ciento del tiempo despierto con los ojos cerrados, y no te das cuenta.",
+        "keyword_pexels": "eye blinking closeup"
+      },
+      {
+        "texto": "Parpadeas entre quince y veinte veces por minuto, y cada parpadeo dura una fracción de segundo.",
+        "keyword_pexels": "blink slow motion"
+      },
+      {
+        "texto": "Sumados, equivalen a ese diez por ciento.",
+        "keyword_pexels": "eye closeup"
+      },
+      {
+        "texto": "Tu cerebro rellena esos huecos, y por eso no ves oscuridad cada vez que parpadeas.",
+        "keyword_pexels": "brain scan"
+      },
+      {
+        "texto": "Así que, cuando parpadees, recuerda esto:",
+        "keyword_pexels": "woman eyes"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "102",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasa si la Tierra deja de girar?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "SI LA TIERRA SE DETIENE",
+    "guion": "¿Qué pasaría si la Tierra dejara de girar de golpe? En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora. Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera. Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
+        "keyword_pexels": "earth planet space",
+        "imagen": "nasa:earth from space"
+      },
+      {
+        "texto": "En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora.",
+        "keyword_pexels": "earth rotation timelapse",
+        "imagen": "nasa:earth rotation"
+      },
+      {
+        "texto": "Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera.",
+        "keyword_pexels": "tsunami wave ocean"
+      },
+      {
+        "texto": "Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos.",
+        "keyword_pexels": "desert heat sun"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "night sky stars timelapse"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "titulo": "El desierto más grande está hecho de hielo",
+    "guion": "El desierto más grande del mundo está cubierto de hielo. Es la Antártida, y mide una vez y media el tamaño del Sahara. Un desierto no se define por el calor, sino por lo poco que llueve o nieva. En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta. Así que, cuando alguien te hable de desiertos, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El desierto más grande del mundo está cubierto de hielo.",
+        "keyword_pexels": "antarctica ice landscape"
+      },
+      {
+        "texto": "Es la Antártida, y mide una vez y media el tamaño del Sahara.",
+        "keyword_pexels": "antarctica glacier snow"
+      },
+      {
+        "texto": "Un desierto no se define por el calor, sino por lo poco que llueve o nieva.",
+        "keyword_pexels": "sahara desert dunes"
+      },
+      {
+        "texto": "En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta.",
+        "keyword_pexels": "snow blizzard polar"
+      },
+      {
+        "texto": "Así que, cuando alguien te hable de desiertos, recuerda esto:",
+        "keyword_pexels": "antarctica aerial ice"
+      }
+    ],
+    "hashtags": "#curiosidades #geografia #datoscuriosos #shorts #naturaleza",
+    "id": "073",
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL DESIERTO MÁS GRANDE ES DE HIELO",
+    "tema": "ciencia"
+  },
+  {
+    "titulo": "¿A qué huele el espacio?",
+    "guion": "Según los astronautas, el espacio huele a carne a la parrilla. Y no debería oler a nada, porque en el vacío no hay aire. Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado. Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto. Y así es como describen el olor del espacio:",
+    "segmentos": [
+      {
+        "texto": "Según los astronautas, el espacio huele a carne a la parrilla.",
+        "keyword_pexels": "astronaut spacewalk",
+        "imagen": "nasa:astronaut spacewalk"
+      },
+      {
+        "texto": "Y no debería oler a nada, porque en el vacío no hay aire.",
+        "keyword_pexels": "space vacuum earth orbit"
+      },
+      {
+        "texto": "Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado.",
+        "keyword_pexels": "space station astronaut",
+        "imagen": "nasa:astronaut spacewalk"
+      },
+      {
+        "texto": "Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto.",
+        "keyword_pexels": "astronaut suit closeup",
+        "imagen": "nasa:space suit"
+      },
+      {
+        "texto": "Y así es como describen el olor del espacio:",
+        "keyword_pexels": "astronaut floating space"
+      }
+    ],
+    "hashtags": "#curiosidades #espacio #datoscuriosos #shorts #astronomia",
+    "id": "062",
+    "estado": "pendiente",
+    "hook_tipo": "pregunta",
+    "hook_texto": "EL ESPACIO TIENE OLOR",
+    "tema": "espacio"
+  },
+  {
+    "titulo": "Tus días se están alargando",
+    "guion": "Los días en la Tierra se están haciendo más largos, y la culpa es de la Luna. Su gravedad frena poco a poco la rotación del planeta, casi dos milisegundos por siglo. Hace mil cuatrocientos millones de años, un día duraba solo dieciocho horas. Y dentro de unos doscientos millones de años, podríamos tener días de veinticinco horas. Así que, cuando sientas que el día no te alcanza, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Los días en la Tierra se están haciendo más largos, y la culpa es de la Luna.",
+        "keyword_pexels": "moon night sky",
+        "imagen": "nasa:moon"
+      },
+      {
+        "texto": "Su gravedad frena poco a poco la rotación del planeta, casi dos milisegundos por siglo.",
+        "keyword_pexels": "earth from space rotating"
+      },
+      {
+        "texto": "Hace mil cuatrocientos millones de años, un día duraba solo dieciocho horas.",
+        "keyword_pexels": "sunrise earth horizon",
+        "imagen": "nasa:earth from space"
+      },
+      {
+        "texto": "Y dentro de unos doscientos millones de años, podríamos tener días de veinticinco horas.",
+        "keyword_pexels": "clock time ticking"
+      },
+      {
+        "texto": "Así que, cuando sientas que el día no te alcanza, recuerda esto:",
+        "keyword_pexels": "planet earth space"
+      }
+    ],
+    "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #espacio",
+    "id": "075",
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "LOS DÍAS SE ALARGAN",
+    "tema": "espacio"
+  },
+  {
+    "titulo": "El plátano es una baya, la fresa no",
+    "guion": "El plátano es una baya, pero la fresa no. Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto. La fresa lleva sus semillas por fuera, así que no califica. Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado. Así que, la próxima vez que comas fresas, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El plátano es una baya, pero la fresa no.",
+        "keyword_pexels": "banana peeled closeup"
+      },
+      {
+        "texto": "Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto.",
+        "keyword_pexels": "banana fruit tree"
+      },
+      {
+        "texto": "La fresa lleva sus semillas por fuera, así que no califica.",
+        "keyword_pexels": "strawberry macro seeds"
+      },
+      {
+        "texto": "Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado.",
+        "keyword_pexels": "watermelon cucumber fruit market"
+      },
+      {
+        "texto": "Así que, la próxima vez que comas fresas, recuerda esto:",
+        "keyword_pexels": "eating strawberries"
+      }
+    ],
+    "hashtags": "#curiosidades #datoscuriosos #shorts #ciencia #comida",
+    "id": "060",
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL PLÁTANO ES UNA BAYA",
+    "tema": "ciencia"
   },
   {
     "titulo": "Más partidas de ajedrez que átomos",

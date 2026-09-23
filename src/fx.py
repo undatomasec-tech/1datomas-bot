@@ -11,6 +11,7 @@ La fuente Poppins va dentro del repo (assets/fonts) y se pasa con `fontsdir`, as
 es igual en Windows y en el runner de GitHub sin instalar nada.
 """
 import re
+import subprocess
 
 AMARILLO = "&H0000DCFF"   # ASS usa BGR: #FFDC00
 BLANCO = "&H00FFFFFF"
@@ -161,3 +162,33 @@ def cadena_video(idx: int, tipo: str, inicio: float, dur: float, modo: str, W: i
         frente = f"[f{idx}]scale={W}:-2[ff{idx}];"
     return (fondo + frente +
             f"[bb{idx}][ff{idx}]overlay=x='(W-w)/2':y='(H-h)/2':shortest=1,setsar=1,format=yuv420p[v{idx}]")
+
+
+def correr_ffmpeg(cmd: list) -> None:
+    """Ejecuta ffmpeg mostrando el error real (las ultimas lineas de stderr) si falla; asi los logs
+    de GitHub Actions dicen por que fallo un render en vez de un simple codigo de salida."""
+    r = subprocess.run(cmd, capture_output=True, text=True, errors="replace")
+    if r.returncode != 0:
+        cola = (r.stderr or "").strip().splitlines()[-6:]
+        print("[ffmpeg] fallo (codigo %s): %s" % (r.returncode, " | ".join(cola)[:700]))
+        raise subprocess.CalledProcessError(r.returncode, cmd)
+
+
+def normalizar_parte(tipo: str, entrada: str, inicio: float, dur: float, modo: str, salida: str,
+                     W: int, H: int, zoom: float) -> None:
+    """Renderiza UN corte (video o imagen) ya en W x H, 30 fps, con su zoom, sin audio. Sirve para no abrir
+    decenas de entradas a la vez en un solo ffmpeg (memoria). Si el zoom falla, reintenta sin el."""
+    if tipo == "video":
+        args = ["-stream_loop", "-1", "-t", f"{inicio + dur + 0.3:.2f}", "-i", entrada]
+    else:
+        args = ["-loop", "1", "-framerate", "30", "-t", f"{dur + 0.3:.2f}", "-i", entrada]
+
+    def _run(z):
+        correr_ffmpeg(["ffmpeg", "-y", "-loglevel", "error", *args,
+                       "-filter_complex", cadena_video(0, tipo, inicio, dur, modo, W, H, z),
+                       "-map", "[v0]", "-t", f"{dur:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast",
+                       "-crf", "18", salida])
+    try:
+        _run(zoom)
+    except subprocess.CalledProcessError:
+        _run(0.0)

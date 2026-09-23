@@ -21,45 +21,54 @@ Prohibido inventar datos o usar mitos desmentidos. En temas de piramides y espac
 extremo cuidado: SOLO hechos arqueologicos/cientificos reales y verificables. Prohibido
 teorias de "antiguos astronautas", pseudoarqueologia o afirmar contacto extraterrestre
 como hecho.
-Prioridad de temas (segun lo que mejor rinde en este canal): al menos el 40% deben ser
-animales y vida marina (pulpos, tiburones, pinguinos, medusas...), y el resto se reparte
-entre espacio, cuerpo humano, historia y ciencia. Dentro de animales, prefiere lo que la
-gente comparte: longevidad o "inmortalidad", superpoderes reales, criaturas de las profundidades,
-inteligencia (pulpos, cuervos, delfines) y comportamientos que parecen humanos. Si el guion es
-de animales, agrega "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA".
-NO repitas estos temas ya usados: {usados}. Tampoco repitas el mismo dato con otro titulo.
+Lo que rinde en YouTube Shorts en espanol (analisis de los Shorts de curiosidades mas vistos, sept 2026):
+~60% son de animales/mascotas y ~25% de "cosas raras del cuerpo"; los canales chicos que despegan cuentan
+HISTORIAS con suspense y humor, no datos sueltos; y los grandes duran 40-150 s, no solo 25 s. Por eso
+reparte los {n} guiones en estos FORMATOS (campo "formato"), mezclados:
+- "datos" (15%): un dato asombroso, 55-75 palabras (control del experimento).
+- "listas" (25%): comparacion con numeros de 5-6 animales o cosas ("¿Cuanto duermen estos animales?"): gancho =
+  la pregunta; una frase corta por elemento con su cifra real; 55-100 palabras; TERMINA con
+  "¿Cuál te sorprendió más? Cuéntamelo en los comentarios." (sin "sigueme").
+- "trucos" (20%): algo que el espectador puede PROBAR sin riesgo con su cuerpo o su celular (ilusiones opticas, efecto
+  Kohnstamm, punto ciego...), en segunda persona y con pasos claros; 60-110 palabras; termina con
+  "¿Te funcionó? Cuéntamelo en los comentarios."
+- "historias" (25%): historia REAL y verificable de un animal con suspense (quien, conflicto, giro, final);
+  70-95 palabras; nombra fechas/lugares reales; nada inventado.
+- "narradas" (15%): relato con humor y personificacion sobre un animal raro, en 3a persona, 170-230 palabras
+  (60-80 s); gancho = pregunta atrevida ("¿Por qué dicen que X es un error de la evolución?").
+Prioriza animales (mascotas, marinos, raros) y cuerpo humano; el resto: espacio, historia, ciencia.
+Para "listas", "trucos", "historias" y "narradas" agrega "cta_texto" propio, corto y con promesa concreta
+(ej. "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA").
+NO repitas estos temas ya usados: {usados}. Tampoco repitas el mismo dato con otro titulo. No copies textos de
+otros canales: usa tus propias palabras y datos verificables.
 
-Formato de cada guion. Se optimiza para retencion: la gente decide en los primeros 3
-segundos si se queda, y lo que mas pesa en YouTube es que lo vean completo y lo repitan.
-- Longitud: 55-75 palabras en total (20-28 segundos hablado). Nada de relleno.
-- La PRIMERA FRASE es el gancho (max 12 palabras). PROHIBIDO abrir con "Aquí va un dato",
-  "Sabías que", saludos o contexto. Debe ser el dato mas raro dicho de frente: una cifra
-  imposible, una contradiccion ("X no es lo que crees") o una pregunta cuya respuesta
-  sorprende. Rota el tipo de gancho entre guiones: contradiccion, cifra + objeto
-  cotidiano, mito derribado, comparacion de escala, pregunta.
-- Segunda frase: el giro o la respuesta (pago rapido, no hagas esperar). Despues 2-3
-  detalles concretos con cifras o comparaciones. Frases cortas y ritmo rapido.
-- SIN "Sígueme" ni preguntas al publico al final. El ULTIMO enunciado es corto (max 10
-  palabras) y termina en dos puntos apuntando al gancho, para que al repetirse el video
-  en bucle la primera frase lo complete. Ej: "Así que, la próxima vez que comas fresas,
-  recuerda esto:" o "Y ahora que lo sabes, responde esto:".
-- Los numeros se escriben con letras ("mil ochocientos noventa y seis") para que la voz
-  sintetica los lea bien.
+Reglas comunes de guion (se optimiza para retencion: la gente decide en los primeros 3 segundos):
+- La PRIMERA FRASE es el gancho (max 15 palabras). PROHIBIDO abrir con "Aquí va un dato", "Sabías que", saludos o
+  contexto. Debe ser lo mas raro dicho de frente: cifra imposible, contradiccion, pregunta cuya respuesta sorprende
+  o el arranque de la historia.
+- Frases cortas, ritmo rapido, cifras y detalles concretos. Prohibido inventar datos o usar mitos desmentidos;
+  si un dato tiene matices, dilo con "se cree que" o "segun".
+- Cierre en bucle SOLO en "datos", "historias" y "narradas": ultimo enunciado corto (max 10 palabras) que termina en
+  dos puntos apuntando al gancho ("Y ahora que lo sabes, responde esto:"). Sin "Sígueme" hablado.
+- Los numeros se escriben con letras ("mil ochocientos noventa y seis") para que la voz sintetica los lea bien.
 
-Ademas, divide el "guion" en 3 a 5 "segmentos" narrativos consecutivos (por idea o
-frase), cubriendo el guion completo sin saltarse ni repetir texto. Cada segmento debe
-tener su propia keyword de busqueda EN INGLES para un clip de video que ilustre
-justo lo que se narra en ese tramo (mientras mas especifica la keyword, mejor
-coincide el clip con la idea, ej. "honey jar pouring" en vez de solo "honey").
+Ademas, divide el "guion" en segmentos narrativos consecutivos (uno por idea o elemento de la lista; 3 a 5 en los
+cortos, hasta 9 en los relatos), cubriendo el guion completo sin saltarse ni repetir texto. Cada segmento lleva una
+keyword de busqueda EN INGLES para un clip que muestre EXACTAMENTE lo que se narra (mientras mas especifica, mejor:
+"honey jar pouring", no "honey"). Evita keywords que puedan traer personas en ropa de bano o contenido sugerente.
+Si el segmento trata de algo concreto que el stock no tiene (animal raro, personaje o hecho historico), agrega
+"imagen": "wiki:<nombre en ingles>" para usar fotos/ilustraciones de dominio publico de Wikimedia (o
+"nasa:<tema>" para espacio).
 
 Responde SOLO con un array JSON valido (sin markdown, sin texto extra), cada item con:
-"titulo" (max 8 palabras; que despierte curiosidad sin revelar todo el dato),
-"hook_tipo" (contradiccion | cifra | mito | escala | pregunta),
-"hook_texto" (el gancho resumido en MAYUSCULAS, max 5 palabras, para mostrarlo en pantalla
-  en los primeros 3 segundos),
+"formato" (datos | listas | trucos | historias | narradas),
+"titulo" (max 9 palabras; especifico y que despierte curiosidad sin revelar todo),
+"hook_tipo" (contradiccion | cifra | mito | escala | pregunta | historia),
+"hook_texto" (el gancho resumido en MAYUSCULAS, max 5 palabras, para mostrarlo en pantalla los primeros 3 s),
 "guion" (el texto completo),
-"segmentos" (lista de {{"texto": tramo exacto del guion, "keyword_pexels": keyword en ingles}},
+"segmentos" (lista de {{"texto": tramo exacto del guion, "keyword_pexels": keyword en ingles, "imagen": opcional}},
   donde unir todos los "texto" con un espacio reproduce el "guion" completo),
+"cta_texto" (opcional, ver arriba),
 "hashtags" (5 hashtags en espanol incluyendo #curiosidades y #shorts)."""
 
 
@@ -81,6 +90,7 @@ def generar(n: int = 21):
     for i, g in enumerate(nuevos, start=1):
         g["id"] = f"{ultimo_id + i:03d}"
         g["estado"] = "pendiente"
+        g["tema"] = g.get("formato", "datos")   # el monitor compara por `tema`
         cola.append(g)
         usados.append(g["titulo"])
 

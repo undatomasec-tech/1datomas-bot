@@ -136,17 +136,20 @@ Todo está en `src/fx.py` (efectos) y `src/media.py` (imágenes reales):
 
 ## Experimento de temas y monitoreo (a diario)
 
-Desde el 2026-09-23 la cola rota 5 temas por los 3 horarios (12:00 / 17:00 / 20:00): `animales`
-(control, datos de animales), `mascotas`, `cuerpo`, `historias` (historias reales de animales con suspense) y
-`que_pasaria` (¿qué pasaría si…?). `psicologia` y `misterio` quedaron de reserva al final de la cola.
+Desde el 2026-09-23 el experimento compara **formatos** (el campo `tema` de cada guion es el formato), rotando
+por los 3 horarios (12:00 / 17:00 / 20:00): `animales` (control: dato suelto de ~25 s, lo que hacíamos), `listas`
+(comparación con números que termina en pregunta para comentar), `trucos` (algo que el espectador prueba), `narradas`
+(relato con humor de 60-80 s) e `historias` (historia real de un animal con suspense). `mascotas`, `cuerpo`,
+`que_pasaria`, `psicologia` y `misterio` quedaron de reserva.
 
-Evidencia (vidIQ vía ChatGPT, 23-sep-2026): del top 15 de Shorts en español de curiosidades (2,2-7,7 M de
-vistas acumuladas) 8 son de animales/mascotas y 4 de "cosas raras del cuerpo"; ninguno de misterio ni psicología.
-Los canales CHICOS que despegan (Cocodrilo Jack, 41 k suscriptores, Shorts recientes de 150-195 k; Sr. Huesitos,
-47 k; YockoTeloCuenta, 120 k) publican HISTORIAS/situaciones con suspense ("Ni el rey del bosque pudo con esta
-tortuga", "Por primera vez un humano hizo amigo de los gorriones", "VOLVIÓ POR VENGANZA!!!"), no datos sueltos.
-Ojo: los éxitos son picos (un canal de 3,4 M rinde ~50 k por Short de media) y muchos usan video real de
-mascotas que no podemos igualar. Meowrld (7,2 M de suscriptores) promedia 7 M por Short: es la excepción.
+**Por qué (vidIQ vía ChatGPT, 23-sep-2026, top 15 Shorts en español de curiosidades, 2,2-7,7 M de vistas):** 8 son de
+animales/mascotas y 4 de "cosas raras del cuerpo". Los formatos reales detrás: Meowrld (7,2 M de suscriptores, 62-73 s)
+= historias personales ANIMADAS; Cocodrilo Jack (41 k suscriptores; recientes 150-195 k; 112-157 s) = relato con humor
+sobre VIDEO REAL del animal con titular en pantalla; Sr. Huesitos (38 s) = lista comparativa con pregunta final;
+YOSOYBORJAB (47 s) = trucos interactivos. Ojo: los éxitos son picos (un canal de 3,4 M rinde ~50 k de media), y lo que
+NO podemos igualar es el video real/animación: el stock gratuito falla con animales raros, por eso los guiones piden
+`"imagen": "wiki:..."` (fotos/ilustraciones de dominio público) y los clips de Pexels pasan un filtro de seguridad
+de marca (`CLIPS_VETADOS`). Los videos de >14 cortes se renderizan corte a corte (memoria).
 
 **Monitor:** `python src/monitor.py` -> tabla por tema y por tipo de gancho + `data/reporte.md`.
 Setup de 2 minutos en `.env`:

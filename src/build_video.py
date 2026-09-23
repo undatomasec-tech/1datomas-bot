@@ -12,8 +12,12 @@ import subprocess
 import urllib.parse
 import urllib.request
 
-from fx import GRADE, FONTS_DIR, cadena_video, elegir_musica, escribir_ass, mezcla_audio, palabras_srt
+from fx import (GRADE, FONTS_DIR, cadena_video, correr_ffmpeg, elegir_musica, escribir_ass, mezcla_audio,
+                normalizar_parte, palabras_srt)
 from media import buscar_imagenes
+
+CLIPS_VETADOS = ("bikini", "swimsuit", "swimwear", "lingerie", "underwear", "nude", "naked", "sexy", "topless",
+                 "cleavage", "erotic", "sensual", "seductive", "thong", "bra-", "-bra", "tattooed-woman")
 
 PEXELS_KEY = os.environ["PEXELS_API_KEY"]
 UA = "Mozilla/5.0"
@@ -22,6 +26,7 @@ CORTE = 2.2         # segundos por clip: un cambio visual cada ~2 s retiene mas 
 MAX_CORTES = 5      # maximo de clips por tramo narrado
 HOOK_SEGUNDOS = 3.0 # cuanto dura el texto-gancho en pantalla al inicio
 ZOOM = 0.10          # cuanto se acerca/aleja la camara en cada corte (10%)
+MAX_UNA_PASADA = 14  # con mas cortes que esto se renderiza cada uno por separado (evita quedarse sin memoria)
 CTA_SEGUNDOS = 2.0  # cuanto dura el "sigueme" escrito al final
 CTA_TEXTO = "SÍGUEME · UN DATO MÁS CADA DÍA"
 
@@ -51,6 +56,10 @@ def _buscar_clips_pexels(keyword: str, destino_base: str, cantidad: int, usados:
     rutas = []
     for video in data.get("videos", []):
         if video["id"] in usados:
+            continue
+        # Seguridad de marca: Pexels no filtra contenido; se descartan clips cuyo titulo (slug de la url)
+        # sugiere ropa de bano, desnudez o contenido sugerente.
+        if any(p in video.get("url", "").lower() for p in CLIPS_VETADOS):
             continue
         files = sorted(video["video_files"], key=lambda f: abs((f.get("height") or 0) - alto))
         if not files:
@@ -116,7 +125,8 @@ def _duracion_stream(path: str, stream: str) -> float:
         ["ffprobe", "-v", "error", "-select_streams", stream, "-show_entries", "stream=duration",
          "-of", "csv=p=0", path],
         capture_output=True, text=True, check=True)
-    valor = out.stdout.strip()
+    # ffprobe puede devolver "28.466667," (coma final por metadatos extra de algun clip): se toma el primer campo
+    valor = out.stdout.strip().split(",")[0].strip()
     return float(valor) if valor else 0.0
 
 
@@ -182,6 +192,17 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
     # 2. filter_complex: cada parte a 1080x1920 con zoom continuo (alternando acercar/alejar), concatenar,
     # gradacion de color, subtitulos animados, barra de progreso y marca de agua.
     # -stream_loop -1 repite el clip si es mas corto que el tramo; -t acota la lectura de cada entrada.
+    zoom_final = ZOOM
+    if len(partes) > MAX_UNA_PASADA:
+        # Muchos cortes (relatos largos): un solo ffmpeg con decenas de entradas agota la memoria.
+        # Cada corte se renderiza aparte (con su zoom) y despues se unen ya normalizados.
+        pre = []
+        for i, (tipo, ruta, inicio, dur) in enumerate(partes):
+            destino = os.path.join(workdir, f"parte{i:03d}.mp4")
+            normalizar_parte(tipo, ruta, inicio, dur, "in" if i % 2 == 0 else "out", destino, W, H, ZOOM)
+            pre.append(("video", destino, 0.0, dur))
+        partes, zoom_final = pre, 0.0
+        print(f"[video] {len(partes)} cortes: renderizados por separado")
     inputs = []
     for tipo, ruta, inicio, dur in partes:
         if tipo == "video":
@@ -219,7 +240,7 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
     extra_audio = ["-stream_loop", "-1", "-i", musica] if musica else []
 
     def _render(zoom: float):
-        subprocess.run(
+        correr_ffmpeg(
             ["ffmpeg", "-y", "-loglevel", "error", *inputs,
              "-i", "assets/watermark.png", "-i", mp3,
              "-f", "lavfi", "-i", f"color=c=0xFFDC00:s={W}x10:r=30:d={dur_audio + 1:.2f}",
@@ -227,13 +248,14 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
              "-filter_complex", _filtros(zoom),
              "-map", "[vfinal]", "-map", "[aout]" if musica else f"{n + 1}:a", "-t", str(dur_audio + 0.1),
              "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "5000k", "-bufsize", "10000k",
-             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", salida],
-            check=True)
+             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", salida])
 
     # 2. Render: zoom continuo en cada corte; si el ffmpeg del equipo no lo soporta, reintenta sin zoom.
     try:
-        _render(ZOOM)
+        _render(zoom_final)
     except subprocess.CalledProcessError:
+        if zoom_final == 0:
+            raise
         print("[video] el render con zoom fallo; reintentando sin movimiento de camara")
         _render(0.0)
     _verificar_video(salida, srt, cues, dur_audio)
