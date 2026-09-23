@@ -1714,7 +1714,7 @@
   },
   {
     "id": "076",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El tiburón que vive más de 270 años",
     "hook_tipo": "cifra",
     "hook_texto": "VIVE MÁS DE 270 AÑOS",
@@ -1743,7 +1743,9 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "ak_vncEAGwY",
+    "fecha": "2026-09-23T17:02"
   },
   {
     "id": "085",
