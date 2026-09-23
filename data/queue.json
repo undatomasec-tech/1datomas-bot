@@ -1749,7 +1749,7 @@
   },
   {
     "id": "077",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Los brazos del pulpo piensan solos",
     "hook_tipo": "contradiccion",
     "hook_texto": "SUS BRAZOS PIENSAN SOLOS",
@@ -1778,7 +1778,9 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "6m5cJqjRKq4",
+    "fecha": "2026-09-23T22:02"
   },
   {
     "id": "121",
