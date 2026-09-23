@@ -206,7 +206,9 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
     ini_cta = max(dur_audio - CTA_SEGUNDOS, 0)
     cta_srt = os.path.join(workdir, "cta.srt")
     with open(cta_srt, "w", encoding="utf-8") as f:
-        f.write(f"1\n{_ts(ini_cta)} --> {_ts(dur_audio + 0.1)}\n{CTA_TEXTO}\n")
+        # cta_texto por guion: una promesa concreta ("un animal increible cada dia") convierte mas
+        # que un "sigueme" generico
+        f.write(f"1\n{_ts(ini_cta)} --> {_ts(dur_audio + 0.1)}\n{guion.get('cta_texto') or CTA_TEXTO}\n")
     cta_ff = cta_srt.replace("\\", "/").replace(":", "\\:")
     filtros.append(
         f"[{ultimo}]subtitles='{cta_ff}':force_style="

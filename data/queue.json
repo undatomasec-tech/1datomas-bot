@@ -1533,37 +1533,6 @@
     "fecha": "2026-09-23T01:01"
   },
   {
-    "titulo": "El plátano es una baya, la fresa no",
-    "guion": "El plátano es una baya, pero la fresa no. Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto. La fresa lleva sus semillas por fuera, así que no califica. Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado. Así que, la próxima vez que comas fresas, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "El plátano es una baya, pero la fresa no.",
-        "keyword_pexels": "banana peeled closeup"
-      },
-      {
-        "texto": "Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto.",
-        "keyword_pexels": "banana fruit tree"
-      },
-      {
-        "texto": "La fresa lleva sus semillas por fuera, así que no califica.",
-        "keyword_pexels": "strawberry macro seeds"
-      },
-      {
-        "texto": "Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado.",
-        "keyword_pexels": "watermelon cucumber fruit market"
-      },
-      {
-        "texto": "Así que, la próxima vez que comas fresas, recuerda esto:",
-        "keyword_pexels": "eating strawberries"
-      }
-    ],
-    "hashtags": "#curiosidades #datoscuriosos #shorts #ciencia #comida",
-    "id": "060",
-    "estado": "pendiente",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "EL PLÁTANO ES UNA BAYA"
-  },
-  {
     "titulo": "La Torre Eiffel crece en verano",
     "guion": "Aquí va un dato... La Torre Eiffel puede crecer hasta quince centímetros en los días más calurosos del verano. Está hecha de hierro, y el calor hace que el metal se expanda ligeramente. En invierno, con el frío, la torre vuelve a encogerse a su tamaño normal. Es un recordatorio de que hasta las estructuras más sólidas se mueven con la temperatura. ¿Quieres un dato más? Sígueme.",
     "segmentos": [
@@ -1588,37 +1557,6 @@
     "id": "061",
     "estado": "descartado",
     "motivo": "repetido: mismo tema que el 006 (Torre Eiffel)"
-  },
-  {
-    "titulo": "¿A qué huele el espacio?",
-    "guion": "Según los astronautas, el espacio huele a carne a la parrilla. Y no debería oler a nada, porque en el vacío no hay aire. Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado. Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto. Y así es como describen el olor del espacio:",
-    "segmentos": [
-      {
-        "texto": "Según los astronautas, el espacio huele a carne a la parrilla.",
-        "keyword_pexels": "astronaut spacewalk"
-      },
-      {
-        "texto": "Y no debería oler a nada, porque en el vacío no hay aire.",
-        "keyword_pexels": "space vacuum earth orbit"
-      },
-      {
-        "texto": "Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado.",
-        "keyword_pexels": "space station astronaut"
-      },
-      {
-        "texto": "Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto.",
-        "keyword_pexels": "astronaut suit closeup"
-      },
-      {
-        "texto": "Y así es como describen el olor del espacio:",
-        "keyword_pexels": "astronaut floating space"
-      }
-    ],
-    "hashtags": "#curiosidades #espacio #datoscuriosos #shorts #astronomia",
-    "id": "062",
-    "estado": "pendiente",
-    "hook_tipo": "pregunta",
-    "hook_texto": "EL ESPACIO TIENE OLOR"
   },
   {
     "titulo": "Oxford es más vieja que Tenochtitlán",
@@ -1647,9 +1585,10 @@
     ],
     "hashtags": "#curiosidades #historia #datoscuriosos #shorts #cultura",
     "id": "063",
-    "estado": "pendiente",
+    "estado": "reserva",
     "hook_tipo": "escala",
-    "hook_texto": "OXFORD ES MÁS VIEJA QUE TENOCHTITLÁN"
+    "hook_texto": "OXFORD ES MÁS VIEJA QUE TENOCHTITLÁN",
+    "motivo": "tema debil para el nicho: historia europea/azteca, poco compartible"
   },
   {
     "titulo": "Cleopatra vivió más cerca de nosotros que de las pirámides",
@@ -1678,99 +1617,6 @@
     "motivo": "repetido: mismo tema que el 003 (Cleopatra)"
   },
   {
-    "titulo": "El único animal que hace popó cuadrado",
-    "guion": "El wombat es el único animal que hace popó en forma de cubo. Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma. Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan. Los científicos tardaron años en entender cómo lo logra. Y por eso, hoy podemos decir que:",
-    "segmentos": [
-      {
-        "texto": "El wombat es el único animal que hace popó en forma de cubo.",
-        "keyword_pexels": "wombat"
-      },
-      {
-        "texto": "Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma.",
-        "keyword_pexels": "wombat walking australia"
-      },
-      {
-        "texto": "Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan.",
-        "keyword_pexels": "rocks logs forest australia"
-      },
-      {
-        "texto": "Los científicos tardaron años en entender cómo lo logra.",
-        "keyword_pexels": "scientist laboratory research"
-      },
-      {
-        "texto": "Y por eso, hoy podemos decir que:",
-        "keyword_pexels": "wombat closeup"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
-    "id": "065",
-    "estado": "pendiente",
-    "hook_tipo": "cifra",
-    "hook_texto": "POPÓ EN FORMA DE CUBO"
-  },
-  {
-    "titulo": "La medusa que puede volver a ser bebé",
-    "guion": "Existe una medusa que puede volver a ser bebé. Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven. Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal. Eso sí, en la naturaleza casi todas terminan siendo devoradas antes. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Existe una medusa que puede volver a ser bebé.",
-        "keyword_pexels": "jellyfish glowing"
-      },
-      {
-        "texto": "Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven.",
-        "keyword_pexels": "jellyfish underwater blue"
-      },
-      {
-        "texto": "Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal.",
-        "keyword_pexels": "microscope cells laboratory"
-      },
-      {
-        "texto": "Eso sí, en la naturaleza casi todas terminan siendo devoradas antes.",
-        "keyword_pexels": "jellyfish deep sea"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "jellyfish swimming"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "id": "066",
-    "estado": "pendiente",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "LA MEDUSA INMORTAL"
-  },
-  {
-    "titulo": "Las nutrias duermen de la mano",
-    "guion": "Las nutrias marinas duermen agarradas de la mano. Lo hacen para que la corriente no las separe durante la noche. A veces se envuelven en algas, como si fueran un ancla natural. Y las madres duermen con la cría sobre el pecho, para que no se hunda. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Las nutrias marinas duermen agarradas de la mano.",
-        "keyword_pexels": "sea otter floating"
-      },
-      {
-        "texto": "Lo hacen para que la corriente no las separe durante la noche.",
-        "keyword_pexels": "sea otters holding hands"
-      },
-      {
-        "texto": "A veces se envuelven en algas, como si fueran un ancla natural.",
-        "keyword_pexels": "kelp forest underwater"
-      },
-      {
-        "texto": "Y las madres duermen con la cría sobre el pecho, para que no se hunda.",
-        "keyword_pexels": "sea otter mother baby"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "sea otter sleeping"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "id": "067",
-    "estado": "pendiente",
-    "hook_tipo": "cifra",
-    "hook_texto": "DUERMEN DE LA MANO"
-  },
-  {
     "titulo": "La guerra que duró menos de 45 minutos",
     "guion": "La guerra más corta de la historia duró menos de cuarenta y cinco minutos. Fue en mil ochocientos noventa y seis, entre el Reino Unido y Zanzíbar. Murió el sultán, y un nuevo gobernante tomó el poder sin permiso de los británicos. Ellos dieron un ultimátum, y cuando venció, bombardearon el palacio. Zanzíbar se rindió casi de inmediato. Y este es el récord que nadie ha superado:",
     "segmentos": [
@@ -1797,9 +1643,10 @@
     ],
     "hashtags": "#curiosidades #historia #datoscuriosos #shorts #cultura",
     "id": "068",
-    "estado": "pendiente",
+    "estado": "reserva",
     "hook_tipo": "cifra",
-    "hook_texto": "LA GUERRA MÁS CORTA"
+    "hook_texto": "LA GUERRA MÁS CORTA",
+    "motivo": "tema debil: guerra/historia, no encaja con lo que rinde en el canal"
   },
   {
     "titulo": "¿Por qué la Mona Lisa no tiene cejas?",
@@ -1828,102 +1675,106 @@
     ],
     "hashtags": "#curiosidades #arte #datoscuriosos #shorts #historia",
     "id": "069",
-    "estado": "pendiente",
+    "estado": "reserva",
     "hook_tipo": "pregunta",
-    "hook_texto": "LA MONA LISA NO TIENE CEJAS"
+    "hook_texto": "LA MONA LISA NO TIENE CEJAS",
+    "motivo": "dato discutido (cejas de la Mona Lisa); mejor no arriesgar"
   },
   {
-    "titulo": "¿Cómo se llama un grupo de flamencos?",
-    "guion": "¿Cómo se llama un grupo de flamencos? Una flamboyance. El nombre viene del inglés flamboyant, que significa llamativo, y basta verlos juntos para entenderlo. Pueden agruparse en cientos, o incluso en miles, y así se protegen de los depredadores. Además, bailan en grupo: giran la cabeza y marchan al mismo ritmo para atraer pareja. Y ahora que lo sabes, responde esto:",
+    "titulo": "El animal nacional que no existe",
+    "guion": "El animal nacional de Escocia es un unicornio, y no existe. Lo usan en su escudo real desde hace unos ochocientos años. Pero en ese escudo aparece encadenado, porque se creía que era una criatura tan poderosa y peligrosa que solo un rey podía dominarla. Para los escoceses simboliza pureza, fuerza e independencia. Así que, la próxima vez que pienses en Escocia, recuerda esto:",
     "segmentos": [
       {
-        "texto": "¿Cómo se llama un grupo de flamencos?",
-        "keyword_pexels": "flamingos flock lake"
+        "texto": "El animal nacional de Escocia es un unicornio, y no existe.",
+        "keyword_pexels": "scotland highlands"
       },
       {
-        "texto": "Una flamboyance. El nombre viene del inglés flamboyant, que significa llamativo, y basta verlos juntos para entenderlo.",
-        "keyword_pexels": "flamingos group water"
+        "texto": "Lo usan en su escudo real desde hace unos ochocientos años.",
+        "keyword_pexels": "medieval coat of arms"
       },
       {
-        "texto": "Pueden agruparse en cientos, o incluso en miles, y así se protegen de los depredadores.",
-        "keyword_pexels": "flamingos flying"
+        "texto": "Pero en ese escudo aparece encadenado, porque se creía que era una criatura tan poderosa y peligrosa que solo un rey podía dominarla.",
+        "keyword_pexels": "scotland castle"
       },
       {
-        "texto": "Además, bailan en grupo: giran la cabeza y marchan al mismo ritmo para atraer pareja.",
-        "keyword_pexels": "flamingos dancing group"
+        "texto": "Para los escoceses simboliza pureza, fuerza e independencia.",
+        "keyword_pexels": "edinburgh castle"
       },
       {
-        "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "pink flamingo closeup"
+        "texto": "Así que, la próxima vez que pienses en Escocia, recuerda esto:",
+        "keyword_pexels": "scottish flag"
       }
     ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
-    "id": "070",
-    "estado": "pendiente",
-    "hook_tipo": "pregunta",
-    "hook_texto": "¿CÓMO SE LLAMA UN GRUPO DE FLAMENCOS?"
+    "hashtags": "#curiosidades #cultura #datoscuriosos #shorts #historia",
+    "id": "074",
+    "estado": "reserva",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL ANIMAL NACIONAL NO EXISTE",
+    "motivo": "tema debil: heraldica"
   },
   {
-    "titulo": "Las mariposas saborean con las patas",
-    "guion": "Las mariposas prueban la comida con las patas. Tienen receptores en ellas que detectan si una planta es comestible apenas se posan. Así deciden en segundos si ese es el lugar ideal para poner sus huevos. Y si la planta les gusta, entonces desenrollan su trompa para beber el néctar. Es como si tú probaras la comida con los pies antes de comer. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Las mariposas prueban la comida con las patas.",
-        "keyword_pexels": "butterfly on flower"
-      },
-      {
-        "texto": "Tienen receptores en ellas que detectan si una planta es comestible apenas se posan.",
-        "keyword_pexels": "butterfly legs macro"
-      },
-      {
-        "texto": "Así deciden en segundos si ese es el lugar ideal para poner sus huevos.",
-        "keyword_pexels": "butterfly laying eggs leaf"
-      },
-      {
-        "texto": "Y si la planta les gusta, entonces desenrollan su trompa para beber el néctar.",
-        "keyword_pexels": "butterfly proboscis nectar"
-      },
-      {
-        "texto": "Es como si tú probaras la comida con los pies antes de comer. Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "butterfly wings macro"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
-    "id": "071",
+    "id": "076",
     "estado": "pendiente",
+    "titulo": "El tiburón que vive más de 270 años",
     "hook_tipo": "cifra",
-    "hook_texto": "SABOREAN CON LAS PATAS"
-  },
-  {
-    "titulo": "Más partidas de ajedrez que átomos",
-    "guion": "El ajedrez tiene más partidas posibles que átomos hay en el universo. Se estima que son diez elevado a la ciento veinte partidas distintas. Los átomos del universo observable son cerca de diez elevado a la ochenta. La diferencia es tan enorme que ninguna computadora podría revisar todas las partidas posibles. Así que, cuando muevas una pieza, recuerda esto:",
+    "hook_texto": "VIVE MÁS DE 270 AÑOS",
+    "guion": "Existe un tiburón que puede vivir más de doscientos setenta años. Es el tiburón de Groenlandia, y nada tan lento que casi parece flotar. Vive en aguas heladas del Atlántico Norte, a veces a más de mil metros de profundidad. Los científicos calculan que no alcanza la madurez hasta cerca de los ciento cincuenta años. Se cree que algunos nacieron antes de que existiera Estados Unidos. Y ahora que lo sabes, recuerda esto:",
     "segmentos": [
       {
-        "texto": "El ajedrez tiene más partidas posibles que átomos hay en el universo.",
-        "keyword_pexels": "chess board"
+        "texto": "Existe un tiburón que puede vivir más de doscientos setenta años.",
+        "keyword_pexels": "shark underwater"
       },
       {
-        "texto": "Se estima que son diez elevado a la ciento veinte partidas distintas.",
-        "keyword_pexels": "chess pieces closeup"
+        "texto": "Es el tiburón de Groenlandia, y nada tan lento que casi parece flotar.",
+        "keyword_pexels": "shark swimming slow deep sea"
       },
       {
-        "texto": "Los átomos del universo observable son cerca de diez elevado a la ochenta.",
-        "keyword_pexels": "galaxy stars universe"
+        "texto": "Vive en aguas heladas del Atlántico Norte, a veces a más de mil metros de profundidad.",
+        "keyword_pexels": "arctic ocean icy water"
       },
       {
-        "texto": "La diferencia es tan enorme que ninguna computadora podría revisar todas las partidas posibles.",
-        "keyword_pexels": "computer supercomputer"
+        "texto": "Los científicos calculan que no alcanza la madurez hasta cerca de los ciento cincuenta años. Se cree que algunos nacieron antes de que existiera Estados Unidos.",
+        "keyword_pexels": "underwater dark deep ocean"
       },
       {
-        "texto": "Así que, cuando muevas una pieza, recuerda esto:",
-        "keyword_pexels": "chess player thinking"
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "shark closeup ocean"
       }
     ],
-    "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #matematicas",
-    "id": "072",
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "id": "077",
     "estado": "pendiente",
-    "hook_tipo": "escala",
-    "hook_texto": "MÁS PARTIDAS QUE ÁTOMOS"
+    "titulo": "Los brazos del pulpo piensan solos",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "SUS BRAZOS PIENSAN SOLOS",
+    "guion": "Cada brazo de un pulpo puede pensar por su cuenta. Casi dos tercios de sus neuronas no están en la cabeza, sino repartidas por los ocho brazos. Por eso un brazo puede explorar una grieta, probar lo que encuentra y reaccionar sin esperar órdenes del cerebro. Incluso un brazo cortado puede seguir reaccionando durante un rato. Es como tener ocho ayudantes con cerebro propio. Así que, la próxima vez que veas un pulpo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Cada brazo de un pulpo puede pensar por su cuenta.",
+        "keyword_pexels": "octopus tentacles"
+      },
+      {
+        "texto": "Casi dos tercios de sus neuronas no están en la cabeza, sino repartidas por los ocho brazos.",
+        "keyword_pexels": "octopus arm rocks crevice"
+      },
+      {
+        "texto": "Por eso un brazo puede explorar una grieta, probar lo que encuentra y reaccionar sin esperar órdenes del cerebro.",
+        "keyword_pexels": "octopus swimming reef"
+      },
+      {
+        "texto": "Incluso un brazo cortado puede seguir reaccionando durante un rato. Es como tener ocho ayudantes con cerebro propio.",
+        "keyword_pexels": "octopus closeup eye"
+      },
+      {
+        "texto": "Así que, la próxima vez que veas un pulpo, recuerda esto:",
+        "keyword_pexels": "octopus underwater"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
   },
   {
     "titulo": "El desierto más grande está hecho de hielo",
@@ -1957,35 +1808,163 @@
     "hook_texto": "EL DESIERTO MÁS GRANDE ES DE HIELO"
   },
   {
-    "titulo": "El animal nacional que no existe",
-    "guion": "El animal nacional de Escocia es un unicornio, y no existe. Lo usan en su escudo real desde hace unos ochocientos años. Pero en ese escudo aparece encadenado, porque se creía que era una criatura tan poderosa y peligrosa que solo un rey podía dominarla. Para los escoceses simboliza pureza, fuerza e independencia. Así que, la próxima vez que pienses en Escocia, recuerda esto:",
+    "id": "078",
+    "estado": "pendiente",
+    "titulo": "El pingüino que propone con una piedra",
+    "hook_tipo": "cifra",
+    "hook_texto": "PROPONE MATRIMONIO CON UNA PIEDRA",
+    "guion": "Un pingüino le propone matrimonio a su pareja con una piedra. Ocurre en especies como el pingüino de Adelia y el papúa: el macho busca la piedra más bonita y la deja a los pies de la hembra. Si ella la acepta, la usa para construir el nido. Y las piedras son tan valiosas que algunos las roban del nido de los vecinos. Amor, sí, pero también un poco de crimen. Y ahora que lo sabes, recuerda esto:",
     "segmentos": [
       {
-        "texto": "El animal nacional de Escocia es un unicornio, y no existe.",
-        "keyword_pexels": "scotland highlands"
+        "texto": "Un pingüino le propone matrimonio a su pareja con una piedra.",
+        "keyword_pexels": "penguin"
       },
       {
-        "texto": "Lo usan en su escudo real desde hace unos ochocientos años.",
-        "keyword_pexels": "medieval coat of arms"
+        "texto": "Ocurre en especies como el pingüino de Adelia y el papúa: el macho busca la piedra más bonita y la deja a los pies de la hembra.",
+        "keyword_pexels": "penguins antarctica rocks"
       },
       {
-        "texto": "Pero en ese escudo aparece encadenado, porque se creía que era una criatura tan poderosa y peligrosa que solo un rey podía dominarla.",
-        "keyword_pexels": "scotland castle"
+        "texto": "Si ella la acepta, la usa para construir el nido.",
+        "keyword_pexels": "penguin nest"
       },
       {
-        "texto": "Para los escoceses simboliza pureza, fuerza e independencia.",
-        "keyword_pexels": "edinburgh castle"
+        "texto": "Y las piedras son tan valiosas que algunos las roban del nido de los vecinos. Amor, sí, pero también un poco de crimen.",
+        "keyword_pexels": "penguin colony"
       },
       {
-        "texto": "Así que, la próxima vez que pienses en Escocia, recuerda esto:",
-        "keyword_pexels": "scottish flag"
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "penguin couple"
       }
     ],
-    "hashtags": "#curiosidades #cultura #datoscuriosos #shorts #historia",
-    "id": "074",
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "titulo": "La medusa que puede volver a ser bebé",
+    "guion": "Existe una medusa que puede volver a ser bebé. Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven. Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal. Eso sí, en la naturaleza casi todas terminan siendo devoradas antes. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Existe una medusa que puede volver a ser bebé.",
+        "keyword_pexels": "jellyfish glowing"
+      },
+      {
+        "texto": "Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven.",
+        "keyword_pexels": "jellyfish underwater blue"
+      },
+      {
+        "texto": "Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal.",
+        "keyword_pexels": "microscope cells laboratory"
+      },
+      {
+        "texto": "Eso sí, en la naturaleza casi todas terminan siendo devoradas antes.",
+        "keyword_pexels": "jellyfish deep sea"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "jellyfish swimming"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "id": "066",
     "estado": "pendiente",
     "hook_tipo": "contradiccion",
-    "hook_texto": "EL ANIMAL NACIONAL NO EXISTE"
+    "hook_texto": "LA MEDUSA INMORTAL",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "titulo": "¿A qué huele el espacio?",
+    "guion": "Según los astronautas, el espacio huele a carne a la parrilla. Y no debería oler a nada, porque en el vacío no hay aire. Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado. Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto. Y así es como describen el olor del espacio:",
+    "segmentos": [
+      {
+        "texto": "Según los astronautas, el espacio huele a carne a la parrilla.",
+        "keyword_pexels": "astronaut spacewalk"
+      },
+      {
+        "texto": "Y no debería oler a nada, porque en el vacío no hay aire.",
+        "keyword_pexels": "space vacuum earth orbit"
+      },
+      {
+        "texto": "Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado.",
+        "keyword_pexels": "space station astronaut"
+      },
+      {
+        "texto": "Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto.",
+        "keyword_pexels": "astronaut suit closeup"
+      },
+      {
+        "texto": "Y así es como describen el olor del espacio:",
+        "keyword_pexels": "astronaut floating space"
+      }
+    ],
+    "hashtags": "#curiosidades #espacio #datoscuriosos #shorts #astronomia",
+    "id": "062",
+    "estado": "pendiente",
+    "hook_tipo": "pregunta",
+    "hook_texto": "EL ESPACIO TIENE OLOR"
+  },
+  {
+    "id": "079",
+    "estado": "pendiente",
+    "titulo": "El camarón que rompe el vidrio",
+    "hook_tipo": "cifra",
+    "hook_texto": "ROMPE EL VIDRIO DE UN ACUARIO",
+    "guion": "Un camarón del tamaño de tu mano puede romper el vidrio de un acuario. Es el camarón mantis, y lanza uno de los golpes más rápidos del reino animal. Sus garras aceleran casi como una bala pequeña. Y al golpear se forman burbujas que, al estallar, dan un segundo impacto. Además, sus ojos tienen hasta dieciséis tipos de fotorreceptores, y nosotros tenemos tres. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Un camarón del tamaño de tu mano puede romper el vidrio de un acuario.",
+        "keyword_pexels": "mantis shrimp"
+      },
+      {
+        "texto": "Es el camarón mantis, y lanza uno de los golpes más rápidos del reino animal.",
+        "keyword_pexels": "colorful shrimp reef"
+      },
+      {
+        "texto": "Sus garras aceleran casi como una bala pequeña. Y al golpear se forman burbujas que, al estallar, dan un segundo impacto.",
+        "keyword_pexels": "aquarium glass fish tank"
+      },
+      {
+        "texto": "Además, sus ojos tienen hasta dieciséis tipos de fotorreceptores, y nosotros tenemos tres.",
+        "keyword_pexels": "eye closeup macro"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "coral reef underwater"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "id": "080",
+    "estado": "pendiente",
+    "titulo": "El animal donde el papá da a luz",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL PAPÁ DA A LUZ",
+    "guion": "En los caballitos de mar, el que da a luz es el papá. La hembra deposita los huevos en una bolsa del abdomen del macho. Él los fertiliza, los cuida durante semanas y, al final, expulsa a las crías. De una sola vez pueden nacer cientos, o incluso más de mil. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "En los caballitos de mar, el que da a luz es el papá.",
+        "keyword_pexels": "seahorse"
+      },
+      {
+        "texto": "La hembra deposita los huevos en una bolsa del abdomen del macho.",
+        "keyword_pexels": "seahorse underwater coral"
+      },
+      {
+        "texto": "Él los fertiliza, los cuida durante semanas y, al final, expulsa a las crías.",
+        "keyword_pexels": "seahorse closeup"
+      },
+      {
+        "texto": "De una sola vez pueden nacer cientos, o incluso más de mil.",
+        "keyword_pexels": "baby seahorse"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "ocean reef"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
   },
   {
     "titulo": "Tus días se están alargando",
@@ -2017,5 +1996,323 @@
     "estado": "pendiente",
     "hook_tipo": "contradiccion",
     "hook_texto": "LOS DÍAS SE ALARGAN"
+  },
+  {
+    "titulo": "El único animal que hace popó cuadrado",
+    "guion": "El wombat es el único animal que hace popó en forma de cubo. Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma. Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan. Los científicos tardaron años en entender cómo lo logra. Y por eso, hoy podemos decir que:",
+    "segmentos": [
+      {
+        "texto": "El wombat es el único animal que hace popó en forma de cubo.",
+        "keyword_pexels": "wombat"
+      },
+      {
+        "texto": "Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma.",
+        "keyword_pexels": "wombat walking australia"
+      },
+      {
+        "texto": "Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan.",
+        "keyword_pexels": "rocks logs forest australia"
+      },
+      {
+        "texto": "Los científicos tardaron años en entender cómo lo logra.",
+        "keyword_pexels": "scientist laboratory research"
+      },
+      {
+        "texto": "Y por eso, hoy podemos decir que:",
+        "keyword_pexels": "wombat closeup"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
+    "id": "065",
+    "estado": "pendiente",
+    "hook_tipo": "cifra",
+    "hook_texto": "POPÓ EN FORMA DE CUBO",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "id": "081",
+    "estado": "pendiente",
+    "titulo": "Los delfines duermen con medio cerebro",
+    "hook_tipo": "cifra",
+    "hook_texto": "DUERMEN CON MEDIO CEREBRO",
+    "guion": "Los delfines duermen con la mitad del cerebro despierta. A diferencia de nosotros, no respiran de forma automática: tienen que decidir cada respiración. Si se durmieran por completo, se ahogarían. Por eso apagan un hemisferio a la vez, mientras el otro vigila y los lleva a la superficie. Así, un ojo permanece abierto y pueden nadar despacio mientras descansan. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Los delfines duermen con la mitad del cerebro despierta.",
+        "keyword_pexels": "dolphin swimming"
+      },
+      {
+        "texto": "A diferencia de nosotros, no respiran de forma automática: tienen que decidir cada respiración.",
+        "keyword_pexels": "dolphins ocean surface"
+      },
+      {
+        "texto": "Si se durmieran por completo, se ahogarían. Por eso apagan un hemisferio a la vez, mientras el otro vigila y los lleva a la superficie.",
+        "keyword_pexels": "dolphin underwater"
+      },
+      {
+        "texto": "Así, un ojo permanece abierto y pueden nadar despacio mientras descansan.",
+        "keyword_pexels": "dolphin jumping"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "ocean waves dolphin"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "titulo": "El plátano es una baya, la fresa no",
+    "guion": "El plátano es una baya, pero la fresa no. Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto. La fresa lleva sus semillas por fuera, así que no califica. Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado. Así que, la próxima vez que comas fresas, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El plátano es una baya, pero la fresa no.",
+        "keyword_pexels": "banana peeled closeup"
+      },
+      {
+        "texto": "Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto.",
+        "keyword_pexels": "banana fruit tree"
+      },
+      {
+        "texto": "La fresa lleva sus semillas por fuera, así que no califica.",
+        "keyword_pexels": "strawberry macro seeds"
+      },
+      {
+        "texto": "Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado.",
+        "keyword_pexels": "watermelon cucumber fruit market"
+      },
+      {
+        "texto": "Así que, la próxima vez que comas fresas, recuerda esto:",
+        "keyword_pexels": "eating strawberries"
+      }
+    ],
+    "hashtags": "#curiosidades #datoscuriosos #shorts #ciencia #comida",
+    "id": "060",
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL PLÁTANO ES UNA BAYA"
+  },
+  {
+    "id": "082",
+    "estado": "pendiente",
+    "titulo": "El calamar con ojos del tamaño de un plato",
+    "hook_tipo": "cifra",
+    "hook_texto": "OJOS DEL TAMAÑO DE UN PLATO",
+    "guion": "El calamar gigante tiene ojos del tamaño de un plato. Miden cerca de veintisiete centímetros, de los más grandes que se conocen en todo el reino animal. Los necesita para ver en la oscuridad del fondo del mar y notar desde lejos la llegada de un cachalote, su principal depredador. Y durante siglos fue solo una leyenda de marineros. Así que, cuando mires al mar, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El calamar gigante tiene ojos del tamaño de un plato.",
+        "keyword_pexels": "deep sea creature"
+      },
+      {
+        "texto": "Miden cerca de veintisiete centímetros, de los más grandes que se conocen en todo el reino animal.",
+        "keyword_pexels": "squid underwater"
+      },
+      {
+        "texto": "Los necesita para ver en la oscuridad del fondo del mar y notar desde lejos la llegada de un cachalote, su principal depredador.",
+        "keyword_pexels": "dark ocean deep"
+      },
+      {
+        "texto": "Y durante siglos fue solo una leyenda de marineros.",
+        "keyword_pexels": "whale ocean underwater"
+      },
+      {
+        "texto": "Así que, cuando mires al mar, recuerda esto:",
+        "keyword_pexels": "ocean waves horizon"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "titulo": "Las nutrias duermen de la mano",
+    "guion": "Las nutrias marinas duermen agarradas de la mano. Lo hacen para que la corriente no las separe durante la noche. A veces se envuelven en algas, como si fueran un ancla natural. Y las madres duermen con la cría sobre el pecho, para que no se hunda. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Las nutrias marinas duermen agarradas de la mano.",
+        "keyword_pexels": "sea otter floating"
+      },
+      {
+        "texto": "Lo hacen para que la corriente no las separe durante la noche.",
+        "keyword_pexels": "sea otters holding hands"
+      },
+      {
+        "texto": "A veces se envuelven en algas, como si fueran un ancla natural.",
+        "keyword_pexels": "kelp forest underwater"
+      },
+      {
+        "texto": "Y las madres duermen con la cría sobre el pecho, para que no se hunda.",
+        "keyword_pexels": "sea otter mother baby"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "sea otter sleeping"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "id": "067",
+    "estado": "pendiente",
+    "hook_tipo": "cifra",
+    "hook_texto": "DUERMEN DE LA MANO",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "id": "083",
+    "estado": "pendiente",
+    "titulo": "El corazón del colibrí: 1.200 latidos",
+    "hook_tipo": "cifra",
+    "hook_texto": "1.200 LATIDOS POR MINUTO",
+    "guion": "El corazón de un colibrí late más de mil doscientas veces por minuto. El tuyo, en reposo, late unas setenta. Sus alas se mueven decenas de veces por segundo, y es de las pocas aves capaces de quedarse quieta en el aire e incluso volar hacia atrás. Para sostener ese ritmo come muchas veces al día. Y por la noche entra en un letargo para no gastar energía. Así que, cuando veas uno, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El corazón de un colibrí late más de mil doscientas veces por minuto. El tuyo, en reposo, late unas setenta.",
+        "keyword_pexels": "hummingbird flying"
+      },
+      {
+        "texto": "Sus alas se mueven decenas de veces por segundo, y es de las pocas aves capaces de quedarse quieta en el aire e incluso volar hacia atrás.",
+        "keyword_pexels": "hummingbird flower slow motion"
+      },
+      {
+        "texto": "Para sostener ese ritmo come muchas veces al día.",
+        "keyword_pexels": "hummingbird nectar feeding"
+      },
+      {
+        "texto": "Y por la noche entra en un letargo para no gastar energía.",
+        "keyword_pexels": "hummingbird closeup"
+      },
+      {
+        "texto": "Así que, cuando veas uno, recuerda esto:",
+        "keyword_pexels": "hummingbird garden"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "titulo": "Las mariposas saborean con las patas",
+    "guion": "Las mariposas prueban la comida con las patas. Tienen receptores en ellas que detectan si una planta es comestible apenas se posan. Así deciden en segundos si ese es el lugar ideal para poner sus huevos. Y si la planta les gusta, entonces desenrollan su trompa para beber el néctar. Es como si tú probaras la comida con los pies antes de comer. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Las mariposas prueban la comida con las patas.",
+        "keyword_pexels": "butterfly on flower"
+      },
+      {
+        "texto": "Tienen receptores en ellas que detectan si una planta es comestible apenas se posan.",
+        "keyword_pexels": "butterfly legs macro"
+      },
+      {
+        "texto": "Así deciden en segundos si ese es el lugar ideal para poner sus huevos.",
+        "keyword_pexels": "butterfly laying eggs leaf"
+      },
+      {
+        "texto": "Y si la planta les gusta, entonces desenrollan su trompa para beber el néctar.",
+        "keyword_pexels": "butterfly proboscis nectar"
+      },
+      {
+        "texto": "Es como si tú probaras la comida con los pies antes de comer. Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "butterfly wings macro"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
+    "id": "071",
+    "estado": "pendiente",
+    "hook_tipo": "cifra",
+    "hook_texto": "SABOREAN CON LAS PATAS",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "id": "084",
+    "estado": "pendiente",
+    "titulo": "El animal mexicano que regenera su cuerpo",
+    "hook_tipo": "cifra",
+    "hook_texto": "REGENERA UNA PATA ENTERA",
+    "guion": "Este animal mexicano puede regenerar una pata entera. Es el ajolote. Si pierde una extremidad, le crece una nueva, con huesos, músculos y nervios. También puede reparar partes de su corazón y de su cerebro, casi sin dejar cicatrices. Por eso los científicos lo estudian. Y, aun así, está en peligro crítico de extinción en su hábitat natural. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Este animal mexicano puede regenerar una pata entera.",
+        "keyword_pexels": "axolotl"
+      },
+      {
+        "texto": "Es el ajolote. Si pierde una extremidad, le crece una nueva, con huesos, músculos y nervios.",
+        "keyword_pexels": "axolotl swimming aquarium"
+      },
+      {
+        "texto": "También puede reparar partes de su corazón y de su cerebro, casi sin dejar cicatrices. Por eso los científicos lo estudian.",
+        "keyword_pexels": "scientist laboratory research"
+      },
+      {
+        "texto": "Y, aun así, está en peligro crítico de extinción en su hábitat natural.",
+        "keyword_pexels": "lake mexico water"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "axolotl closeup"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "titulo": "¿Cómo se llama un grupo de flamencos?",
+    "guion": "¿Cómo se llama un grupo de flamencos? Una flamboyance. El nombre viene del inglés flamboyant, que significa llamativo, y basta verlos juntos para entenderlo. Pueden agruparse en cientos, o incluso en miles, y así se protegen de los depredadores. Además, bailan en grupo: giran la cabeza y marchan al mismo ritmo para atraer pareja. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Cómo se llama un grupo de flamencos?",
+        "keyword_pexels": "flamingos flock lake"
+      },
+      {
+        "texto": "Una flamboyance. El nombre viene del inglés flamboyant, que significa llamativo, y basta verlos juntos para entenderlo.",
+        "keyword_pexels": "flamingos group water"
+      },
+      {
+        "texto": "Pueden agruparse en cientos, o incluso en miles, y así se protegen de los depredadores.",
+        "keyword_pexels": "flamingos flying"
+      },
+      {
+        "texto": "Además, bailan en grupo: giran la cabeza y marchan al mismo ritmo para atraer pareja.",
+        "keyword_pexels": "flamingos dancing group"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "pink flamingo closeup"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
+    "id": "070",
+    "estado": "pendiente",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿CÓMO SE LLAMA UN GRUPO DE FLAMENCOS?",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+  },
+  {
+    "titulo": "Más partidas de ajedrez que átomos",
+    "guion": "El ajedrez tiene más partidas posibles que átomos hay en el universo. Se estima que son diez elevado a la ciento veinte partidas distintas. Los átomos del universo observable son cerca de diez elevado a la ochenta. La diferencia es tan enorme que ninguna computadora podría revisar todas las partidas posibles. Así que, cuando muevas una pieza, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El ajedrez tiene más partidas posibles que átomos hay en el universo.",
+        "keyword_pexels": "chess board"
+      },
+      {
+        "texto": "Se estima que son diez elevado a la ciento veinte partidas distintas.",
+        "keyword_pexels": "chess pieces closeup"
+      },
+      {
+        "texto": "Los átomos del universo observable son cerca de diez elevado a la ochenta.",
+        "keyword_pexels": "galaxy stars universe"
+      },
+      {
+        "texto": "La diferencia es tan enorme que ninguna computadora podría revisar todas las partidas posibles.",
+        "keyword_pexels": "computer supercomputer"
+      },
+      {
+        "texto": "Así que, cuando muevas una pieza, recuerda esto:",
+        "keyword_pexels": "chess player thinking"
+      }
+    ],
+    "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #matematicas",
+    "id": "072",
+    "estado": "pendiente",
+    "hook_tipo": "escala",
+    "hook_texto": "MÁS PARTIDAS QUE ÁTOMOS"
   }
 ]

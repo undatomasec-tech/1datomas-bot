@@ -23,7 +23,10 @@ teorias de "antiguos astronautas", pseudoarqueologia o afirmar contacto extrater
 como hecho.
 Prioridad de temas (segun lo que mejor rinde en este canal): al menos el 40% deben ser
 animales y vida marina (pulpos, tiburones, pinguinos, medusas...), y el resto se reparte
-entre espacio, cuerpo humano, historia y ciencia.
+entre espacio, cuerpo humano, historia y ciencia. Dentro de animales, prefiere lo que la
+gente comparte: longevidad o "inmortalidad", superpoderes reales, criaturas de las profundidades,
+inteligencia (pulpos, cuervos, delfines) y comportamientos que parecen humanos. Si el guion es
+de animales, agrega "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA".
 NO repitas estos temas ya usados: {usados}. Tampoco repitas el mismo dato con otro titulo.
 
 Formato de cada guion. Se optimiza para retencion: la gente decide en los primeros 3
