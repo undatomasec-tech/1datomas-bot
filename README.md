@@ -114,6 +114,29 @@ La API oficial de publicación de TikTok exige registrar una app y pasar una aud
    ciertos (la IA puede equivocarse) y corrige o borra el que no te convenza.
    Publicar datos falsos mata el canal. Este es tu único trabajo real.
 
+## Video largo semanal (el camino real a monetizar)
+
+Las horas de reproducción de los Shorts **no cuentan** para las 4.000 horas de monetización
+(solo cuentan las de videos largos); por Shorts el camino es 1.000 suscriptores + 10 M de
+vistas en 90 días (20 M desde el 1-feb-2027). Un video largo de ~5 min con ~3 min de
+retención promedio necesita ~80.000 vistas para llegar a 4.000 horas. Por eso hay un segundo
+pipeline, pensado como embudo: **los Shorts atraen, el video largo convierte**.
+
+- Guiones: `data/long_queue.json` (compilaciones de 8 datos con cuenta regresiva y el mejor
+  dato al final). Se escriben a mano / en el chat, igual que los guiones de Shorts. **Verifica
+  los datos antes de publicar.**
+- Pipeline: `src/main_long.py` -> `src/build_long.py` (16:9, 1920x1080, miniatura automática
+  1280x720) -> `upload_youtube.py` (`short=False`, con miniatura).
+- Workflow: `.github/workflows/long.yml`. Se dispara a mano desde Actions o con un cronjob de
+  cron-job.org (mismo método que `daily.yml`, endpoint `.../workflows/long.yml/dispatches`).
+  Ritmo sugerido: 1 a 2 por semana.
+- Probar sin publicar: `python src/main_long.py --solo-video`.
+- **Paso manual tras cada publicación** (no existe API): en YouTube Studio abre 3 a 5 Shorts
+  del mismo tema -> "Video relacionado" -> elige el video largo. Requiere funciones avanzadas
+  (verificación por teléfono) en el canal. El bot te avisa por Telegram cuando sube uno.
+- La miniatura personalizada también requiere canal verificado; si falla, el video se
+  publica igual con la miniatura automática de YouTube.
+
 ## Aviso importante sobre el token de Facebook
 
 El Page Token de larga duración expira cada ~60 días. Ponte un recordatorio para

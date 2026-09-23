@@ -1533,29 +1533,35 @@
     "fecha": "2026-09-23T01:01"
   },
   {
-    "titulo": "El plátano es una fruta más real que la fresa",
-    "guion": "Aquí va un dato... Botánicamente, el plátano es una baya, pero la fresa no lo es. Para que algo sea una baya de verdad, debe crecer de una sola flor y tener las semillas por dentro. El plátano cumple esa regla perfectamente, mientras que la fresa lleva sus semillas por fuera. Por esa misma lógica, los pepinos y hasta las sandías también son técnicamente bayas. ¿Quieres un dato más? Sígueme.",
+    "titulo": "El plátano es una baya, la fresa no",
+    "guion": "El plátano es una baya, pero la fresa no. Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto. La fresa lleva sus semillas por fuera, así que no califica. Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado. Así que, la próxima vez que comas fresas, recuerda esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... Botánicamente, el plátano es una baya, pero la fresa no lo es.",
-        "keyword_pexels": "banana fruit closeup"
+        "texto": "El plátano es una baya, pero la fresa no.",
+        "keyword_pexels": "banana peeled closeup"
       },
       {
-        "texto": "Para que algo sea una baya de verdad, debe crecer de una sola flor y tener las semillas por dentro.",
-        "keyword_pexels": "fruit market fresh"
+        "texto": "Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto.",
+        "keyword_pexels": "banana fruit tree"
       },
       {
-        "texto": "El plátano cumple esa regla perfectamente, mientras que la fresa lleva sus semillas por fuera.",
-        "keyword_pexels": "strawberry closeup red"
+        "texto": "La fresa lleva sus semillas por fuera, así que no califica.",
+        "keyword_pexels": "strawberry macro seeds"
       },
       {
-        "texto": "Por esa misma lógica, los pepinos y hasta las sandías también son técnicamente bayas. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "fresh fruits variety"
+        "texto": "Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado.",
+        "keyword_pexels": "watermelon cucumber fruit market"
+      },
+      {
+        "texto": "Así que, la próxima vez que comas fresas, recuerda esto:",
+        "keyword_pexels": "eating strawberries"
       }
     ],
     "hashtags": "#curiosidades #datoscuriosos #shorts #ciencia #comida",
     "id": "060",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL PLÁTANO ES UNA BAYA"
   },
   {
     "titulo": "La Torre Eiffel crece en verano",
@@ -1580,57 +1586,70 @@
     ],
     "hashtags": "#curiosidades #datoscuriosos #shorts #ciencia #viajes",
     "id": "061",
-    "estado": "pendiente"
+    "estado": "descartado",
+    "motivo": "repetido: mismo tema que el 006 (Torre Eiffel)"
   },
   {
-    "titulo": "A qué huele el espacio",
-    "guion": "Aquí va un dato... Los astronautas dicen que el espacio tiene olor, aunque no debería tenerlo. Cuando regresan de caminatas espaciales y se quitan el traje, describen un aroma parecido a metal quemado o carne a la parrilla. Se cree que ese olor viene de moléculas cargadas que quedan pegadas al traje tras el contacto con el vacío. Es uno de los pocos olores del universo que solo unas pocas personas han sentido. ¿Quieres un dato más? Sígueme.",
+    "titulo": "¿A qué huele el espacio?",
+    "guion": "Según los astronautas, el espacio huele a carne a la parrilla. Y no debería oler a nada, porque en el vacío no hay aire. Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado. Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto. Y así es como describen el olor del espacio:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... Los astronautas dicen que el espacio tiene olor, aunque no debería tenerlo.",
-        "keyword_pexels": "astronaut spacewalk space"
+        "texto": "Según los astronautas, el espacio huele a carne a la parrilla.",
+        "keyword_pexels": "astronaut spacewalk"
       },
       {
-        "texto": "Cuando regresan de caminatas espaciales y se quitan el traje, describen un aroma parecido a metal quemado o carne a la parrilla.",
+        "texto": "Y no debería oler a nada, porque en el vacío no hay aire.",
+        "keyword_pexels": "space vacuum earth orbit"
+      },
+      {
+        "texto": "Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado.",
         "keyword_pexels": "space station astronaut"
       },
       {
-        "texto": "Se cree que ese olor viene de moléculas cargadas que quedan pegadas al traje tras el contacto con el vacío.",
-        "keyword_pexels": "space suit closeup"
+        "texto": "Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto.",
+        "keyword_pexels": "astronaut suit closeup"
       },
       {
-        "texto": "Es uno de los pocos olores del universo que solo unas pocas personas han sentido. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "earth from space"
+        "texto": "Y así es como describen el olor del espacio:",
+        "keyword_pexels": "astronaut floating space"
       }
     ],
     "hashtags": "#curiosidades #espacio #datoscuriosos #shorts #astronomia",
     "id": "062",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "pregunta",
+    "hook_texto": "EL ESPACIO TIENE OLOR"
   },
   {
-    "titulo": "Oxford es más vieja que el Imperio Azteca",
-    "guion": "Aquí va un dato... La Universidad de Oxford ya daba clases antes de que existiera el Imperio Azteca. Se calcula que empezó a enseñar alrededor del año mil noventa y seis. El Imperio Azteca, en cambio, se fundó recién en el año mil trescientos veinticinco. Es decir, estudiantes ya tomaban clases en Oxford más de doscientos años antes de que naciera Tenochtitlán. ¿Quieres un dato más? Sígueme.",
+    "titulo": "Oxford es más vieja que Tenochtitlán",
+    "guion": "La Universidad de Oxford es más antigua que Tenochtitlán. Ya se enseñaba ahí en el año mil noventa y seis. Los mexicas fundaron Tenochtitlán en mil trescientos veinticinco. Son más de doscientos años de diferencia. Cuando nació la ciudad azteca, Oxford ya llevaba generaciones de estudiantes graduándose. Y por eso, hoy puedes afirmar sin exagerar que:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... La Universidad de Oxford ya daba clases antes de que existiera el Imperio Azteca.",
-        "keyword_pexels": "oxford university building"
+        "texto": "La Universidad de Oxford es más antigua que Tenochtitlán.",
+        "keyword_pexels": "oxford university"
       },
       {
-        "texto": "Se calcula que empezó a enseñar alrededor del año mil noventa y seis.",
-        "keyword_pexels": "old library books"
+        "texto": "Ya se enseñaba ahí en el año mil noventa y seis.",
+        "keyword_pexels": "old university library"
       },
       {
-        "texto": "El Imperio Azteca, en cambio, se fundó recién en el año mil trescientos veinticinco.",
-        "keyword_pexels": "ancient ruins mexico"
+        "texto": "Los mexicas fundaron Tenochtitlán en mil trescientos veinticinco. Son más de doscientos años de diferencia.",
+        "keyword_pexels": "mexico city aztec ruins"
       },
       {
-        "texto": "Es decir, estudiantes ya tomaban clases en Oxford más de doscientos años antes de que naciera Tenochtitlán. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "historic architecture england"
+        "texto": "Cuando nació la ciudad azteca, Oxford ya llevaba generaciones de estudiantes graduándose.",
+        "keyword_pexels": "medieval university students"
+      },
+      {
+        "texto": "Y por eso, hoy puedes afirmar sin exagerar que:",
+        "keyword_pexels": "oxford architecture"
       }
     ],
     "hashtags": "#curiosidades #historia #datoscuriosos #shorts #cultura",
     "id": "063",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "escala",
+    "hook_texto": "OXFORD ES MÁS VIEJA QUE TENOCHTITLÁN"
   },
   {
     "titulo": "Cleopatra vivió más cerca de nosotros que de las pirámides",
@@ -1655,281 +1674,348 @@
     ],
     "hashtags": "#curiosidades #historia #datoscuriosos #shorts #egipto",
     "id": "064",
-    "estado": "pendiente"
+    "estado": "descartado",
+    "motivo": "repetido: mismo tema que el 003 (Cleopatra)"
   },
   {
-    "titulo": "Los wombats hacen popó en forma de cubo",
-    "guion": "Aquí va un dato... Los wombats son los únicos animales conocidos que producen excremento con forma de cubo. Sus intestinos tienen secciones con distinta elasticidad, y eso le da esa forma tan particular. Usan esos cubos para marcar su territorio, apilándolos sobre rocas y troncos sin que se rueden. Los científicos tardaron años en entender exactamente cómo lograban esa forma tan perfecta. ¿Quieres un dato más? Sígueme.",
+    "titulo": "El único animal que hace popó cuadrado",
+    "guion": "El wombat es el único animal que hace popó en forma de cubo. Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma. Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan. Los científicos tardaron años en entender cómo lo logra. Y por eso, hoy podemos decir que:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... Los wombats son los únicos animales conocidos que producen excremento con forma de cubo.",
-        "keyword_pexels": "wombat australia animal"
+        "texto": "El wombat es el único animal que hace popó en forma de cubo.",
+        "keyword_pexels": "wombat"
       },
       {
-        "texto": "Sus intestinos tienen secciones con distinta elasticidad, y eso le da esa forma tan particular.",
-        "keyword_pexels": "australian wildlife forest"
+        "texto": "Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma.",
+        "keyword_pexels": "wombat walking australia"
       },
       {
-        "texto": "Usan esos cubos para marcar su territorio, apilándolos sobre rocas y troncos sin que se rueden.",
-        "keyword_pexels": "rocks nature outdoor"
+        "texto": "Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan.",
+        "keyword_pexels": "rocks logs forest australia"
       },
       {
-        "texto": "Los científicos tardaron años en entender exactamente cómo lograban esa forma tan perfecta. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "australian bush nature"
+        "texto": "Los científicos tardaron años en entender cómo lo logra.",
+        "keyword_pexels": "scientist laboratory research"
+      },
+      {
+        "texto": "Y por eso, hoy podemos decir que:",
+        "keyword_pexels": "wombat closeup"
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
     "id": "065",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "cifra",
+    "hook_texto": "POPÓ EN FORMA DE CUBO"
   },
   {
-    "titulo": "La medusa que puede volver a ser joven",
-    "guion": "Aquí va un dato... Existe una medusa capaz de revertir su propio envejecimiento. Se llama Turritopsis dohrnii, y cuando está herida o envejecida, puede transformar sus células y volver a la etapa de pólipo joven. Básicamente reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman, sin exagerar, la medusa biológicamente inmortal. ¿Quieres un dato más? Sígueme.",
+    "titulo": "La medusa que puede volver a ser bebé",
+    "guion": "Existe una medusa que puede volver a ser bebé. Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven. Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal. Eso sí, en la naturaleza casi todas terminan siendo devoradas antes. Y ahora que lo sabes, recuerda esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... Existe una medusa capaz de revertir su propio envejecimiento.",
-        "keyword_pexels": "jellyfish ocean glowing"
+        "texto": "Existe una medusa que puede volver a ser bebé.",
+        "keyword_pexels": "jellyfish glowing"
       },
       {
-        "texto": "Se llama Turritopsis dohrnii, y cuando está herida o envejecida, puede transformar sus células y volver a la etapa de pólipo joven.",
+        "texto": "Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven.",
         "keyword_pexels": "jellyfish underwater blue"
       },
       {
-        "texto": "Básicamente reinicia su ciclo de vida una y otra vez.",
-        "keyword_pexels": "ocean marine life"
+        "texto": "Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal.",
+        "keyword_pexels": "microscope cells laboratory"
       },
       {
-        "texto": "Por eso los científicos la llaman, sin exagerar, la medusa biológicamente inmortal. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "jellyfish swimming deep sea"
+        "texto": "Eso sí, en la naturaleza casi todas terminan siendo devoradas antes.",
+        "keyword_pexels": "jellyfish deep sea"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "jellyfish swimming"
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "id": "066",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "LA MEDUSA INMORTAL"
   },
   {
-    "titulo": "Las nutrias marinas se toman de la mano para dormir",
-    "guion": "Aquí va un dato... Las nutrias marinas se agarran de las patas mientras duermen flotando en el mar. Lo hacen para no separarse por la corriente durante la noche. A veces incluso se envuelven con algas como si fueran un ancla natural. Las madres además sostienen a sus crías sobre el pecho mientras flotan, para que no se hundan mientras duermen. ¿Quieres un dato más? Sígueme.",
+    "titulo": "Las nutrias duermen de la mano",
+    "guion": "Las nutrias marinas duermen agarradas de la mano. Lo hacen para que la corriente no las separe durante la noche. A veces se envuelven en algas, como si fueran un ancla natural. Y las madres duermen con la cría sobre el pecho, para que no se hunda. Y ahora que lo sabes, recuerda esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... Las nutrias marinas se agarran de las patas mientras duermen flotando en el mar.",
-        "keyword_pexels": "sea otter floating water"
+        "texto": "Las nutrias marinas duermen agarradas de la mano.",
+        "keyword_pexels": "sea otter floating"
       },
       {
-        "texto": "Lo hacen para no separarse por la corriente durante la noche.",
-        "keyword_pexels": "sea otter ocean surface"
+        "texto": "Lo hacen para que la corriente no las separe durante la noche.",
+        "keyword_pexels": "sea otters holding hands"
       },
       {
-        "texto": "A veces incluso se envuelven con algas como si fueran un ancla natural.",
-        "keyword_pexels": "kelp forest ocean"
+        "texto": "A veces se envuelven en algas, como si fueran un ancla natural.",
+        "keyword_pexels": "kelp forest underwater"
       },
       {
-        "texto": "Las madres además sostienen a sus crías sobre el pecho mientras flotan, para que no se hundan mientras duermen. ¿Quieres un dato más? Sígueme.",
+        "texto": "Y las madres duermen con la cría sobre el pecho, para que no se hunda.",
         "keyword_pexels": "sea otter mother baby"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "sea otter sleeping"
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "id": "067",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "cifra",
+    "hook_texto": "DUERMEN DE LA MANO"
   },
   {
-    "titulo": "La guerra más corta de la historia duró minutos",
-    "guion": "Aquí va un dato... La guerra más corta registrada en la historia duró apenas treinta y ocho minutos. Fue en mil ochocientos noventa y seis, entre el Reino Unido y el Sultanato de Zanzíbar. Todo empezó por una disputa sobre quién debía gobernar tras la muerte de un sultán. Los británicos bombardearon el palacio, y el sultanato se rindió casi de inmediato. ¿Quieres un dato más? Sígueme.",
+    "titulo": "La guerra que duró menos de 45 minutos",
+    "guion": "La guerra más corta de la historia duró menos de cuarenta y cinco minutos. Fue en mil ochocientos noventa y seis, entre el Reino Unido y Zanzíbar. Murió el sultán, y un nuevo gobernante tomó el poder sin permiso de los británicos. Ellos dieron un ultimátum, y cuando venció, bombardearon el palacio. Zanzíbar se rindió casi de inmediato. Y este es el récord que nadie ha superado:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... La guerra más corta registrada en la historia duró apenas treinta y ocho minutos.",
-        "keyword_pexels": "old cannon historical"
+        "texto": "La guerra más corta de la historia duró menos de cuarenta y cinco minutos.",
+        "keyword_pexels": "old warship ocean"
       },
       {
-        "texto": "Fue en mil ochocientos noventa y seis, entre el Reino Unido y el Sultanato de Zanzíbar.",
-        "keyword_pexels": "african coast historic"
+        "texto": "Fue en mil ochocientos noventa y seis, entre el Reino Unido y Zanzíbar.",
+        "keyword_pexels": "african coast old town"
       },
       {
-        "texto": "Todo empezó por una disputa sobre quién debía gobernar tras la muerte de un sultán.",
-        "keyword_pexels": "old palace architecture"
+        "texto": "Murió el sultán, y un nuevo gobernante tomó el poder sin permiso de los británicos.",
+        "keyword_pexels": "zanzibar historic palace"
       },
       {
-        "texto": "Los británicos bombardearon el palacio, y el sultanato se rindió casi de inmediato. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "historic ship ocean"
+        "texto": "Ellos dieron un ultimátum, y cuando venció, bombardearon el palacio. Zanzíbar se rindió casi de inmediato.",
+        "keyword_pexels": "cannon fire historical"
+      },
+      {
+        "texto": "Y este es el récord que nadie ha superado:",
+        "keyword_pexels": "sea battle ship smoke"
       }
     ],
     "hashtags": "#curiosidades #historia #datoscuriosos #shorts #cultura",
     "id": "068",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "cifra",
+    "hook_texto": "LA GUERRA MÁS CORTA"
   },
   {
-    "titulo": "La Mona Lisa no tiene cejas",
-    "guion": "Aquí va un dato... Si miras de cerca a la Mona Lisa, vas a notar que no tiene cejas. Durante siglos se pensó que Leonardo da Vinci las pintó y con el tiempo se borraron por restauraciones. Pero estudios digitales de alta resolución muestran que probablemente nunca las pintó. En esa época, quitarse las cejas era considerado un signo de belleza y elegancia. ¿Quieres un dato más? Sígueme.",
+    "titulo": "¿Por qué la Mona Lisa no tiene cejas?",
+    "guion": "La Mona Lisa no tiene cejas, y hay una razón. En dos mil siete, un escáner multiespectral detectó rastros de cejas y pestañas casi borradas. Según ese análisis, Leonardo sí las pintó, pero se desvanecieron con siglos de limpiezas y restauraciones. Algunos expertos lo discuten y creen que nunca las tuvo. Por eso, cuando la veas en el Louvre, fíjate en esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... Si miras de cerca a la Mona Lisa, vas a notar que no tiene cejas.",
-        "keyword_pexels": "art museum painting"
+        "texto": "La Mona Lisa no tiene cejas, y hay una razón.",
+        "keyword_pexels": "mona lisa painting"
       },
       {
-        "texto": "Durante siglos se pensó que Leonardo da Vinci las pintó y con el tiempo se borraron por restauraciones.",
-        "keyword_pexels": "renaissance art gallery"
+        "texto": "En dos mil siete, un escáner multiespectral detectó rastros de cejas y pestañas casi borradas.",
+        "keyword_pexels": "louvre museum"
       },
       {
-        "texto": "Pero estudios digitales de alta resolución muestran que probablemente nunca las pintó.",
-        "keyword_pexels": "art restoration closeup"
+        "texto": "Según ese análisis, Leonardo sí las pintó, pero se desvanecieron con siglos de limpiezas y restauraciones.",
+        "keyword_pexels": "art restoration"
       },
       {
-        "texto": "En esa época, quitarse las cejas era considerado un signo de belleza y elegancia. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "louvre museum paris"
+        "texto": "Algunos expertos lo discuten y creen que nunca las tuvo.",
+        "keyword_pexels": "leonardo da vinci painting"
+      },
+      {
+        "texto": "Por eso, cuando la veas en el Louvre, fíjate en esto:",
+        "keyword_pexels": "museum visitors painting"
       }
     ],
     "hashtags": "#curiosidades #arte #datoscuriosos #shorts #historia",
     "id": "069",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "pregunta",
+    "hook_texto": "LA MONA LISA NO TIENE CEJAS"
   },
   {
-    "titulo": "Cómo se llama un grupo de flamencos",
-    "guion": "Aquí va un dato... Un grupo de flamencos se llama, oficialmente, una flamboyance. El nombre viene del inglés flamboyant, por lo llamativos y coloridos que se ven juntos. Suelen agruparse en cientos o incluso miles para protegerse de los depredadores. Su color rosado, además, no es de nacimiento: viene de los camarones y algas que comen. ¿Quieres un dato más? Sígueme.",
+    "titulo": "¿Cómo se llama un grupo de flamencos?",
+    "guion": "¿Cómo se llama un grupo de flamencos? Una flamboyance. El nombre viene del inglés flamboyant, que significa llamativo, y basta verlos juntos para entenderlo. Pueden agruparse en cientos, o incluso en miles, y así se protegen de los depredadores. Además, bailan en grupo: giran la cabeza y marchan al mismo ritmo para atraer pareja. Y ahora que lo sabes, responde esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... Un grupo de flamencos se llama, oficialmente, una flamboyance.",
-        "keyword_pexels": "flamingos group pink"
+        "texto": "¿Cómo se llama un grupo de flamencos?",
+        "keyword_pexels": "flamingos flock lake"
       },
       {
-        "texto": "El nombre viene del inglés flamboyant, por lo llamativos y coloridos que se ven juntos.",
-        "keyword_pexels": "flamingos lake water"
+        "texto": "Una flamboyance. El nombre viene del inglés flamboyant, que significa llamativo, y basta verlos juntos para entenderlo.",
+        "keyword_pexels": "flamingos group water"
       },
       {
-        "texto": "Suelen agruparse en cientos o incluso miles para protegerse de los depredadores.",
-        "keyword_pexels": "flamingos flock flying"
+        "texto": "Pueden agruparse en cientos, o incluso en miles, y así se protegen de los depredadores.",
+        "keyword_pexels": "flamingos flying"
       },
       {
-        "texto": "Su color rosado, además, no es de nacimiento: viene de los camarones y algas que comen. ¿Quieres un dato más? Sígueme.",
+        "texto": "Además, bailan en grupo: giran la cabeza y marchan al mismo ritmo para atraer pareja.",
+        "keyword_pexels": "flamingos dancing group"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
         "keyword_pexels": "pink flamingo closeup"
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
     "id": "070",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿CÓMO SE LLAMA UN GRUPO DE FLAMENCOS?"
   },
   {
     "titulo": "Las mariposas saborean con las patas",
-    "guion": "Aquí va un dato... Las mariposas no prueban la comida con la boca, sino con las patas. Tienen receptores sensoriales ahí que les permiten identificar si una planta es comestible apenas se posan sobre ella. Así deciden en segundos si vale la pena quedarse a poner sus huevos ahí. Es una manera de probar el sabor mucho antes de siquiera desenrollar su trompa. ¿Quieres un dato más? Sígueme.",
+    "guion": "Las mariposas prueban la comida con las patas. Tienen receptores en ellas que detectan si una planta es comestible apenas se posan. Así deciden en segundos si ese es el lugar ideal para poner sus huevos. Y si la planta les gusta, entonces desenrollan su trompa para beber el néctar. Es como si tú probaras la comida con los pies antes de comer. Y ahora que lo sabes, recuerda esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... Las mariposas no prueban la comida con la boca, sino con las patas.",
-        "keyword_pexels": "butterfly flower closeup"
+        "texto": "Las mariposas prueban la comida con las patas.",
+        "keyword_pexels": "butterfly on flower"
       },
       {
-        "texto": "Tienen receptores sensoriales ahí que les permiten identificar si una planta es comestible apenas se posan sobre ella.",
+        "texto": "Tienen receptores en ellas que detectan si una planta es comestible apenas se posan.",
+        "keyword_pexels": "butterfly legs macro"
+      },
+      {
+        "texto": "Así deciden en segundos si ese es el lugar ideal para poner sus huevos.",
+        "keyword_pexels": "butterfly laying eggs leaf"
+      },
+      {
+        "texto": "Y si la planta les gusta, entonces desenrollan su trompa para beber el néctar.",
+        "keyword_pexels": "butterfly proboscis nectar"
+      },
+      {
+        "texto": "Es como si tú probaras la comida con los pies antes de comer. Y ahora que lo sabes, recuerda esto:",
         "keyword_pexels": "butterfly wings macro"
-      },
-      {
-        "texto": "Así deciden en segundos si vale la pena quedarse a poner sus huevos ahí.",
-        "keyword_pexels": "garden flowers butterfly"
-      },
-      {
-        "texto": "Es una manera de probar el sabor mucho antes de siquiera desenrollar su trompa. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "butterfly nature colorful"
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
     "id": "071",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "cifra",
+    "hook_texto": "SABOREAN CON LAS PATAS"
   },
   {
-    "titulo": "Hay más partidas de ajedrez posibles que átomos en el universo",
-    "guion": "Aquí va un dato... El ajedrez tiene más partidas posibles que átomos hay en todo el universo observable. Se calcula que existen alrededor de diez elevado a la ciento veinte partidas distintas. El número de átomos en el universo, en cambio, se estima en diez elevado a la ochenta. Por eso ninguna computadora, por más potente que sea, podrá calcular jamás todas las partidas posibles. ¿Quieres un dato más? Sígueme.",
+    "titulo": "Más partidas de ajedrez que átomos",
+    "guion": "El ajedrez tiene más partidas posibles que átomos hay en el universo. Se estima que son diez elevado a la ciento veinte partidas distintas. Los átomos del universo observable son cerca de diez elevado a la ochenta. La diferencia es tan enorme que ninguna computadora podría revisar todas las partidas posibles. Así que, cuando muevas una pieza, recuerda esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... El ajedrez tiene más partidas posibles que átomos hay en todo el universo observable.",
-        "keyword_pexels": "chess board pieces"
+        "texto": "El ajedrez tiene más partidas posibles que átomos hay en el universo.",
+        "keyword_pexels": "chess board"
       },
       {
-        "texto": "Se calcula que existen alrededor de diez elevado a la ciento veinte partidas distintas.",
-        "keyword_pexels": "chess game strategy"
+        "texto": "Se estima que son diez elevado a la ciento veinte partidas distintas.",
+        "keyword_pexels": "chess pieces closeup"
       },
       {
-        "texto": "El número de átomos en el universo, en cambio, se estima en diez elevado a la ochenta.",
+        "texto": "Los átomos del universo observable son cerca de diez elevado a la ochenta.",
         "keyword_pexels": "galaxy stars universe"
       },
       {
-        "texto": "Por eso ninguna computadora, por más potente que sea, podrá calcular jamás todas las partidas posibles. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "chess pieces closeup"
+        "texto": "La diferencia es tan enorme que ninguna computadora podría revisar todas las partidas posibles.",
+        "keyword_pexels": "computer supercomputer"
+      },
+      {
+        "texto": "Así que, cuando muevas una pieza, recuerda esto:",
+        "keyword_pexels": "chess player thinking"
       }
     ],
     "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #matematicas",
     "id": "072",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "escala",
+    "hook_texto": "MÁS PARTIDAS QUE ÁTOMOS"
   },
   {
-    "titulo": "El desierto más grande del mundo no es de arena",
-    "guion": "Aquí va un dato... El desierto más grande del mundo no está lleno de arena ni de calor. Es la Antártida, porque técnicamente un desierto se define por la poca lluvia o nieve que recibe, no por su temperatura. Gran parte de la Antártida recibe menos precipitación al año que el desierto del Sahara. Por eso, aunque esté cubierta de hielo, cumple perfectamente la definición de desierto. ¿Quieres un dato más? Sígueme.",
+    "titulo": "El desierto más grande está hecho de hielo",
+    "guion": "El desierto más grande del mundo está cubierto de hielo. Es la Antártida, y mide una vez y media el tamaño del Sahara. Un desierto no se define por el calor, sino por lo poco que llueve o nieva. En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta. Así que, cuando alguien te hable de desiertos, recuerda esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... El desierto más grande del mundo no está lleno de arena ni de calor.",
+        "texto": "El desierto más grande del mundo está cubierto de hielo.",
         "keyword_pexels": "antarctica ice landscape"
       },
       {
-        "texto": "Es la Antártida, porque técnicamente un desierto se define por la poca lluvia o nieve que recibe, no por su temperatura.",
-        "keyword_pexels": "antarctica snow glacier"
+        "texto": "Es la Antártida, y mide una vez y media el tamaño del Sahara.",
+        "keyword_pexels": "antarctica glacier snow"
       },
       {
-        "texto": "Gran parte de la Antártida recibe menos precipitación al año que el desierto del Sahara.",
-        "keyword_pexels": "desert sahara sand dunes"
+        "texto": "Un desierto no se define por el calor, sino por lo poco que llueve o nieva.",
+        "keyword_pexels": "sahara desert dunes"
       },
       {
-        "texto": "Por eso, aunque esté cubierta de hielo, cumple perfectamente la definición de desierto. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "polar ice landscape"
+        "texto": "En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta.",
+        "keyword_pexels": "snow blizzard polar"
+      },
+      {
+        "texto": "Así que, cuando alguien te hable de desiertos, recuerda esto:",
+        "keyword_pexels": "antarctica aerial ice"
       }
     ],
     "hashtags": "#curiosidades #geografia #datoscuriosos #shorts #naturaleza",
     "id": "073",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL DESIERTO MÁS GRANDE ES DE HIELO"
   },
   {
-    "titulo": "El unicornio es el animal nacional de Escocia",
-    "guion": "Aquí va un dato... El animal nacional de Escocia es el unicornio, una criatura que no existe. Lo eligieron desde el siglo trece, y aparece en el escudo real escocés encadenado. Esa cadena representaba lo poderoso y peligroso que se creía que era este animal mítico. Para los escoceses, simboliza pureza, fuerza e independencia frente a otros reinos. ¿Quieres un dato más? Sígueme.",
+    "titulo": "El animal nacional que no existe",
+    "guion": "El animal nacional de Escocia es un unicornio, y no existe. Lo usan en su escudo real desde hace unos ochocientos años. Pero en ese escudo aparece encadenado, porque se creía que era una criatura tan poderosa y peligrosa que solo un rey podía dominarla. Para los escoceses simboliza pureza, fuerza e independencia. Así que, la próxima vez que pienses en Escocia, recuerda esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... El animal nacional de Escocia es el unicornio, una criatura que no existe.",
-        "keyword_pexels": "scotland castle landscape"
+        "texto": "El animal nacional de Escocia es un unicornio, y no existe.",
+        "keyword_pexels": "scotland highlands"
       },
       {
-        "texto": "Lo eligieron desde el siglo trece, y aparece en el escudo real escocés encadenado.",
+        "texto": "Lo usan en su escudo real desde hace unos ochocientos años.",
         "keyword_pexels": "medieval coat of arms"
       },
       {
-        "texto": "Esa cadena representaba lo poderoso y peligroso que se creía que era este animal mítico.",
-        "keyword_pexels": "scottish highlands nature"
+        "texto": "Pero en ese escudo aparece encadenado, porque se creía que era una criatura tan poderosa y peligrosa que solo un rey podía dominarla.",
+        "keyword_pexels": "scotland castle"
       },
       {
-        "texto": "Para los escoceses, simboliza pureza, fuerza e independencia frente a otros reinos. ¿Quieres un dato más? Sígueme.",
-        "keyword_pexels": "scotland flag castle"
+        "texto": "Para los escoceses simboliza pureza, fuerza e independencia.",
+        "keyword_pexels": "edinburgh castle"
+      },
+      {
+        "texto": "Así que, la próxima vez que pienses en Escocia, recuerda esto:",
+        "keyword_pexels": "scottish flag"
       }
     ],
     "hashtags": "#curiosidades #cultura #datoscuriosos #shorts #historia",
     "id": "074",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL ANIMAL NACIONAL NO EXISTE"
   },
   {
-    "titulo": "Los días en la Tierra se hacen más largos",
-    "guion": "Aquí va un dato... Los días en la Tierra se están alargando muy lentamente, año tras año. La culpa es de la Luna, que con su gravedad frena poco a poco la rotación de nuestro planeta. Hace unos mil cuatrocientos millones de años, un día duraba apenas unas dieciocho horas. Dentro de millones de años, nuestros descendientes podrían vivir con días de veinticinco horas o más. ¿Quieres un dato más? Sígueme.",
+    "titulo": "Tus días se están alargando",
+    "guion": "Los días en la Tierra se están haciendo más largos, y la culpa es de la Luna. Su gravedad frena poco a poco la rotación del planeta, casi dos milisegundos por siglo. Hace mil cuatrocientos millones de años, un día duraba solo dieciocho horas. Y dentro de unos doscientos millones de años, podríamos tener días de veinticinco horas. Así que, cuando sientas que el día no te alcanza, recuerda esto:",
     "segmentos": [
       {
-        "texto": "Aquí va un dato... Los días en la Tierra se están alargando muy lentamente, año tras año.",
-        "keyword_pexels": "earth moon space"
+        "texto": "Los días en la Tierra se están haciendo más largos, y la culpa es de la Luna.",
+        "keyword_pexels": "moon night sky"
       },
       {
-        "texto": "La culpa es de la Luna, que con su gravedad frena poco a poco la rotación de nuestro planeta.",
-        "keyword_pexels": "moon closeup night sky"
+        "texto": "Su gravedad frena poco a poco la rotación del planeta, casi dos milisegundos por siglo.",
+        "keyword_pexels": "earth from space rotating"
       },
       {
-        "texto": "Hace unos mil cuatrocientos millones de años, un día duraba apenas unas dieciocho horas.",
-        "keyword_pexels": "earth from space rotation"
-      },
-      {
-        "texto": "Dentro de millones de años, nuestros descendientes podrían vivir con días de veinticinco horas o más. ¿Quieres un dato más? Sígueme.",
+        "texto": "Hace mil cuatrocientos millones de años, un día duraba solo dieciocho horas.",
         "keyword_pexels": "sunrise earth horizon"
+      },
+      {
+        "texto": "Y dentro de unos doscientos millones de años, podríamos tener días de veinticinco horas.",
+        "keyword_pexels": "clock time ticking"
+      },
+      {
+        "texto": "Así que, cuando sientas que el día no te alcanza, recuerda esto:",
+        "keyword_pexels": "planet earth space"
       }
     ],
     "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #espacio",
     "id": "075",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "LOS DÍAS SE ALARGAN"
   }
 ]

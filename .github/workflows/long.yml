@@ -1,0 +1,58 @@
+# workflow: publica el VIDEO LARGO semanal de 1Dato+ (compilacion de 8 datos, ~5 min).
+# Se dispara a mano desde GitHub (Actions -> "Video largo 1Dato+" -> Run workflow) o con un
+# cronjob externo en cron-job.org (igual que daily.yml), 1 o 2 veces por semana.
+# No agregar "schedule" aqui: el nativo de GitHub es poco confiable en esta cuenta.
+name: Video largo 1Dato+
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar FFmpeg y fuente Poppins
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg
+          mkdir -p ~/.fonts
+          curl -sL -o ~/.fonts/Poppins-Regular.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Regular.ttf"
+          curl -sL -o ~/.fonts/Poppins-Bold.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf"
+          fc-cache -f ~/.fonts
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Restaurar credenciales desde secretos
+        env:
+          YT_CLIENT_SECRETS: ${{ secrets.YT_CLIENT_SECRETS }}
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+        run: |
+          echo "$YT_CLIENT_SECRETS" > client_secrets.json
+          echo "$YT_TOKEN" > token.json
+
+      - name: Producir y publicar el video largo
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python src/main_long.py
+
+      - name: Guardar estado de la cola larga
+        run: |
+          git config user.name "1datomas-bot"
+          git config user.email "bot@1datomas"
+          git add data/long_queue.json
+          git commit -m "cola larga: video publicado" || echo "sin cambios"
+          git pull --rebase
+          git push

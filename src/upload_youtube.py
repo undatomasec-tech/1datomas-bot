@@ -32,15 +32,17 @@ def _credenciales():
     return creds
 
 
-def subir_youtube(video_path: str, titulo: str, descripcion: str, tags: list[str], privacidad: str = "public"):
+def subir_youtube(video_path: str, titulo: str, descripcion: str, tags: list[str],
+                  privacidad: str = "public", short: bool = True, miniatura: str | None = None):
     yt = build("youtube", "v3", credentials=_credenciales())
     body = {
         "snippet": {
-            "title": f"{titulo} #Shorts",
+            "title": f"{titulo} #Shorts" if short else titulo,
             "description": descripcion,
             "tags": tags,
             "categoryId": "27",  # Educacion
             "defaultLanguage": "es",
+            "defaultAudioLanguage": "es",
         },
         "status": {"privacyStatus": privacidad, "selfDeclaredMadeForKids": False},
     }
@@ -49,5 +51,15 @@ def subir_youtube(video_path: str, titulo: str, descripcion: str, tags: list[str
     resp = None
     while resp is None:
         _, resp = req.next_chunk()
-    print(f"[youtube] publicado: https://youtube.com/shorts/{resp['id']}")
+    if short:
+        print(f"[youtube] publicado: https://youtube.com/shorts/{resp['id']}")
+    else:
+        print(f"[youtube] publicado: https://youtu.be/{resp['id']}")
+        if miniatura:
+            # Miniatura personalizada: requiere canal verificado; si falla, el video ya esta publicado.
+            try:
+                yt.thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(miniatura)).execute()
+                print("[youtube] miniatura subida")
+            except Exception as e:
+                print(f"[youtube] no se pudo subir la miniatura (video publicado igual): {e}")
     return resp["id"]

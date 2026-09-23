@@ -1,0 +1,77 @@
+"""Pipeline del video LARGO semanal de 1Dato+ (compilacion de 8 datos, ~5 min).
+
+Los Shorts atraen y el video largo convierte: es lo que suma las 4.000 horas de
+reproduccion que exige la monetizacion (las horas de Shorts no cuentan).
+
+Uso:
+  python src/main_long.py                 -> produce y publica el siguiente video largo
+  python src/main_long.py --solo-video    -> lo produce sin publicar (para probar)
+"""
+import os
+import sys
+import json
+from datetime import datetime
+from dotenv import load_dotenv
+
+load_dotenv()
+
+sys.path.insert(0, os.path.dirname(__file__))
+from tts import texto_a_voz
+from build_long import construir_video_largo
+
+QUEUE = "data/long_queue.json"
+OUT = "output"
+
+
+def _avisar_telegram(texto: str):
+    try:
+        from send_telegram import enviar_mensaje_telegram
+        enviar_mensaje_telegram(texto)
+    except Exception as e:
+        print(f"[largo] Aviso telegram fallo: {e}")
+
+
+def main(publicar: bool = True):
+    cola = json.load(open(QUEUE, encoding="utf-8"))
+    guion = next((g for g in cola if g["estado"] == "pendiente"), None)
+    if not guion:
+        _avisar_telegram("🚨 1Dato+: no quedan guiones de VIDEO LARGO en data/long_queue.json.")
+        print("[largo] La cola de videos largos esta vacia.")
+        sys.exit(1)
+
+    print(f"[largo] Produciendo #{guion['id']}: {guion['titulo']}")
+    os.makedirs(OUT, exist_ok=True)
+    base = os.path.join(OUT, guion["id"])
+    mp3, srt, mp4 = f"{base}.mp3", f"{base}.srt", f"{base}.mp4"
+
+    texto = " ".join(s["texto"] for s in guion["segmentos"])
+    texto_a_voz(texto, mp3, srt)
+    _, miniatura = construir_video_largo(guion, mp3, srt, mp4)
+
+    if not publicar:
+        print(f"[largo] Video de prueba listo en {mp4}. La cola no se modifico (--solo-video).")
+        return
+
+    from upload_youtube import subir_youtube
+    tags = [h.strip("#") for h in guion["hashtags"].split()]
+    try:
+        video_id = subir_youtube(mp4, guion["titulo"], guion["descripcion"], tags,
+                                 short=False, miniatura=miniatura)
+    except Exception as e:
+        print(f"[largo] YouTube fallo: {e}")
+        sys.exit(1)
+
+    guion["estado"] = "publicado"
+    guion["fecha"] = datetime.now().isoformat(timespec="minutes")
+    guion["youtube_id"] = video_id
+    json.dump(cola, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    _avisar_telegram(
+        f"🎬 1Dato+: video largo publicado -> https://youtu.be/{video_id}\n"
+        "Pendiente a mano: en YouTube Studio, abre 3 a 5 Shorts del mismo tema -> 'Video relacionado' "
+        "-> elige este video (no hay API para eso).")
+    pendientes = sum(1 for g in cola if g["estado"] == "pendiente")
+    print(f"[largo] Listo. Quedan {pendientes} guiones largos en cola.")
+
+
+if __name__ == "__main__":
+    main(publicar="--solo-video" not in sys.argv)

@@ -79,7 +79,7 @@ def main(publicar: bool = True):
 
     # 3. Publicar
     if publicar:
-        descripcion = f"{guion['titulo']}\n\nSiempre hay un dato más. Sígueme: @soy1datomas\n\n{guion['hashtags']}"
+        descripcion = f"{guion['titulo']}\n\n👉 Suscríbete y sigue @soy1datomas: un dato más cada día.\n\n{guion['hashtags']}"
         tags = [h.strip("#") for h in guion["hashtags"].split()]
 
         youtube_ok = False

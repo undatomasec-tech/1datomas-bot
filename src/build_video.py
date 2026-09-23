@@ -8,11 +8,23 @@ import os
 import json
 import re
 import subprocess
+import urllib.parse
 import urllib.request
 
 PEXELS_KEY = os.environ["PEXELS_API_KEY"]
 UA = "Mozilla/5.0"
 W, H = 1080, 1920
+CORTE = 2.2         # segundos por clip: un cambio visual cada ~2 s retiene mas en Shorts
+MAX_CORTES = 5      # maximo de clips por tramo narrado
+HOOK_SEGUNDOS = 3.0 # cuanto dura el texto-gancho en pantalla al inicio
+CTA_SEGUNDOS = 2.0  # cuanto dura el "sigueme" escrito al final
+CTA_TEXTO = "SÍGUEME · UN DATO MÁS CADA DÍA"
+
+
+def _ts(seg: float) -> str:
+    """Segundos -> marca de tiempo SRT (HH:MM:SS,mmm)."""
+    ms = int(round(seg * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
 def _duracion(path: str) -> float:
@@ -22,19 +34,35 @@ def _duracion(path: str) -> float:
     return float(json.loads(out.stdout)["format"]["duration"])
 
 
-def _buscar_clip_pexels(keyword: str, destino: str) -> bool:
+def _buscar_clips_pexels(keyword: str, destino_base: str, cantidad: int, usados: set,
+                         orientacion: str = "portrait", alto: int = H) -> list[str]:
+    """Descarga hasta `cantidad` clips DISTINTOS para la keyword (los ids en `usados`
+    se saltan para no repetir el mismo clip en varios tramos del video)."""
     req = urllib.request.Request(
-        f"https://api.pexels.com/videos/search?query={urllib.parse.quote(keyword)}&orientation=portrait&per_page=3",
+        f"https://api.pexels.com/videos/search?query={urllib.parse.quote(keyword)}"
+        f"&orientation={orientacion}&per_page=15",
         headers={"Authorization": PEXELS_KEY, "User-Agent": UA})
     data = json.loads(urllib.request.urlopen(req).read())
+    rutas = []
     for video in data.get("videos", []):
-        files = sorted(video["video_files"], key=lambda f: abs((f.get("height") or 0) - H))
-        if files:
+        if video["id"] in usados:
+            continue
+        files = sorted(video["video_files"], key=lambda f: abs((f.get("height") or 0) - alto))
+        if not files:
+            continue
+        destino = f"{destino_base}_{len(rutas)}.mp4"
+        try:
             clip_req = urllib.request.Request(files[0]["link"], headers={"User-Agent": UA})
             with urllib.request.urlopen(clip_req) as resp, open(destino, "wb") as f:
                 f.write(resp.read())
-            return True
-    return False
+        except Exception as e:
+            print(f"[video] fallo descarga de clip para '{keyword}': {e}")
+            continue
+        usados.add(video["id"])
+        rutas.append(destino)
+        if len(rutas) >= cantidad:
+            break
+    return rutas
 
 
 def _srt_a_segundos(t: str) -> float:
@@ -112,43 +140,88 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
     cues = _parse_srt(srt)
     duraciones = _duraciones_por_segmento(guion["segmentos"], cues, dur_audio)
 
-    # 1. Descargar un clip por segmento, emparejado con su duracion real
-    clips = []
+    # 1. Por cada tramo narrado, varios clips distintos de ~CORTE segundos (cortes rapidos).
+    # partes = (ruta, inicio, duracion)
+    partes = []
+    usados = set()
     for i, (seg, dur) in enumerate(zip(guion["segmentos"], duraciones)):
-        destino = os.path.join(workdir, f"clip{i}.mp4")
+        n_cortes = min(MAX_CORTES, max(1, round(dur / CORTE)))
         try:
-            if _buscar_clip_pexels(seg["keyword_pexels"], destino):
-                clips.append((destino, dur))
+            rutas = _buscar_clips_pexels(
+                seg["keyword_pexels"], os.path.join(workdir, f"clip{i}"), n_cortes, usados)
         except Exception as e:
             print(f"[video] fallo clip '{seg['keyword_pexels']}': {e}")
-    if not clips:
+            rutas = []
+        if not rutas:
+            if not partes:
+                continue
+            # sin clip para este tramo: se sigue con el ultimo clip para no perder sincronia
+            partes.append((partes[-1][0], partes[-1][1] + partes[-1][2], dur))
+            continue
+        dur_corte = dur / n_cortes
+        for k in range(n_cortes):
+            # si hay menos clips que cortes, se reutiliza uno desde otro punto
+            partes.append((rutas[k % len(rutas)], (k // len(rutas)) * dur_corte, dur_corte))
+    if not partes:
         raise RuntimeError("No se pudo descargar ningun clip de Pexels")
 
     # 2. filter_complex: normalizar cada clip a 1080x1920, recortar a su duracion real, concatenar
-    # -stream_loop -1 repite el clip si es mas corto que el tramo de audio que le toca cubrir
+    # -stream_loop -1 repite el clip si es mas corto que el tramo que le toca cubrir;
+    # -t acota la lectura de cada entrada para que ffmpeg no decodifique de mas
     inputs, filtros, refs = [], [], []
-    for i, (c, dur) in enumerate(clips):
-        inputs += ["-stream_loop", "-1", "-i", c]
+    for i, (c, inicio, dur) in enumerate(partes):
+        inputs += ["-stream_loop", "-1", "-t", f"{inicio + dur + 0.3:.2f}", "-i", c]
         filtros.append(
-            f"[{i}:v]trim=0:{dur:.2f},setpts=PTS-STARTPTS,scale={W}:{H}:force_original_aspect_ratio=increase,"
+            f"[{i}:v]trim=start={inicio:.2f}:duration={dur:.2f},setpts=PTS-STARTPTS,"
+            f"scale={W}:{H}:force_original_aspect_ratio=increase,"
             f"crop={W}:{H},fps=30,format=yuv420p[v{i}]")
         refs.append(f"[v{i}]")
-    n = len(clips)
+    n = len(partes)
     srt_ff = srt.replace("\\", "/").replace(":", "\\:")
     filtros.append(f"{''.join(refs)}concat=n={n}:v=1:a=0[vc]")
     filtros.append(
         f"[vc]subtitles='{srt_ff}':force_style="
         f"'FontName=Poppins,FontSize=15,Bold=1,PrimaryColour=&H00F4F8FA,OutlineColour=&H00171411,"
         f"Outline=2,Alignment=2,MarginV=60'[vs]")
+
+    # Texto-gancho grande arriba durante los primeros segundos (gancho visual + auditivo).
+    # Se pinta con el mismo filtro `subtitles` (un SRT de una sola linea) para no depender
+    # de rutas de fuentes distintas entre Windows y el runner de GitHub.
+    hook_texto = (guion.get("hook_texto") or "").strip()
+    if hook_texto:
+        hook_srt = os.path.join(workdir, "hook.srt")
+        fin_hook = min(HOOK_SEGUNDOS, dur_audio)
+        with open(hook_srt, "w", encoding="utf-8") as f:
+            f.write(f"1\n{_ts(0)} --> {_ts(fin_hook)}\n{hook_texto}\n")
+        hook_ff = hook_srt.replace("\\", "/").replace(":", "\\:")
+        filtros.append(
+            f"[vs]subtitles='{hook_ff}':force_style="
+            f"'FontName=Poppins,FontSize=17,Bold=1,PrimaryColour=&H0000DCFF,OutlineColour=&H00171411,"
+            f"Outline=3,Alignment=8,MarginV=260'[vh]")
+        ultimo = "vh"
+    else:
+        ultimo = "vs"
+
+    # CTA solo en texto en los ultimos segundos: no toca el audio, asi el loop no se rompe.
+    ini_cta = max(dur_audio - CTA_SEGUNDOS, 0)
+    cta_srt = os.path.join(workdir, "cta.srt")
+    with open(cta_srt, "w", encoding="utf-8") as f:
+        f.write(f"1\n{_ts(ini_cta)} --> {_ts(dur_audio + 0.1)}\n{CTA_TEXTO}\n")
+    cta_ff = cta_srt.replace("\\", "/").replace(":", "\\:")
+    filtros.append(
+        f"[{ultimo}]subtitles='{cta_ff}':force_style="
+        f"'FontName=Poppins,FontSize=11,Bold=1,PrimaryColour=&H0000DCFF,OutlineColour=&H00171411,"
+        f"Outline=2,Alignment=2,MarginV=12'[vc2]")
+    ultimo = "vc2"
     filtros.append(f"[{n}:v]scale=140:-1[wm]")
-    filtros.append(f"[vs][wm]overlay=W-w-40:60[vfinal]")
+    filtros.append(f"[{ultimo}][wm]overlay=W-w-40:60[vfinal]")
 
     cmd = ["ffmpeg", "-y", *inputs,
            "-i", "assets/watermark.png",
            "-i", mp3,
            "-filter_complex", ";".join(filtros),
            "-map", "[vfinal]", "-map", f"{n + 1}:a",
-           "-t", str(dur_audio + 0.3),
+           "-t", str(dur_audio + 0.1),
            "-c:v", "libx264", "-preset", "medium", "-crf", "26",
            "-maxrate", "3000k", "-bufsize", "6000k",
            "-c:a", "aac", "-b:a", "128k",
