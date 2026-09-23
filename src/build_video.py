@@ -1,4 +1,5 @@
-"""Ensambla el short: clips verticales de Pexels + voz + subtitulos + marca de agua. Requiere FFmpeg.
+"""Ensambla el short: clips de Pexels e imagenes reales (NASA/Wikimedia) + voz + subtitulos animados +
+efectos (ver fx.py). Requiere FFmpeg.
 
 Cada guion viene dividido en "segmentos" (texto + keyword_pexels). Se usa el timing
 por palabra del SRT para saber en que segundo exacto empieza cada segmento narrado,
@@ -11,12 +12,16 @@ import subprocess
 import urllib.parse
 import urllib.request
 
+from fx import GRADE, FONTS_DIR, cadena_video, escribir_ass, palabras_srt
+from media import buscar_imagenes
+
 PEXELS_KEY = os.environ["PEXELS_API_KEY"]
 UA = "Mozilla/5.0"
 W, H = 1080, 1920
 CORTE = 2.2         # segundos por clip: un cambio visual cada ~2 s retiene mas en Shorts
 MAX_CORTES = 5      # maximo de clips por tramo narrado
 HOOK_SEGUNDOS = 3.0 # cuanto dura el texto-gancho en pantalla al inicio
+ZOOM = 0.10          # cuanto se acerca/aleja la camara en cada corte (10%)
 CTA_SEGUNDOS = 2.0  # cuanto dura el "sigueme" escrito al final
 CTA_TEXTO = "SÍGUEME · UN DATO MÁS CADA DÍA"
 
@@ -140,12 +145,20 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
     cues = _parse_srt(srt)
     duraciones = _duraciones_por_segmento(guion["segmentos"], cues, dur_audio)
 
-    # 1. Por cada tramo narrado, varios clips distintos de ~CORTE segundos (cortes rapidos).
-    # partes = (ruta, inicio, duracion)
+    # 1. Por cada tramo narrado: imagenes reales (si el guion las pide con "imagen") o varios clips
+    # distintos de Pexels de ~CORTE segundos. partes = (tipo, ruta, inicio, duracion)
     partes = []
-    usados = set()
+    usados, usados_img = set(), set()
     for i, (seg, dur) in enumerate(zip(guion["segmentos"], duraciones)):
         n_cortes = min(MAX_CORTES, max(1, round(dur / CORTE)))
+        imgs = []
+        if seg.get("imagen"):
+            imgs = buscar_imagenes(seg["imagen"], n_cortes, os.path.join(workdir, f"img{i}"), usados_img)
+        if imgs:
+            # una imagen fija aguanta menos cortes que un video: se reparte el tramo entre las que haya
+            dur_img = dur / len(imgs)
+            partes += [("imagen", r, 0.0, dur_img) for r in imgs]
+            continue
         try:
             rutas = _buscar_clips_pexels(
                 seg["keyword_pexels"], os.path.join(workdir, f"clip{i}"), n_cortes, usados)
@@ -155,80 +168,67 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
         if not rutas:
             if not partes:
                 continue
-            # sin clip para este tramo: se sigue con el ultimo clip para no perder sincronia
-            partes.append((partes[-1][0], partes[-1][1] + partes[-1][2], dur))
+            # sin material para este tramo: se sigue con la ultima parte para no perder sincronia
+            t, r, ini, d = partes[-1]
+            partes.append((t, r, ini + d if t == "video" else 0.0, dur))
             continue
         dur_corte = dur / n_cortes
         for k in range(n_cortes):
             # si hay menos clips que cortes, se reutiliza uno desde otro punto
-            partes.append((rutas[k % len(rutas)], (k // len(rutas)) * dur_corte, dur_corte))
+            partes.append(("video", rutas[k % len(rutas)], (k // len(rutas)) * dur_corte, dur_corte))
     if not partes:
-        raise RuntimeError("No se pudo descargar ningun clip de Pexels")
+        raise RuntimeError("No se pudo conseguir ningun clip ni imagen")
 
-    # 2. filter_complex: normalizar cada clip a 1080x1920, recortar a su duracion real, concatenar
-    # -stream_loop -1 repite el clip si es mas corto que el tramo que le toca cubrir;
-    # -t acota la lectura de cada entrada para que ffmpeg no decodifique de mas
-    inputs, filtros, refs = [], [], []
-    for i, (c, inicio, dur) in enumerate(partes):
-        inputs += ["-stream_loop", "-1", "-t", f"{inicio + dur + 0.3:.2f}", "-i", c]
-        filtros.append(
-            f"[{i}:v]trim=start={inicio:.2f}:duration={dur:.2f},setpts=PTS-STARTPTS,"
-            f"scale={W}:{H}:force_original_aspect_ratio=increase,"
-            f"crop={W}:{H},fps=30,format=yuv420p[v{i}]")
-        refs.append(f"[v{i}]")
+    # 2. filter_complex: cada parte a 1080x1920 con zoom continuo (alternando acercar/alejar), concatenar,
+    # gradacion de color, subtitulos animados, barra de progreso y marca de agua.
+    # -stream_loop -1 repite el clip si es mas corto que el tramo; -t acota la lectura de cada entrada.
+    inputs = []
+    for tipo, ruta, inicio, dur in partes:
+        if tipo == "video":
+            inputs += ["-stream_loop", "-1", "-t", f"{inicio + dur + 0.3:.2f}", "-i", ruta]
+        else:
+            inputs += ["-loop", "1", "-framerate", "30", "-t", f"{dur + 0.3:.2f}", "-i", ruta]
     n = len(partes)
-    srt_ff = srt.replace("\\", "/").replace(":", "\\:")
-    filtros.append(f"{''.join(refs)}concat=n={n}:v=1:a=0[vc]")
-    filtros.append(
-        f"[vc]subtitles='{srt_ff}':force_style="
-        f"'FontName=Poppins,FontSize=15,Bold=1,PrimaryColour=&H00F4F8FA,OutlineColour=&H00171411,"
-        f"Outline=2,Alignment=2,MarginV=60'[vs]")
 
-    # Texto-gancho grande arriba durante los primeros segundos (gancho visual + auditivo).
-    # Se pinta con el mismo filtro `subtitles` (un SRT de una sola linea) para no depender
-    # de rutas de fuentes distintas entre Windows y el runner de GitHub.
-    hook_texto = (guion.get("hook_texto") or "").strip()
-    if hook_texto:
-        hook_srt = os.path.join(workdir, "hook.srt")
-        fin_hook = min(HOOK_SEGUNDOS, dur_audio)
-        with open(hook_srt, "w", encoding="utf-8") as f:
-            f.write(f"1\n{_ts(0)} --> {_ts(fin_hook)}\n{hook_texto}\n")
-        hook_ff = hook_srt.replace("\\", "/").replace(":", "\\:")
-        filtros.append(
-            f"[vs]subtitles='{hook_ff}':force_style="
-            f"'FontName=Poppins,FontSize=17,Bold=1,PrimaryColour=&H0000DCFF,OutlineColour=&H00171411,"
-            f"Outline=3,Alignment=8,MarginV=260'[vh]")
-        ultimo = "vh"
-    else:
-        ultimo = "vs"
+    # Subtitulos karaoke + texto-gancho animado (primeros segundos) + CTA escrito (ultimos segundos).
+    # El CTA va sin audio para no romper el loop, y arriba de la zona que tapa la interfaz de Shorts.
+    ass = os.path.join(workdir, "subs.ass")
+    escribir_ass(
+        ass, palabras_srt(srt), W, H, dur_audio, cap_size=92, cap_marginv=470, hook_size=150, cta_size=62,
+        hook_texto=(guion.get("hook_texto") or "").strip().upper() or None, hook_fin=HOOK_SEGUNDOS,
+        cta_texto=guion.get("cta_texto") or CTA_TEXTO, cta_ini=max(dur_audio - CTA_SEGUNDOS, 0),
+        cta_marginv=290)
+    ass_ff = ass.replace("\\", "/")
 
-    # CTA solo en texto en los ultimos segundos: no toca el audio, asi el loop no se rompe.
-    ini_cta = max(dur_audio - CTA_SEGUNDOS, 0)
-    cta_srt = os.path.join(workdir, "cta.srt")
-    with open(cta_srt, "w", encoding="utf-8") as f:
-        # cta_texto por guion: una promesa concreta ("un animal increible cada dia") convierte mas
-        # que un "sigueme" generico
-        f.write(f"1\n{_ts(ini_cta)} --> {_ts(dur_audio + 0.1)}\n{guion.get('cta_texto') or CTA_TEXTO}\n")
-    cta_ff = cta_srt.replace("\\", "/").replace(":", "\\:")
-    filtros.append(
-        f"[{ultimo}]subtitles='{cta_ff}':force_style="
-        f"'FontName=Poppins,FontSize=11,Bold=1,PrimaryColour=&H0000DCFF,OutlineColour=&H00171411,"
-        f"Outline=2,Alignment=2,MarginV=12'[vc2]")
-    ultimo = "vc2"
-    filtros.append(f"[{n}:v]scale=140:-1[wm]")
-    filtros.append(f"[{ultimo}][wm]overlay=W-w-40:60[vfinal]")
+    def _filtros(zoom: float) -> str:
+        f = [cadena_video(i, tipo, inicio, dur, "in" if i % 2 == 0 else "out", W, H, zoom)
+             for i, (tipo, ruta, inicio, dur) in enumerate(partes)]
+        f.append("".join(f"[v{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[vc]")
+        f.append(f"[vc]{GRADE},format=yuv420p[vg]")
+        f.append(f"[vg]subtitles=filename={ass_ff}:fontsdir={FONTS_DIR}[vs]")
+        f.append(f"[{n}:v]scale=130:-1[wm]")
+        f.append(f"[{n + 2}:v]format=yuva420p[bar]")
+        f.append(f"[vs][bar]overlay=x='-w+w*t/{dur_audio:.2f}':y=8:shortest=0[vb]")
+        f.append("[vb][wm]overlay=W-w-40:70[vfinal]")
+        return ";".join(f)
 
-    cmd = ["ffmpeg", "-y", *inputs,
-           "-i", "assets/watermark.png",
-           "-i", mp3,
-           "-filter_complex", ";".join(filtros),
-           "-map", "[vfinal]", "-map", f"{n + 1}:a",
-           "-t", str(dur_audio + 0.1),
-           "-c:v", "libx264", "-preset", "medium", "-crf", "26",
-           "-maxrate", "3000k", "-bufsize", "6000k",
-           "-c:a", "aac", "-b:a", "128k",
-           salida]
-    subprocess.run(cmd, check=True)
+    def _render(zoom: float):
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", *inputs,
+             "-i", "assets/watermark.png", "-i", mp3,
+             "-f", "lavfi", "-i", f"color=c=0xFFDC00:s={W}x10:r=30:d={dur_audio + 1:.2f}",
+             "-filter_complex", _filtros(zoom),
+             "-map", "[vfinal]", "-map", f"{n + 1}:a", "-t", str(dur_audio + 0.1),
+             "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "5000k", "-bufsize", "10000k",
+             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", salida],
+            check=True)
+
+    # 2. Render: zoom continuo en cada corte; si el ffmpeg del equipo no lo soporta, reintenta sin zoom.
+    try:
+        _render(ZOOM)
+    except subprocess.CalledProcessError:
+        print("[video] el render con zoom fallo; reintentando sin movimiento de camara")
+        _render(0.0)
     _verificar_video(salida, srt, cues, dur_audio)
     print(f"[video] listo y verificado -> {salida}")
     return salida

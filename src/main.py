@@ -73,7 +73,12 @@ def main(publicar: bool = True):
     texto_a_voz(guion["guion"], mp3, srt)
 
     # 2. Video
-    construir_video(guion, mp3, srt, mp4)
+    try:
+        construir_video(guion, mp3, srt, mp4)
+    except Exception as e:
+        # sin esto el fallo solo se veria entrando a GitHub Actions
+        _avisar_telegram(f"🚨 1Dato+: fallo el render del video #{guion['id']} ({guion['titulo']}): {str(e)[:300]}")
+        raise
     with open(os.path.join(OUT, "current_id.txt"), "w") as f:
         f.write(guion["id"])
 

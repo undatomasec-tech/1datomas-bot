@@ -1,0 +1,139 @@
+"""Efectos visuales compartidos por los Shorts y los videos largos.
+
+- Subtitulos animados estilo karaoke (ASS): grupos de 2-3 palabras, la palabra que se dice se
+  resalta en amarillo y "salta" (pop). Reemplaza al SRT palabra por palabra.
+- Texto-gancho animado arriba (pop-in) y CTA al final, en el mismo archivo ASS.
+- Zoom continuo en cada corte (Ken Burns), alternando acercar/alejar.
+- Imagenes fijas (NASA, Wikimedia) sobre fondo difuminado del mismo cuadro, con zoom lento.
+- Gradacion de color + vineta suave.
+
+La fuente Poppins va dentro del repo (assets/fonts) y se pasa con `fontsdir`, asi el resultado
+es igual en Windows y en el runner de GitHub sin instalar nada.
+"""
+import re
+
+AMARILLO = "&H0000DCFF"   # ASS usa BGR: #FFDC00
+BLANCO = "&H00FFFFFF"
+CONTORNO = "&H00101010"
+FONTS_DIR = "assets/fonts"
+
+GRADE = "eq=contrast=1.06:saturation=1.12:gamma=0.98,vignette=angle=PI/6"
+
+
+def _ass_t(seg: float) -> str:
+    """Segundos -> H:MM:SS.cc (centesimas), formato de tiempo de ASS."""
+    cs = int(round(max(seg, 0) * 100))
+    return f"{cs // 360000}:{cs // 6000 % 60:02d}:{cs // 100 % 60:02d}.{cs % 100:02d}"
+
+
+def _srt_seg(t: str) -> float:
+    h, m, resto = t.split(":")
+    s, ms = resto.split(",")
+    return int(h) * 3600 + int(m) * 60 + int(s) + int(ms) / 1000
+
+
+def palabras_srt(path: str) -> list[tuple[float, float, str]]:
+    """Lee el SRT palabra por palabra de edge-tts -> [(inicio, fin, palabra)], sin cues vacios."""
+    contenido = open(path, encoding="utf-8").read().strip()
+    out = []
+    for bloque in contenido.split("\n\n"):
+        lineas = bloque.strip().splitlines()
+        if len(lineas) < 3:
+            continue
+        m = re.match(r"(\d\d:\d\d:\d\d,\d\d\d) --> (\d\d:\d\d:\d\d,\d\d\d)", lineas[1])
+        texto = " ".join(lineas[2:]).strip()
+        if m and texto:
+            out.append((_srt_seg(m.group(1)), _srt_seg(m.group(2)), texto))
+    return out
+
+
+def agrupar(palabras, max_palabras=3, max_chars=15, pausa=0.30):
+    """Agrupa palabras en lineas cortas: corta por cantidad, ancho o pausa de voz."""
+    grupos, actual = [], []
+    for i, p in enumerate(palabras):
+        largo = sum(len(w[2]) for w in actual) + len(actual) + len(p[2])
+        pausa_previa = actual and (p[0] - actual[-1][1]) >= pausa
+        if actual and (len(actual) >= max_palabras or largo > max_chars or pausa_previa):
+            grupos.append(actual)
+            actual = []
+        actual.append(p)
+    if actual:
+        grupos.append(actual)
+    return grupos
+
+
+def escribir_ass(ruta, palabras, W, H, dur, *, cap_size, cap_marginv, mayus=True,
+                 hook_texto=None, hook_fin=3.0, hook_size=None, hook_marginv=None,
+                 cta_texto=None, cta_ini=None, cta_size=None, cta_marginv=None):
+    hook_size = hook_size or int(cap_size * 1.45)
+    hook_marginv = hook_marginv or int(H * 0.17)
+    cta_size = cta_size or int(cap_size * 0.62)
+    cta_marginv = cta_marginv or int(cap_marginv * 0.62)
+    ol = max(int(cap_size * 0.085), 3)
+    L = [
+        "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}",
+        "WrapStyle: 0", "ScaledBorderAndShadow: yes", "",
+        "[V4+ Styles]",
+        "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,"
+        "Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,"
+        "MarginV,Encoding",
+        f"Style: Cap,Poppins,{cap_size},{BLANCO},{BLANCO},{CONTORNO},&H80000000,-1,0,0,0,100,100,0,0,1,{ol},2,2,"
+        f"{int(W * 0.05)},{int(W * 0.05)},{cap_marginv},1",
+        f"Style: Hook,Poppins,{hook_size},{AMARILLO},{AMARILLO},{CONTORNO},&H80000000,-1,0,0,0,100,100,0,0,1,"
+        f"{max(int(hook_size * 0.08), 4)},3,8,{int(W * 0.06)},{int(W * 0.06)},{hook_marginv},1",
+        f"Style: Cta,Poppins,{cta_size},{AMARILLO},{AMARILLO},{CONTORNO},&H80000000,-1,0,0,0,100,100,0,0,1,"
+        f"{max(int(cta_size * 0.1), 3)},2,2,{int(W * 0.06)},{int(W * 0.06)},{cta_marginv},1",
+        "", "[Events]",
+        "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
+    ]
+    grupos = agrupar(palabras)
+    for gi, g in enumerate(grupos):
+        fin_grupo = (grupos[gi + 1][0][0] if gi + 1 < len(grupos) else g[-1][1] + 0.15)
+        fin_grupo = min(fin_grupo, g[-1][1] + 0.45)   # no dejar texto colgado durante pausas largas
+        for i, (ini, fin, _) in enumerate(g):
+            fin_ev = g[i + 1][0] if i + 1 < len(g) else fin_grupo
+            partes = []
+            for j, (_, _, w) in enumerate(g):
+                w = w.upper() if mayus else w
+                if j == i:
+                    partes.append(f"{{\\1c{AMARILLO}&\\fscx100\\fscy100\\t(0,90,\\fscx112\\fscy112)}}{w}{{\\r}}")
+                else:
+                    partes.append(w)
+            L.append(f"Dialogue: 0,{_ass_t(ini)},{_ass_t(fin_ev)},Cap,,0,0,0,,{' '.join(partes)}")
+    if hook_texto:
+        L.append(f"Dialogue: 1,{_ass_t(0)},{_ass_t(min(hook_fin, dur))},Hook,,0,0,0,,"
+                 f"{{\\fad(90,260)\\fscx135\\fscy135\\t(0,220,\\fscx100\\fscy100)}}{hook_texto.replace(chr(10), '\\N')}")
+    if cta_texto and cta_ini is not None:
+        L.append(f"Dialogue: 1,{_ass_t(cta_ini)},{_ass_t(dur + 0.1)},Cta,,0,0,0,,"
+                 f"{{\\fad(220,0)}}{cta_texto.replace(chr(10), '\\N')}")
+    open(ruta, "w", encoding="utf-8").write("\n".join(L) + "\n")
+
+
+def _zoom(modo: str, a: float, d: float) -> str:
+    """Factor de zoom en funcion de t (segundos desde el inicio del corte)."""
+    return f"1+{a}*t/{d:.3f}" if modo == "in" else f"1+{a}-{a}*t/{d:.3f}"
+
+
+def cadena_video(idx: int, tipo: str, inicio: float, dur: float, modo: str, W: int, H: int,
+                 zoom: float = 0.10) -> str:
+    """Filtro que deja la entrada `idx` como [v{idx}] de W x H, 30 fps, con zoom continuo.
+    tipo 'video': recorta [inicio, inicio+dur] y llena el cuadro. tipo 'imagen': cuadro completo
+    sobre su propio fondo difuminado. zoom=0 -> version sin movimiento (respaldo si el ffmpeg
+    del equipo no soporta las expresiones con `t`)."""
+    if tipo == "video":
+        base = (f"[{idx}:v]trim=start={inicio:.2f}:duration={dur:.2f},setpts=PTS-STARTPTS,"
+                f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30")
+        if zoom > 0:
+            z = _zoom(modo, zoom, dur)
+            base += f",scale=w='trunc({W}*({z})/2)*2':h='trunc({H}*({z})/2)*2':eval=frame,crop={W}:{H}"
+        return base + f",setsar=1,format=yuv420p[v{idx}]"
+    fondo = (f"[{idx}:v]fps=30,split[b{idx}][f{idx}];"
+             f"[b{idx}]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:6,"
+             f"eq=brightness=-0.18:saturation=0.85[bb{idx}];")
+    if zoom > 0:
+        zi = _zoom(modo, zoom * 0.8, dur)
+        frente = f"[f{idx}]scale=w='trunc({W}*({zi})/2)*2':h=-2:eval=frame[ff{idx}];"
+    else:
+        frente = f"[f{idx}]scale={W}:-2[ff{idx}];"
+    return (fondo + frente +
+            f"[bb{idx}][ff{idx}]overlay=x='(W-w)/2':y='(H-h)/2':shortest=1,setsar=1,format=yuv420p[v{idx}]")

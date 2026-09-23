@@ -1793,15 +1793,18 @@
       },
       {
         "texto": "Empezó en Estrasburgo, con una mujer que comenzó a bailar en plena calle.",
-        "keyword_pexels": "woman dancing street"
+        "keyword_pexels": "woman dancing street",
+        "imagen": "wiki:Dancing plague of 1518"
       },
       {
         "texto": "En pocas semanas se le unieron decenas de personas; algunos registros hablan de unas cuatrocientas.",
-        "keyword_pexels": "crowd people dancing"
+        "keyword_pexels": "crowd people dancing",
+        "imagen": "wiki:Dancing plague of 1518"
       },
       {
         "texto": "Las autoridades contrataron músicos, creyendo que bailar los curaría, y empeoró.",
-        "keyword_pexels": "medieval musicians"
+        "keyword_pexels": "medieval musicians",
+        "imagen": "wiki:Strasbourg 16th century"
       },
       {
         "texto": "Nadie sabe qué lo causó. Se habla de estrés extremo o de un hongo en el pan, pero nada está probado.",
@@ -1826,7 +1829,8 @@
     "segmentos": [
       {
         "texto": "¿Qué pasaría si la Luna desapareciera mañana?",
-        "keyword_pexels": "full moon night sky"
+        "keyword_pexels": "full moon night sky",
+        "imagen": "nasa:full moon"
       },
       {
         "texto": "Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol.",
@@ -1838,11 +1842,13 @@
       },
       {
         "texto": "Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica.",
-        "keyword_pexels": "earth from space"
+        "keyword_pexels": "earth from space",
+        "imagen": "nasa:earth moon"
       },
       {
         "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "moon closeup"
+        "keyword_pexels": "moon closeup",
+        "imagen": "nasa:moon"
       }
     ],
     "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
@@ -1925,15 +1931,18 @@
     "segmentos": [
       {
         "texto": "Existe un libro de seiscientos años que nadie ha podido leer.",
-        "keyword_pexels": "ancient manuscript book"
+        "keyword_pexels": "ancient manuscript book",
+        "imagen": "wiki:Voynich manuscript"
       },
       {
         "texto": "Se llama el manuscrito Voynich, y está lleno de plantas que nadie logra identificar, diagramas extraños y un alfabeto desconocido.",
-        "keyword_pexels": "old book pages illustrations"
+        "keyword_pexels": "old book pages illustrations",
+        "imagen": "wiki:Voynich manuscript"
       },
       {
         "texto": "Se ha estudiado durante más de un siglo, incluso por criptógrafos que descifraron códigos en la Segunda Guerra Mundial.",
-        "keyword_pexels": "codebreaker cipher"
+        "keyword_pexels": "codebreaker cipher",
+        "imagen": "wiki:Voynich manuscript"
       },
       {
         "texto": "Podría ser un idioma perdido, un código, o incluso una farsa muy elaborada. Hoy se guarda en la Universidad de Yale.",
@@ -2057,15 +2066,18 @@
     "segmentos": [
       {
         "texto": "Hace dos mil años existió una especie de computadora, y la encontraron en un naufragio.",
-        "keyword_pexels": "ancient bronze gears"
+        "keyword_pexels": "ancient bronze gears",
+        "imagen": "wiki:Antikythera mechanism"
       },
       {
         "texto": "Se llama el mecanismo de Anticitera: una máquina de bronce con decenas de engranajes que predecía eclipses y los movimientos del Sol y la Luna.",
-        "keyword_pexels": "gears mechanism clockwork"
+        "keyword_pexels": "gears mechanism clockwork",
+        "imagen": "wiki:Antikythera mechanism"
       },
       {
         "texto": "La encontraron en mil novecientos uno, en un barco romano hundido cerca de una isla griega.",
-        "keyword_pexels": "shipwreck underwater"
+        "keyword_pexels": "shipwreck underwater",
+        "imagen": "wiki:Antikythera mechanism"
       },
       {
         "texto": "Hasta donde se sabe, no vuelve a aparecer algo parecido hasta más de mil años después.",
@@ -2090,11 +2102,13 @@
     "segmentos": [
       {
         "texto": "¿Qué pasaría si cayeras en un agujero negro?",
-        "keyword_pexels": "black hole space"
+        "keyword_pexels": "black hole space",
+        "imagen": "nasa:black hole"
       },
       {
         "texto": "En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti.",
-        "keyword_pexels": "galaxy space stars"
+        "keyword_pexels": "galaxy space stars",
+        "imagen": "nasa:black hole"
       },
       {
         "texto": "Los físicos lo llaman espaguetización.",
@@ -2102,7 +2116,8 @@
       },
       {
         "texto": "En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio.",
-        "keyword_pexels": "nebula space"
+        "keyword_pexels": "nebula space",
+        "imagen": "nasa:black hole accretion"
       },
       {
         "texto": "Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
@@ -2189,11 +2204,13 @@
     "segmentos": [
       {
         "texto": "En mil novecientos ocho, algo explotó en Siberia y derribó unos ochenta millones de árboles.",
-        "keyword_pexels": "siberia forest"
+        "keyword_pexels": "siberia forest",
+        "imagen": "wiki:Tunguska event"
       },
       {
         "texto": "Fue el evento de Tunguska: una explosión sobre un bosque remoto que aplanó árboles en unos dos mil kilómetros cuadrados.",
-        "keyword_pexels": "forest fallen trees"
+        "keyword_pexels": "forest fallen trees",
+        "imagen": "wiki:Tunguska event forest"
       },
       {
         "texto": "Se registró en estaciones sísmicas lejanas, pero nunca se encontró un cráter.",
@@ -2201,7 +2218,8 @@
       },
       {
         "texto": "La explicación más aceptada es que un asteroide o un cometa explotó en el aire, antes de tocar el suelo.",
-        "keyword_pexels": "asteroid space"
+        "keyword_pexels": "asteroid space",
+        "imagen": "nasa:asteroid impact"
       },
       {
         "texto": "Y esto es lo que pasó, según los científicos:",
@@ -2222,15 +2240,18 @@
     "segmentos": [
       {
         "texto": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos.",
-        "keyword_pexels": "sun sunset sky"
+        "keyword_pexels": "sun sunset sky",
+        "imagen": "nasa:sun"
       },
       {
         "texto": "Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad.",
-        "keyword_pexels": "sun space closeup"
+        "keyword_pexels": "sun space closeup",
+        "imagen": "nasa:sun solar flare"
       },
       {
         "texto": "Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían.",
-        "keyword_pexels": "earth from space dark"
+        "keyword_pexels": "earth from space dark",
+        "imagen": "nasa:earth from space"
       },
       {
         "texto": "Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo.",
@@ -2321,19 +2342,23 @@
     "segmentos": [
       {
         "texto": "Encontraron un barco en perfecto estado, pero sin nadie a bordo.",
-        "keyword_pexels": "ghost ship sea fog"
+        "keyword_pexels": "ghost ship sea fog",
+        "imagen": "wiki:Mary Celeste"
       },
       {
         "texto": "Era el Mary Celeste, en mil ochocientos setenta y dos, a la deriva.",
-        "keyword_pexels": "old sailing ship ocean"
+        "keyword_pexels": "old sailing ship ocean",
+        "imagen": "wiki:Mary Celeste"
       },
       {
         "texto": "Tenía comida y agua para meses, pero faltaban el bote salvavidas y las diez personas a bordo, entre ellas una mujer y una niña.",
-        "keyword_pexels": "sailing ship deck"
+        "keyword_pexels": "sailing ship deck",
+        "imagen": "wiki:Mary Celeste ship"
       },
       {
         "texto": "Nunca los volvieron a ver. Se habló de piratas y monstruos, pero una hipótesis es que temieron una explosión y abandonaron el barco.",
-        "keyword_pexels": "lifeboat sea storm"
+        "keyword_pexels": "lifeboat sea storm",
+        "imagen": "wiki:Mary Celeste"
       },
       {
         "texto": "Y esta es la historia del barco fantasma:",
@@ -2453,15 +2478,18 @@
     "segmentos": [
       {
         "texto": "Construyeron un templo de piedra seis mil años antes que Stonehenge, y nadie sabe para qué.",
-        "keyword_pexels": "ancient stone pillars ruins"
+        "keyword_pexels": "ancient stone pillars ruins",
+        "imagen": "wiki:Göbekli Tepe"
       },
       {
         "texto": "Se llama Göbekli Tepe, está en el sureste de Turquía y tiene pilares de más de cinco metros, tallados con zorros, serpientes y aves.",
-        "keyword_pexels": "turkey archaeological site"
+        "keyword_pexels": "turkey archaeological site",
+        "imagen": "wiki:Göbekli Tepe"
       },
       {
         "texto": "Lo levantaron cazadores-recolectores, antes de que existiera la agricultura.",
-        "keyword_pexels": "stone carving ancient"
+        "keyword_pexels": "stone carving ancient",
+        "imagen": "wiki:Göbekli Tepe"
       },
       {
         "texto": "Eso cambió lo que creíamos: que primero vino la agricultura y luego los templos. Y después de siglos de uso, lo enterraron a propósito.",
@@ -2486,11 +2514,13 @@
     "segmentos": [
       {
         "texto": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
-        "keyword_pexels": "earth planet space"
+        "keyword_pexels": "earth planet space",
+        "imagen": "nasa:earth from space"
       },
       {
         "texto": "En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora.",
-        "keyword_pexels": "earth rotation timelapse"
+        "keyword_pexels": "earth rotation timelapse",
+        "imagen": "nasa:earth rotation"
       },
       {
         "texto": "Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera.",
@@ -2546,7 +2576,8 @@
     "segmentos": [
       {
         "texto": "Según los astronautas, el espacio huele a carne a la parrilla.",
-        "keyword_pexels": "astronaut spacewalk"
+        "keyword_pexels": "astronaut spacewalk",
+        "imagen": "nasa:astronaut spacewalk"
       },
       {
         "texto": "Y no debería oler a nada, porque en el vacío no hay aire.",
@@ -2554,11 +2585,13 @@
       },
       {
         "texto": "Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado.",
-        "keyword_pexels": "space station astronaut"
+        "keyword_pexels": "space station astronaut",
+        "imagen": "nasa:astronaut spacewalk"
       },
       {
         "texto": "Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto.",
-        "keyword_pexels": "astronaut suit closeup"
+        "keyword_pexels": "astronaut suit closeup",
+        "imagen": "nasa:space suit"
       },
       {
         "texto": "Y así es como describen el olor del espacio:",
@@ -2578,7 +2611,8 @@
     "segmentos": [
       {
         "texto": "Los días en la Tierra se están haciendo más largos, y la culpa es de la Luna.",
-        "keyword_pexels": "moon night sky"
+        "keyword_pexels": "moon night sky",
+        "imagen": "nasa:moon"
       },
       {
         "texto": "Su gravedad frena poco a poco la rotación del planeta, casi dos milisegundos por siglo.",
@@ -2586,7 +2620,8 @@
       },
       {
         "texto": "Hace mil cuatrocientos millones de años, un día duraba solo dieciocho horas.",
-        "keyword_pexels": "sunrise earth horizon"
+        "keyword_pexels": "sunrise earth horizon",
+        "imagen": "nasa:earth from space"
       },
       {
         "texto": "Y dentro de unos doscientos millones de años, podríamos tener días de veinticinco horas.",

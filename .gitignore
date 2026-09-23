@@ -5,3 +5,4 @@ output/
 tmp/
 __pycache__/
 tmp_long/
+data/cache_media/
