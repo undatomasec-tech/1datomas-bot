@@ -20,6 +20,29 @@ FONTS_DIR = "assets/fonts"
 GRADE = "eq=contrast=1.06:saturation=1.12:gamma=0.98,vignette=angle=PI/6"
 
 
+MUSICA_DIR = "assets/music"
+
+
+def elegir_musica(clave: str):
+    """Pista de fondo de assets/music (mp3/wav/m4a), elegida de forma estable segun `clave`.
+    Devuelve None si no hay pistas. Usar SOLO musica libre de derechos (p. ej. la Biblioteca de audio
+    de YouTube Studio) para no arriesgar reclamos de copyright."""
+    import glob
+    import hashlib
+    import os
+    archivos = sorted(f for ext in ("mp3", "wav", "m4a") for f in glob.glob(os.path.join(MUSICA_DIR, f"*.{ext}")))
+    if not archivos:
+        return None
+    return archivos[int(hashlib.md5(clave.encode()).hexdigest(), 16) % len(archivos)]
+
+
+def mezcla_audio(i_voz: int, i_musica: int, volumen: float = 0.22) -> str:
+    """Mezcla voz + musica: la musica se comprime (ducking) cuando hay voz. Salida: [aout]."""
+    return (f"[{i_voz}:a]asplit=2[voz1][voz2];[{i_musica}:a]volume={volumen}[mv];"
+            f"[mv][voz1]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=250[md];"
+            f"[voz2][md]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[aout]")
+
+
 def _ass_t(seg: float) -> str:
     """Segundos -> H:MM:SS.cc (centesimas), formato de tiempo de ASS."""
     cs = int(round(max(seg, 0) * 100))
@@ -64,7 +87,8 @@ def agrupar(palabras, max_palabras=3, max_chars=15, pausa=0.30):
 
 def escribir_ass(ruta, palabras, W, H, dur, *, cap_size, cap_marginv, mayus=True,
                  hook_texto=None, hook_fin=3.0, hook_size=None, hook_marginv=None,
-                 cta_texto=None, cta_ini=None, cta_size=None, cta_marginv=None):
+                 cta_texto=None, cta_ini=None, cta_size=None, cta_marginv=None,
+                 max_palabras=3, max_chars=15):
     hook_size = hook_size or int(cap_size * 1.45)
     hook_marginv = hook_marginv or int(H * 0.17)
     cta_size = cta_size or int(cap_size * 0.62)
@@ -86,7 +110,7 @@ def escribir_ass(ruta, palabras, W, H, dur, *, cap_size, cap_marginv, mayus=True
         "", "[Events]",
         "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
     ]
-    grupos = agrupar(palabras)
+    grupos = agrupar(palabras, max_palabras, max_chars)
     for gi, g in enumerate(grupos):
         fin_grupo = (grupos[gi + 1][0][0] if gi + 1 < len(grupos) else g[-1][1] + 0.15)
         fin_grupo = min(fin_grupo, g[-1][1] + 0.45)   # no dejar texto colgado durante pausas largas

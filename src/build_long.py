@@ -1,4 +1,5 @@
-"""Ensambla un video LARGO 16:9 (1920x1080) con clips de Pexels + voz + subtitulos.
+"""Ensambla un video LARGO 16:9 (1920x1080) con clips de Pexels + imagenes reales (NASA/Wikimedia) + voz
++ subtitulos karaoke + zoom por corte + gradacion de color (ver fx.py).
 
 A diferencia de los shorts (una sola pasada de ffmpeg), aqui se renderiza cada corte
 por separado y luego se concatenan: un video de 5 minutos tiene decenas de clips y abrirlos
@@ -8,34 +9,53 @@ import os
 import subprocess
 
 from build_video import (
-    _buscar_clips_pexels, _duracion, _duraciones_por_segmento, _parse_srt, _ts, _verificar_video,
+    _buscar_clips_pexels, _duracion, _duraciones_por_segmento, _parse_srt, _verificar_video,
 )
+from fx import FONTS_DIR, GRADE, cadena_video, escribir_ass, palabras_srt
+from media import buscar_imagenes
 
 W, H = 1920, 1080
 CORTE = 5.0      # segundos por clip (ritmo de video largo, mas calmado que un short)
 MAX_CORTES = 4   # maximo de clips por tramo narrado
+ZOOM = 0.06      # zoom lento y sutil en cada corte
 
 
-def _normalizar(entrada: str, inicio: float, dur: float, salida: str):
-    """Recorta un clip a [inicio, inicio+dur] y lo deja en 1920x1080 a 30 fps, sin audio."""
-    vf = (f"trim=start={inicio:.2f}:duration={dur:.2f},setpts=PTS-STARTPTS,"
-          f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30,format=yuv420p")
-    subprocess.run(
-        ["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-t", f"{inicio + dur + 0.3:.2f}",
-         "-i", entrada, "-vf", vf, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", salida],
-        check=True)
+def _normalizar(tipo: str, entrada: str, inicio: float, dur: float, modo: str, salida: str):
+    """Deja un corte en 1920x1080 a 30 fps, con zoom continuo y sin audio. Si el ffmpeg no soporta
+    el zoom, reintenta sin el."""
+    if tipo == "video":
+        args = ["-stream_loop", "-1", "-t", f"{inicio + dur + 0.3:.2f}", "-i", entrada]
+    else:
+        args = ["-loop", "1", "-framerate", "30", "-t", f"{dur + 0.3:.2f}", "-i", entrada]
+
+    def _run(zoom):
+        fc = cadena_video(0, tipo, inicio, dur, modo, W, H, zoom)
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", *args, "-filter_complex", fc, "-map", "[v0]",
+             "-t", f"{dur:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", salida],
+            check=True)
+    try:
+        _run(ZOOM)
+    except subprocess.CalledProcessError:
+        _run(0.0)
 
 
 def crear_miniatura(clip: str, texto: str, destino: str, workdir: str):
-    """Miniatura 1280x720: un fotograma con el texto grande. Usa el filtro `subtitles`
-    (igual que los subtitulos) para no depender de rutas de fuentes distintas por sistema."""
-    srt = os.path.join(workdir, "miniatura.srt")
-    with open(srt, "w", encoding="utf-8") as f:
-        f.write(f"1\n{_ts(0)} --> {_ts(1)}\n{texto}\n")
-    srt_ff = srt.replace("\\", "/").replace(":", "\\:")
+    """Miniatura 1280x720: un fotograma con el texto grande (Poppins Bold via ASS, igual que los subtitulos)."""
+    ass = os.path.join(workdir, "miniatura.ass")
+    with open(ass, "w", encoding="utf-8") as f:
+        f.write("\n".join([
+            "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1280", "PlayResY: 720", "ScaledBorderAndShadow: yes", "",
+            "[V4+ Styles]",
+            "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,"
+            "Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,"
+            "MarginV,Encoding",
+            "Style: T,Poppins,120,&H0000DCFF,&H0000DCFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,3,5,60,60,0,1",
+            "", "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text",
+            f"Dialogue: 0,0:00:00.00,0:00:02.00,T,,0,0,0,,{texto}"]) + "\n")
+    ass_ff = ass.replace("\\", "/")
     vf = (f"scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,eq=brightness=-0.12,"
-          f"subtitles='{srt_ff}':force_style='FontName=Poppins,FontSize=40,Bold=1,"
-          f"PrimaryColour=&H0000DCFF,OutlineColour=&H00000000,Outline=5,Alignment=5'")
+          f"subtitles=filename={ass_ff}:fontsdir={FONTS_DIR}")
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-ss", "0.5", "-i", clip, "-frames:v", "1",
          "-vf", vf, "-q:v", "2", destino], check=True)
@@ -48,48 +68,57 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
     cues = _parse_srt(srt)
     duraciones = _duraciones_por_segmento(guion["segmentos"], cues, dur_audio)
 
-    # 1. Por cada tramo narrado: varios clips distintos, cada uno normalizado a un archivo.
+    # 1. Por cada tramo narrado: imagenes reales (si el guion las pide) o clips de Pexels,
+    # cada corte normalizado a un archivo.
     partes = []
     primera_parte = []   # indice de la primera parte de cada tramo (para elegir el fotograma de la miniatura)
-    usados = set()
+    usados, usados_img = set(), set()
     for i, (seg, dur) in enumerate(zip(guion["segmentos"], duraciones)):
         primera_parte.append(len(partes))
         n_cortes = min(MAX_CORTES, max(1, round(dur / CORTE)))
-        try:
-            rutas = _buscar_clips_pexels(seg["keyword_pexels"], os.path.join(workdir, f"src{i:02d}"),
-                                         n_cortes, usados, orientacion="landscape", alto=H)
-        except Exception as e:
-            print(f"[largo] fallo clip '{seg['keyword_pexels']}': {e}")
-            rutas = []
-        dur_corte = dur / n_cortes
-        for k in range(n_cortes):
-            if rutas:
-                ruta, inicio = rutas[k % len(rutas)], (k // len(rutas)) * dur_corte
-            elif partes:
-                ruta, inicio = None, 0.0   # sin clip: se repite la ultima parte para no perder sincronia
-            else:
-                continue
+        imgs = []
+        if seg.get("imagen"):
+            imgs = buscar_imagenes(seg["imagen"], n_cortes, os.path.join(workdir, f"img{i:02d}"), usados_img)
+        rutas = []
+        if not imgs:
+            try:
+                rutas = _buscar_clips_pexels(seg["keyword_pexels"], os.path.join(workdir, f"src{i:02d}"),
+                                             n_cortes, usados, orientacion="landscape", alto=H)
+            except Exception as e:
+                print(f"[largo] fallo clip '{seg['keyword_pexels']}': {e}")
+        if imgs:
+            # una imagen fija aguanta menos cortes que un video: el tramo se reparte entre las que haya
+            dur_corte = dur / len(imgs)
+            plan = [("imagen", r, 0.0) for r in imgs]
+        elif rutas:
+            dur_corte = dur / n_cortes
+            plan = [("video", rutas[k % len(rutas)], (k // len(rutas)) * dur_corte) for k in range(n_cortes)]
+        elif partes:
+            dur_corte = dur                                    # sin material: se repite el ultimo corte
+            plan = [("video", partes[-1], 0.0)]
+        else:
+            continue
+        for tipo, ruta, inicio in plan:
             destino = os.path.join(workdir, f"parte{len(partes):03d}.mp4")
-            if ruta:
-                _normalizar(ruta, inicio, dur_corte, destino)
-            else:
-                _normalizar(partes[-1], 0.0, dur_corte, destino)
+            _normalizar(tipo, ruta, inicio, dur_corte, "in" if len(partes) % 2 == 0 else "out", destino)
             partes.append(destino)
         print(f"[largo] tramo {i + 1}/{len(guion['segmentos'])} listo ({len(partes)} cortes)")
     if not partes:
-        raise RuntimeError("No se pudo descargar ningun clip de Pexels")
+        raise RuntimeError("No se pudo conseguir ningun clip ni imagen")
 
-    # 2. Lista de concatenacion + render final (subtitulos, marca de agua y audio).
+    # 2. Lista de concatenacion + render final (gradacion, subtitulos karaoke, marca de agua y audio).
     lista = os.path.join(workdir, "lista.txt")
     with open(lista, "w", encoding="utf-8") as f:
         for p in partes:
-            f.write(f"file '{os.path.abspath(p).replace(chr(92), '/')}'\n")
-    srt_ff = srt.replace("\\", "/").replace(":", "\\:")
+            f.write("file '" + os.path.abspath(p).replace(chr(92), "/") + "'\n")
+    ass = os.path.join(workdir, "subs.ass")
+    escribir_ass(ass, palabras_srt(srt), W, H, dur_audio, cap_size=66, cap_marginv=95, mayus=False,
+                 max_palabras=5, max_chars=32)
+    ass_ff = ass.replace("\\", "/")
     filtro = (
         # tpad: si por redondeo el video queda unos frames corto, se rellena; -t lo corta exacto
-        f"[0:v]tpad=stop_mode=clone:stop_duration=2,subtitles='{srt_ff}':force_style="
-        f"'FontName=Poppins,FontSize=13,Bold=1,PrimaryColour=&H00F4F8FA,OutlineColour=&H00171411,"
-        f"Outline=2,Alignment=2,MarginV=20'[vs];"
+        f"[0:v]tpad=stop_mode=clone:stop_duration=2,{GRADE},format=yuv420p,"
+        f"subtitles=filename={ass_ff}:fontsdir={FONTS_DIR}[vs];"
         f"[1:v]scale=110:-1[wm];[vs][wm]overlay=W-w-30:30[vfinal]")
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista,
@@ -102,7 +131,7 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
     _verificar_video(salida, srt, cues, dur_audio)
 
     # 3. Miniatura a partir de un corte sin subtitulos. `miniatura_segmento` es el indice del
-    # tramo cuyo primer clip se usa (elegir uno vistoso y del tema, no el de la intro).
+    # tramo cuyo primer corte se usa (elegir uno vistoso y del tema, no el de la intro).
     miniatura = None
     if guion.get("miniatura_texto"):
         tramo = min(guion.get("miniatura_segmento", 2), len(primera_parte) - 1)

@@ -12,7 +12,7 @@ import subprocess
 import urllib.parse
 import urllib.request
 
-from fx import GRADE, FONTS_DIR, cadena_video, escribir_ass, palabras_srt
+from fx import GRADE, FONTS_DIR, cadena_video, elegir_musica, escribir_ass, mezcla_audio, palabras_srt
 from media import buscar_imagenes
 
 PEXELS_KEY = os.environ["PEXELS_API_KEY"]
@@ -210,15 +210,22 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
         f.append(f"[{n + 2}:v]format=yuva420p[bar]")
         f.append(f"[vs][bar]overlay=x='-w+w*t/{dur_audio:.2f}':y=8:shortest=0[vb]")
         f.append("[vb][wm]overlay=W-w-40:70[vfinal]")
+        if musica:
+            f.append(mezcla_audio(n + 1, n + 3))
         return ";".join(f)
+
+    # Musica de fondo opcional (assets/music): baja sola cuando habla la voz. Sin pistas, no hace nada.
+    musica = elegir_musica(guion["id"])
+    extra_audio = ["-stream_loop", "-1", "-i", musica] if musica else []
 
     def _render(zoom: float):
         subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error", *inputs,
              "-i", "assets/watermark.png", "-i", mp3,
              "-f", "lavfi", "-i", f"color=c=0xFFDC00:s={W}x10:r=30:d={dur_audio + 1:.2f}",
+             *extra_audio,
              "-filter_complex", _filtros(zoom),
-             "-map", "[vfinal]", "-map", f"{n + 1}:a", "-t", str(dur_audio + 0.1),
+             "-map", "[vfinal]", "-map", "[aout]" if musica else f"{n + 1}:a", "-t", str(dur_audio + 0.1),
              "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "5000k", "-bufsize", "10000k",
              "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", salida],
             check=True)

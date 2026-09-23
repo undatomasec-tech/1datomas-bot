@@ -114,6 +114,26 @@ La API oficial de publicación de TikTok exige registrar una app y pasar una aud
    ciertos (la IA puede equivocarse) y corrige o borra el que no te convenza.
    Publicar datos falsos mata el canal. Este es tu único trabajo real.
 
+## Efectos visuales (Shorts y videos largos)
+
+Todo está en `src/fx.py` (efectos) y `src/media.py` (imágenes reales):
+- **Subtítulos karaoke** (ASS): grupos de 2-3 palabras, la palabra que se dice se resalta en
+  amarillo. Gancho animado arriba los primeros 3 s y CTA escrito los últimos 2 s (sin audio,
+  para no romper el loop). Barra de progreso amarilla arriba.
+- **Zoom continuo** en cada corte (acerca/aleja alternando), gradación de color y viñeta.
+  Si el ffmpeg del equipo no soporta el zoom, el render reintenta sin él; si falla todo,
+  aviso por Telegram.
+- **Imágenes reales del tema**: un segmento del guion puede llevar `"imagen": "wiki:Voynich manuscript"`
+  o `"nasa:black hole"`. Solo se aceptan imágenes de Wikimedia Commons en dominio público/CC0 y
+  cuyo título/descripción contenga los términos buscados (si no hay, se usa Pexels; jamás una
+  imagen sin relación). La imagen va completa sobre su propio fondo difuminado. Wikimedia limita
+  las ráfagas (HTTP 429): hay pausa entre descargas, caché y corte automático. NASA avisa que
+  algunas fotos de terceros pueden tener restricciones: mira el video antes de publicar.
+- **Música de fondo (opcional)**: pon pistas **libres de derechos** (p. ej. YouTube Studio ->
+  Biblioteca de audio) en `assets/music/` (mp3/wav/m4a). Se elige una por video y baja sola cuando
+  habla la voz. Sin pistas, no se añade música. No incluí ninguna: no puedo escucharlas ni licenciarlas.
+- La fuente Poppins está en `assets/fonts/` (se pasa con `fontsdir`): mismo resultado en tu PC y en GitHub.
+
 ## Experimento de temas y monitoreo (a diario)
 
 Desde el 2026-09-23 la cola rota 4 temas por los 3 horarios (12:00 / 17:00 / 20:00): `animales`
