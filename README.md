@@ -114,6 +114,31 @@ La API oficial de publicación de TikTok exige registrar una app y pasar una aud
    ciertos (la IA puede equivocarse) y corrige o borra el que no te convenza.
    Publicar datos falsos mata el canal. Este es tu único trabajo real.
 
+## Experimento de temas y monitoreo (a diario)
+
+Desde el 2026-09-23 la cola rota 4 temas por los 3 horarios (12:00 / 17:00 / 20:00): `animales`
+(control, lo que más rindió), `psicologia`, `misterio` y `que_pasaria` (¿qué pasaría si…?). Cada
+guion lleva su `tema`, `hook_tipo` y, al publicarse, su `youtube_id` en `data/queue.json`.
+
+**Monitor:** `python src/monitor.py` -> tabla por tema y por tipo de gancho + `data/reporte.md`.
+Setup de 2 minutos en `.env`:
+- `YT_API_KEY`: console.cloud.google.com (mismo proyecto de YouTube) -> APIs y servicios ->
+  Credenciales -> Crear credenciales -> Clave de API -> restringirla a "YouTube Data API v3".
+- `YT_CHANNEL_ID`: en YouTube Studio, la parte de la URL que empieza con `UC...`.
+
+**Reglas de decisión** (las aplica el propio monitor): solo se comparan videos con >= 24 h y hace
+falta n >= 3 por tema. Tema con >= 1,5x las vistas medias del control -> ESCALAR; <= 0,6x ->
+DESCARTAR; en medio -> seguir probando. Con ~1.000 vistas por video el ruido es grande: una
+diferencia chica (menos de 1,5x) no prueba nada. Ojo con dos sesgos: `misterio` tiene los peores
+clips de stock (Pexels casi no tiene material histórico) y las vistas de Shorts incluyen los
+"deslizados" (retención real solo está en Studio).
+
+**Lo que la API pública NO da:** retención (tiempo medio de vista) ni suscriptores por video.
+Mira en Studio, por Short, "Se quedó a ver" y "Suscriptores ganados" en los 2 mejores y 2 peores
+de cada tema. Para automatizarlo hay que añadir los permisos `youtube.readonly` y
+`yt-analytics.readonly` al token (se puede hacer en la próxima renovación semanal del token) y
+activar "YouTube Analytics API" en el proyecto.
+
 ## Video largo semanal (el camino real a monetizar)
 
 Las horas de reproducción de los Shorts **no cuentan** para las 4.000 horas de monetización

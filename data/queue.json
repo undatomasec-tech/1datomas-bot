@@ -1742,7 +1742,111 @@
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "085",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Por qué ves todo lo que acabas de aprender",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "LA VES EN TODAS PARTES",
+    "guion": "Cuando aprendes una palabra nueva, de repente la ves en todas partes. No es casualidad ni destino: se llama ilusión de frecuencia, o efecto Baader-Meinhof. Tu cerebro ya se había cruzado con esa palabra antes, pero no le prestaba atención. Al aprenderla, la marca como importante y empieza a notarla, y luego el sesgo de confirmación te hace creer que aparece más que antes. Así que, la próxima vez que te pase, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Cuando aprendes una palabra nueva, de repente la ves en todas partes.",
+        "keyword_pexels": "person reading book"
+      },
+      {
+        "texto": "No es casualidad ni destino: se llama ilusión de frecuencia, o efecto Baader-Meinhof.",
+        "keyword_pexels": "brain illustration"
+      },
+      {
+        "texto": "Tu cerebro ya se había cruzado con esa palabra antes, pero no le prestaba atención.",
+        "keyword_pexels": "city street crowd"
+      },
+      {
+        "texto": "Al aprenderla, la marca como importante y empieza a notarla, y luego el sesgo de confirmación te hace creer que aparece más que antes.",
+        "keyword_pexels": "woman thinking"
+      },
+      {
+        "texto": "Así que, la próxima vez que te pase, recuerda esto:",
+        "keyword_pexels": "library books"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "091",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "La plaga del baile de 1518",
+    "hook_tipo": "historia",
+    "hook_texto": "LA PLAGA DEL BAILE",
+    "guion": "En mil quinientos dieciocho, cientos de personas empezaron a bailar y no podían parar. Empezó en Estrasburgo, con una mujer que comenzó a bailar en plena calle. En pocas semanas se le unieron decenas de personas; algunos registros hablan de unas cuatrocientas. Las autoridades contrataron músicos, creyendo que bailar los curaría, y empeoró. Nadie sabe qué lo causó. Se habla de estrés extremo o de un hongo en el pan, pero nada está probado. Y así empezó, según los registros:",
+    "segmentos": [
+      {
+        "texto": "En mil quinientos dieciocho, cientos de personas empezaron a bailar y no podían parar.",
+        "keyword_pexels": "old european city street"
+      },
+      {
+        "texto": "Empezó en Estrasburgo, con una mujer que comenzó a bailar en plena calle.",
+        "keyword_pexels": "woman dancing street"
+      },
+      {
+        "texto": "En pocas semanas se le unieron decenas de personas; algunos registros hablan de unas cuatrocientas.",
+        "keyword_pexels": "crowd people dancing"
+      },
+      {
+        "texto": "Las autoridades contrataron músicos, creyendo que bailar los curaría, y empeoró.",
+        "keyword_pexels": "medieval musicians"
+      },
+      {
+        "texto": "Nadie sabe qué lo causó. Se habla de estrés extremo o de un hongo en el pan, pero nada está probado.",
+        "keyword_pexels": "old book manuscript"
+      },
+      {
+        "texto": "Y así empezó, según los registros:",
+        "keyword_pexels": "dancing crowd silhouette"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "097",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasaría si la Luna desapareciera?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿Y SI DESAPARECE LA LUNA?",
+    "guion": "¿Qué pasaría si la Luna desapareciera mañana? Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol. Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados. Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si la Luna desapareciera mañana?",
+        "keyword_pexels": "full moon night sky"
+      },
+      {
+        "texto": "Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol.",
+        "keyword_pexels": "ocean tide waves"
+      },
+      {
+        "texto": "Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados.",
+        "keyword_pexels": "dark forest night"
+      },
+      {
+        "texto": "Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica.",
+        "keyword_pexels": "earth from space"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "moon closeup"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "id": "077",
@@ -1774,38 +1878,107 @@
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
-    "titulo": "El desierto más grande está hecho de hielo",
-    "guion": "El desierto más grande del mundo está cubierto de hielo. Es la Antártida, y mide una vez y media el tamaño del Sahara. Un desierto no se define por el calor, sino por lo poco que llueve o nieva. En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta. Así que, cuando alguien te hable de desiertos, recuerda esto:",
+    "id": "086",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Valoras más lo que armas tú mismo",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL EFECTO IKEA",
+    "guion": "Valoras más lo que armas tú mismo, aunque te quede torcido. Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas. Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más. Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles. Así que, cuando armes algo, recuerda esto:",
     "segmentos": [
       {
-        "texto": "El desierto más grande del mundo está cubierto de hielo.",
-        "keyword_pexels": "antarctica ice landscape"
+        "texto": "Valoras más lo que armas tú mismo, aunque te quede torcido.",
+        "keyword_pexels": "assembling furniture"
       },
       {
-        "texto": "Es la Antártida, y mide una vez y media el tamaño del Sahara.",
-        "keyword_pexels": "antarctica glacier snow"
+        "texto": "Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas.",
+        "keyword_pexels": "furniture assembly instructions"
       },
       {
-        "texto": "Un desierto no se define por el calor, sino por lo poco que llueve o nieva.",
-        "keyword_pexels": "sahara desert dunes"
+        "texto": "Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más.",
+        "keyword_pexels": "man building wooden"
       },
       {
-        "texto": "En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta.",
-        "keyword_pexels": "snow blizzard polar"
+        "texto": "Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles.",
+        "keyword_pexels": "cooking kitchen homemade"
       },
       {
-        "texto": "Así que, cuando alguien te hable de desiertos, recuerda esto:",
-        "keyword_pexels": "antarctica aerial ice"
+        "texto": "Así que, cuando armes algo, recuerda esto:",
+        "keyword_pexels": "workshop tools"
       }
     ],
-    "hashtags": "#curiosidades #geografia #datoscuriosos #shorts #naturaleza",
-    "id": "073",
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "092",
     "estado": "pendiente",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "EL DESIERTO MÁS GRANDE ES DE HIELO"
+    "tema": "misterio",
+    "titulo": "El libro que nadie puede leer",
+    "hook_tipo": "historia",
+    "hook_texto": "EL LIBRO SIN TRADUCCIÓN",
+    "guion": "Existe un libro de seiscientos años que nadie ha podido leer. Se llama el manuscrito Voynich, y está lleno de plantas que nadie logra identificar, diagramas extraños y un alfabeto desconocido. Se ha estudiado durante más de un siglo, incluso por criptógrafos que descifraron códigos en la Segunda Guerra Mundial. Podría ser un idioma perdido, un código, o incluso una farsa muy elaborada. Hoy se guarda en la Universidad de Yale. Así que, si crees que lo sabes todo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Existe un libro de seiscientos años que nadie ha podido leer.",
+        "keyword_pexels": "ancient manuscript book"
+      },
+      {
+        "texto": "Se llama el manuscrito Voynich, y está lleno de plantas que nadie logra identificar, diagramas extraños y un alfabeto desconocido.",
+        "keyword_pexels": "old book pages illustrations"
+      },
+      {
+        "texto": "Se ha estudiado durante más de un siglo, incluso por criptógrafos que descifraron códigos en la Segunda Guerra Mundial.",
+        "keyword_pexels": "codebreaker cipher"
+      },
+      {
+        "texto": "Podría ser un idioma perdido, un código, o incluso una farsa muy elaborada. Hoy se guarda en la Universidad de Yale.",
+        "keyword_pexels": "university library"
+      },
+      {
+        "texto": "Así que, si crees que lo sabes todo, recuerda esto:",
+        "keyword_pexels": "old library dark"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "098",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasaría si nunca durmieras?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿Y SI NO DUERMES?",
+    "guion": "¿Qué pasaría si dejaras de dormir por completo? Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol. Tras unos tres días empiezan los microsueños y las alucinaciones. En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si dejaras de dormir por completo?",
+        "keyword_pexels": "tired person night"
+      },
+      {
+        "texto": "Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol.",
+        "keyword_pexels": "person yawning desk"
+      },
+      {
+        "texto": "Tras unos tres días empiezan los microsueños y las alucinaciones.",
+        "keyword_pexels": "blurry vision lights"
+      },
+      {
+        "texto": "En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención.",
+        "keyword_pexels": "clock time night"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "bed sleeping"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "id": "078",
@@ -1837,7 +2010,107 @@
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "087",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "El placebo funciona aunque sepas que lo es",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "PLACEBO SIN ENGAÑO",
+    "guion": "El placebo puede funcionar incluso cuando sabes que es un placebo. En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina. Aun así, mejoraron más que quienes no recibieron nada. Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El placebo puede funcionar incluso cuando sabes que es un placebo.",
+        "keyword_pexels": "pills medicine"
+      },
+      {
+        "texto": "En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina.",
+        "keyword_pexels": "doctor patient consultation"
+      },
+      {
+        "texto": "Aun así, mejoraron más que quienes no recibieron nada.",
+        "keyword_pexels": "hospital clinic"
+      },
+      {
+        "texto": "Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente.",
+        "keyword_pexels": "brain scan"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "pills hand"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "093",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "La computadora de hace 2.000 años",
+    "hook_tipo": "historia",
+    "hook_texto": "LA COMPUTADORA ANTIGUA",
+    "guion": "Hace dos mil años existió una especie de computadora, y la encontraron en un naufragio. Se llama el mecanismo de Anticitera: una máquina de bronce con decenas de engranajes que predecía eclipses y los movimientos del Sol y la Luna. La encontraron en mil novecientos uno, en un barco romano hundido cerca de una isla griega. Hasta donde se sabe, no vuelve a aparecer algo parecido hasta más de mil años después. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Hace dos mil años existió una especie de computadora, y la encontraron en un naufragio.",
+        "keyword_pexels": "ancient bronze gears"
+      },
+      {
+        "texto": "Se llama el mecanismo de Anticitera: una máquina de bronce con decenas de engranajes que predecía eclipses y los movimientos del Sol y la Luna.",
+        "keyword_pexels": "gears mechanism clockwork"
+      },
+      {
+        "texto": "La encontraron en mil novecientos uno, en un barco romano hundido cerca de una isla griega.",
+        "keyword_pexels": "shipwreck underwater"
+      },
+      {
+        "texto": "Hasta donde se sabe, no vuelve a aparecer algo parecido hasta más de mil años después.",
+        "keyword_pexels": "ancient greece ruins"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "astronomy stars night sky"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "099",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasa si caes en un agujero negro?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "CAER EN UN AGUJERO NEGRO",
+    "guion": "¿Qué pasaría si cayeras en un agujero negro? En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti. Los físicos lo llaman espaguetización. En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio. Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si cayeras en un agujero negro?",
+        "keyword_pexels": "black hole space"
+      },
+      {
+        "texto": "En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti.",
+        "keyword_pexels": "galaxy space stars"
+      },
+      {
+        "texto": "Los físicos lo llaman espaguetización.",
+        "keyword_pexels": "spaghetti pasta"
+      },
+      {
+        "texto": "En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio.",
+        "keyword_pexels": "nebula space"
+      },
+      {
+        "texto": "Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
+        "keyword_pexels": "astronaut space"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "titulo": "La medusa que puede volver a ser bebé",
@@ -1869,38 +2142,107 @@
     "estado": "pendiente",
     "hook_tipo": "contradiccion",
     "hook_texto": "LA MEDUSA INMORTAL",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
-    "titulo": "¿A qué huele el espacio?",
-    "guion": "Según los astronautas, el espacio huele a carne a la parrilla. Y no debería oler a nada, porque en el vacío no hay aire. Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado. Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto. Y así es como describen el olor del espacio:",
+    "id": "088",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Solo recuerdas el mejor momento y el final",
+    "hook_tipo": "mito",
+    "hook_texto": "SOLO RECUERDAS EL FINAL",
+    "guion": "No recuerdas cuánto duró algo, solo su mejor momento y su final. Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman. En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría. Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película. Así que, cuando algo termine, recuerda esto:",
     "segmentos": [
       {
-        "texto": "Según los astronautas, el espacio huele a carne a la parrilla.",
-        "keyword_pexels": "astronaut spacewalk"
+        "texto": "No recuerdas cuánto duró algo, solo su mejor momento y su final.",
+        "keyword_pexels": "person remembering"
       },
       {
-        "texto": "Y no debería oler a nada, porque en el vacío no hay aire.",
-        "keyword_pexels": "space vacuum earth orbit"
+        "texto": "Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman.",
+        "keyword_pexels": "psychology lab"
       },
       {
-        "texto": "Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado.",
-        "keyword_pexels": "space station astronaut"
+        "texto": "En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría.",
+        "keyword_pexels": "ice cold water hand"
       },
       {
-        "texto": "Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto.",
-        "keyword_pexels": "astronaut suit closeup"
+        "texto": "Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película.",
+        "keyword_pexels": "cinema movie theater"
       },
       {
-        "texto": "Y así es como describen el olor del espacio:",
-        "keyword_pexels": "astronaut floating space"
+        "texto": "Así que, cuando algo termine, recuerda esto:",
+        "keyword_pexels": "sunset ending"
       }
     ],
-    "hashtags": "#curiosidades #espacio #datoscuriosos #shorts #astronomia",
-    "id": "062",
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "094",
     "estado": "pendiente",
-    "hook_tipo": "pregunta",
-    "hook_texto": "EL ESPACIO TIENE OLOR"
+    "tema": "misterio",
+    "titulo": "La explosión de Siberia que aplanó un bosque",
+    "hook_tipo": "cifra",
+    "hook_texto": "EXPLOTÓ SOBRE SIBERIA",
+    "guion": "En mil novecientos ocho, algo explotó en Siberia y derribó unos ochenta millones de árboles. Fue el evento de Tunguska: una explosión sobre un bosque remoto que aplanó árboles en unos dos mil kilómetros cuadrados. Se registró en estaciones sísmicas lejanas, pero nunca se encontró un cráter. La explicación más aceptada es que un asteroide o un cometa explotó en el aire, antes de tocar el suelo. Y esto es lo que pasó, según los científicos:",
+    "segmentos": [
+      {
+        "texto": "En mil novecientos ocho, algo explotó en Siberia y derribó unos ochenta millones de árboles.",
+        "keyword_pexels": "siberia forest"
+      },
+      {
+        "texto": "Fue el evento de Tunguska: una explosión sobre un bosque remoto que aplanó árboles en unos dos mil kilómetros cuadrados.",
+        "keyword_pexels": "forest fallen trees"
+      },
+      {
+        "texto": "Se registró en estaciones sísmicas lejanas, pero nunca se encontró un cráter.",
+        "keyword_pexels": "seismograph earthquake"
+      },
+      {
+        "texto": "La explicación más aceptada es que un asteroide o un cometa explotó en el aire, antes de tocar el suelo.",
+        "keyword_pexels": "asteroid space"
+      },
+      {
+        "texto": "Y esto es lo que pasó, según los científicos:",
+        "keyword_pexels": "explosion sky clouds"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "100",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "Si el Sol se apagara, tardarías 8 minutos en notarlo",
+    "hook_tipo": "cifra",
+    "hook_texto": "8 MINUTOS SIN SOL",
+    "guion": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos. Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad. Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían. Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo. Así que, mañana cuando salga el Sol, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos.",
+        "keyword_pexels": "sun sunset sky"
+      },
+      {
+        "texto": "Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad.",
+        "keyword_pexels": "sun space closeup"
+      },
+      {
+        "texto": "Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían.",
+        "keyword_pexels": "earth from space dark"
+      },
+      {
+        "texto": "Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo.",
+        "keyword_pexels": "deep ocean underwater"
+      },
+      {
+        "texto": "Así que, mañana cuando salga el Sol, recuerda esto:",
+        "keyword_pexels": "sunrise morning"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "id": "079",
@@ -1932,7 +2274,107 @@
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "089",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Este video te va a hacer bostezar",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿YA BOSTEZASTE?",
+    "guion": "Este video puede hacerte bostezar, y no es casualidad. El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él. Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos. También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Este video puede hacerte bostezar, y no es casualidad.",
+        "keyword_pexels": "person yawning"
+      },
+      {
+        "texto": "El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él.",
+        "keyword_pexels": "yawn closeup face"
+      },
+      {
+        "texto": "Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos.",
+        "keyword_pexels": "friends together talking"
+      },
+      {
+        "texto": "También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño.",
+        "keyword_pexels": "dog yawning"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "sleepy person bed"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "095",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "El barco fantasma sin tripulación",
+    "hook_tipo": "historia",
+    "hook_texto": "EL BARCO FANTASMA",
+    "guion": "Encontraron un barco en perfecto estado, pero sin nadie a bordo. Era el Mary Celeste, en mil ochocientos setenta y dos, a la deriva. Tenía comida y agua para meses, pero faltaban el bote salvavidas y las diez personas a bordo, entre ellas una mujer y una niña. Nunca los volvieron a ver. Se habló de piratas y monstruos, pero una hipótesis es que temieron una explosión y abandonaron el barco. Y esta es la historia del barco fantasma:",
+    "segmentos": [
+      {
+        "texto": "Encontraron un barco en perfecto estado, pero sin nadie a bordo.",
+        "keyword_pexels": "ghost ship sea fog"
+      },
+      {
+        "texto": "Era el Mary Celeste, en mil ochocientos setenta y dos, a la deriva.",
+        "keyword_pexels": "old sailing ship ocean"
+      },
+      {
+        "texto": "Tenía comida y agua para meses, pero faltaban el bote salvavidas y las diez personas a bordo, entre ellas una mujer y una niña.",
+        "keyword_pexels": "sailing ship deck"
+      },
+      {
+        "texto": "Nunca los volvieron a ver. Se habló de piratas y monstruos, pero una hipótesis es que temieron una explosión y abandonaron el barco.",
+        "keyword_pexels": "lifeboat sea storm"
+      },
+      {
+        "texto": "Y esta es la historia del barco fantasma:",
+        "keyword_pexels": "ocean waves dark"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "101",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Y si desaparecieran las abejas?",
+    "hook_tipo": "mito",
+    "hook_texto": "¿Y SI NO HAY ABEJAS?",
+    "guion": "¿Qué pasaría si desaparecieran todas las abejas? No, no moriríamos de hambre en unos años, como dice el mito. Cereales como el arroz, el trigo y el maíz se polinizan con el viento. Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si desaparecieran todas las abejas?",
+        "keyword_pexels": "bee flower"
+      },
+      {
+        "texto": "No, no moriríamos de hambre en unos años, como dice el mito.",
+        "keyword_pexels": "bees beehive"
+      },
+      {
+        "texto": "Cereales como el arroz, el trigo y el maíz se polinizan con el viento.",
+        "keyword_pexels": "wheat field wind"
+      },
+      {
+        "texto": "Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara.",
+        "keyword_pexels": "fruit market colorful"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "honey bee closeup"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "id": "080",
@@ -1964,7 +2406,171 @@
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "090",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Tu memoria te miente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "TU MEMORIA MIENTE",
+    "guion": "Tu memoria no es una grabación: es una reconstrucción. Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco. La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió. Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido. Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
+    "segmentos": [
+      {
+        "texto": "Tu memoria no es una grabación: es una reconstrucción.",
+        "keyword_pexels": "old photographs memories"
+      },
+      {
+        "texto": "Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco.",
+        "keyword_pexels": "brain neurons"
+      },
+      {
+        "texto": "La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió.",
+        "keyword_pexels": "shopping mall people"
+      },
+      {
+        "texto": "Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido.",
+        "keyword_pexels": "board game monopoly"
+      },
+      {
+        "texto": "Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
+        "keyword_pexels": "person thinking window"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "096",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "Un templo 6.000 años antes que Stonehenge",
+    "hook_tipo": "cifra",
+    "hook_texto": "ANTES QUE STONEHENGE",
+    "guion": "Construyeron un templo de piedra seis mil años antes que Stonehenge, y nadie sabe para qué. Se llama Göbekli Tepe, está en el sureste de Turquía y tiene pilares de más de cinco metros, tallados con zorros, serpientes y aves. Lo levantaron cazadores-recolectores, antes de que existiera la agricultura. Eso cambió lo que creíamos: que primero vino la agricultura y luego los templos. Y después de siglos de uso, lo enterraron a propósito. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Construyeron un templo de piedra seis mil años antes que Stonehenge, y nadie sabe para qué.",
+        "keyword_pexels": "ancient stone pillars ruins"
+      },
+      {
+        "texto": "Se llama Göbekli Tepe, está en el sureste de Turquía y tiene pilares de más de cinco metros, tallados con zorros, serpientes y aves.",
+        "keyword_pexels": "turkey archaeological site"
+      },
+      {
+        "texto": "Lo levantaron cazadores-recolectores, antes de que existiera la agricultura.",
+        "keyword_pexels": "stone carving ancient"
+      },
+      {
+        "texto": "Eso cambió lo que creíamos: que primero vino la agricultura y luego los templos. Y después de siglos de uso, lo enterraron a propósito.",
+        "keyword_pexels": "archaeology excavation"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "desert landscape ruins"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "102",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasa si la Tierra deja de girar?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "SI LA TIERRA SE DETIENE",
+    "guion": "¿Qué pasaría si la Tierra dejara de girar de golpe? En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora. Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera. Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
+        "keyword_pexels": "earth planet space"
+      },
+      {
+        "texto": "En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora.",
+        "keyword_pexels": "earth rotation timelapse"
+      },
+      {
+        "texto": "Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera.",
+        "keyword_pexels": "tsunami wave ocean"
+      },
+      {
+        "texto": "Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos.",
+        "keyword_pexels": "desert heat sun"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "night sky stars timelapse"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "titulo": "El desierto más grande está hecho de hielo",
+    "guion": "El desierto más grande del mundo está cubierto de hielo. Es la Antártida, y mide una vez y media el tamaño del Sahara. Un desierto no se define por el calor, sino por lo poco que llueve o nieva. En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta. Así que, cuando alguien te hable de desiertos, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El desierto más grande del mundo está cubierto de hielo.",
+        "keyword_pexels": "antarctica ice landscape"
+      },
+      {
+        "texto": "Es la Antártida, y mide una vez y media el tamaño del Sahara.",
+        "keyword_pexels": "antarctica glacier snow"
+      },
+      {
+        "texto": "Un desierto no se define por el calor, sino por lo poco que llueve o nieva.",
+        "keyword_pexels": "sahara desert dunes"
+      },
+      {
+        "texto": "En el interior de la Antártida caen apenas unos cincuenta milímetros al año, y para ser desierto basta con menos de doscientos cincuenta.",
+        "keyword_pexels": "snow blizzard polar"
+      },
+      {
+        "texto": "Así que, cuando alguien te hable de desiertos, recuerda esto:",
+        "keyword_pexels": "antarctica aerial ice"
+      }
+    ],
+    "hashtags": "#curiosidades #geografia #datoscuriosos #shorts #naturaleza",
+    "id": "073",
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL DESIERTO MÁS GRANDE ES DE HIELO",
+    "tema": "ciencia"
+  },
+  {
+    "titulo": "¿A qué huele el espacio?",
+    "guion": "Según los astronautas, el espacio huele a carne a la parrilla. Y no debería oler a nada, porque en el vacío no hay aire. Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado. Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto. Y así es como describen el olor del espacio:",
+    "segmentos": [
+      {
+        "texto": "Según los astronautas, el espacio huele a carne a la parrilla.",
+        "keyword_pexels": "astronaut spacewalk"
+      },
+      {
+        "texto": "Y no debería oler a nada, porque en el vacío no hay aire.",
+        "keyword_pexels": "space vacuum earth orbit"
+      },
+      {
+        "texto": "Pero al volver a la estación tras una caminata espacial, notan un aroma a metal quemado.",
+        "keyword_pexels": "space station astronaut"
+      },
+      {
+        "texto": "Se cree que son moléculas que quedan pegadas al traje. Muy pocas personas en la historia han olido esto.",
+        "keyword_pexels": "astronaut suit closeup"
+      },
+      {
+        "texto": "Y así es como describen el olor del espacio:",
+        "keyword_pexels": "astronaut floating space"
+      }
+    ],
+    "hashtags": "#curiosidades #espacio #datoscuriosos #shorts #astronomia",
+    "id": "062",
+    "estado": "pendiente",
+    "hook_tipo": "pregunta",
+    "hook_texto": "EL ESPACIO TIENE OLOR",
+    "tema": "espacio"
   },
   {
     "titulo": "Tus días se están alargando",
@@ -1995,7 +2601,8 @@
     "id": "075",
     "estado": "pendiente",
     "hook_tipo": "contradiccion",
-    "hook_texto": "LOS DÍAS SE ALARGAN"
+    "hook_texto": "LOS DÍAS SE ALARGAN",
+    "tema": "espacio"
   },
   {
     "titulo": "El único animal que hace popó cuadrado",
@@ -2027,7 +2634,8 @@
     "estado": "pendiente",
     "hook_tipo": "cifra",
     "hook_texto": "POPÓ EN FORMA DE CUBO",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
     "id": "081",
@@ -2059,7 +2667,8 @@
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
     "titulo": "El plátano es una baya, la fresa no",
@@ -2090,7 +2699,8 @@
     "id": "060",
     "estado": "pendiente",
     "hook_tipo": "contradiccion",
-    "hook_texto": "EL PLÁTANO ES UNA BAYA"
+    "hook_texto": "EL PLÁTANO ES UNA BAYA",
+    "tema": "ciencia"
   },
   {
     "id": "082",
@@ -2122,7 +2732,8 @@
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
     "titulo": "Las nutrias duermen de la mano",
@@ -2154,7 +2765,8 @@
     "estado": "pendiente",
     "hook_tipo": "cifra",
     "hook_texto": "DUERMEN DE LA MANO",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
     "id": "083",
@@ -2186,7 +2798,8 @@
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
     "titulo": "Las mariposas saborean con las patas",
@@ -2218,7 +2831,8 @@
     "estado": "pendiente",
     "hook_tipo": "cifra",
     "hook_texto": "SABOREAN CON LAS PATAS",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
     "id": "084",
@@ -2250,7 +2864,8 @@
       }
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
     "titulo": "¿Cómo se llama un grupo de flamencos?",
@@ -2282,7 +2897,8 @@
     "estado": "pendiente",
     "hook_tipo": "pregunta",
     "hook_texto": "¿CÓMO SE LLAMA UN GRUPO DE FLAMENCOS?",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
   },
   {
     "titulo": "Más partidas de ajedrez que átomos",
@@ -2313,6 +2929,7 @@
     "id": "072",
     "estado": "pendiente",
     "hook_tipo": "escala",
-    "hook_texto": "MÁS PARTIDAS QUE ÁTOMOS"
+    "hook_texto": "MÁS PARTIDAS QUE ÁTOMOS",
+    "tema": "ciencia"
   }
 ]

@@ -85,7 +85,7 @@ def main(publicar: bool = True):
         youtube_ok = False
         try:
             from upload_youtube import subir_youtube
-            subir_youtube(mp4, guion["titulo"], descripcion, tags)
+            guion["youtube_id"] = subir_youtube(mp4, guion["titulo"], descripcion, tags)
             youtube_ok = True
         except Exception as e:
             print(f"[main] YouTube fallo: {e}")
