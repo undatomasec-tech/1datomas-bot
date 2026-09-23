@@ -112,7 +112,7 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
         for p in partes:
             f.write("file '" + os.path.abspath(p).replace(chr(92), "/") + "'\n")
     ass = os.path.join(workdir, "subs.ass")
-    escribir_ass(ass, palabras_srt(srt), W, H, dur_audio, cap_size=66, cap_marginv=95, mayus=False,
+    escribir_ass(ass, palabras_srt(srt), W, H, dur_audio, cap_size=94, cap_marginv=100, mayus=False,
                  max_palabras=5, max_chars=32)
     ass_ff = ass.replace("\\", "/")
     filtro = (

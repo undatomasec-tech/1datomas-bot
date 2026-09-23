@@ -194,7 +194,7 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
     # El CTA va sin audio para no romper el loop, y arriba de la zona que tapa la interfaz de Shorts.
     ass = os.path.join(workdir, "subs.ass")
     escribir_ass(
-        ass, palabras_srt(srt), W, H, dur_audio, cap_size=92, cap_marginv=470, hook_size=150, cta_size=62,
+        ass, palabras_srt(srt), W, H, dur_audio, cap_size=132, cap_marginv=470, hook_size=190, cta_size=86,
         hook_texto=(guion.get("hook_texto") or "").strip().upper() or None, hook_fin=HOOK_SEGUNDOS,
         cta_texto=guion.get("cta_texto") or CTA_TEXTO, cta_ini=max(dur_audio - CTA_SEGUNDOS, 0),
         cta_marginv=290)
