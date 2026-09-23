@@ -187,6 +187,9 @@ pipeline, pensado como embudo: **los Shorts atraen, el video largo convierte**.
   cron-job.org (mismo método que `daily.yml`, endpoint `.../workflows/long.yml/dispatches`).
   Ritmo sugerido: 1 a 2 por semana.
 - Probar sin publicar: `python src/main_long.py --solo-video`.
+- **Visibilidad:** el workflow pide `privacidad` (por defecto `unlisted`): se sube como "no listado", lo revisas en Studio y lo
+  pasas a Público a mano. Si lo disparas desde cron-job.org sin ese campo también queda no listado; para publicar directo
+  envía `{"ref":"master","inputs":{"privacidad":"public"}}`.
 - **Paso manual tras cada publicación** (no existe API): en YouTube Studio abre 3 a 5 Shorts
   del mismo tema -> "Video relacionado" -> elige el video largo. Requiere funciones avanzadas
   (verificación por teléfono) en el canal. El bot te avisa por Telegram cuando sube uno.

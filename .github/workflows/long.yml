@@ -5,7 +5,13 @@
 name: Video largo 1Dato+
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      privacidad:
+        description: "Visibilidad del video en YouTube (no listado = solo quien tenga el enlace)"
+        type: choice
+        options: [unlisted, public, private]
+        default: unlisted
 
 permissions:
   contents: write
@@ -46,6 +52,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PRIVACIDAD: ${{ inputs.privacidad || 'unlisted' }}
         run: python src/main_long.py
 
       - name: Guardar estado de la cola larga

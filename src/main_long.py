@@ -55,8 +55,10 @@ def main(publicar: bool = True):
     from upload_youtube import subir_youtube
     tags = [h.strip("#") for h in guion["hashtags"].split()]
     try:
-        video_id = subir_youtube(mp4, guion["titulo"], guion["descripcion"], tags,
-                                 short=False, miniatura=miniatura)
+        # Por seguridad el valor por defecto es 'unlisted': se revisa el video y se pasa a publico desde Studio
+        # (o se dispara el workflow con privacidad=public).
+        video_id = subir_youtube(mp4, guion["titulo"], guion["descripcion"], tags, short=False,
+                                 miniatura=miniatura, privacidad=os.environ.get("PRIVACIDAD") or "unlisted")
     except Exception as e:
         print(f"[largo] YouTube fallo: {e}")
         sys.exit(1)
