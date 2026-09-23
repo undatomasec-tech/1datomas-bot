@@ -11,7 +11,7 @@ import subprocess
 from build_video import (
     _buscar_clips_pexels, _duracion, _duraciones_por_segmento, _parse_srt, _verificar_video,
 )
-from fx import FONTS_DIR, GRADE, cadena_video, escribir_ass, palabras_srt
+from fx import FONTS_DIR, GRADE, cadena_video, elegir_musica, escribir_ass, mezcla_audio, palabras_srt
 from media import buscar_imagenes
 
 W, H = 1920, 1080
@@ -120,10 +120,14 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
         f"[0:v]tpad=stop_mode=clone:stop_duration=2,{GRADE},format=yuv420p,"
         f"subtitles=filename={ass_ff}:fontsdir={FONTS_DIR}[vs];"
         f"[1:v]scale=110:-1[wm];[vs][wm]overlay=W-w-30:30[vfinal]")
+    musica = elegir_musica(guion["id"])   # opcional: assets/music, baja sola cuando habla la voz
+    if musica:
+        filtro += ";" + mezcla_audio(2, 3)
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista,
          "-i", "assets/watermark.png", "-i", mp3,
-         "-filter_complex", filtro, "-map", "[vfinal]", "-map", "2:a",
+         *(["-stream_loop", "-1", "-i", musica] if musica else []),
+         "-filter_complex", filtro, "-map", "[vfinal]", "-map", "[aout]" if musica else "2:a",
          "-t", str(dur_audio + 0.1),
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6000k", "-bufsize", "12000k",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", salida],
