@@ -136,8 +136,12 @@ Todo está en `src/fx.py` (efectos) y `src/media.py` (imágenes reales):
 
 ## Experimento de temas y monitoreo (a diario)
 
-Desde el 2026-09-23 la cola rota 4 temas por los 3 horarios (12:00 / 17:00 / 20:00): `animales`
-(control, lo que más rindió), `psicologia`, `misterio` y `que_pasaria` (¿qué pasaría si…?). Cada
+Desde el 2026-09-23 la cola rota 5 temas por los 3 horarios (12:00 / 17:00 / 20:00): `animales`
+(control, lo que más rindió), `mascotas`, `cuerpo`, `psicologia` y `que_pasaria` (¿qué pasaría si…?).
+`mascotas` y `cuerpo` se añadieron tras ver el top real de vidIQ (15 Shorts en español de curiosidades,
+2,2-7,7 M de vistas: 8 de 15 de animales, sobre todo mascotas, y 4 de "cosas raras del cuerpo"; ninguno de
+misterios ni psicología). `misterio` quedó al final de la cola. Patrón de títulos de ese top: cortos, "Cosas
+raras que…", preguntas, números y "este/estos". Cada
 guion lleva su `tema`, `hook_tipo` y, al publicarse, su `youtube_id` en `data/queue.json`.
 
 **Monitor:** `python src/monitor.py` -> tabla por tema y por tipo de gancho + `data/reporte.md`.

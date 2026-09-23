@@ -1748,6 +1748,105 @@
     "fecha": "2026-09-23T17:02"
   },
   {
+    "id": "077",
+    "estado": "pendiente",
+    "titulo": "Los brazos del pulpo piensan solos",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "SUS BRAZOS PIENSAN SOLOS",
+    "guion": "Cada brazo de un pulpo puede pensar por su cuenta. Casi dos tercios de sus neuronas no están en la cabeza, sino repartidas por los ocho brazos. Por eso un brazo puede explorar una grieta, probar lo que encuentra y reaccionar sin esperar órdenes del cerebro. Incluso un brazo cortado puede seguir reaccionando durante un rato. Es como tener ocho ayudantes con cerebro propio. Así que, la próxima vez que veas un pulpo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Cada brazo de un pulpo puede pensar por su cuenta.",
+        "keyword_pexels": "octopus tentacles"
+      },
+      {
+        "texto": "Casi dos tercios de sus neuronas no están en la cabeza, sino repartidas por los ocho brazos.",
+        "keyword_pexels": "octopus arm rocks crevice"
+      },
+      {
+        "texto": "Por eso un brazo puede explorar una grieta, probar lo que encuentra y reaccionar sin esperar órdenes del cerebro.",
+        "keyword_pexels": "octopus swimming reef"
+      },
+      {
+        "texto": "Incluso un brazo cortado puede seguir reaccionando durante un rato. Es como tener ocho ayudantes con cerebro propio.",
+        "keyword_pexels": "octopus closeup eye"
+      },
+      {
+        "texto": "Así que, la próxima vez que veas un pulpo, recuerda esto:",
+        "keyword_pexels": "octopus underwater"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "103",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Tu gato no puede saborear lo dulce",
+    "hook_tipo": "cifra",
+    "hook_texto": "NO SABOREA LO DULCE",
+    "guion": "Tu gato no puede saborear lo dulce. Los gatos perdieron un gen que se necesita para detectar el sabor dulce, así que un pastel para ellos no sabe a nada especial. La razón está en su evolución: son carnívoros estrictos y no necesitaban distinguir azúcares. En cambio, sí detectan el amargo y el umami, que les ayudan a reconocer la carne. Así que, la próxima vez que tu gato ignore tu postre, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu gato no puede saborear lo dulce.",
+        "keyword_pexels": "cat closeup"
+      },
+      {
+        "texto": "Los gatos perdieron un gen que se necesita para detectar el sabor dulce, así que un pastel para ellos no sabe a nada especial.",
+        "keyword_pexels": "cat looking food"
+      },
+      {
+        "texto": "La razón está en su evolución: son carnívoros estrictos y no necesitaban distinguir azúcares.",
+        "keyword_pexels": "cake dessert"
+      },
+      {
+        "texto": "En cambio, sí detectan el amargo y el umami, que les ayudan a reconocer la carne.",
+        "keyword_pexels": "cat eating"
+      },
+      {
+        "texto": "Así que, la próxima vez que tu gato ignore tu postre, recuerda esto:",
+        "keyword_pexels": "cat sleeping"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "109",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Naciste con más huesos de los que tienes",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "NACISTE CON MÁS HUESOS",
+    "guion": "Naciste con más huesos de los que tienes ahora. Un bebé nace con unos trescientos huesos, y un adulto tiene doscientos seis. No se pierden: muchos huesos pequeños se fusionan mientras creces. El cráneo de un recién nacido tiene placas separadas que se unen con los años, y por eso su cabeza puede deformarse un poco al nacer. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Naciste con más huesos de los que tienes ahora.",
+        "keyword_pexels": "skeleton anatomy"
+      },
+      {
+        "texto": "Un bebé nace con unos trescientos huesos, y un adulto tiene doscientos seis.",
+        "keyword_pexels": "baby newborn"
+      },
+      {
+        "texto": "No se pierden: muchos huesos pequeños se fusionan mientras creces.",
+        "keyword_pexels": "xray bones"
+      },
+      {
+        "texto": "El cráneo de un recién nacido tiene placas separadas que se unen con los años, y por eso su cabeza puede deformarse un poco al nacer.",
+        "keyword_pexels": "baby head"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "human skeleton"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
     "id": "085",
     "estado": "pendiente",
     "tema": "psicologia",
@@ -1779,6 +1878,879 @@
     ],
     "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
     "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "097",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasaría si la Luna desapareciera?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿Y SI DESAPARECE LA LUNA?",
+    "guion": "¿Qué pasaría si la Luna desapareciera mañana? Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol. Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados. Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si la Luna desapareciera mañana?",
+        "keyword_pexels": "full moon night sky",
+        "imagen": "nasa:full moon"
+      },
+      {
+        "texto": "Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol.",
+        "keyword_pexels": "ocean tide waves"
+      },
+      {
+        "texto": "Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados.",
+        "keyword_pexels": "dark forest night"
+      },
+      {
+        "texto": "Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica.",
+        "keyword_pexels": "earth from space",
+        "imagen": "nasa:earth moon"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "moon closeup",
+        "imagen": "nasa:moon"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "id": "078",
+    "estado": "pendiente",
+    "titulo": "El pingüino que propone con una piedra",
+    "hook_tipo": "cifra",
+    "hook_texto": "PROPONE MATRIMONIO CON UNA PIEDRA",
+    "guion": "Un pingüino le propone matrimonio a su pareja con una piedra. Ocurre en especies como el pingüino de Adelia y el papúa: el macho busca la piedra más bonita y la deja a los pies de la hembra. Si ella la acepta, la usa para construir el nido. Y las piedras son tan valiosas que algunos las roban del nido de los vecinos. Amor, sí, pero también un poco de crimen. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Un pingüino le propone matrimonio a su pareja con una piedra.",
+        "keyword_pexels": "penguin"
+      },
+      {
+        "texto": "Ocurre en especies como el pingüino de Adelia y el papúa: el macho busca la piedra más bonita y la deja a los pies de la hembra.",
+        "keyword_pexels": "penguins antarctica rocks"
+      },
+      {
+        "texto": "Si ella la acepta, la usa para construir el nido.",
+        "keyword_pexels": "penguin nest"
+      },
+      {
+        "texto": "Y las piedras son tan valiosas que algunos las roban del nido de los vecinos. Amor, sí, pero también un poco de crimen.",
+        "keyword_pexels": "penguin colony"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "penguin couple"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "104",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Ronronear no siempre significa felicidad",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "RONRONEAR NO ES FELICIDAD",
+    "guion": "Tu gato también ronronea cuando está asustado o herido. Ronronear no siempre significa felicidad: también lo hacen con miedo, dolor o enfermedad, como una forma de calmarse. Su ronroneo vibra entre veinticinco y ciento cincuenta veces por segundo. Algunos investigadores creen que esas frecuencias podrían ayudar a sanar huesos, aunque aún no está probado. Así que, cuando tu gato ronronee, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu gato también ronronea cuando está asustado o herido.",
+        "keyword_pexels": "cat purring"
+      },
+      {
+        "texto": "Ronronear no siempre significa felicidad: también lo hacen con miedo, dolor o enfermedad, como una forma de calmarse.",
+        "keyword_pexels": "cat lying down"
+      },
+      {
+        "texto": "Su ronroneo vibra entre veinticinco y ciento cincuenta veces por segundo.",
+        "keyword_pexels": "cat closeup face"
+      },
+      {
+        "texto": "Algunos investigadores creen que esas frecuencias podrían ayudar a sanar huesos, aunque aún no está probado.",
+        "keyword_pexels": "veterinarian cat"
+      },
+      {
+        "texto": "Así que, cuando tu gato ronronee, recuerda esto:",
+        "keyword_pexels": "cat owner petting"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "110",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Tu corazón late 100.000 veces al día",
+    "hook_tipo": "cifra",
+    "hook_texto": "100.000 LATIDOS AL DÍA",
+    "guion": "Tu corazón late unas cien mil veces al día. En una vida larga, eso puede superar los tres mil millones de latidos. Bombea unos siete mil litros de sangre cada día, sin un solo minuto de descanso. Y lo hace sin que tú se lo pidas. Así que, cuando sientas tu pulso, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu corazón late unas cien mil veces al día.",
+        "keyword_pexels": "heart beating"
+      },
+      {
+        "texto": "En una vida larga, eso puede superar los tres mil millones de latidos.",
+        "keyword_pexels": "heartbeat monitor"
+      },
+      {
+        "texto": "Bombea unos siete mil litros de sangre cada día, sin un solo minuto de descanso.",
+        "keyword_pexels": "blood cells"
+      },
+      {
+        "texto": "Y lo hace sin que tú se lo pidas.",
+        "keyword_pexels": "person sleeping"
+      },
+      {
+        "texto": "Así que, cuando sientas tu pulso, recuerda esto:",
+        "keyword_pexels": "pulse wrist"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "086",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Valoras más lo que armas tú mismo",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL EFECTO IKEA",
+    "guion": "Valoras más lo que armas tú mismo, aunque te quede torcido. Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas. Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más. Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles. Así que, cuando armes algo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Valoras más lo que armas tú mismo, aunque te quede torcido.",
+        "keyword_pexels": "assembling furniture"
+      },
+      {
+        "texto": "Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas.",
+        "keyword_pexels": "furniture assembly instructions"
+      },
+      {
+        "texto": "Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más.",
+        "keyword_pexels": "man building wooden"
+      },
+      {
+        "texto": "Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles.",
+        "keyword_pexels": "cooking kitchen homemade"
+      },
+      {
+        "texto": "Así que, cuando armes algo, recuerda esto:",
+        "keyword_pexels": "workshop tools"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "098",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasaría si nunca durmieras?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿Y SI NO DUERMES?",
+    "guion": "¿Qué pasaría si dejaras de dormir por completo? Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol. Tras unos tres días empiezan los microsueños y las alucinaciones. En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si dejaras de dormir por completo?",
+        "keyword_pexels": "tired person night"
+      },
+      {
+        "texto": "Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol.",
+        "keyword_pexels": "person yawning desk"
+      },
+      {
+        "texto": "Tras unos tres días empiezan los microsueños y las alucinaciones.",
+        "keyword_pexels": "blurry vision lights"
+      },
+      {
+        "texto": "En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención.",
+        "keyword_pexels": "clock time night"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "bed sleeping"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "titulo": "La medusa que puede volver a ser bebé",
+    "guion": "Existe una medusa que puede volver a ser bebé. Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven. Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal. Eso sí, en la naturaleza casi todas terminan siendo devoradas antes. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Existe una medusa que puede volver a ser bebé.",
+        "keyword_pexels": "jellyfish glowing"
+      },
+      {
+        "texto": "Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven.",
+        "keyword_pexels": "jellyfish underwater blue"
+      },
+      {
+        "texto": "Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal.",
+        "keyword_pexels": "microscope cells laboratory"
+      },
+      {
+        "texto": "Eso sí, en la naturaleza casi todas terminan siendo devoradas antes.",
+        "keyword_pexels": "jellyfish deep sea"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "jellyfish swimming"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "id": "066",
+    "estado": "pendiente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "LA MEDUSA INMORTAL",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "105",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Los gatos tienen 32 músculos en cada oreja",
+    "hook_tipo": "cifra",
+    "hook_texto": "32 MÚSCULOS EN CADA OREJA",
+    "guion": "Tu gato tiene treinta y dos músculos en cada oreja. Por eso puede girarlas casi ciento ochenta grados y moverlas de forma independiente, para localizar un sonido con enorme precisión. Además, oye frecuencias mucho más altas que tú: hasta unos sesenta y cinco mil hercios, contra unos veinte mil de una persona. Así que ese sonido que tú no oyes, tu gato sí. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu gato tiene treinta y dos músculos en cada oreja.",
+        "keyword_pexels": "cat ears closeup"
+      },
+      {
+        "texto": "Por eso puede girarlas casi ciento ochenta grados y moverlas de forma independiente, para localizar un sonido con enorme precisión.",
+        "keyword_pexels": "cat listening"
+      },
+      {
+        "texto": "Además, oye frecuencias mucho más altas que tú: hasta unos sesenta y cinco mil hercios, contra unos veinte mil de una persona.",
+        "keyword_pexels": "cat looking up"
+      },
+      {
+        "texto": "Así que ese sonido que tú no oyes, tu gato sí.",
+        "keyword_pexels": "cat alert"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "cat window"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "111",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Tu lengua es única como tu huella",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "TU LENGUA ES ÚNICA",
+    "guion": "Tu lengua es única, como tu huella dactilar. Su forma, su textura y las grietas de su superficie son distintas en cada persona. Hay investigaciones que exploran usarla para identificar personas. Y no es un solo músculo: son ocho músculos que trabajan juntos. Así que, cuando saques la lengua, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu lengua es única, como tu huella dactilar.",
+        "keyword_pexels": "tongue closeup"
+      },
+      {
+        "texto": "Su forma, su textura y las grietas de su superficie son distintas en cada persona.",
+        "keyword_pexels": "mouth closeup"
+      },
+      {
+        "texto": "Hay investigaciones que exploran usarla para identificar personas.",
+        "keyword_pexels": "biometric scan"
+      },
+      {
+        "texto": "Y no es un solo músculo: son ocho músculos que trabajan juntos.",
+        "keyword_pexels": "person eating"
+      },
+      {
+        "texto": "Así que, cuando saques la lengua, recuerda esto:",
+        "keyword_pexels": "person smiling"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "087",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "El placebo funciona aunque sepas que lo es",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "PLACEBO SIN ENGAÑO",
+    "guion": "El placebo puede funcionar incluso cuando sabes que es un placebo. En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina. Aun así, mejoraron más que quienes no recibieron nada. Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El placebo puede funcionar incluso cuando sabes que es un placebo.",
+        "keyword_pexels": "pills medicine"
+      },
+      {
+        "texto": "En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina.",
+        "keyword_pexels": "doctor patient consultation"
+      },
+      {
+        "texto": "Aun así, mejoraron más que quienes no recibieron nada.",
+        "keyword_pexels": "hospital clinic"
+      },
+      {
+        "texto": "Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente.",
+        "keyword_pexels": "brain scan"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "pills hand"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "099",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasa si caes en un agujero negro?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "CAER EN UN AGUJERO NEGRO",
+    "guion": "¿Qué pasaría si cayeras en un agujero negro? En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti. Los físicos lo llaman espaguetización. En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio. Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si cayeras en un agujero negro?",
+        "keyword_pexels": "black hole space",
+        "imagen": "nasa:black hole"
+      },
+      {
+        "texto": "En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti.",
+        "keyword_pexels": "galaxy space stars",
+        "imagen": "nasa:black hole"
+      },
+      {
+        "texto": "Los físicos lo llaman espaguetización.",
+        "keyword_pexels": "spaghetti pasta"
+      },
+      {
+        "texto": "En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio.",
+        "keyword_pexels": "nebula space",
+        "imagen": "nasa:black hole accretion"
+      },
+      {
+        "texto": "Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
+        "keyword_pexels": "astronaut space"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "id": "079",
+    "estado": "pendiente",
+    "titulo": "El camarón que rompe el vidrio",
+    "hook_tipo": "cifra",
+    "hook_texto": "ROMPE EL VIDRIO DE UN ACUARIO",
+    "guion": "Un camarón del tamaño de tu mano puede romper el vidrio de un acuario. Es el camarón mantis, y lanza uno de los golpes más rápidos del reino animal. Sus garras aceleran casi como una bala pequeña. Y al golpear se forman burbujas que, al estallar, dan un segundo impacto. Además, sus ojos tienen hasta dieciséis tipos de fotorreceptores, y nosotros tenemos tres. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Un camarón del tamaño de tu mano puede romper el vidrio de un acuario.",
+        "keyword_pexels": "mantis shrimp"
+      },
+      {
+        "texto": "Es el camarón mantis, y lanza uno de los golpes más rápidos del reino animal.",
+        "keyword_pexels": "colorful shrimp reef"
+      },
+      {
+        "texto": "Sus garras aceleran casi como una bala pequeña. Y al golpear se forman burbujas que, al estallar, dan un segundo impacto.",
+        "keyword_pexels": "aquarium glass fish tank"
+      },
+      {
+        "texto": "Además, sus ojos tienen hasta dieciséis tipos de fotorreceptores, y nosotros tenemos tres.",
+        "keyword_pexels": "eye closeup macro"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "coral reef underwater"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "106",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "La nariz de tu perro es como una huella dactilar",
+    "hook_tipo": "cifra",
+    "hook_texto": "SU NARIZ ES ÚNICA",
+    "guion": "La nariz de tu perro es única, como tu huella dactilar. El patrón de surcos y crestas de su nariz no se repite entre perros, y se ha usado para identificarlos. Además, su olfato es entre diez mil y cien mil veces más sensible que el nuestro, según la raza. Tienen unos trescientos millones de receptores olfativos, contra unos seis millones en una persona. Así que, cuando tu perro huela todo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "La nariz de tu perro es única, como tu huella dactilar.",
+        "keyword_pexels": "dog nose closeup"
+      },
+      {
+        "texto": "El patrón de surcos y crestas de su nariz no se repite entre perros, y se ha usado para identificarlos.",
+        "keyword_pexels": "dog face closeup"
+      },
+      {
+        "texto": "Además, su olfato es entre diez mil y cien mil veces más sensible que el nuestro, según la raza.",
+        "keyword_pexels": "dog sniffing ground"
+      },
+      {
+        "texto": "Tienen unos trescientos millones de receptores olfativos, contra unos seis millones en una persona.",
+        "keyword_pexels": "dog smelling outdoors"
+      },
+      {
+        "texto": "Así que, cuando tu perro huela todo, recuerda esto:",
+        "keyword_pexels": "dog walk park"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "112",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Tus huellas se formaron antes de nacer",
+    "hook_tipo": "cifra",
+    "hook_texto": "TUS HUELLAS YA EXISTÍAN",
+    "guion": "Tus huellas dactilares se formaron antes de que nacieras. Aparecen entre la semana diez y la diecisiete del embarazo. Ni siquiera los gemelos idénticos tienen las mismas. Y se quedan contigo toda la vida, salvo cambios por heridas profundas. Es la firma más antigua que tienes, y nadie te la enseñó a hacer. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tus huellas dactilares se formaron antes de que nacieras.",
+        "keyword_pexels": "fingerprint"
+      },
+      {
+        "texto": "Aparecen entre la semana diez y la diecisiete del embarazo.",
+        "keyword_pexels": "pregnant woman"
+      },
+      {
+        "texto": "Ni siquiera los gemelos idénticos tienen las mismas.",
+        "keyword_pexels": "twins"
+      },
+      {
+        "texto": "Y se quedan contigo toda la vida, salvo cambios por heridas profundas.",
+        "keyword_pexels": "hand closeup"
+      },
+      {
+        "texto": "Es la firma más antigua que tienes, y nadie te la enseñó a hacer.",
+        "keyword_pexels": "hands detail"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "fingerprint scanner"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "088",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Solo recuerdas el mejor momento y el final",
+    "hook_tipo": "mito",
+    "hook_texto": "SOLO RECUERDAS EL FINAL",
+    "guion": "No recuerdas cuánto duró algo, solo su mejor momento y su final. Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman. En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría. Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película. Así que, cuando algo termine, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "No recuerdas cuánto duró algo, solo su mejor momento y su final.",
+        "keyword_pexels": "person remembering"
+      },
+      {
+        "texto": "Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman.",
+        "keyword_pexels": "psychology lab"
+      },
+      {
+        "texto": "En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría.",
+        "keyword_pexels": "ice cold water hand"
+      },
+      {
+        "texto": "Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película.",
+        "keyword_pexels": "cinema movie theater"
+      },
+      {
+        "texto": "Así que, cuando algo termine, recuerda esto:",
+        "keyword_pexels": "sunset ending"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "100",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "Si el Sol se apagara, tardarías 8 minutos en notarlo",
+    "hook_tipo": "cifra",
+    "hook_texto": "8 MINUTOS SIN SOL",
+    "guion": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos. Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad. Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían. Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo. Así que, mañana cuando salga el Sol, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos.",
+        "keyword_pexels": "sun sunset sky",
+        "imagen": "nasa:sun"
+      },
+      {
+        "texto": "Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad.",
+        "keyword_pexels": "sun space closeup",
+        "imagen": "nasa:sun solar flare"
+      },
+      {
+        "texto": "Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían.",
+        "keyword_pexels": "earth from space dark",
+        "imagen": "nasa:earth from space"
+      },
+      {
+        "texto": "Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo.",
+        "keyword_pexels": "deep ocean underwater"
+      },
+      {
+        "texto": "Así que, mañana cuando salga el Sol, recuerda esto:",
+        "keyword_pexels": "sunrise morning"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "id": "080",
+    "estado": "pendiente",
+    "titulo": "El animal donde el papá da a luz",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL PAPÁ DA A LUZ",
+    "guion": "En los caballitos de mar, el que da a luz es el papá. La hembra deposita los huevos en una bolsa del abdomen del macho. Él los fertiliza, los cuida durante semanas y, al final, expulsa a las crías. De una sola vez pueden nacer cientos, o incluso más de mil. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "En los caballitos de mar, el que da a luz es el papá.",
+        "keyword_pexels": "seahorse"
+      },
+      {
+        "texto": "La hembra deposita los huevos en una bolsa del abdomen del macho.",
+        "keyword_pexels": "seahorse underwater coral"
+      },
+      {
+        "texto": "Él los fertiliza, los cuida durante semanas y, al final, expulsa a las crías.",
+        "keyword_pexels": "seahorse closeup"
+      },
+      {
+        "texto": "De una sola vez pueden nacer cientos, o incluso más de mil.",
+        "keyword_pexels": "baby seahorse"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "ocean reef"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "107",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Los gatos maúllan solo para los humanos",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "MAÚLLAN SOLO PARA TI",
+    "guion": "Los gatos casi no se maúllan entre ellos: maúllan para ti. Los gatitos maúllan para llamar a su madre, pero al crecer casi dejan de hacerlo con otros gatos. Entre ellos se comunican con el olor, la postura del cuerpo y la cola. El maullido lo conservan sobre todo para las personas, y algunos investigadores creen que lo han adaptado para que les hagamos caso. Así que, cuando tu gato te maúlle, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Los gatos casi no se maúllan entre ellos: maúllan para ti.",
+        "keyword_pexels": "cat meowing"
+      },
+      {
+        "texto": "Los gatitos maúllan para llamar a su madre, pero al crecer casi dejan de hacerlo con otros gatos.",
+        "keyword_pexels": "kitten"
+      },
+      {
+        "texto": "Entre ellos se comunican con el olor, la postura del cuerpo y la cola.",
+        "keyword_pexels": "two cats together"
+      },
+      {
+        "texto": "El maullido lo conservan sobre todo para las personas, y algunos investigadores creen que lo han adaptado para que les hagamos caso.",
+        "keyword_pexels": "cat asking food"
+      },
+      {
+        "texto": "Así que, cuando tu gato te maúlle, recuerda esto:",
+        "keyword_pexels": "cat human home"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "113",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Tienes tantas bacterias como células",
+    "hook_tipo": "mito",
+    "hook_texto": "TANTAS BACTERIAS COMO CÉLULAS",
+    "guion": "Tienes tantas bacterias en tu cuerpo como células propias. Durante años se dijo que eran diez veces más, pero estudios recientes calculan una bacteria por cada célula humana. Casi todas viven en tu intestino y pesan unos doscientos gramos en total. No son invasoras: te ayudan a digerir la comida y a entrenar tu sistema inmunológico. Así que, la próxima vez que te sientas solo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tienes tantas bacterias en tu cuerpo como células propias.",
+        "keyword_pexels": "bacteria microscope"
+      },
+      {
+        "texto": "Durante años se dijo que eran diez veces más, pero estudios recientes calculan una bacteria por cada célula humana.",
+        "keyword_pexels": "microscope cells"
+      },
+      {
+        "texto": "Casi todas viven en tu intestino y pesan unos doscientos gramos en total.",
+        "keyword_pexels": "digestive system"
+      },
+      {
+        "texto": "No son invasoras: te ayudan a digerir la comida y a entrenar tu sistema inmunológico.",
+        "keyword_pexels": "healthy food"
+      },
+      {
+        "texto": "Así que, la próxima vez que te sientas solo, recuerda esto:",
+        "keyword_pexels": "person alone window"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "089",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Este video te va a hacer bostezar",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿YA BOSTEZASTE?",
+    "guion": "Este video puede hacerte bostezar, y no es casualidad. El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él. Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos. También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Este video puede hacerte bostezar, y no es casualidad.",
+        "keyword_pexels": "person yawning"
+      },
+      {
+        "texto": "El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él.",
+        "keyword_pexels": "yawn closeup face"
+      },
+      {
+        "texto": "Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos.",
+        "keyword_pexels": "friends together talking"
+      },
+      {
+        "texto": "También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño.",
+        "keyword_pexels": "dog yawning"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "sleepy person bed"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "101",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Y si desaparecieran las abejas?",
+    "hook_tipo": "mito",
+    "hook_texto": "¿Y SI NO HAY ABEJAS?",
+    "guion": "¿Qué pasaría si desaparecieran todas las abejas? No, no moriríamos de hambre en unos años, como dice el mito. Cereales como el arroz, el trigo y el maíz se polinizan con el viento. Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si desaparecieran todas las abejas?",
+        "keyword_pexels": "bee flower"
+      },
+      {
+        "texto": "No, no moriríamos de hambre en unos años, como dice el mito.",
+        "keyword_pexels": "bees beehive"
+      },
+      {
+        "texto": "Cereales como el arroz, el trigo y el maíz se polinizan con el viento.",
+        "keyword_pexels": "wheat field wind"
+      },
+      {
+        "texto": "Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara.",
+        "keyword_pexels": "fruit market colorful"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "honey bee closeup"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+  },
+  {
+    "titulo": "El único animal que hace popó cuadrado",
+    "guion": "El wombat es el único animal que hace popó en forma de cubo. Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma. Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan. Los científicos tardaron años en entender cómo lo logra. Y por eso, hoy podemos decir que:",
+    "segmentos": [
+      {
+        "texto": "El wombat es el único animal que hace popó en forma de cubo.",
+        "keyword_pexels": "wombat"
+      },
+      {
+        "texto": "Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma.",
+        "keyword_pexels": "wombat walking australia"
+      },
+      {
+        "texto": "Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan.",
+        "keyword_pexels": "rocks logs forest australia"
+      },
+      {
+        "texto": "Los científicos tardaron años en entender cómo lo logra.",
+        "keyword_pexels": "scientist laboratory research"
+      },
+      {
+        "texto": "Y por eso, hoy podemos decir que:",
+        "keyword_pexels": "wombat closeup"
+      }
+    ],
+    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
+    "id": "065",
+    "estado": "pendiente",
+    "hook_tipo": "cifra",
+    "hook_texto": "POPÓ EN FORMA DE CUBO",
+    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
+    "tema": "animales"
+  },
+  {
+    "id": "108",
+    "estado": "pendiente",
+    "tema": "mascotas",
+    "titulo": "Tu perro sabe cuánto tiempo estuviste fuera",
+    "hook_tipo": "pregunta",
+    "hook_texto": "SABE CUÁNTO TARDASTE",
+    "guion": "Tu perro sabe cuánto tiempo estuviste fuera. Un estudio encontró que los perros saludan con mucho más entusiasmo a su dueño después de dos horas de ausencia que después de media hora. No cuentan los minutos como tú, pero parecen notar la diferencia, quizá guiándose por cómo cambian los olores de la casa. Y eso explica por qué tu perro no se emociona igual cuando solo sales un momento. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu perro sabe cuánto tiempo estuviste fuera.",
+        "keyword_pexels": "dog waiting door"
+      },
+      {
+        "texto": "Un estudio encontró que los perros saludan con mucho más entusiasmo a su dueño después de dos horas de ausencia que después de media hora.",
+        "keyword_pexels": "dog greeting owner"
+      },
+      {
+        "texto": "No cuentan los minutos como tú, pero parecen notar la diferencia, quizá guiándose por cómo cambian los olores de la casa.",
+        "keyword_pexels": "dog sniffing home"
+      },
+      {
+        "texto": "Y eso explica por qué tu perro no se emociona igual cuando solo sales un momento.",
+        "keyword_pexels": "dog happy"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "dog owner hug"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+  },
+  {
+    "id": "114",
+    "estado": "pendiente",
+    "tema": "cuerpo",
+    "titulo": "Pasas casi 10% del día con los ojos cerrados",
+    "hook_tipo": "cifra",
+    "hook_texto": "OJOS CERRADOS SIN SABERLO",
+    "guion": "Pasas cerca del diez por ciento del tiempo despierto con los ojos cerrados, y no te das cuenta. Parpadeas entre quince y veinte veces por minuto, y cada parpadeo dura una fracción de segundo. Sumados, equivalen a ese diez por ciento. Tu cerebro rellena esos huecos, y por eso no ves oscuridad cada vez que parpadeas. Así que, cuando parpadees, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Pasas cerca del diez por ciento del tiempo despierto con los ojos cerrados, y no te das cuenta.",
+        "keyword_pexels": "eye blinking closeup"
+      },
+      {
+        "texto": "Parpadeas entre quince y veinte veces por minuto, y cada parpadeo dura una fracción de segundo.",
+        "keyword_pexels": "blink slow motion"
+      },
+      {
+        "texto": "Sumados, equivalen a ese diez por ciento.",
+        "keyword_pexels": "eye closeup"
+      },
+      {
+        "texto": "Tu cerebro rellena esos huecos, y por eso no ves oscuridad cada vez que parpadeas.",
+        "keyword_pexels": "brain scan"
+      },
+      {
+        "texto": "Así que, cuando parpadees, recuerda esto:",
+        "keyword_pexels": "woman eyes"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+  },
+  {
+    "id": "090",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Tu memoria te miente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "TU MEMORIA MIENTE",
+    "guion": "Tu memoria no es una grabación: es una reconstrucción. Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco. La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió. Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido. Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
+    "segmentos": [
+      {
+        "texto": "Tu memoria no es una grabación: es una reconstrucción.",
+        "keyword_pexels": "old photographs memories"
+      },
+      {
+        "texto": "Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco.",
+        "keyword_pexels": "brain neurons"
+      },
+      {
+        "texto": "La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió.",
+        "keyword_pexels": "shopping mall people"
+      },
+      {
+        "texto": "Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido.",
+        "keyword_pexels": "board game monopoly"
+      },
+      {
+        "texto": "Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
+        "keyword_pexels": "person thinking window"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "102",
+    "estado": "pendiente",
+    "tema": "que_pasaria",
+    "titulo": "¿Qué pasa si la Tierra deja de girar?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "SI LA TIERRA SE DETIENE",
+    "guion": "¿Qué pasaría si la Tierra dejara de girar de golpe? En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora. Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera. Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
+        "keyword_pexels": "earth planet space",
+        "imagen": "nasa:earth from space"
+      },
+      {
+        "texto": "En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora.",
+        "keyword_pexels": "earth rotation timelapse",
+        "imagen": "nasa:earth rotation"
+      },
+      {
+        "texto": "Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera.",
+        "keyword_pexels": "tsunami wave ocean"
+      },
+      {
+        "texto": "Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos.",
+        "keyword_pexels": "desert heat sun"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "night sky stars timelapse"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "id": "091",
@@ -1821,108 +2793,6 @@
     "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
   },
   {
-    "id": "097",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Qué pasaría si la Luna desapareciera?",
-    "hook_tipo": "pregunta",
-    "hook_texto": "¿Y SI DESAPARECE LA LUNA?",
-    "guion": "¿Qué pasaría si la Luna desapareciera mañana? Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol. Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados. Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica. Y ahora que lo sabes, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si la Luna desapareciera mañana?",
-        "keyword_pexels": "full moon night sky",
-        "imagen": "nasa:full moon"
-      },
-      {
-        "texto": "Las mareas se reducirían a menos de la mitad, porque solo quedaría la atracción del Sol.",
-        "keyword_pexels": "ocean tide waves"
-      },
-      {
-        "texto": "Las noches serían mucho más oscuras, y muchos animales que se guían por la luz lunar quedarían desorientados.",
-        "keyword_pexels": "dark forest night"
-      },
-      {
-        "texto": "Y lo más serio: la Luna ayuda a estabilizar la inclinación de la Tierra. Sin ella, con el tiempo, el eje podría oscilar más y los climas cambiarían de forma drástica.",
-        "keyword_pexels": "earth from space",
-        "imagen": "nasa:earth moon"
-      },
-      {
-        "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "moon closeup",
-        "imagen": "nasa:moon"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
-  },
-  {
-    "id": "077",
-    "estado": "pendiente",
-    "titulo": "Los brazos del pulpo piensan solos",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "SUS BRAZOS PIENSAN SOLOS",
-    "guion": "Cada brazo de un pulpo puede pensar por su cuenta. Casi dos tercios de sus neuronas no están en la cabeza, sino repartidas por los ocho brazos. Por eso un brazo puede explorar una grieta, probar lo que encuentra y reaccionar sin esperar órdenes del cerebro. Incluso un brazo cortado puede seguir reaccionando durante un rato. Es como tener ocho ayudantes con cerebro propio. Así que, la próxima vez que veas un pulpo, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Cada brazo de un pulpo puede pensar por su cuenta.",
-        "keyword_pexels": "octopus tentacles"
-      },
-      {
-        "texto": "Casi dos tercios de sus neuronas no están en la cabeza, sino repartidas por los ocho brazos.",
-        "keyword_pexels": "octopus arm rocks crevice"
-      },
-      {
-        "texto": "Por eso un brazo puede explorar una grieta, probar lo que encuentra y reaccionar sin esperar órdenes del cerebro.",
-        "keyword_pexels": "octopus swimming reef"
-      },
-      {
-        "texto": "Incluso un brazo cortado puede seguir reaccionando durante un rato. Es como tener ocho ayudantes con cerebro propio.",
-        "keyword_pexels": "octopus closeup eye"
-      },
-      {
-        "texto": "Así que, la próxima vez que veas un pulpo, recuerda esto:",
-        "keyword_pexels": "octopus underwater"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
-  },
-  {
-    "id": "086",
-    "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "Valoras más lo que armas tú mismo",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "EL EFECTO IKEA",
-    "guion": "Valoras más lo que armas tú mismo, aunque te quede torcido. Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas. Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más. Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles. Así que, cuando armes algo, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Valoras más lo que armas tú mismo, aunque te quede torcido.",
-        "keyword_pexels": "assembling furniture"
-      },
-      {
-        "texto": "Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas.",
-        "keyword_pexels": "furniture assembly instructions"
-      },
-      {
-        "texto": "Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más.",
-        "keyword_pexels": "man building wooden"
-      },
-      {
-        "texto": "Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles.",
-        "keyword_pexels": "cooking kitchen homemade"
-      },
-      {
-        "texto": "Así que, cuando armes algo, recuerda esto:",
-        "keyword_pexels": "workshop tools"
-      }
-    ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
-  },
-  {
     "id": "092",
     "estado": "pendiente",
     "tema": "misterio",
@@ -1957,105 +2827,6 @@
     ],
     "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
     "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
-  },
-  {
-    "id": "098",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Qué pasaría si nunca durmieras?",
-    "hook_tipo": "pregunta",
-    "hook_texto": "¿Y SI NO DUERMES?",
-    "guion": "¿Qué pasaría si dejaras de dormir por completo? Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol. Tras unos tres días empiezan los microsueños y las alucinaciones. En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención. Y ahora que lo sabes, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si dejaras de dormir por completo?",
-        "keyword_pexels": "tired person night"
-      },
-      {
-        "texto": "Después de un día sin dormir, tu concentración cae como si hubieras bebido alcohol.",
-        "keyword_pexels": "person yawning desk"
-      },
-      {
-        "texto": "Tras unos tres días empiezan los microsueños y las alucinaciones.",
-        "keyword_pexels": "blurry vision lights"
-      },
-      {
-        "texto": "En mil novecientos sesenta y cuatro, un adolescente estadounidense, Randy Gardner, aguantó once días sin dormir y terminó con problemas de memoria y atención.",
-        "keyword_pexels": "clock time night"
-      },
-      {
-        "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "bed sleeping"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
-  },
-  {
-    "id": "078",
-    "estado": "pendiente",
-    "titulo": "El pingüino que propone con una piedra",
-    "hook_tipo": "cifra",
-    "hook_texto": "PROPONE MATRIMONIO CON UNA PIEDRA",
-    "guion": "Un pingüino le propone matrimonio a su pareja con una piedra. Ocurre en especies como el pingüino de Adelia y el papúa: el macho busca la piedra más bonita y la deja a los pies de la hembra. Si ella la acepta, la usa para construir el nido. Y las piedras son tan valiosas que algunos las roban del nido de los vecinos. Amor, sí, pero también un poco de crimen. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Un pingüino le propone matrimonio a su pareja con una piedra.",
-        "keyword_pexels": "penguin"
-      },
-      {
-        "texto": "Ocurre en especies como el pingüino de Adelia y el papúa: el macho busca la piedra más bonita y la deja a los pies de la hembra.",
-        "keyword_pexels": "penguins antarctica rocks"
-      },
-      {
-        "texto": "Si ella la acepta, la usa para construir el nido.",
-        "keyword_pexels": "penguin nest"
-      },
-      {
-        "texto": "Y las piedras son tan valiosas que algunos las roban del nido de los vecinos. Amor, sí, pero también un poco de crimen.",
-        "keyword_pexels": "penguin colony"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "penguin couple"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
-  },
-  {
-    "id": "087",
-    "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "El placebo funciona aunque sepas que lo es",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "PLACEBO SIN ENGAÑO",
-    "guion": "El placebo puede funcionar incluso cuando sabes que es un placebo. En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina. Aun así, mejoraron más que quienes no recibieron nada. Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "El placebo puede funcionar incluso cuando sabes que es un placebo.",
-        "keyword_pexels": "pills medicine"
-      },
-      {
-        "texto": "En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina.",
-        "keyword_pexels": "doctor patient consultation"
-      },
-      {
-        "texto": "Aun así, mejoraron más que quienes no recibieron nada.",
-        "keyword_pexels": "hospital clinic"
-      },
-      {
-        "texto": "Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente.",
-        "keyword_pexels": "brain scan"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "pills hand"
-      }
-    ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
   },
   {
     "id": "093",
@@ -2094,108 +2865,6 @@
     "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
   },
   {
-    "id": "099",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Qué pasa si caes en un agujero negro?",
-    "hook_tipo": "pregunta",
-    "hook_texto": "CAER EN UN AGUJERO NEGRO",
-    "guion": "¿Qué pasaría si cayeras en un agujero negro? En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti. Los físicos lo llaman espaguetización. En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio. Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si cayeras en un agujero negro?",
-        "keyword_pexels": "black hole space",
-        "imagen": "nasa:black hole"
-      },
-      {
-        "texto": "En uno pequeño, la gravedad tiraría de tus pies con mucha más fuerza que de tu cabeza y te estiraría como un espagueti.",
-        "keyword_pexels": "galaxy space stars",
-        "imagen": "nasa:black hole"
-      },
-      {
-        "texto": "Los físicos lo llaman espaguetización.",
-        "keyword_pexels": "spaghetti pasta"
-      },
-      {
-        "texto": "En uno supermasivo, cruzarías el horizonte de sucesos, el punto sin retorno, sin notar nada especial al principio.",
-        "keyword_pexels": "nebula space",
-        "imagen": "nasa:black hole accretion"
-      },
-      {
-        "texto": "Y lo que hay en el centro, nadie lo sabe. Así que, responde esto:",
-        "keyword_pexels": "astronaut space"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
-  },
-  {
-    "titulo": "La medusa que puede volver a ser bebé",
-    "guion": "Existe una medusa que puede volver a ser bebé. Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven. Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal. Eso sí, en la naturaleza casi todas terminan siendo devoradas antes. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Existe una medusa que puede volver a ser bebé.",
-        "keyword_pexels": "jellyfish glowing"
-      },
-      {
-        "texto": "Se llama Turritopsis dohrnii. Cuando se lastima o envejece, transforma sus propias células y regresa a la etapa de pólipo joven.",
-        "keyword_pexels": "jellyfish underwater blue"
-      },
-      {
-        "texto": "Reinicia su ciclo de vida una y otra vez. Por eso los científicos la llaman biológicamente inmortal.",
-        "keyword_pexels": "microscope cells laboratory"
-      },
-      {
-        "texto": "Eso sí, en la naturaleza casi todas terminan siendo devoradas antes.",
-        "keyword_pexels": "jellyfish deep sea"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "jellyfish swimming"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "id": "066",
-    "estado": "pendiente",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "LA MEDUSA INMORTAL",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
-  },
-  {
-    "id": "088",
-    "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "Solo recuerdas el mejor momento y el final",
-    "hook_tipo": "mito",
-    "hook_texto": "SOLO RECUERDAS EL FINAL",
-    "guion": "No recuerdas cuánto duró algo, solo su mejor momento y su final. Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman. En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría. Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película. Así que, cuando algo termine, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "No recuerdas cuánto duró algo, solo su mejor momento y su final.",
-        "keyword_pexels": "person remembering"
-      },
-      {
-        "texto": "Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman.",
-        "keyword_pexels": "psychology lab"
-      },
-      {
-        "texto": "En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría.",
-        "keyword_pexels": "ice cold water hand"
-      },
-      {
-        "texto": "Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película.",
-        "keyword_pexels": "cinema movie theater"
-      },
-      {
-        "texto": "Así que, cuando algo termine, recuerda esto:",
-        "keyword_pexels": "sunset ending"
-      }
-    ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
-  },
-  {
     "id": "094",
     "estado": "pendiente",
     "tema": "misterio",
@@ -2230,108 +2899,6 @@
     ],
     "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
     "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
-  },
-  {
-    "id": "100",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "Si el Sol se apagara, tardarías 8 minutos en notarlo",
-    "hook_tipo": "cifra",
-    "hook_texto": "8 MINUTOS SIN SOL",
-    "guion": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos. Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad. Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían. Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo. Así que, mañana cuando salga el Sol, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Si el Sol se apagara ahora mismo, no lo notarías durante ocho minutos.",
-        "keyword_pexels": "sun sunset sky",
-        "imagen": "nasa:sun"
-      },
-      {
-        "texto": "Es lo que tarda su luz en llegar hasta nosotros, y también el cambio en su gravedad.",
-        "keyword_pexels": "sun space closeup",
-        "imagen": "nasa:sun solar flare"
-      },
-      {
-        "texto": "Después, la Tierra saldría disparada en línea recta por el espacio, y en pocas semanas casi todas las plantas morirían.",
-        "keyword_pexels": "earth from space dark",
-        "imagen": "nasa:earth from space"
-      },
-      {
-        "texto": "Los océanos tardarían muchísimo en congelarse por completo, y algunas formas de vida podrían sobrevivir un tiempo en el fondo.",
-        "keyword_pexels": "deep ocean underwater"
-      },
-      {
-        "texto": "Así que, mañana cuando salga el Sol, recuerda esto:",
-        "keyword_pexels": "sunrise morning"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
-  },
-  {
-    "id": "079",
-    "estado": "pendiente",
-    "titulo": "El camarón que rompe el vidrio",
-    "hook_tipo": "cifra",
-    "hook_texto": "ROMPE EL VIDRIO DE UN ACUARIO",
-    "guion": "Un camarón del tamaño de tu mano puede romper el vidrio de un acuario. Es el camarón mantis, y lanza uno de los golpes más rápidos del reino animal. Sus garras aceleran casi como una bala pequeña. Y al golpear se forman burbujas que, al estallar, dan un segundo impacto. Además, sus ojos tienen hasta dieciséis tipos de fotorreceptores, y nosotros tenemos tres. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Un camarón del tamaño de tu mano puede romper el vidrio de un acuario.",
-        "keyword_pexels": "mantis shrimp"
-      },
-      {
-        "texto": "Es el camarón mantis, y lanza uno de los golpes más rápidos del reino animal.",
-        "keyword_pexels": "colorful shrimp reef"
-      },
-      {
-        "texto": "Sus garras aceleran casi como una bala pequeña. Y al golpear se forman burbujas que, al estallar, dan un segundo impacto.",
-        "keyword_pexels": "aquarium glass fish tank"
-      },
-      {
-        "texto": "Además, sus ojos tienen hasta dieciséis tipos de fotorreceptores, y nosotros tenemos tres.",
-        "keyword_pexels": "eye closeup macro"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "coral reef underwater"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
-  },
-  {
-    "id": "089",
-    "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "Este video te va a hacer bostezar",
-    "hook_tipo": "pregunta",
-    "hook_texto": "¿YA BOSTEZASTE?",
-    "guion": "Este video puede hacerte bostezar, y no es casualidad. El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él. Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos. También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Este video puede hacerte bostezar, y no es casualidad.",
-        "keyword_pexels": "person yawning"
-      },
-      {
-        "texto": "El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él.",
-        "keyword_pexels": "yawn closeup face"
-      },
-      {
-        "texto": "Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos.",
-        "keyword_pexels": "friends together talking"
-      },
-      {
-        "texto": "También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño.",
-        "keyword_pexels": "dog yawning"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "sleepy person bed"
-      }
-    ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
   },
   {
     "id": "095",
@@ -2371,105 +2938,6 @@
     "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
   },
   {
-    "id": "101",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Y si desaparecieran las abejas?",
-    "hook_tipo": "mito",
-    "hook_texto": "¿Y SI NO HAY ABEJAS?",
-    "guion": "¿Qué pasaría si desaparecieran todas las abejas? No, no moriríamos de hambre en unos años, como dice el mito. Cereales como el arroz, el trigo y el maíz se polinizan con el viento. Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara. Y ahora que lo sabes, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si desaparecieran todas las abejas?",
-        "keyword_pexels": "bee flower"
-      },
-      {
-        "texto": "No, no moriríamos de hambre en unos años, como dice el mito.",
-        "keyword_pexels": "bees beehive"
-      },
-      {
-        "texto": "Cereales como el arroz, el trigo y el maíz se polinizan con el viento.",
-        "keyword_pexels": "wheat field wind"
-      },
-      {
-        "texto": "Pero perderíamos muchas frutas, verduras, almendras y hasta el café, porque cerca de tres cuartas partes de los cultivos principales se benefician de los polinizadores. La dieta sería más pobre y más cara.",
-        "keyword_pexels": "fruit market colorful"
-      },
-      {
-        "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "honey bee closeup"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
-  },
-  {
-    "id": "080",
-    "estado": "pendiente",
-    "titulo": "El animal donde el papá da a luz",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "EL PAPÁ DA A LUZ",
-    "guion": "En los caballitos de mar, el que da a luz es el papá. La hembra deposita los huevos en una bolsa del abdomen del macho. Él los fertiliza, los cuida durante semanas y, al final, expulsa a las crías. De una sola vez pueden nacer cientos, o incluso más de mil. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "En los caballitos de mar, el que da a luz es el papá.",
-        "keyword_pexels": "seahorse"
-      },
-      {
-        "texto": "La hembra deposita los huevos en una bolsa del abdomen del macho.",
-        "keyword_pexels": "seahorse underwater coral"
-      },
-      {
-        "texto": "Él los fertiliza, los cuida durante semanas y, al final, expulsa a las crías.",
-        "keyword_pexels": "seahorse closeup"
-      },
-      {
-        "texto": "De una sola vez pueden nacer cientos, o incluso más de mil.",
-        "keyword_pexels": "baby seahorse"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "ocean reef"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
-  },
-  {
-    "id": "090",
-    "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "Tu memoria te miente",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "TU MEMORIA MIENTE",
-    "guion": "Tu memoria no es una grabación: es una reconstrucción. Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco. La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió. Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido. Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
-    "segmentos": [
-      {
-        "texto": "Tu memoria no es una grabación: es una reconstrucción.",
-        "keyword_pexels": "old photographs memories"
-      },
-      {
-        "texto": "Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco.",
-        "keyword_pexels": "brain neurons"
-      },
-      {
-        "texto": "La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió.",
-        "keyword_pexels": "shopping mall people"
-      },
-      {
-        "texto": "Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido.",
-        "keyword_pexels": "board game monopoly"
-      },
-      {
-        "texto": "Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
-        "keyword_pexels": "person thinking window"
-      }
-    ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
-  },
-  {
     "id": "096",
     "estado": "pendiente",
     "tema": "misterio",
@@ -2504,41 +2972,6 @@
     ],
     "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
     "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
-  },
-  {
-    "id": "102",
-    "estado": "pendiente",
-    "tema": "que_pasaria",
-    "titulo": "¿Qué pasa si la Tierra deja de girar?",
-    "hook_tipo": "pregunta",
-    "hook_texto": "SI LA TIERRA SE DETIENE",
-    "guion": "¿Qué pasaría si la Tierra dejara de girar de golpe? En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora. Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera. Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos. Y ahora que lo sabes, responde esto:",
-    "segmentos": [
-      {
-        "texto": "¿Qué pasaría si la Tierra dejara de girar de golpe?",
-        "keyword_pexels": "earth planet space",
-        "imagen": "nasa:earth from space"
-      },
-      {
-        "texto": "En el ecuador, la superficie se mueve a unos mil seiscientos kilómetros por hora.",
-        "keyword_pexels": "earth rotation timelapse",
-        "imagen": "nasa:earth rotation"
-      },
-      {
-        "texto": "Si se detuviera de golpe, todo lo que no esté anclado seguiría moviéndose y saldría disparado hacia el este: edificios, océanos y hasta la atmósfera.",
-        "keyword_pexels": "tsunami wave ocean"
-      },
-      {
-        "texto": "Y si se frenara poco a poco, tendríamos días y noches de seis meses, con calor y frío extremos.",
-        "keyword_pexels": "desert heat sun"
-      },
-      {
-        "texto": "Y ahora que lo sabes, responde esto:",
-        "keyword_pexels": "night sky stars timelapse"
-      }
-    ],
-    "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
   },
   {
     "titulo": "El desierto más grande está hecho de hielo",
@@ -2640,39 +3073,6 @@
     "hook_tipo": "contradiccion",
     "hook_texto": "LOS DÍAS SE ALARGAN",
     "tema": "espacio"
-  },
-  {
-    "titulo": "El único animal que hace popó cuadrado",
-    "guion": "El wombat es el único animal que hace popó en forma de cubo. Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma. Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan. Los científicos tardaron años en entender cómo lo logra. Y por eso, hoy podemos decir que:",
-    "segmentos": [
-      {
-        "texto": "El wombat es el único animal que hace popó en forma de cubo.",
-        "keyword_pexels": "wombat"
-      },
-      {
-        "texto": "Sus intestinos tienen zonas más elásticas y otras más rígidas, y eso moldea la forma.",
-        "keyword_pexels": "wombat walking australia"
-      },
-      {
-        "texto": "Los usa para marcar su territorio, apilándolos sobre rocas y troncos. Y como son cubos, no se ruedan.",
-        "keyword_pexels": "rocks logs forest australia"
-      },
-      {
-        "texto": "Los científicos tardaron años en entender cómo lo logra.",
-        "keyword_pexels": "scientist laboratory research"
-      },
-      {
-        "texto": "Y por eso, hoy podemos decir que:",
-        "keyword_pexels": "wombat closeup"
-      }
-    ],
-    "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
-    "id": "065",
-    "estado": "pendiente",
-    "hook_tipo": "cifra",
-    "hook_texto": "POPÓ EN FORMA DE CUBO",
-    "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
   },
   {
     "id": "081",
