@@ -1847,37 +1847,37 @@
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
   },
   {
-    "id": "085",
+    "id": "115",
     "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "Por qué ves todo lo que acabas de aprender",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "LA VES EN TODAS PARTES",
-    "guion": "Cuando aprendes una palabra nueva, de repente la ves en todas partes. No es casualidad ni destino: se llama ilusión de frecuencia, o efecto Baader-Meinhof. Tu cerebro ya se había cruzado con esa palabra antes, pero no le prestaba atención. Al aprenderla, la marca como importante y empieza a notarla, y luego el sesgo de confirmación te hace creer que aparece más que antes. Así que, la próxima vez que te pase, recuerda esto:",
+    "tema": "historias",
+    "titulo": "El perro que esperó 9 años en la misma estación",
+    "hook_tipo": "historia",
+    "hook_texto": "9 AÑOS ESPERANDO",
+    "guion": "Un perro esperó a su dueño en la misma estación durante casi diez años. Se llamaba Hachiko, y su dueño, un profesor de Tokio, murió en mil novecientos veinticinco sin volver a casa. Pero cada tarde, Hachiko regresaba a la estación de Shibuya a la hora exacta en que llegaba el tren. Lo hizo hasta su muerte, en mil novecientos treinta y cinco. Hoy hay una estatua suya en esa misma estación. Y ahora que la conoces, recuerda esta historia:",
     "segmentos": [
       {
-        "texto": "Cuando aprendes una palabra nueva, de repente la ves en todas partes.",
-        "keyword_pexels": "person reading book"
+        "texto": "Un perro esperó a su dueño en la misma estación durante casi diez años.",
+        "keyword_pexels": "akita dog"
       },
       {
-        "texto": "No es casualidad ni destino: se llama ilusión de frecuencia, o efecto Baader-Meinhof.",
-        "keyword_pexels": "brain illustration"
+        "texto": "Se llamaba Hachiko, y su dueño, un profesor de Tokio, murió en mil novecientos veinticinco sin volver a casa.",
+        "keyword_pexels": "japan train station"
       },
       {
-        "texto": "Tu cerebro ya se había cruzado con esa palabra antes, pero no le prestaba atención.",
-        "keyword_pexels": "city street crowd"
+        "texto": "Pero cada tarde, Hachiko regresaba a la estación de Shibuya a la hora exacta en que llegaba el tren.",
+        "keyword_pexels": "dog waiting"
       },
       {
-        "texto": "Al aprenderla, la marca como importante y empieza a notarla, y luego el sesgo de confirmación te hace creer que aparece más que antes.",
-        "keyword_pexels": "woman thinking"
+        "texto": "Lo hizo hasta su muerte, en mil novecientos treinta y cinco. Hoy hay una estatua suya en esa misma estación.",
+        "keyword_pexels": "dog statue tokyo"
       },
       {
-        "texto": "Así que, la próxima vez que te pase, recuerda esto:",
-        "keyword_pexels": "library books"
+        "texto": "Y ahora que la conoces, recuerda esta historia:",
+        "keyword_pexels": "shibuya crossing"
       }
     ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
   },
   {
     "id": "097",
@@ -2015,37 +2015,37 @@
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
   },
   {
-    "id": "086",
+    "id": "116",
     "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "Valoras más lo que armas tú mismo",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "EL EFECTO IKEA",
-    "guion": "Valoras más lo que armas tú mismo, aunque te quede torcido. Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas. Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más. Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles. Así que, cuando armes algo, recuerda esto:",
+    "tema": "historias",
+    "titulo": "El pulpo que escapó de su acuario",
+    "hook_tipo": "historia",
+    "hook_texto": "SE ESCAPÓ POR UN DESAGÜE",
+    "guion": "Un pulpo se escapó de un acuario por un desagüe y volvió al mar. Se llamaba Inky y vivía en un acuario de Nueva Zelanda. Una noche, en dos mil dieciséis, aprovechó un hueco en la tapa de su tanque, cruzó el suelo y se metió por un desagüe de quince centímetros que llegaba directo al océano. Los cuidadores nunca lo vieron irse. Solo encontraron marcas de sus ventosas por el suelo. Y ahora que la conoces, recuerda esta historia:",
     "segmentos": [
       {
-        "texto": "Valoras más lo que armas tú mismo, aunque te quede torcido.",
-        "keyword_pexels": "assembling furniture"
+        "texto": "Un pulpo se escapó de un acuario por un desagüe y volvió al mar.",
+        "keyword_pexels": "octopus tank aquarium"
       },
       {
-        "texto": "Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas.",
-        "keyword_pexels": "furniture assembly instructions"
+        "texto": "Se llamaba Inky y vivía en un acuario de Nueva Zelanda.",
+        "keyword_pexels": "aquarium fish tank"
       },
       {
-        "texto": "Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más.",
-        "keyword_pexels": "man building wooden"
+        "texto": "Una noche, en dos mil dieciséis, aprovechó un hueco en la tapa de su tanque, cruzó el suelo y se metió por un desagüe de quince centímetros que llegaba directo al océano.",
+        "keyword_pexels": "drain pipe"
       },
       {
-        "texto": "Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles.",
-        "keyword_pexels": "cooking kitchen homemade"
+        "texto": "Los cuidadores nunca lo vieron irse. Solo encontraron marcas de sus ventosas por el suelo.",
+        "keyword_pexels": "octopus tentacles"
       },
       {
-        "texto": "Así que, cuando armes algo, recuerda esto:",
-        "keyword_pexels": "workshop tools"
+        "texto": "Y ahora que la conoces, recuerda esta historia:",
+        "keyword_pexels": "ocean waves"
       }
     ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
   },
   {
     "id": "098",
@@ -2180,37 +2180,37 @@
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
   },
   {
-    "id": "087",
+    "id": "117",
     "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "El placebo funciona aunque sepas que lo es",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "PLACEBO SIN ENGAÑO",
-    "guion": "El placebo puede funcionar incluso cuando sabes que es un placebo. En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina. Aun así, mejoraron más que quienes no recibieron nada. Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente. Y ahora que lo sabes, recuerda esto:",
+    "tema": "historias",
+    "titulo": "El hipopótamo adoptado por una tortuga",
+    "hook_tipo": "historia",
+    "hook_texto": "UN HIPOPÓTAMO Y UNA TORTUGA",
+    "guion": "Un hipopótamo bebé que sobrevivió a un tsunami fue adoptado por una tortuga gigante. En diciembre de dos mil cuatro, el tsunami del océano Índico dejó huérfano a Owen, un hipopótamo de un año, que fue rescatado en Kenia. En un santuario se refugió junto a Mzee, una tortuga de más de cien años. Owen la seguía a todas partes y dormía a su lado, y Mzee, que era solitaria, terminó aceptándolo. Y ahora que la conoces, recuerda esta historia:",
     "segmentos": [
       {
-        "texto": "El placebo puede funcionar incluso cuando sabes que es un placebo.",
-        "keyword_pexels": "pills medicine"
+        "texto": "Un hipopótamo bebé que sobrevivió a un tsunami fue adoptado por una tortuga gigante.",
+        "keyword_pexels": "hippo"
       },
       {
-        "texto": "En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina.",
-        "keyword_pexels": "doctor patient consultation"
+        "texto": "En diciembre de dos mil cuatro, el tsunami del océano Índico dejó huérfano a Owen, un hipopótamo de un año, que fue rescatado en Kenia.",
+        "keyword_pexels": "tsunami wave ocean"
       },
       {
-        "texto": "Aun así, mejoraron más que quienes no recibieron nada.",
-        "keyword_pexels": "hospital clinic"
+        "texto": "En un santuario se refugió junto a Mzee, una tortuga de más de cien años.",
+        "keyword_pexels": "giant tortoise"
       },
       {
-        "texto": "Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente.",
-        "keyword_pexels": "brain scan"
+        "texto": "Owen la seguía a todas partes y dormía a su lado, y Mzee, que era solitaria, terminó aceptándolo.",
+        "keyword_pexels": "hippo tortoise"
       },
       {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "pills hand"
+        "texto": "Y ahora que la conoces, recuerda esta historia:",
+        "keyword_pexels": "kenya wildlife"
       }
     ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
   },
   {
     "id": "099",
@@ -2352,37 +2352,37 @@
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
   },
   {
-    "id": "088",
+    "id": "118",
     "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "Solo recuerdas el mejor momento y el final",
-    "hook_tipo": "mito",
-    "hook_texto": "SOLO RECUERDAS EL FINAL",
-    "guion": "No recuerdas cuánto duró algo, solo su mejor momento y su final. Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman. En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría. Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película. Así que, cuando algo termine, recuerda esto:",
+    "tema": "historias",
+    "titulo": "La paloma que salvó a 194 soldados",
+    "hook_tipo": "cifra",
+    "hook_texto": "SALVÓ A 194 SOLDADOS",
+    "guion": "Una paloma herida salvó a casi doscientos soldados. En octubre de mil novecientos dieciocho, en la Primera Guerra Mundial, un batallón estadounidense quedó atrapado y bajo fuego de su propio ejército por error. Solo les quedaba una paloma mensajera, Cher Ami. Herida por las balas, ciega de un ojo y con una pata colgando, voló unos cuarenta kilómetros. Entregó el mensaje, el fuego cesó y unos ciento noventa y cuatro soldados se salvaron. Y ahora que la conoces, recuerda esta historia:",
     "segmentos": [
       {
-        "texto": "No recuerdas cuánto duró algo, solo su mejor momento y su final.",
-        "keyword_pexels": "person remembering"
+        "texto": "Una paloma herida salvó a casi doscientos soldados.",
+        "keyword_pexels": "pigeon flying"
       },
       {
-        "texto": "Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman.",
-        "keyword_pexels": "psychology lab"
+        "texto": "En octubre de mil novecientos dieciocho, en la Primera Guerra Mundial, un batallón estadounidense quedó atrapado y bajo fuego de su propio ejército por error.",
+        "keyword_pexels": "world war soldiers vintage"
       },
       {
-        "texto": "En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría.",
-        "keyword_pexels": "ice cold water hand"
+        "texto": "Solo les quedaba una paloma mensajera, Cher Ami. Herida por las balas, ciega de un ojo y con una pata colgando, voló unos cuarenta kilómetros.",
+        "keyword_pexels": "pigeon closeup"
       },
       {
-        "texto": "Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película.",
-        "keyword_pexels": "cinema movie theater"
+        "texto": "Entregó el mensaje, el fuego cesó y unos ciento noventa y cuatro soldados se salvaron.",
+        "keyword_pexels": "military medal"
       },
       {
-        "texto": "Así que, cuando algo termine, recuerda esto:",
-        "keyword_pexels": "sunset ending"
+        "texto": "Y ahora que la conoces, recuerda esta historia:",
+        "keyword_pexels": "pigeon sky"
       }
     ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
   },
   {
     "id": "100",
@@ -2520,37 +2520,37 @@
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
   },
   {
-    "id": "089",
+    "id": "119",
     "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "Este video te va a hacer bostezar",
-    "hook_tipo": "pregunta",
-    "hook_texto": "¿YA BOSTEZASTE?",
-    "guion": "Este video puede hacerte bostezar, y no es casualidad. El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él. Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos. También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño. Y ahora que lo sabes, recuerda esto:",
+    "tema": "historias",
+    "titulo": "El pescador que nadaba con un cocodrilo",
+    "hook_tipo": "historia",
+    "hook_texto": "NADABA CON UN COCODRILO",
+    "guion": "Un pescador nadó durante veinte años junto a un cocodrilo que él mismo salvó. En Costa Rica, encontró un cocodrilo herido de bala, lo cuidó durante meses y lo llamó Pocho. Cuando se recuperó, Pocho no se fue: se quedó en una laguna cercana, y el pescador jugaba con él en el agua. Pocho llegó a medir unos cinco metros. Los expertos dicen que es un vínculo rarísimo y que nadie debe imitarlo. Y ahora que la conoces, recuerda esta historia:",
     "segmentos": [
       {
-        "texto": "Este video puede hacerte bostezar, y no es casualidad.",
-        "keyword_pexels": "person yawning"
+        "texto": "Un pescador nadó durante veinte años junto a un cocodrilo que él mismo salvó.",
+        "keyword_pexels": "crocodile"
       },
       {
-        "texto": "El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él.",
-        "keyword_pexels": "yawn closeup face"
+        "texto": "En Costa Rica, encontró un cocodrilo herido de bala, lo cuidó durante meses y lo llamó Pocho.",
+        "keyword_pexels": "fisherman boat river"
       },
       {
-        "texto": "Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos.",
-        "keyword_pexels": "friends together talking"
+        "texto": "Cuando se recuperó, Pocho no se fue: se quedó en una laguna cercana, y el pescador jugaba con él en el agua.",
+        "keyword_pexels": "lagoon tropical"
       },
       {
-        "texto": "También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño.",
-        "keyword_pexels": "dog yawning"
+        "texto": "Pocho llegó a medir unos cinco metros. Los expertos dicen que es un vínculo rarísimo y que nadie debe imitarlo.",
+        "keyword_pexels": "crocodile swimming"
       },
       {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "sleepy person bed"
+        "texto": "Y ahora que la conoces, recuerda esta historia:",
+        "keyword_pexels": "river jungle"
       }
     ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
   },
   {
     "id": "101",
@@ -2685,37 +2685,37 @@
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
   },
   {
-    "id": "090",
+    "id": "120",
     "estado": "pendiente",
-    "tema": "psicologia",
-    "titulo": "Tu memoria te miente",
-    "hook_tipo": "contradiccion",
-    "hook_texto": "TU MEMORIA MIENTE",
-    "guion": "Tu memoria no es una grabación: es una reconstrucción. Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco. La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió. Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido. Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
+    "tema": "historias",
+    "titulo": "Los cuervos que le llevaban regalos a una niña",
+    "hook_tipo": "historia",
+    "hook_texto": "CUERVOS LE DABAN REGALOS",
+    "guion": "Unos cuervos le llevaban regalos a una niña que los alimentaba. En Seattle, una niña llamada Gabi empezó a darles comida a los cuervos de su barrio cuando tenía cuatro años. Con el tiempo, los cuervos empezaron a dejarle objetos: botones, cuentas y hasta un pendiente. Ella los guardó todos en una caja. Los expertos dicen que los cuervos reconocen rostros y recuerdan a quien los trata bien. Y ahora que la conoces, recuerda esta historia:",
     "segmentos": [
       {
-        "texto": "Tu memoria no es una grabación: es una reconstrucción.",
-        "keyword_pexels": "old photographs memories"
+        "texto": "Unos cuervos le llevaban regalos a una niña que los alimentaba.",
+        "keyword_pexels": "crow"
       },
       {
-        "texto": "Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco.",
-        "keyword_pexels": "brain neurons"
+        "texto": "En Seattle, una niña llamada Gabi empezó a darles comida a los cuervos de su barrio cuando tenía cuatro años.",
+        "keyword_pexels": "girl feeding birds"
       },
       {
-        "texto": "La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió.",
-        "keyword_pexels": "shopping mall people"
+        "texto": "Con el tiempo, los cuervos empezaron a dejarle objetos: botones, cuentas y hasta un pendiente. Ella los guardó todos en una caja.",
+        "keyword_pexels": "crow closeup"
       },
       {
-        "texto": "Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido.",
-        "keyword_pexels": "board game monopoly"
+        "texto": "Los expertos dicen que los cuervos reconocen rostros y recuerdan a quien los trata bien.",
+        "keyword_pexels": "crow tree"
       },
       {
-        "texto": "Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
-        "keyword_pexels": "person thinking window"
+        "texto": "Y ahora que la conoces, recuerda esta historia:",
+        "keyword_pexels": "gift box treasure"
       }
     ],
-    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
   },
   {
     "id": "102",
@@ -2751,227 +2751,6 @@
     ],
     "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
     "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
-  },
-  {
-    "id": "091",
-    "estado": "pendiente",
-    "tema": "misterio",
-    "titulo": "La plaga del baile de 1518",
-    "hook_tipo": "historia",
-    "hook_texto": "LA PLAGA DEL BAILE",
-    "guion": "En mil quinientos dieciocho, cientos de personas empezaron a bailar y no podían parar. Empezó en Estrasburgo, con una mujer que comenzó a bailar en plena calle. En pocas semanas se le unieron decenas de personas; algunos registros hablan de unas cuatrocientas. Las autoridades contrataron músicos, creyendo que bailar los curaría, y empeoró. Nadie sabe qué lo causó. Se habla de estrés extremo o de un hongo en el pan, pero nada está probado. Y así empezó, según los registros:",
-    "segmentos": [
-      {
-        "texto": "En mil quinientos dieciocho, cientos de personas empezaron a bailar y no podían parar.",
-        "keyword_pexels": "old european city street"
-      },
-      {
-        "texto": "Empezó en Estrasburgo, con una mujer que comenzó a bailar en plena calle.",
-        "keyword_pexels": "woman dancing street",
-        "imagen": "wiki:Dancing plague of 1518"
-      },
-      {
-        "texto": "En pocas semanas se le unieron decenas de personas; algunos registros hablan de unas cuatrocientas.",
-        "keyword_pexels": "crowd people dancing",
-        "imagen": "wiki:Dancing plague of 1518"
-      },
-      {
-        "texto": "Las autoridades contrataron músicos, creyendo que bailar los curaría, y empeoró.",
-        "keyword_pexels": "medieval musicians",
-        "imagen": "wiki:Strasbourg 16th century"
-      },
-      {
-        "texto": "Nadie sabe qué lo causó. Se habla de estrés extremo o de un hongo en el pan, pero nada está probado.",
-        "keyword_pexels": "old book manuscript"
-      },
-      {
-        "texto": "Y así empezó, según los registros:",
-        "keyword_pexels": "dancing crowd silhouette"
-      }
-    ],
-    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
-  },
-  {
-    "id": "092",
-    "estado": "pendiente",
-    "tema": "misterio",
-    "titulo": "El libro que nadie puede leer",
-    "hook_tipo": "historia",
-    "hook_texto": "EL LIBRO SIN TRADUCCIÓN",
-    "guion": "Existe un libro de seiscientos años que nadie ha podido leer. Se llama el manuscrito Voynich, y está lleno de plantas que nadie logra identificar, diagramas extraños y un alfabeto desconocido. Se ha estudiado durante más de un siglo, incluso por criptógrafos que descifraron códigos en la Segunda Guerra Mundial. Podría ser un idioma perdido, un código, o incluso una farsa muy elaborada. Hoy se guarda en la Universidad de Yale. Así que, si crees que lo sabes todo, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Existe un libro de seiscientos años que nadie ha podido leer.",
-        "keyword_pexels": "ancient manuscript book",
-        "imagen": "wiki:Voynich manuscript"
-      },
-      {
-        "texto": "Se llama el manuscrito Voynich, y está lleno de plantas que nadie logra identificar, diagramas extraños y un alfabeto desconocido.",
-        "keyword_pexels": "old book pages illustrations",
-        "imagen": "wiki:Voynich manuscript"
-      },
-      {
-        "texto": "Se ha estudiado durante más de un siglo, incluso por criptógrafos que descifraron códigos en la Segunda Guerra Mundial.",
-        "keyword_pexels": "codebreaker cipher",
-        "imagen": "wiki:Voynich manuscript"
-      },
-      {
-        "texto": "Podría ser un idioma perdido, un código, o incluso una farsa muy elaborada. Hoy se guarda en la Universidad de Yale.",
-        "keyword_pexels": "university library"
-      },
-      {
-        "texto": "Así que, si crees que lo sabes todo, recuerda esto:",
-        "keyword_pexels": "old library dark"
-      }
-    ],
-    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
-  },
-  {
-    "id": "093",
-    "estado": "pendiente",
-    "tema": "misterio",
-    "titulo": "La computadora de hace 2.000 años",
-    "hook_tipo": "historia",
-    "hook_texto": "LA COMPUTADORA ANTIGUA",
-    "guion": "Hace dos mil años existió una especie de computadora, y la encontraron en un naufragio. Se llama el mecanismo de Anticitera: una máquina de bronce con decenas de engranajes que predecía eclipses y los movimientos del Sol y la Luna. La encontraron en mil novecientos uno, en un barco romano hundido cerca de una isla griega. Hasta donde se sabe, no vuelve a aparecer algo parecido hasta más de mil años después. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Hace dos mil años existió una especie de computadora, y la encontraron en un naufragio.",
-        "keyword_pexels": "ancient bronze gears",
-        "imagen": "wiki:Antikythera mechanism"
-      },
-      {
-        "texto": "Se llama el mecanismo de Anticitera: una máquina de bronce con decenas de engranajes que predecía eclipses y los movimientos del Sol y la Luna.",
-        "keyword_pexels": "gears mechanism clockwork",
-        "imagen": "wiki:Antikythera mechanism"
-      },
-      {
-        "texto": "La encontraron en mil novecientos uno, en un barco romano hundido cerca de una isla griega.",
-        "keyword_pexels": "shipwreck underwater",
-        "imagen": "wiki:Antikythera mechanism"
-      },
-      {
-        "texto": "Hasta donde se sabe, no vuelve a aparecer algo parecido hasta más de mil años después.",
-        "keyword_pexels": "ancient greece ruins"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "astronomy stars night sky"
-      }
-    ],
-    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
-  },
-  {
-    "id": "094",
-    "estado": "pendiente",
-    "tema": "misterio",
-    "titulo": "La explosión de Siberia que aplanó un bosque",
-    "hook_tipo": "cifra",
-    "hook_texto": "EXPLOTÓ SOBRE SIBERIA",
-    "guion": "En mil novecientos ocho, algo explotó en Siberia y derribó unos ochenta millones de árboles. Fue el evento de Tunguska: una explosión sobre un bosque remoto que aplanó árboles en unos dos mil kilómetros cuadrados. Se registró en estaciones sísmicas lejanas, pero nunca se encontró un cráter. La explicación más aceptada es que un asteroide o un cometa explotó en el aire, antes de tocar el suelo. Y esto es lo que pasó, según los científicos:",
-    "segmentos": [
-      {
-        "texto": "En mil novecientos ocho, algo explotó en Siberia y derribó unos ochenta millones de árboles.",
-        "keyword_pexels": "siberia forest",
-        "imagen": "wiki:Tunguska event"
-      },
-      {
-        "texto": "Fue el evento de Tunguska: una explosión sobre un bosque remoto que aplanó árboles en unos dos mil kilómetros cuadrados.",
-        "keyword_pexels": "forest fallen trees",
-        "imagen": "wiki:Tunguska event forest"
-      },
-      {
-        "texto": "Se registró en estaciones sísmicas lejanas, pero nunca se encontró un cráter.",
-        "keyword_pexels": "seismograph earthquake"
-      },
-      {
-        "texto": "La explicación más aceptada es que un asteroide o un cometa explotó en el aire, antes de tocar el suelo.",
-        "keyword_pexels": "asteroid space",
-        "imagen": "nasa:asteroid impact"
-      },
-      {
-        "texto": "Y esto es lo que pasó, según los científicos:",
-        "keyword_pexels": "explosion sky clouds"
-      }
-    ],
-    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
-  },
-  {
-    "id": "095",
-    "estado": "pendiente",
-    "tema": "misterio",
-    "titulo": "El barco fantasma sin tripulación",
-    "hook_tipo": "historia",
-    "hook_texto": "EL BARCO FANTASMA",
-    "guion": "Encontraron un barco en perfecto estado, pero sin nadie a bordo. Era el Mary Celeste, en mil ochocientos setenta y dos, a la deriva. Tenía comida y agua para meses, pero faltaban el bote salvavidas y las diez personas a bordo, entre ellas una mujer y una niña. Nunca los volvieron a ver. Se habló de piratas y monstruos, pero una hipótesis es que temieron una explosión y abandonaron el barco. Y esta es la historia del barco fantasma:",
-    "segmentos": [
-      {
-        "texto": "Encontraron un barco en perfecto estado, pero sin nadie a bordo.",
-        "keyword_pexels": "ghost ship sea fog",
-        "imagen": "wiki:Mary Celeste"
-      },
-      {
-        "texto": "Era el Mary Celeste, en mil ochocientos setenta y dos, a la deriva.",
-        "keyword_pexels": "old sailing ship ocean",
-        "imagen": "wiki:Mary Celeste"
-      },
-      {
-        "texto": "Tenía comida y agua para meses, pero faltaban el bote salvavidas y las diez personas a bordo, entre ellas una mujer y una niña.",
-        "keyword_pexels": "sailing ship deck",
-        "imagen": "wiki:Mary Celeste ship"
-      },
-      {
-        "texto": "Nunca los volvieron a ver. Se habló de piratas y monstruos, pero una hipótesis es que temieron una explosión y abandonaron el barco.",
-        "keyword_pexels": "lifeboat sea storm",
-        "imagen": "wiki:Mary Celeste"
-      },
-      {
-        "texto": "Y esta es la historia del barco fantasma:",
-        "keyword_pexels": "ocean waves dark"
-      }
-    ],
-    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
-  },
-  {
-    "id": "096",
-    "estado": "pendiente",
-    "tema": "misterio",
-    "titulo": "Un templo 6.000 años antes que Stonehenge",
-    "hook_tipo": "cifra",
-    "hook_texto": "ANTES QUE STONEHENGE",
-    "guion": "Construyeron un templo de piedra seis mil años antes que Stonehenge, y nadie sabe para qué. Se llama Göbekli Tepe, está en el sureste de Turquía y tiene pilares de más de cinco metros, tallados con zorros, serpientes y aves. Lo levantaron cazadores-recolectores, antes de que existiera la agricultura. Eso cambió lo que creíamos: que primero vino la agricultura y luego los templos. Y después de siglos de uso, lo enterraron a propósito. Y ahora que lo sabes, recuerda esto:",
-    "segmentos": [
-      {
-        "texto": "Construyeron un templo de piedra seis mil años antes que Stonehenge, y nadie sabe para qué.",
-        "keyword_pexels": "ancient stone pillars ruins",
-        "imagen": "wiki:Göbekli Tepe"
-      },
-      {
-        "texto": "Se llama Göbekli Tepe, está en el sureste de Turquía y tiene pilares de más de cinco metros, tallados con zorros, serpientes y aves.",
-        "keyword_pexels": "turkey archaeological site",
-        "imagen": "wiki:Göbekli Tepe"
-      },
-      {
-        "texto": "Lo levantaron cazadores-recolectores, antes de que existiera la agricultura.",
-        "keyword_pexels": "stone carving ancient",
-        "imagen": "wiki:Göbekli Tepe"
-      },
-      {
-        "texto": "Eso cambió lo que creíamos: que primero vino la agricultura y luego los templos. Y después de siglos de uso, lo enterraron a propósito.",
-        "keyword_pexels": "archaeology excavation"
-      },
-      {
-        "texto": "Y ahora que lo sabes, recuerda esto:",
-        "keyword_pexels": "desert landscape ruins"
-      }
-    ],
-    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
   },
   {
     "titulo": "El desierto más grande está hecho de hielo",
@@ -3368,5 +3147,424 @@
     "hook_tipo": "escala",
     "hook_texto": "MÁS PARTIDAS QUE ÁTOMOS",
     "tema": "ciencia"
+  },
+  {
+    "id": "085",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Por qué ves todo lo que acabas de aprender",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "LA VES EN TODAS PARTES",
+    "guion": "Cuando aprendes una palabra nueva, de repente la ves en todas partes. No es casualidad ni destino: se llama ilusión de frecuencia, o efecto Baader-Meinhof. Tu cerebro ya se había cruzado con esa palabra antes, pero no le prestaba atención. Al aprenderla, la marca como importante y empieza a notarla, y luego el sesgo de confirmación te hace creer que aparece más que antes. Así que, la próxima vez que te pase, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Cuando aprendes una palabra nueva, de repente la ves en todas partes.",
+        "keyword_pexels": "person reading book"
+      },
+      {
+        "texto": "No es casualidad ni destino: se llama ilusión de frecuencia, o efecto Baader-Meinhof.",
+        "keyword_pexels": "brain illustration"
+      },
+      {
+        "texto": "Tu cerebro ya se había cruzado con esa palabra antes, pero no le prestaba atención.",
+        "keyword_pexels": "city street crowd"
+      },
+      {
+        "texto": "Al aprenderla, la marca como importante y empieza a notarla, y luego el sesgo de confirmación te hace creer que aparece más que antes.",
+        "keyword_pexels": "woman thinking"
+      },
+      {
+        "texto": "Así que, la próxima vez que te pase, recuerda esto:",
+        "keyword_pexels": "library books"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "086",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Valoras más lo que armas tú mismo",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "EL EFECTO IKEA",
+    "guion": "Valoras más lo que armas tú mismo, aunque te quede torcido. Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas. Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más. Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles. Así que, cuando armes algo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Valoras más lo que armas tú mismo, aunque te quede torcido.",
+        "keyword_pexels": "assembling furniture"
+      },
+      {
+        "texto": "Se llama efecto IKEA. En estudios de Harvard y Duke, las personas pagaron más por cajas de IKEA que armaron ellas mismas que por otras ya armadas.",
+        "keyword_pexels": "furniture assembly instructions"
+      },
+      {
+        "texto": "Incluso cuando el resultado quedaba mal. El esfuerzo que pones te hace sentir que la cosa vale más.",
+        "keyword_pexels": "man building wooden"
+      },
+      {
+        "texto": "Por eso te encariñas con lo que cocinaste, con lo que construiste, y hasta con los trabajos más difíciles.",
+        "keyword_pexels": "cooking kitchen homemade"
+      },
+      {
+        "texto": "Así que, cuando armes algo, recuerda esto:",
+        "keyword_pexels": "workshop tools"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "087",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "El placebo funciona aunque sepas que lo es",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "PLACEBO SIN ENGAÑO",
+    "guion": "El placebo puede funcionar incluso cuando sabes que es un placebo. En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina. Aun así, mejoraron más que quienes no recibieron nada. Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El placebo puede funcionar incluso cuando sabes que es un placebo.",
+        "keyword_pexels": "pills medicine"
+      },
+      {
+        "texto": "En un estudio de Harvard con personas con síndrome de intestino irritable, a un grupo le dijeron claramente que sus pastillas no tenían medicina.",
+        "keyword_pexels": "doctor patient consultation"
+      },
+      {
+        "texto": "Aun así, mejoraron más que quienes no recibieron nada.",
+        "keyword_pexels": "hospital clinic"
+      },
+      {
+        "texto": "Se cree que influyen las expectativas y el ritual de tomar algo. No cura enfermedades graves, pero muestra cuánto pesa la mente.",
+        "keyword_pexels": "brain scan"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "pills hand"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "088",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Solo recuerdas el mejor momento y el final",
+    "hook_tipo": "mito",
+    "hook_texto": "SOLO RECUERDAS EL FINAL",
+    "guion": "No recuerdas cuánto duró algo, solo su mejor momento y su final. Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman. En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría. Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película. Así que, cuando algo termine, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "No recuerdas cuánto duró algo, solo su mejor momento y su final.",
+        "keyword_pexels": "person remembering"
+      },
+      {
+        "texto": "Se llama la regla del pico y el final, y la estudió el psicólogo Daniel Kahneman.",
+        "keyword_pexels": "psychology lab"
+      },
+      {
+        "texto": "En un experimento, las personas prefirieron repetir una prueba de agua helada más larga, porque terminaba un poco menos fría.",
+        "keyword_pexels": "ice cold water hand"
+      },
+      {
+        "texto": "Aunque sufrieron más tiempo, el final más suave dejó mejor recuerdo. Por eso un mal final arruina una buena película.",
+        "keyword_pexels": "cinema movie theater"
+      },
+      {
+        "texto": "Así que, cuando algo termine, recuerda esto:",
+        "keyword_pexels": "sunset ending"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "089",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Este video te va a hacer bostezar",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿YA BOSTEZASTE?",
+    "guion": "Este video puede hacerte bostezar, y no es casualidad. El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él. Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos. También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Este video puede hacerte bostezar, y no es casualidad.",
+        "keyword_pexels": "person yawning"
+      },
+      {
+        "texto": "El bostezo es contagioso: basta verlo, oírlo o incluso leer sobre él.",
+        "keyword_pexels": "yawn closeup face"
+      },
+      {
+        "texto": "Algunos estudios lo relacionan con la empatía, y por eso es más probable con personas cercanas que con desconocidos.",
+        "keyword_pexels": "friends together talking"
+      },
+      {
+        "texto": "También se contagia entre especies: los perros pueden bostezar al ver bostezar a su dueño.",
+        "keyword_pexels": "dog yawning"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "sleepy person bed"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "090",
+    "estado": "pendiente",
+    "tema": "psicologia",
+    "titulo": "Tu memoria te miente",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "TU MEMORIA MIENTE",
+    "guion": "Tu memoria no es una grabación: es una reconstrucción. Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco. La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió. Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido. Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
+    "segmentos": [
+      {
+        "texto": "Tu memoria no es una grabación: es una reconstrucción.",
+        "keyword_pexels": "old photographs memories"
+      },
+      {
+        "texto": "Cada vez que recuerdas algo, tu cerebro lo reconstruye, y puede cambiarlo un poco.",
+        "keyword_pexels": "brain neurons"
+      },
+      {
+        "texto": "La psicóloga Elizabeth Loftus logró que algunas personas recordaran, con detalle, haberse perdido de niños en un centro comercial, aunque nunca ocurrió.",
+        "keyword_pexels": "shopping mall people"
+      },
+      {
+        "texto": "Y por eso mucha gente jura que el señor del Monopoly lleva monóculo, cuando nunca lo ha tenido.",
+        "keyword_pexels": "board game monopoly"
+      },
+      {
+        "texto": "Así que, la próxima vez que estés seguro de un recuerdo, piensa en esto:",
+        "keyword_pexels": "person thinking window"
+      }
+    ],
+    "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+  },
+  {
+    "id": "091",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "La plaga del baile de 1518",
+    "hook_tipo": "historia",
+    "hook_texto": "LA PLAGA DEL BAILE",
+    "guion": "En mil quinientos dieciocho, cientos de personas empezaron a bailar y no podían parar. Empezó en Estrasburgo, con una mujer que comenzó a bailar en plena calle. En pocas semanas se le unieron decenas de personas; algunos registros hablan de unas cuatrocientas. Las autoridades contrataron músicos, creyendo que bailar los curaría, y empeoró. Nadie sabe qué lo causó. Se habla de estrés extremo o de un hongo en el pan, pero nada está probado. Y así empezó, según los registros:",
+    "segmentos": [
+      {
+        "texto": "En mil quinientos dieciocho, cientos de personas empezaron a bailar y no podían parar.",
+        "keyword_pexels": "old european city street"
+      },
+      {
+        "texto": "Empezó en Estrasburgo, con una mujer que comenzó a bailar en plena calle.",
+        "keyword_pexels": "woman dancing street",
+        "imagen": "wiki:Dancing plague of 1518"
+      },
+      {
+        "texto": "En pocas semanas se le unieron decenas de personas; algunos registros hablan de unas cuatrocientas.",
+        "keyword_pexels": "crowd people dancing",
+        "imagen": "wiki:Dancing plague of 1518"
+      },
+      {
+        "texto": "Las autoridades contrataron músicos, creyendo que bailar los curaría, y empeoró.",
+        "keyword_pexels": "medieval musicians",
+        "imagen": "wiki:Strasbourg 16th century"
+      },
+      {
+        "texto": "Nadie sabe qué lo causó. Se habla de estrés extremo o de un hongo en el pan, pero nada está probado.",
+        "keyword_pexels": "old book manuscript"
+      },
+      {
+        "texto": "Y así empezó, según los registros:",
+        "keyword_pexels": "dancing crowd silhouette"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "092",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "El libro que nadie puede leer",
+    "hook_tipo": "historia",
+    "hook_texto": "EL LIBRO SIN TRADUCCIÓN",
+    "guion": "Existe un libro de seiscientos años que nadie ha podido leer. Se llama el manuscrito Voynich, y está lleno de plantas que nadie logra identificar, diagramas extraños y un alfabeto desconocido. Se ha estudiado durante más de un siglo, incluso por criptógrafos que descifraron códigos en la Segunda Guerra Mundial. Podría ser un idioma perdido, un código, o incluso una farsa muy elaborada. Hoy se guarda en la Universidad de Yale. Así que, si crees que lo sabes todo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Existe un libro de seiscientos años que nadie ha podido leer.",
+        "keyword_pexels": "ancient manuscript book",
+        "imagen": "wiki:Voynich manuscript"
+      },
+      {
+        "texto": "Se llama el manuscrito Voynich, y está lleno de plantas que nadie logra identificar, diagramas extraños y un alfabeto desconocido.",
+        "keyword_pexels": "old book pages illustrations",
+        "imagen": "wiki:Voynich manuscript"
+      },
+      {
+        "texto": "Se ha estudiado durante más de un siglo, incluso por criptógrafos que descifraron códigos en la Segunda Guerra Mundial.",
+        "keyword_pexels": "codebreaker cipher",
+        "imagen": "wiki:Voynich manuscript"
+      },
+      {
+        "texto": "Podría ser un idioma perdido, un código, o incluso una farsa muy elaborada. Hoy se guarda en la Universidad de Yale.",
+        "keyword_pexels": "university library"
+      },
+      {
+        "texto": "Así que, si crees que lo sabes todo, recuerda esto:",
+        "keyword_pexels": "old library dark"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "093",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "La computadora de hace 2.000 años",
+    "hook_tipo": "historia",
+    "hook_texto": "LA COMPUTADORA ANTIGUA",
+    "guion": "Hace dos mil años existió una especie de computadora, y la encontraron en un naufragio. Se llama el mecanismo de Anticitera: una máquina de bronce con decenas de engranajes que predecía eclipses y los movimientos del Sol y la Luna. La encontraron en mil novecientos uno, en un barco romano hundido cerca de una isla griega. Hasta donde se sabe, no vuelve a aparecer algo parecido hasta más de mil años después. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Hace dos mil años existió una especie de computadora, y la encontraron en un naufragio.",
+        "keyword_pexels": "ancient bronze gears",
+        "imagen": "wiki:Antikythera mechanism"
+      },
+      {
+        "texto": "Se llama el mecanismo de Anticitera: una máquina de bronce con decenas de engranajes que predecía eclipses y los movimientos del Sol y la Luna.",
+        "keyword_pexels": "gears mechanism clockwork",
+        "imagen": "wiki:Antikythera mechanism"
+      },
+      {
+        "texto": "La encontraron en mil novecientos uno, en un barco romano hundido cerca de una isla griega.",
+        "keyword_pexels": "shipwreck underwater",
+        "imagen": "wiki:Antikythera mechanism"
+      },
+      {
+        "texto": "Hasta donde se sabe, no vuelve a aparecer algo parecido hasta más de mil años después.",
+        "keyword_pexels": "ancient greece ruins"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "astronomy stars night sky"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "094",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "La explosión de Siberia que aplanó un bosque",
+    "hook_tipo": "cifra",
+    "hook_texto": "EXPLOTÓ SOBRE SIBERIA",
+    "guion": "En mil novecientos ocho, algo explotó en Siberia y derribó unos ochenta millones de árboles. Fue el evento de Tunguska: una explosión sobre un bosque remoto que aplanó árboles en unos dos mil kilómetros cuadrados. Se registró en estaciones sísmicas lejanas, pero nunca se encontró un cráter. La explicación más aceptada es que un asteroide o un cometa explotó en el aire, antes de tocar el suelo. Y esto es lo que pasó, según los científicos:",
+    "segmentos": [
+      {
+        "texto": "En mil novecientos ocho, algo explotó en Siberia y derribó unos ochenta millones de árboles.",
+        "keyword_pexels": "siberia forest",
+        "imagen": "wiki:Tunguska event"
+      },
+      {
+        "texto": "Fue el evento de Tunguska: una explosión sobre un bosque remoto que aplanó árboles en unos dos mil kilómetros cuadrados.",
+        "keyword_pexels": "forest fallen trees",
+        "imagen": "wiki:Tunguska event forest"
+      },
+      {
+        "texto": "Se registró en estaciones sísmicas lejanas, pero nunca se encontró un cráter.",
+        "keyword_pexels": "seismograph earthquake"
+      },
+      {
+        "texto": "La explicación más aceptada es que un asteroide o un cometa explotó en el aire, antes de tocar el suelo.",
+        "keyword_pexels": "asteroid space",
+        "imagen": "nasa:asteroid impact"
+      },
+      {
+        "texto": "Y esto es lo que pasó, según los científicos:",
+        "keyword_pexels": "explosion sky clouds"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "095",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "El barco fantasma sin tripulación",
+    "hook_tipo": "historia",
+    "hook_texto": "EL BARCO FANTASMA",
+    "guion": "Encontraron un barco en perfecto estado, pero sin nadie a bordo. Era el Mary Celeste, en mil ochocientos setenta y dos, a la deriva. Tenía comida y agua para meses, pero faltaban el bote salvavidas y las diez personas a bordo, entre ellas una mujer y una niña. Nunca los volvieron a ver. Se habló de piratas y monstruos, pero una hipótesis es que temieron una explosión y abandonaron el barco. Y esta es la historia del barco fantasma:",
+    "segmentos": [
+      {
+        "texto": "Encontraron un barco en perfecto estado, pero sin nadie a bordo.",
+        "keyword_pexels": "ghost ship sea fog",
+        "imagen": "wiki:Mary Celeste"
+      },
+      {
+        "texto": "Era el Mary Celeste, en mil ochocientos setenta y dos, a la deriva.",
+        "keyword_pexels": "old sailing ship ocean",
+        "imagen": "wiki:Mary Celeste"
+      },
+      {
+        "texto": "Tenía comida y agua para meses, pero faltaban el bote salvavidas y las diez personas a bordo, entre ellas una mujer y una niña.",
+        "keyword_pexels": "sailing ship deck",
+        "imagen": "wiki:Mary Celeste ship"
+      },
+      {
+        "texto": "Nunca los volvieron a ver. Se habló de piratas y monstruos, pero una hipótesis es que temieron una explosión y abandonaron el barco.",
+        "keyword_pexels": "lifeboat sea storm",
+        "imagen": "wiki:Mary Celeste"
+      },
+      {
+        "texto": "Y esta es la historia del barco fantasma:",
+        "keyword_pexels": "ocean waves dark"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+  },
+  {
+    "id": "096",
+    "estado": "pendiente",
+    "tema": "misterio",
+    "titulo": "Un templo 6.000 años antes que Stonehenge",
+    "hook_tipo": "cifra",
+    "hook_texto": "ANTES QUE STONEHENGE",
+    "guion": "Construyeron un templo de piedra seis mil años antes que Stonehenge, y nadie sabe para qué. Se llama Göbekli Tepe, está en el sureste de Turquía y tiene pilares de más de cinco metros, tallados con zorros, serpientes y aves. Lo levantaron cazadores-recolectores, antes de que existiera la agricultura. Eso cambió lo que creíamos: que primero vino la agricultura y luego los templos. Y después de siglos de uso, lo enterraron a propósito. Y ahora que lo sabes, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Construyeron un templo de piedra seis mil años antes que Stonehenge, y nadie sabe para qué.",
+        "keyword_pexels": "ancient stone pillars ruins",
+        "imagen": "wiki:Göbekli Tepe"
+      },
+      {
+        "texto": "Se llama Göbekli Tepe, está en el sureste de Turquía y tiene pilares de más de cinco metros, tallados con zorros, serpientes y aves.",
+        "keyword_pexels": "turkey archaeological site",
+        "imagen": "wiki:Göbekli Tepe"
+      },
+      {
+        "texto": "Lo levantaron cazadores-recolectores, antes de que existiera la agricultura.",
+        "keyword_pexels": "stone carving ancient",
+        "imagen": "wiki:Göbekli Tepe"
+      },
+      {
+        "texto": "Eso cambió lo que creíamos: que primero vino la agricultura y luego los templos. Y después de siglos de uso, lo enterraron a propósito.",
+        "keyword_pexels": "archaeology excavation"
+      },
+      {
+        "texto": "Y ahora que lo sabes, recuerda esto:",
+        "keyword_pexels": "desert landscape ruins"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
   }
 ]

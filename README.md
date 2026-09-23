@@ -137,12 +137,16 @@ Todo está en `src/fx.py` (efectos) y `src/media.py` (imágenes reales):
 ## Experimento de temas y monitoreo (a diario)
 
 Desde el 2026-09-23 la cola rota 5 temas por los 3 horarios (12:00 / 17:00 / 20:00): `animales`
-(control, lo que más rindió), `mascotas`, `cuerpo`, `psicologia` y `que_pasaria` (¿qué pasaría si…?).
-`mascotas` y `cuerpo` se añadieron tras ver el top real de vidIQ (15 Shorts en español de curiosidades,
-2,2-7,7 M de vistas: 8 de 15 de animales, sobre todo mascotas, y 4 de "cosas raras del cuerpo"; ninguno de
-misterios ni psicología). `misterio` quedó al final de la cola. Patrón de títulos de ese top: cortos, "Cosas
-raras que…", preguntas, números y "este/estos". Cada
-guion lleva su `tema`, `hook_tipo` y, al publicarse, su `youtube_id` en `data/queue.json`.
+(control, datos de animales), `mascotas`, `cuerpo`, `historias` (historias reales de animales con suspense) y
+`que_pasaria` (¿qué pasaría si…?). `psicologia` y `misterio` quedaron de reserva al final de la cola.
+
+Evidencia (vidIQ vía ChatGPT, 23-sep-2026): del top 15 de Shorts en español de curiosidades (2,2-7,7 M de
+vistas acumuladas) 8 son de animales/mascotas y 4 de "cosas raras del cuerpo"; ninguno de misterio ni psicología.
+Los canales CHICOS que despegan (Cocodrilo Jack, 41 k suscriptores, Shorts recientes de 150-195 k; Sr. Huesitos,
+47 k; YockoTeloCuenta, 120 k) publican HISTORIAS/situaciones con suspense ("Ni el rey del bosque pudo con esta
+tortuga", "Por primera vez un humano hizo amigo de los gorriones", "VOLVIÓ POR VENGANZA!!!"), no datos sueltos.
+Ojo: los éxitos son picos (un canal de 3,4 M rinde ~50 k por Short de media) y muchos usan video real de
+mascotas que no podemos igualar. Meowrld (7,2 M de suscriptores) promedia 7 M por Short: es la excepción.
 
 **Monitor:** `python src/monitor.py` -> tabla por tema y por tipo de gancho + `data/reporte.md`.
 Setup de 2 minutos en `.env`:
