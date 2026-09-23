@@ -1,6 +1,6 @@
 """Monitor del experimento de temas: vistas por tema/gancho + veredicto (escalar / seguir / descartar).
 
-Uso (a diario):  python src/monitor.py
+Uso (a diario):  python src/monitor.py [--telegram]   (GitHub lo corre solo: .github/workflows/monitor.yml)
 Salida: tabla en pantalla + data/reporte.md
 
 Necesita en .env (no requiere OAuth; usa solo datos publicos del canal):
@@ -21,6 +21,7 @@ from datetime import datetime, timezone
 from dotenv import load_dotenv
 
 load_dotenv()
+sys.path.insert(0, os.path.dirname(__file__))
 
 QUEUE = "data/queue.json"
 REPORTE = "data/reporte.md"
@@ -143,6 +144,27 @@ def formato(filas: list[dict], ahora: datetime) -> str:
     return "\n".join(L) + "\n"
 
 
+def resumen_telegram(filas: list[dict], ahora: datetime) -> str:
+    """Version corta del reporte para mandar por Telegram (limite ~4000 caracteres)."""
+    maduros = [f for f in filas if f["edad_h"] >= EDAD_MIN_HORAS]
+    L = [f"📊 1Dato+ · reporte {ahora:%d/%m %H:%M} UTC",
+         f"Videos: {len(filas)} · comparables (≥{EDAD_MIN_HORAS} h): {len(maduros)}"]
+    if maduros:
+        L.append(f"Mediana del canal: {statistics.median(f['vistas'] for f in maduros):.0f} vistas por video")
+    res = resumen(por_grupo(filas, "tema"))
+    v = veredicto(res)
+    L += ["", "Por formato (vistas medias):"]
+    for r in res:
+        L.append(f"• {r['grupo']}: n={r['n']} · media {r['media']:.0f} · {v.get(r['grupo'], '')}")
+    L += ["", "Top 3:"]
+    for f in sorted(filas, key=lambda f: -f["vistas"])[:3]:
+        L.append(f"• {f['vistas']} · {f['tema']} · {f['titulo'][:50]}")
+    L += ["", "Ultimos 5 (aun madurando):"]
+    for f in sorted(filas, key=lambda f: f["edad_h"])[:5]:
+        L.append(f"• {f['vistas']} · {f['edad_h']:.0f} h · {f['tema']} · {f['titulo'][:40]}")
+    return chr(10).join(L)[:3900]
+
+
 def main():
     faltan = [k for k in ("YT_API_KEY", "YT_CHANNEL_ID") if not os.environ.get(k)]
     if faltan:
@@ -152,9 +174,17 @@ def main():
     videos = _subidas(os.environ["YT_CHANNEL_ID"])
     stats = _estadisticas([v["id"] for v in videos])
     ahora = datetime.now(timezone.utc)
-    texto = formato(combinar(videos, stats, cola, ahora), ahora)
+    filas = combinar(videos, stats, cola, ahora)
+    texto = formato(filas, ahora)
     open(REPORTE, "w", encoding="utf-8").write(texto)
     print(texto)
+    if "--telegram" in sys.argv:
+        try:
+            from send_telegram import enviar_mensaje_telegram
+            enviar_mensaje_telegram(resumen_telegram(filas, ahora))
+            print("[monitor] resumen enviado por Telegram")
+        except Exception as e:
+            print(f"[monitor] no se pudo enviar por Telegram: {e}")
 
 
 if __name__ == "__main__":

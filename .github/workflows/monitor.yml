@@ -1,0 +1,45 @@
+# Reporte diario de rendimiento por formato: lo corre GitHub solo y lo manda por Telegram.
+# Necesita los secretos YT_API_KEY y YT_CHANNEL_ID (+ los de Telegram que ya existen).
+# Sin YT_API_KEY el paso se omite (no falla). El `schedule` de GitHub puede tardar horas en dispararse en
+# esta cuenta; para un reporte diario no importa.
+name: Reporte diario 1Dato+
+
+on:
+  schedule:
+    - cron: "0 14 * * *"     # 14:00 UTC = 09:00 Ecuador
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  reporte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install python-dotenv requests
+
+      - name: Generar y enviar el reporte
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$YT_API_KEY" ]; then echo "YT_API_KEY no configurada: se omite el reporte"; exit 0; fi
+          python src/monitor.py --telegram
+
+      - name: Guardar el reporte
+        run: |
+          git config user.name "1datomas-bot"
+          git config user.email "bot@1datomas"
+          git add data/reporte.md 2>/dev/null || true
+          git commit -m "reporte diario" || echo "sin cambios"
+          git pull --rebase
+          git push

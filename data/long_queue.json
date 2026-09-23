@@ -186,7 +186,7 @@
         "imagen": "nasa:Venus"
       },
       {
-        "texto": "Y su atmósfera es tan densa y caliente que su superficie supera los cuatrocientos sesenta grados, más caliente que Mercurio, que está más cerca del Sol.",
+        "texto": "Y su atmósfera es tan densa y caliente que su superficie ronda los cuatrocientos sesenta grados, más caliente que Mercurio, que está más cerca del Sol.",
         "keyword_pexels": "fire lava hot",
         "imagen": "nasa:Venus surface"
       },
@@ -196,7 +196,7 @@
         "imagen": "nasa:Voyager 1"
       },
       {
-        "texto": "Ya está en el espacio interestelar, a más de veinticuatro mil millones de kilómetros, y sus señales tardan más de veinte horas en llegar hasta nosotros.",
+        "texto": "Ya está en el espacio interestelar, a más de veinticinco mil millones de kilómetros, y sus señales tardan casi un día entero en llegar hasta nosotros.",
         "keyword_pexels": "deep space stars",
         "imagen": "nasa:Voyager"
       },
@@ -234,6 +234,7 @@
         "keyword_pexels": "galaxy stars space"
       }
     ],
-    "miniatura_segmento": 5
+    "miniatura_segmento": 5,
+    "guion": "En Venus, un día dura más que un año. En el espacio, nadie puede escucharte. Y una nave que lanzamos en los setenta sigue viajando fuera del sistema solar. Hoy te cuento ocho datos del espacio que parecen ciencia ficción, y el número uno sigue sin explicación. Empecemos por el número ocho. Número ocho: la Estación Espacial Internacional. Viaja tan rápido que da una vuelta completa a la Tierra cada noventa minutos aproximadamente. Eso significa que los astronautas ven amanecer y atardecer unas dieciséis veces al día. Lleva habitada de forma continua desde el año dos mil, y es uno de los objetos más brillantes que puedes ver en el cielo nocturno a simple vista. Número siete: la Luna se aleja de nosotros. Cada año se separa de la Tierra unos tres centímetros y ocho milímetros, más o menos lo que crecen tus uñas. Y su gravedad frena poco a poco la rotación de la Tierra, así que los días se alargan. Hace unos mil cuatrocientos millones de años, un día duraba solo unas dieciocho horas. Número seis: en el espacio no se escucha nada. El sonido necesita un medio, como el aire o el agua, para viajar, y en el vacío casi no hay materia que vibre. Por eso los astronautas en una caminata espacial se comunican por radio, que sí viaja en el vacío, porque no es sonido sino ondas electromagnéticas. Número cinco: el monte Olimpo, en Marte. Es el volcán más grande conocido del sistema solar, con unos veintidós kilómetros de altura, dos veces y media la del Everest. Su base mide unos seiscientos kilómetros de ancho, y sus laderas son tan suaves, con una pendiente de solo unos cinco grados, que caminarías por ellas sin sentir que escalas una montaña. Número cuatro: Venus. Allí un día dura más que un año. Tarda unos doscientos cuarenta y tres días terrestres en girar sobre sí mismo, pero solo doscientos veinticinco en dar la vuelta al Sol. Además, gira al revés que la mayoría de los planetas, así que allí el Sol sale por el oeste. Y su atmósfera es tan densa y caliente que su superficie ronda los cuatrocientos sesenta grados, más caliente que Mercurio, que está más cerca del Sol. Número tres: la Voyager 1. La lanzamos en mil novecientos setenta y siete y hoy es el objeto hecho por humanos más lejano de la Tierra. Ya está en el espacio interestelar, a más de veinticinco mil millones de kilómetros, y sus señales tardan casi un día entero en llegar hasta nosotros. Lleva un disco de oro con sonidos e imágenes de la Tierra, por si algún día alguien lo encuentra. Número dos: el espacio huele. Según los astronautas, cuando regresan de una caminata espacial y entran a la estación, sus trajes huelen a metal quemado o a carne a la parrilla. Se cree que son moléculas que quedan pegadas al traje después de estar expuestas al vacío. Muy pocas personas en la historia han olido algo así. Y el número uno: la señal Wow. El quince de agosto de mil novecientos setenta y siete, el radiotelescopio Big Ear, en Estados Unidos, captó una señal de radio potentísima que duró setenta y dos segundos. El astrónomo Jerry Ehman la vio impresa días después y escribió a un lado: Wow, con signos de exclamación. Venía de la dirección de la constelación de Sagitario. Nunca se ha repetido ni se ha explicado del todo. Podría ser natural, y ninguna prueba indica que sea de origen extraterrestre. Pero sigue siendo uno de los mayores misterios de la radioastronomía. Y esos son ocho datos del espacio que parecen ciencia ficción, pero son ciencia real. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios. Y si quieres más datos como estos, suscríbete, porque aquí siempre hay un dato más."
   }
 ]

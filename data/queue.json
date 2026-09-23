@@ -1828,14 +1828,14 @@
     "titulo": "Tu brazo puede levantarse solo (pruébalo)",
     "hook_tipo": "pregunta",
     "hook_texto": "TU BRAZO SE LEVANTA SOLO",
-    "guion": "Tu brazo puede levantarse solo, sin que tú lo muevas. Párate junto a una pared y presiona el dorso de tu mano contra ella, como si quisieras empujarla hacia el costado, durante treinta segundos. Ahora aléjate de la pared y deja caer el brazo, relajado. Verás cómo sube lentamente por sí solo. Se llama efecto Kohnstamm: tu cerebro sigue mandando la orden aunque tú ya soltaste. ¿Te funcionó? Cuéntamelo en los comentarios.",
+    "guion": "Tu brazo puede levantarse solo, sin que tú lo muevas. Párate de costado junto a una pared, con el brazo estirado hacia abajo, y presiona el dorso de tu mano contra ella durante treinta segundos, como si quisieras empujarla. Ahora aléjate de la pared y deja caer el brazo, relajado. En la mayoría de las personas, sube lentamente por sí solo. Se llama efecto Kohnstamm: tu cerebro sigue mandando la orden aunque tú ya soltaste. ¿Te funcionó? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
         "texto": "Tu brazo puede levantarse solo, sin que tú lo muevas.",
         "keyword_pexels": "hand closeup"
       },
       {
-        "texto": "Párate junto a una pared y presiona el dorso de tu mano contra ella, como si quisieras empujarla hacia el costado, durante treinta segundos.",
+        "texto": "Párate de costado junto a una pared, con el brazo estirado hacia abajo, y presiona el dorso de tu mano contra ella durante treinta segundos, como si quisieras empujarla.",
         "keyword_pexels": "wall"
       },
       {
@@ -1843,7 +1843,7 @@
         "keyword_pexels": "hand relaxing"
       },
       {
-        "texto": "Verás cómo sube lentamente por sí solo. Se llama efecto Kohnstamm: tu cerebro sigue mandando la orden aunque tú ya soltaste.",
+        "texto": "En la mayoría de las personas, sube lentamente por sí solo. Se llama efecto Kohnstamm: tu cerebro sigue mandando la orden aunque tú ya soltaste.",
         "keyword_pexels": "brain scan"
       },
       {
@@ -1861,7 +1861,7 @@
     "titulo": "El ave que se disfrazó de mamífero",
     "hook_tipo": "pregunta",
     "hook_texto": "EL AVE QUE PARECE MAMÍFERO",
-    "guion": "¿Por qué dicen que el kiwi es un ave que se disfrazó de mamífero? Porque este bicho de Nueva Zelanda no se comporta como pájaro. Para empezar, no vuela. Ni siquiera tiene alas de verdad: las suyas miden unos tres centímetros y están escondidas bajo el plumaje. Sus plumas parecen pelo, y sus huesos no son huecos como los de casi todas las aves, sino rellenos de médula, como los tuyos. Sale de noche, y como ve muy mal, se guía con el olfato. Y aquí viene lo más raro: tiene las fosas nasales en la punta del pico, algo que ninguna otra ave hace. Con ese pico largo husmea el suelo buscando lombrices, como un perro con una aspiradora. Pero lo mejor está en sus huevos. La hembra pone uno que puede pesar hasta una quinta parte de su propio cuerpo. Imagínate que una persona diera a luz a un bebé de doce kilos. Y después de semejante hazaña, ¿quién se ocupa del huevo? Casi siempre el macho, que lo incuba entre diez y once semanas. Hoy quedan unos sesenta y ocho mil kiwis en libertad, y varios están amenazados. Pero en Nueva Zelanda son un símbolo nacional. Tanto que los propios neozelandeses se llaman kiwis a sí mismos. Y ahora que lo sabes, responde esto:",
+    "guion": "¿Por qué dicen que el kiwi es un ave que se disfrazó de mamífero? Porque este bicho de Nueva Zelanda no se comporta como pájaro. Para empezar, no vuela. Ni siquiera tiene alas de verdad: las suyas son diminutas, de apenas unos centímetros, y están escondidas bajo el plumaje. Sus plumas parecen pelo, y sus huesos no son huecos como los de casi todas las aves, sino rellenos de médula, como los tuyos. Sale de noche, y como ve muy mal, se guía con el olfato. Y aquí viene lo más raro: tiene las fosas nasales en la punta del pico, algo que ninguna otra ave hace. Con ese pico largo husmea el suelo buscando lombrices, como un perro con una aspiradora. Pero lo mejor está en sus huevos. La hembra pone uno que puede pesar hasta una quinta parte de su propio cuerpo. Imagínate que una persona diera a luz a un bebé de doce kilos. Y después de semejante hazaña, ¿quién se ocupa del huevo? Casi siempre el macho, que lo incuba entre diez y doce semanas. Hoy quedan decenas de miles de kiwis en libertad, y varios están amenazados. Pero en Nueva Zelanda son un símbolo nacional. Tanto que los propios neozelandeses se llaman kiwis a sí mismos. Y ahora que lo sabes, responde esto:",
     "segmentos": [
       {
         "texto": "¿Por qué dicen que el kiwi es un ave que se disfrazó de mamífero? Porque este bicho de Nueva Zelanda no se comporta como pájaro.",
@@ -1869,7 +1869,7 @@
         "imagen": "wiki:Apteryx"
       },
       {
-        "texto": "Para empezar, no vuela. Ni siquiera tiene alas de verdad: las suyas miden unos tres centímetros y están escondidas bajo el plumaje.",
+        "texto": "Para empezar, no vuela. Ni siquiera tiene alas de verdad: las suyas son diminutas, de apenas unos centímetros, y están escondidas bajo el plumaje.",
         "keyword_pexels": "new zealand forest",
         "imagen": "wiki:Apteryx"
       },
@@ -1893,11 +1893,11 @@
         "keyword_pexels": "egg nest"
       },
       {
-        "texto": "Y después de semejante hazaña, ¿quién se ocupa del huevo? Casi siempre el macho, que lo incuba entre diez y once semanas.",
+        "texto": "Y después de semejante hazaña, ¿quién se ocupa del huevo? Casi siempre el macho, que lo incuba entre diez y doce semanas.",
         "keyword_pexels": "bird nest forest"
       },
       {
-        "texto": "Hoy quedan unos sesenta y ocho mil kiwis en libertad, y varios están amenazados. Pero en Nueva Zelanda son un símbolo nacional. Tanto que los propios neozelandeses se llaman kiwis a sí mismos.",
+        "texto": "Hoy quedan decenas de miles de kiwis en libertad, y varios están amenazados. Pero en Nueva Zelanda son un símbolo nacional. Tanto que los propios neozelandeses se llaman kiwis a sí mismos.",
         "keyword_pexels": "new zealand landscape"
       },
       {
@@ -2181,7 +2181,7 @@
     "titulo": "¿Cuánto aguantan sin respirar estos animales?",
     "hook_tipo": "pregunta",
     "hook_texto": "¿CUÁNTO AGUANTAN?",
-    "guion": "¿Cuánto tiempo aguanta sin respirar cada uno de estos animales? Una persona común, uno o dos minutos. Un delfín, hasta unos diez. Una foca de Weddell, cerca de ochenta. Una tortuga laúd, más de ochenta. Un elefante marino, hasta dos horas. Y una ballena picuda de Cuvier, casi cuatro horas: el récord conocido entre los mamíferos. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+    "guion": "¿Cuánto tiempo aguanta sin respirar cada uno de estos animales? Una persona común, uno o dos minutos. Un delfín, hasta unos diez. Una foca de Weddell, cerca de ochenta. Una tortuga laúd, cerca de ochenta y cinco. Un elefante marino, hasta dos horas. Y una ballena picuda de Cuvier, casi cuatro horas: el récord conocido entre los mamíferos. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
         "texto": "¿Cuánto tiempo aguanta sin respirar cada uno de estos animales? Una persona común, uno o dos minutos.",
@@ -2196,7 +2196,7 @@
         "keyword_pexels": "seal underwater"
       },
       {
-        "texto": "Una tortuga laúd, más de ochenta.",
+        "texto": "Una tortuga laúd, cerca de ochenta y cinco.",
         "keyword_pexels": "sea turtle"
       },
       {
@@ -2372,7 +2372,7 @@
     "titulo": "¿Qué tan fuerte muerden estos animales?",
     "hook_tipo": "pregunta",
     "hook_texto": "¿QUIÉN MUERDE MÁS FUERTE?",
-    "guion": "¿Qué tan fuerte muerde cada uno de estos animales? Una persona, unas ciento sesenta libras por pulgada cuadrada. Un perro grande, cerca de doscientas cincuenta. Un león, unas seiscientas cincuenta. Un hipopótamo, más de mil setecientas. Y un cocodrilo marino, unas tres mil setecientas: la mordida más fuerte medida en un animal vivo. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+    "guion": "¿Qué tan fuerte muerde cada uno de estos animales? Una persona, unas ciento sesenta libras por pulgada cuadrada. Un perro grande, cerca de doscientas cincuenta. Un león, unas seiscientas cincuenta. Un hipopótamo, más de mil setecientas, según algunas mediciones. Y un cocodrilo marino, unas tres mil setecientas: la mordida más fuerte medida en un animal vivo. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
     "segmentos": [
       {
         "texto": "¿Qué tan fuerte muerde cada uno de estos animales? Una persona, unas ciento sesenta libras por pulgada cuadrada.",
@@ -2387,7 +2387,7 @@
         "keyword_pexels": "lion"
       },
       {
-        "texto": "Un hipopótamo, más de mil setecientas.",
+        "texto": "Un hipopótamo, más de mil setecientas, según algunas mediciones.",
         "keyword_pexels": "hippo mouth"
       },
       {
@@ -2564,22 +2564,22 @@
     "titulo": "El pescador que nadaba con un cocodrilo",
     "hook_tipo": "historia",
     "hook_texto": "NADABA CON UN COCODRILO",
-    "guion": "Un pescador nadó durante veinte años junto a un cocodrilo que él mismo salvó. En Costa Rica, encontró un cocodrilo herido de bala, lo cuidó durante meses y lo llamó Pocho. Cuando se recuperó, Pocho no se fue: se quedó en una laguna cercana, y el pescador jugaba con él en el agua. Pocho llegó a medir unos cinco metros. Los expertos dicen que es un vínculo rarísimo y que nadie debe imitarlo. Y ahora que la conoces, recuerda esta historia:",
+    "guion": "Un pescador nadó durante veinte años junto a un cocodrilo que él mismo salvó. En mil novecientos ochenta y nueve, en Costa Rica, encontró un cocodrilo herido de bala, lo cuidó durante meses y lo llamó Pocho. Cuando se recuperó, Pocho no se fue: se quedó en el río frente a su casa, y el pescador nadaba y jugaba con él. Pocho llegó a medir cerca de cinco metros. Los expertos dicen que es un vínculo rarísimo y que nadie debe imitarlo. Y ahora que la conoces, recuerda esta historia:",
     "segmentos": [
       {
         "texto": "Un pescador nadó durante veinte años junto a un cocodrilo que él mismo salvó.",
         "keyword_pexels": "crocodile"
       },
       {
-        "texto": "En Costa Rica, encontró un cocodrilo herido de bala, lo cuidó durante meses y lo llamó Pocho.",
+        "texto": "En mil novecientos ochenta y nueve, en Costa Rica, encontró un cocodrilo herido de bala, lo cuidó durante meses y lo llamó Pocho.",
         "keyword_pexels": "fisherman boat river"
       },
       {
-        "texto": "Cuando se recuperó, Pocho no se fue: se quedó en una laguna cercana, y el pescador jugaba con él en el agua.",
+        "texto": "Cuando se recuperó, Pocho no se fue: se quedó en el río frente a su casa, y el pescador nadaba y jugaba con él.",
         "keyword_pexels": "lagoon tropical"
       },
       {
-        "texto": "Pocho llegó a medir unos cinco metros. Los expertos dicen que es un vínculo rarísimo y que nadie debe imitarlo.",
+        "texto": "Pocho llegó a medir cerca de cinco metros. Los expertos dicen que es un vínculo rarísimo y que nadie debe imitarlo.",
         "keyword_pexels": "crocodile swimming"
       },
       {
