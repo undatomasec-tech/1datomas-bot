@@ -2495,12 +2495,11 @@
     "titulo": "La paloma que salvó a 194 soldados",
     "hook_tipo": "cifra",
     "hook_texto": "SALVÓ A 194 SOLDADOS",
-    "guion": "Una paloma herida salvó a casi doscientos soldados. En octubre de mil novecientos dieciocho, en la Primera Guerra Mundial, un batallón estadounidense quedó atrapado y bajo fuego de su propio ejército por error. Solo les quedaba una paloma mensajera, Cher Ami. Herida por las balas, ciega de un ojo y con una pata colgando, voló unos cuarenta kilómetros. Entregó el mensaje, el fuego cesó y unos ciento noventa y cuatro soldados se salvaron. Y ahora que la conoces, recuerda esta historia:",
+    "guion": "Una paloma herida ayudó a salvar a casi doscientos soldados. En octubre de mil novecientos dieciocho, en la Primera Guerra Mundial, un batallón estadounidense quedó atrapado y bajo fuego de su propio ejército por error. Solo les quedaba una paloma mensajera, Cher Ami. Herida por las balas, ciega de un ojo y con una pata colgando, voló unos cuarenta kilómetros. Entregó el mensaje, el fuego cesó y unos ciento noventa y cuatro soldados se salvaron. Y ahora que la conoces, recuerda esta historia:",
     "segmentos": [
       {
-        "texto": "Una paloma herida salvó a casi doscientos soldados.",
-        "keyword_pexels": "pigeon flying",
-        "imagen": "wiki:Cher Ami pigeon"
+        "texto": "Una paloma herida ayudó a salvar a casi doscientos soldados.",
+        "keyword_pexels": "pigeon flying"
       },
       {
         "texto": "En octubre de mil novecientos dieciocho, en la Primera Guerra Mundial, un batallón estadounidense quedó atrapado y bajo fuego de su propio ejército por error.",
@@ -2508,13 +2507,11 @@
       },
       {
         "texto": "Solo les quedaba una paloma mensajera, Cher Ami. Herida por las balas, ciega de un ojo y con una pata colgando, voló unos cuarenta kilómetros.",
-        "keyword_pexels": "pigeon closeup",
-        "imagen": "wiki:Cher Ami"
+        "keyword_pexels": "pigeon closeup"
       },
       {
         "texto": "Entregó el mensaje, el fuego cesó y unos ciento noventa y cuatro soldados se salvaron.",
-        "keyword_pexels": "military medal",
-        "imagen": "wiki:Cher Ami"
+        "keyword_pexels": "military medal"
       },
       {
         "texto": "Y ahora que la conoces, recuerda esta historia:",

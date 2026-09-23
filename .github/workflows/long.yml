@@ -1,10 +1,12 @@
-# workflow: publica el VIDEO LARGO semanal de 1Dato+ (compilacion de 8 datos, ~5 min).
-# Se dispara a mano desde GitHub (Actions -> "Video largo 1Dato+" -> Run workflow) o con un
-# cronjob externo en cron-job.org (igual que daily.yml), 1 o 2 veces por semana.
-# No agregar "schedule" aqui: el nativo de GitHub es poco confiable en esta cuenta.
+# workflow: publica el VIDEO LARGO de 1Dato+ (compilacion de 8 items, ~4 min).
+# Programado: martes y sabado a las 18:00 de Ecuador (23:00 UTC), en PUBLICO. Un retraso de horas del `schedule`
+# de GitHub no importa para un video semanal. A mano (Actions -> "Video largo 1Dato+" -> Run workflow) sale
+# NO LISTADO por defecto. Si la cola de guiones largos (data/long_queue.json) se vacia, avisa por Telegram.
 name: Video largo 1Dato+
 
 on:
+  schedule:
+    - cron: "0 23 * * 2,6"    # martes y sabado 23:00 UTC = 18:00 Ecuador (el schedule puede tardar horas; no importa)
   workflow_dispatch:
     inputs:
       privacidad:
@@ -52,7 +54,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          PRIVACIDAD: ${{ inputs.privacidad || 'unlisted' }}
+          PRIVACIDAD: ${{ github.event_name == 'schedule' && 'public' || inputs.privacidad || 'unlisted' }}
         run: python src/main_long.py
 
       - name: Guardar estado de la cola larga

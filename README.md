@@ -183,9 +183,10 @@ pipeline, pensado como embudo: **los Shorts atraen, el video largo convierte**.
   los datos antes de publicar.**
 - Pipeline: `src/main_long.py` -> `src/build_long.py` (16:9, 1920x1080, miniatura automática
   1280x720) -> `upload_youtube.py` (`short=False`, con miniatura).
-- Workflow: `.github/workflows/long.yml`. Se dispara a mano desde Actions o con un cronjob de
-  cron-job.org (mismo método que `daily.yml`, endpoint `.../workflows/long.yml/dispatches`).
-  Ritmo sugerido: 1 a 2 por semana.
+- Workflow: `.github/workflows/long.yml`. **Programado martes y sábado 18:00 Ecuador, en público** (2 por semana:
+  el criterio es empezar con 2 y subir a 3-4 si tras ~3 semanas promedian unas 300 vistas en 7 días y >35-40 % de retención).
+  A mano desde Actions sale no listado. Hay que mantener la cola `data/long_queue.json` con 2 guiones nuevos por semana,
+  con los datos verificados.
 - Probar sin publicar: `python src/main_long.py --solo-video`.
 - **Visibilidad:** el workflow pide `privacidad` (por defecto `unlisted`): se sube como "no listado", lo revisas en Studio y lo
   pasas a Público a mano. Si lo disparas desde cron-job.org sin ese campo también queda no listado; para publicar directo
