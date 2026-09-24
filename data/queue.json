@@ -1862,7 +1862,7 @@
   },
   {
     "id": "132",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "narradas",
     "titulo": "El ave que se disfrazó de mamífero",
     "hook_tipo": "pregunta",
@@ -1913,7 +1913,9 @@
       }
     ],
     "hashtags": "#animales #curiosidades #historia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
+    "youtube_id": "F8z9oLO06zQ",
+    "fecha": "2026-09-24T22:06"
   },
   {
     "id": "115",
