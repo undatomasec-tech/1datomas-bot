@@ -1784,7 +1784,7 @@
   },
   {
     "id": "121",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "listas",
     "titulo": "¿Cuánto duermen estos animales?",
     "hook_tipo": "pregunta",
@@ -1821,7 +1821,9 @@
       }
     ],
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "youtube_id": "YzMzAO0WIrY",
+    "fecha": "2026-09-24T01:02"
   },
   {
     "id": "126",
