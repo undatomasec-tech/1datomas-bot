@@ -1993,7 +1993,7 @@
   },
   {
     "id": "122",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "listas",
     "titulo": "¿Qué tan rápidos son estos animales?",
     "hook_tipo": "pregunta",
@@ -2030,7 +2030,9 @@
       }
     ],
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "youtube_id": "JbDsYEz3lWM",
+    "fecha": "2026-09-25T22:02"
   },
   {
     "id": "127",
