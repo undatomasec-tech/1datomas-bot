@@ -1919,7 +1919,7 @@
   },
   {
     "id": "115",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "historias",
     "titulo": "El perro que esperó 9 años en la misma estación",
     "hook_tipo": "historia",
@@ -1952,7 +1952,9 @@
       }
     ],
     "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
-    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA",
+    "youtube_id": "bhjGfQok4ws",
+    "fecha": "2026-09-25T01:03"
   },
   {
     "id": "078",
