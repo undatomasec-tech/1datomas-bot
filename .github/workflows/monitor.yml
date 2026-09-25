@@ -5,8 +5,8 @@
 name: Reporte diario 1Dato+
 
 on:
-  schedule:
-    - cron: "0 14 * * *"     # 14:00 UTC = 09:00 Ecuador
+  # Sin "schedule": el de GitHub se atrasa horas en esta cuenta. El reporte diario sale ahora del
+  # workflow daily.yml (corrida de las 17:00 UTC, disparada por cron-job.org). Este queda para correrlo a mano.
   workflow_dispatch: {}
 
 permissions:

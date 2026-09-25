@@ -60,11 +60,28 @@ jobs:
           path: output/${{ steps.guion.outputs.id }}.mp4
           retention-days: 3
 
+      - name: Reporte diario + revision de colas (solo en la corrida de mediodia)
+        if: always()
+        continue-on-error: true
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          # cron-job.org dispara esta corrida a las 17:00 UTC (12:00 Ecuador): un solo reporte al dia, a tiempo
+          H=$(date -u +%H)
+          if [ "$H" -ge 17 ] && [ "$H" -lt 20 ]; then
+            python src/revisar_colas.py || true
+            [ -n "$YT_API_KEY" ] && python src/monitor.py --telegram || true
+          fi
+
       - name: Guardar estado de la cola
         run: |
           git config user.name "1datomas-bot"
           git config user.email "bot@1datomas"
           git add data/queue.json
+          [ -f data/reporte.md ] && git add data/reporte.md
           [ -f data/temas_usados.json ] && git add data/temas_usados.json
           [ -f data/telegram_pending.json ] && git add data/telegram_pending.json
           [ -f data/avisos.json ] && git add data/avisos.json
