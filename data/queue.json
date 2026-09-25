@@ -1958,7 +1958,7 @@
   },
   {
     "id": "078",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El pingüino que propone con una piedra",
     "hook_tipo": "cifra",
     "hook_texto": "PROPONE MATRIMONIO CON UNA PIEDRA",
@@ -1987,7 +1987,9 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "Tx9GEGsSILA",
+    "fecha": "2026-09-25T17:02"
   },
   {
     "id": "122",
