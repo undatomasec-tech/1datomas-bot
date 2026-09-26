@@ -2128,7 +2128,7 @@
   },
   {
     "id": "116",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "historias",
     "titulo": "El pulpo que escapó de su acuario",
     "hook_tipo": "historia",
@@ -2157,7 +2157,9 @@
       }
     ],
     "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
-    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA",
+    "youtube_id": "1ds4sMyIYmc",
+    "fecha": "2026-09-26T22:02"
   },
   {
     "titulo": "La medusa que puede volver a ser bebé",
