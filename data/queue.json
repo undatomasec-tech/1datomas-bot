@@ -2198,7 +2198,7 @@
   },
   {
     "id": "123",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "listas",
     "titulo": "¿Cuánto aguantan sin respirar estos animales?",
     "hook_tipo": "pregunta",
@@ -2235,7 +2235,9 @@
       }
     ],
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "youtube_id": "HadfZS3JH5Q",
+    "fecha": "2026-09-27T17:02"
   },
   {
     "id": "128",
