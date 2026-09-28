@@ -456,5 +456,196 @@
         "keyword_pexels": "hands closeup"
       }
     ]
+  },
+  {
+    "id": "L005",
+    "estado": "pendiente",
+    "titulo": "8 lugares reales que parecen de otro planeta",
+    "miniatura_texto": "8 LUGARES DE OTRO PLANETA",
+    "miniatura_segmento": 17,
+    "hashtags": "#curiosidades #viajes #datoscuriosos #naturaleza",
+    "descripcion": "8 lugares reales y verificados que parecen de otro planeta: el lago de los lunares, el géiser Fly, Pamukkale, las montañas de Zhangye, el lago Hillier, el salar de Uyuni, Socotra y la depresión de Danakil.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#curiosidades #viajes #datoscuriosos #naturaleza",
+    "segmentos": [
+      {
+        "texto": "Hay un lago que parece cubierto de lunares de colores. Un desierto donde el suelo hierve en tonos que no deberían existir en la Tierra. Y un salar tan plano y brillante que se usa para calibrar instrumentos de satélites. Hoy te llevo a ocho lugares reales que parecen de otro planeta, y el número uno te va a dejar sin palabras.",
+        "keyword_pexels": "landscape nature aerial view"
+      },
+      {
+        "texto": "Empecemos por el número ocho.",
+        "keyword_pexels": "desert landscape sunrise"
+      },
+      {
+        "texto": "Número ocho: el lago de los lunares, en Canadá. Se llama Kliluk, o lago Spotted, y en verano, cuando el agua se evapora, quedan cientos de charcos separados por costras de sal y minerales.",
+        "keyword_pexels": "desert salt flat aerial",
+        "imagen": "wiki:Spotted Lake"
+      },
+      {
+        "texto": "Cada charco tiene un color distinto según los minerales que contiene, como magnesio, calcio y sulfatos. Para el pueblo Okanagan, que vive en la zona, es un sitio sagrado desde hace generaciones.",
+        "keyword_pexels": "mineral pools desert ground",
+        "imagen": "wiki:Spotted Lake"
+      },
+      {
+        "texto": "Número siete: el géiser Fly, en Nevada, Estados Unidos. No es un géiser cien por ciento natural: nació en mil novecientos sesenta y cuatro, cuando una empresa perforó un pozo buscando energía geotérmica y el agua, casi hirviendo, nunca dejó de salir.",
+        "keyword_pexels": "geyser hot spring steam",
+        "imagen": "wiki:Fly Geyser"
+      },
+      {
+        "texto": "Sus colores verdes y rojizos vienen de algas que viven en ese ambiente extremo, y el montículo sigue creciendo cada año por los minerales que va depositando el agua.",
+        "keyword_pexels": "hot spring mineral deposits colorful",
+        "imagen": "wiki:Fly Geyser"
+      },
+      {
+        "texto": "Número seis: Pamukkale, en Turquía, cuyo nombre significa castillo de algodón. Diecisiete manantiales de agua caliente bajan por la ladera de una montaña y forman terrazas blancas escalonadas.",
+        "keyword_pexels": "white travertine terraces turkey"
+      },
+      {
+        "texto": "El agua está cargada de carbonato de calcio, que se endurece al contacto con el aire. Algunas terrazas alcanzan varios metros de alto, formadas a lo largo de miles de años.",
+        "keyword_pexels": "thermal pools white terraces"
+      },
+      {
+        "texto": "Número cinco: las montañas de colores de Zhangye, en China. Sus laderas se ven a rayas rojas, amarillas y verdes, como si alguien las hubiera pintado con acuarela.",
+        "keyword_pexels": "rainbow mountains landscape china"
+      },
+      {
+        "texto": "En realidad son capas de arenisca depositadas durante millones de años, cada una con distintos minerales: el hierro da los rojos y naranjas. Después, el choque entre placas tectónicas plegó esas capas y dejó las montañas con esa forma.",
+        "keyword_pexels": "sandstone rock formation colorful"
+      },
+      {
+        "texto": "Número cuatro: el lago Hillier, en Australia. Su agua tiene un color rosa intenso, parecido al chicle, y es seguro nadar en él.",
+        "keyword_pexels": "pink lake aerial view"
+      },
+      {
+        "texto": "Durante años se creyó que el color venía solo de un alga llamada Dunaliella salina. Estudios más recientes muestran que en realidad es una mezcla de varios microorganismos, entre ellos una bacteria que aporta buena parte de ese tono.",
+        "keyword_pexels": "salt lake pink water"
+      },
+      {
+        "texto": "Número tres: el salar de Uyuni, en Bolivia. Es el desierto de sal más grande del mundo, con más de diez mil kilómetros cuadrados, y es tan plano que su diferencia total de altura es de menos de un metro.",
+        "keyword_pexels": "salt flat desert aerial"
+      },
+      {
+        "texto": "Cuando llueve, una fina capa de agua lo convierte en un espejo gigante que refleja el cielo. Por su tamaño y su planitud, se usa como referencia en tierra para calibrar instrumentos de satélites.",
+        "keyword_pexels": "salt flat reflection sky mirror"
+      },
+      {
+        "texto": "Número dos: la isla de Socotra, en Yemen. Se separó del resto del continente hace unos veinte millones de años, y quedó tan aislada que gran parte de sus plantas no existen en ningún otro lugar del planeta.",
+        "keyword_pexels": "tropical island cliffs aerial",
+        "imagen": "wiki:Socotra island"
+      },
+      {
+        "texto": "El árbol más conocido es el drago de Socotra, con forma de sombrilla y una savia roja que parece sangre. Más del noventa por ciento de los reptiles de la isla también son exclusivos de ahí.",
+        "keyword_pexels": "dragon blood tree",
+        "imagen": "wiki:Dracaena cinnabari"
+      },
+      {
+        "texto": "Y el número uno: la depresión de Danakil, en Etiopía. Es uno de los lugares habitados más calurosos del planeta, con una temperatura promedio que ronda los treinta y cuatro grados durante todo el año.",
+        "keyword_pexels": "desert volcanic landscape",
+        "imagen": "wiki:Danakil Depression"
+      },
+      {
+        "texto": "Ahí está Dallol, un campo hidrotermal de colores amarillos, verdes y naranjas, con manantiales ácidos y pozas de azufre, justo en la zona donde se encuentran tres placas tectónicas.",
+        "keyword_pexels": "sulfur hot springs colorful",
+        "imagen": "wiki:Dallol"
+      },
+      {
+        "texto": "El pueblo afar vive en esta región desde hace generaciones, y todavía extrae sal del desierto a mano, como se hace desde hace siglos.",
+        "keyword_pexels": "salt mining desert workers",
+        "imagen": "wiki:Danakil Depression"
+      },
+      {
+        "texto": "Y esos son ocho lugares reales que parecen de otro planeta. ¿Cuál te gustaría visitar? Cuéntamelo en los comentarios. Y si quieres más datos como estos, suscríbete, porque aquí siempre hay un dato más.",
+        "keyword_pexels": "earth landscape aerial sunset"
+      }
+    ]
+  },
+  {
+    "id": "L006",
+    "estado": "pendiente",
+    "titulo": "8 objetos cotidianos con un origen sorprendente",
+    "miniatura_texto": "8 ORIGENES SORPRENDENTES",
+    "miniatura_segmento": 9,
+    "hashtags": "#curiosidades #historia #datoscuriosos #inventos",
+    "descripcion": "8 objetos cotidianos con un origen sorprendente y verificado: el plástico de burbujas, los copos de maíz, el resorte Slinky, la plastilina Play-Doh, las notas Post-it, el horno microondas, el velcro y la Coca-Cola.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#curiosidades #historia #datoscuriosos #inventos",
+    "segmentos": [
+      {
+        "texto": "Hay una bebida que empezó como medicina de farmacia. Un plástico para envolver que iba a ser papel tapiz para las casas. Y una nota adhesiva que nació de un pegamento que no pegaba bien. Hoy te cuento ocho objetos cotidianos con un origen sorprendente, y seguro probaste el número uno esta misma semana.",
+        "keyword_pexels": "vintage pharmacy shelf bottles"
+      },
+      {
+        "texto": "Empecemos por el número ocho.",
+        "keyword_pexels": "office desk objects"
+      },
+      {
+        "texto": "Número ocho: el plástico de burbujas. En mil novecientos cincuenta y siete, dos inventores intentaban crear un papel tapiz en tres dimensiones sellando dos cortinas de baño de plástico.",
+        "keyword_pexels": "bubble wrap plastic sheet"
+      },
+      {
+        "texto": "Como papel tapiz fue un fracaso, así que primero lo vendieron como aislante para invernaderos. Recién en mil novecientos sesenta y uno alguien pensó en usarlo para proteger paquetes, y uno de sus primeros clientes fue una empresa que lo usó para enviar computadoras.",
+        "keyword_pexels": "bubble wrap popping hands"
+      },
+      {
+        "texto": "Número siete: los copos de maíz. En mil ochocientos noventa y cuatro, los hermanos Kellogg buscaban una comida fácil de digerir para los pacientes de un sanatorio en Estados Unidos.",
+        "keyword_pexels": "cereal bowl breakfast table"
+      },
+      {
+        "texto": "Un día dejaron una masa de granos cocidos reposando más tiempo del debido. Cuando por fin la pasaron por los rodillos, en lugar de una lámina entera salieron copos sueltos. El error se quedó, y así nacieron los cereales en copos.",
+        "keyword_pexels": "corn flakes pouring milk"
+      },
+      {
+        "texto": "Número seis: el resorte Slinky. En mil novecientos cuarenta y tres, un ingeniero naval llamado Richard James probaba resortes para estabilizar equipos delicados en los barcos.",
+        "keyword_pexels": "metal spring coil"
+      },
+      {
+        "texto": "Uno se le cayó de un estante, y en vez de golpear el piso, siguió caminando de mueble en mueble hasta enderezarse solo. Un par de años después, él y su esposa Betty lo lanzaron como juguete, con el nombre que ella eligió.",
+        "keyword_pexels": "slinky toy spring stairs"
+      },
+      {
+        "texto": "Número cinco: la plastilina Play-Doh. En los años treinta se vendía como un producto para limpiar el hollín del papel tapiz, en casas que se calentaban con carbón.",
+        "keyword_pexels": "modeling clay hands colorful"
+      },
+      {
+        "texto": "Cuando ese tipo de calefacción empezó a desaparecer, casi nadie la compraba. En mil novecientos cincuenta y cinco, una maestra de escuela sugirió que los niños podían usarla para moldear figuras, y la empresa la relanzó como juguete al año siguiente.",
+        "keyword_pexels": "children playing clay toy"
+      },
+      {
+        "texto": "Número cuatro: las notas Post-it. En mil novecientos sesenta y ocho, un científico de la empresa 3M llamado Spencer Silver intentaba crear un pegamento súper fuerte, y logró justo lo contrario: uno que pegaba poco y se despegaba sin dejar rastro.",
+        "keyword_pexels": "sticky notes office desk"
+      },
+      {
+        "texto": "Durante años nadie supo para qué serviría. En mil novecientos setenta y cuatro, un colega llamado Art Fry lo usó para que los separadores de su libro de canto no se cayeran, y de ahí nació la idea de las notas adhesivas.",
+        "keyword_pexels": "colorful sticky notes writing"
+      },
+      {
+        "texto": "Número tres: el horno microondas. En mil novecientos cuarenta y cinco, el ingeniero Percy Spencer trabajaba con radares en la empresa Raytheon cuando notó que una barra de chocolate se le había derretido en el bolsillo.",
+        "keyword_pexels": "microwave oven kitchen"
+      },
+      {
+        "texto": "Sospechó que era por las ondas del aparato que tenía cerca, y probó apuntándolo a granos de maíz: hicieron pop. Con esa idea desarrolló el primer horno microondas de uso comercial.",
+        "keyword_pexels": "popcorn popping kernels"
+      },
+      {
+        "texto": "Número dos: el velcro. En mil novecientos cuarenta y uno, el ingeniero suizo George de Mestral volvió de caminar con su perro cubierto de espinas de bardana.",
+        "keyword_pexels": "burdock burrs plant closeup"
+      },
+      {
+        "texto": "Las miró bajo el microscopio y descubrió que estaban cubiertas de diminutos ganchos. Copió esa idea con tela: un lado con ganchos y otro con lazos. Le tomó más de una década desarrollarlo, hasta patentarlo en los años cincuenta.",
+        "keyword_pexels": "velcro fastener closeup fabric"
+      },
+      {
+        "texto": "Y el número uno: la Coca-Cola. La creó en mil ochocientos ochenta y seis un farmacéutico llamado John Pemberton, en Atlanta, Estados Unidos, y al principio la vendía como un remedio, no como un refresco.",
+        "keyword_pexels": "vintage soda bottle pharmacy"
+      },
+      {
+        "texto": "Su fórmula original llevaba extracto de hoja de coca y nuez de cola, y se anunciaba como un tónico contra el cansancio y los dolores de cabeza.",
+        "keyword_pexels": "soda bottle glass vintage"
+      },
+      {
+        "texto": "Con los años cambió la fórmula y dejó de venderse como medicina, hasta convertirse en la bebida que conocemos hoy.",
+        "keyword_pexels": "soda pouring glass ice"
+      },
+      {
+        "texto": "Y esos son ocho objetos cotidianos con un origen sorprendente. ¿Cuál no sabías? Cuéntamelo en los comentarios. Y si quieres más datos como estos, suscríbete, porque aquí siempre hay un dato más.",
+        "keyword_pexels": "everyday objects flat lay table"
+      }
+    ]
   }
 ]
