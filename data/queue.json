@@ -2364,7 +2364,7 @@
   },
   {
     "id": "079",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El camarón que rompe el vidrio",
     "hook_tipo": "cifra",
     "hook_texto": "ROMPE EL VIDRIO DE UN ACUARIO",
@@ -2393,7 +2393,9 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "H2yNjlfN--Q",
+    "fecha": "2026-09-28T22:02"
   },
   {
     "id": "124",
