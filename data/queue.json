@@ -2276,7 +2276,7 @@
   },
   {
     "id": "134",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "narradas",
     "titulo": "El animal que da miedo por ser demasiado raro",
     "hook_tipo": "pregunta",
@@ -2323,7 +2323,9 @@
       }
     ],
     "hashtags": "#animales #curiosidades #historia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
+    "youtube_id": "gT5a2BLGAJY",
+    "fecha": "2026-09-28T01:05"
   },
   {
     "id": "117",
