@@ -2329,7 +2329,7 @@
   },
   {
     "id": "117",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "historias",
     "titulo": "El hipopótamo adoptado por una tortuga",
     "hook_tipo": "historia",
@@ -2358,7 +2358,9 @@
       }
     ],
     "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
-    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA",
+    "youtube_id": "E059bcfqlz0",
+    "fecha": "2026-09-28T17:02"
   },
   {
     "id": "079",
