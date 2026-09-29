@@ -2399,7 +2399,7 @@
   },
   {
     "id": "124",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "listas",
     "titulo": "¿Qué tan fuerte muerden estos animales?",
     "hook_tipo": "pregunta",
@@ -2432,7 +2432,9 @@
       }
     ],
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "youtube_id": "Nl1rGKYTT0k",
+    "fecha": "2026-09-29T01:02"
   },
   {
     "id": "129",
