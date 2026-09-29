@@ -2473,7 +2473,7 @@
   },
   {
     "id": "135",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "narradas",
     "titulo": "El unicornio que era una ballena",
     "hook_tipo": "pregunta",
@@ -2522,7 +2522,9 @@
       }
     ],
     "hashtags": "#animales #curiosidades #historia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA"
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
+    "youtube_id": "lsjejtEyBN8",
+    "fecha": "2026-09-29T22:06"
   },
   {
     "id": "118",
