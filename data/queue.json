@@ -2438,7 +2438,7 @@
   },
   {
     "id": "129",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "trucos",
     "titulo": "Puedes sentir que tienes dos narices",
     "hook_tipo": "pregunta",
@@ -2467,7 +2467,9 @@
       }
     ],
     "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "youtube_id": "oUYsOxTvDV4",
+    "fecha": "2026-09-29T17:02"
   },
   {
     "id": "135",
