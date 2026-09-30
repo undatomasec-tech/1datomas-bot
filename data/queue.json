@@ -2563,7 +2563,7 @@
   },
   {
     "id": "080",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El animal donde el papá da a luz",
     "hook_tipo": "contradiccion",
     "hook_texto": "EL PAPÁ DA A LUZ",
@@ -2592,7 +2592,9 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "_hHsKwvH9ac",
+    "fecha": "2026-09-30T17:09"
   },
   {
     "id": "119",
