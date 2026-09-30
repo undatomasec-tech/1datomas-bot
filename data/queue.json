@@ -2598,7 +2598,7 @@
   },
   {
     "id": "119",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "historias",
     "titulo": "El pescador que nadaba con un cocodrilo",
     "hook_tipo": "historia",
@@ -2627,7 +2627,9 @@
       }
     ],
     "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
-    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA",
+    "youtube_id": "Y0zxn2IWWvI",
+    "fecha": "2026-09-30T22:03"
   },
   {
     "titulo": "El único animal que hace popó cuadrado",
