@@ -243,7 +243,7 @@
   },
   {
     "id": "L003",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "8 historias reales de animales que parecen inventadas",
     "miniatura_texto": "8 HISTORIAS REALES",
     "miniatura_segmento": 11,
@@ -364,7 +364,9 @@
         "texto": "Y esas son ocho historias reales de animales que parecen inventadas. ¿Cuál te conmovió más? Cuéntamelo en los comentarios. Y si quieres más historias como estas, suscríbete, porque aquí siempre hay un dato más.",
         "keyword_pexels": "dog sunset"
       }
-    ]
+    ],
+    "fecha": "2026-09-30T01:59",
+    "youtube_id": "ie-VAyU1oUg"
   },
   {
     "id": "L004",
