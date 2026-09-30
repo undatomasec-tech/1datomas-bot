@@ -2528,7 +2528,7 @@
   },
   {
     "id": "118",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "historias",
     "titulo": "La paloma que salvó a 194 soldados",
     "hook_tipo": "cifra",
@@ -2557,7 +2557,9 @@
       }
     ],
     "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
-    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA",
+    "youtube_id": "pl3y59CfF9k",
+    "fecha": "2026-09-30T01:02"
   },
   {
     "id": "080",
