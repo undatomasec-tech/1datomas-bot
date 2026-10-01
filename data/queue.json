@@ -2703,7 +2703,7 @@
   },
   {
     "id": "081",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "Los delfines duermen con medio cerebro",
     "hook_tipo": "cifra",
     "hook_texto": "DUERMEN CON MEDIO CEREBRO",
@@ -2732,7 +2732,9 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "4ARPLXzNBR0",
+    "fecha": "2026-10-01T22:03"
   },
   {
     "id": "082",
