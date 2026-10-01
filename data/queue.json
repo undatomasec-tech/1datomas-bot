@@ -2668,7 +2668,7 @@
   },
   {
     "id": "120",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "historias",
     "titulo": "Los cuervos que le llevaban regalos a una niña",
     "hook_tipo": "historia",
@@ -2697,7 +2697,9 @@
       }
     ],
     "hashtags": "#historiasreales #animales #datoscuriosos #shorts #educacion",
-    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL DE ANIMALES CADA DÍA",
+    "youtube_id": "9YpRxXdpmFs",
+    "fecha": "2026-10-01T17:02"
   },
   {
     "id": "081",
