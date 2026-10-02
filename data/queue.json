@@ -2808,7 +2808,7 @@
   },
   {
     "id": "083",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El corazón del colibrí: 1.200 latidos",
     "hook_tipo": "cifra",
     "hook_texto": "1.200 LATIDOS POR MINUTO",
@@ -2837,7 +2837,9 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "DIKWro-6hPs",
+    "fecha": "2026-10-02T22:06"
   },
   {
     "titulo": "Las mariposas saborean con las patas",
