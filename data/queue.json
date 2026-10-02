@@ -2738,7 +2738,7 @@
   },
   {
     "id": "082",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El calamar con ojos del tamaño de un plato",
     "hook_tipo": "cifra",
     "hook_texto": "OJOS DEL TAMAÑO DE UN PLATO",
@@ -2767,7 +2767,9 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "o4ItdeS_swA",
+    "fecha": "2026-10-02T01:03"
   },
   {
     "titulo": "Las nutrias duermen de la mano",
