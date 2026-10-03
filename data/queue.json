@@ -2938,11 +2938,13 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #naturaleza",
     "id": "070",
-    "estado": "pendiente",
+    "estado": "publicado",
     "hook_tipo": "pregunta",
     "hook_texto": "¿CÓMO SE LLAMA UN GRUPO DE FLAMENCOS?",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "6_FOv4pr6ko",
+    "fecha": "2026-10-03T22:02"
   },
   {
     "id": "125",
