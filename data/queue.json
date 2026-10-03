@@ -2878,7 +2878,7 @@
   },
   {
     "id": "084",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "El animal mexicano que regenera su cuerpo",
     "hook_tipo": "cifra",
     "hook_texto": "REGENERA UNA PATA ENTERA",
@@ -2907,7 +2907,9 @@
     ],
     "hashtags": "#curiosidades #animales #datoscuriosos #shorts #oceano",
     "cta_texto": "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA",
-    "tema": "animales"
+    "tema": "animales",
+    "youtube_id": "xN827gru5yY",
+    "fecha": "2026-10-03T17:02"
   },
   {
     "titulo": "¿Cómo se llama un grupo de flamencos?",
