@@ -2948,7 +2948,7 @@
   },
   {
     "id": "125",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "listas",
     "titulo": "¿Cuánto viven estos animales?",
     "hook_tipo": "pregunta",
@@ -2985,7 +2985,9 @@
       }
     ],
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "youtube_id": "hwDJ5h6vGrM",
+    "fecha": "2026-10-04T01:02"
   },
   {
     "id": "130",
