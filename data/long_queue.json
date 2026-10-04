@@ -370,7 +370,7 @@
   },
   {
     "id": "L004",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "8 cosas raras que puede hacer tu cuerpo (pruébalas)",
     "miniatura_texto": "8 TRUCOS PARA TU CUERPO",
     "miniatura_segmento": 10,
@@ -457,7 +457,9 @@
         "texto": "Y esas son ocho cosas raras que puede hacer tu cuerpo. ¿Cuál te funcionó? Cuéntamelo en los comentarios. Y si quieres más cosas como estas, suscríbete, porque aquí siempre hay un dato más.",
         "keyword_pexels": "hands closeup"
       }
-    ]
+    ],
+    "fecha": "2026-10-04T02:29",
+    "youtube_id": "A4xFe43QJWg"
   },
   {
     "id": "L005",
