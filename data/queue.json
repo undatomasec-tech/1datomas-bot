@@ -2991,7 +2991,7 @@
   },
   {
     "id": "130",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "trucos",
     "titulo": "Puedes ver luz atravesando tu mano",
     "hook_tipo": "pregunta",
@@ -3020,7 +3020,9 @@
       }
     ],
     "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "youtube_id": "aIat6YRyrtw",
+    "fecha": "2026-10-04T17:02"
   },
   {
     "id": "131",
