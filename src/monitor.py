@@ -12,6 +12,7 @@ Limite: la API publica da vistas, likes y comentarios. La retencion (tiempo prom
 suscriptores por video solo estan en YouTube Studio / Analytics API; ver README ("Monitoreo").
 """
 import os
+import re
 import sys
 import json
 import statistics
@@ -29,6 +30,14 @@ EDAD_MIN_HORAS = 24      # un video con menos de 24 h todavia no se compara
 CONTROL = "animales"     # tema de referencia del experimento
 ESCALAR, DESCARTAR = 1.5, 0.6   # veredicto: >=1.5x el control -> escalar; <=0.6x -> descartar
 MIN_VIDEOS = 3           # con menos videos maduros no se emite veredicto
+
+# Umbrales oficiales del Programa de Socios de YouTube (2026).
+DURACION_SHORT_MAX_S = 180   # YouTube considera "Short" un video de <=3 minutos
+VENTANA_90D_H = 90 * 24
+METAS = {
+    "Nivel 1 (funciones basicas)": {"subs": 500, "vistas_shorts_90d": 3_000_000},
+    "Nivel 2 (monetizacion completa)": {"subs": 1000, "vistas_shorts_90d": 10_000_000},
+}
 
 
 def _api(ruta: str, **params) -> dict:
@@ -56,15 +65,29 @@ def _subidas(channel_id: str) -> list[dict]:
             return videos
 
 
+def _duracion_s(iso: str) -> int:
+    """Convierte una duracion ISO 8601 (ej. 'PT3M47S') a segundos."""
+    m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", iso or "")
+    h, mi, s = (int(g) if g else 0 for g in m.groups()) if m else (0, 0, 0)
+    return h * 3600 + mi * 60 + s
+
+
 def _estadisticas(ids: list[str]) -> dict:
     out = {}
     for i in range(0, len(ids), 50):
-        data = _api("videos", part="statistics", id=",".join(ids[i:i + 50]))
+        data = _api("videos", part="statistics,contentDetails", id=",".join(ids[i:i + 50]))
         for it in data.get("items", []):
             s = it["statistics"]
             out[it["id"]] = {"vistas": int(s.get("viewCount", 0)), "likes": int(s.get("likeCount", 0)),
-                             "comentarios": int(s.get("commentCount", 0))}
+                             "comentarios": int(s.get("commentCount", 0)),
+                             "duracion_s": _duracion_s(it["contentDetails"]["duration"])}
     return out
+
+
+def _canal(channel_id: str) -> dict:
+    data = _api("channels", part="statistics", id=channel_id)
+    s = data["items"][0]["statistics"]
+    return {"subs": int(s.get("subscriberCount", 0)), "vistas_totales": int(s.get("viewCount", 0))}
 
 
 def _norm(t: str) -> str:
@@ -79,11 +102,12 @@ def combinar(videos: list[dict], stats: dict, cola: list[dict], ahora: datetime)
     for v in videos:
         g = por_yt.get(v["id"]) or por_titulo.get(_norm(v["titulo"]))
         pub = datetime.fromisoformat(v["publicado"].replace("Z", "+00:00"))
-        s = stats.get(v["id"], {"vistas": 0, "likes": 0, "comentarios": 0})
+        s = stats.get(v["id"], {"vistas": 0, "likes": 0, "comentarios": 0, "duracion_s": 0})
         filas.append({
             "id": v["id"], "titulo": v["titulo"], "edad_h": (ahora - pub).total_seconds() / 3600,
             "tema": (g or {}).get("tema", "sin_etiqueta"), "hook_tipo": (g or {}).get("hook_tipo", "-"),
-            "guion_id": (g or {}).get("id", "?"), **s})
+            "guion_id": (g or {}).get("id", "?"),
+            "es_short": s.get("duracion_s", 0) <= DURACION_SHORT_MAX_S, **s})
     return filas
 
 
@@ -120,13 +144,31 @@ def veredicto(res: list[dict]) -> dict:
     return out
 
 
-def formato(filas: list[dict], ahora: datetime) -> str:
+def vistas_shorts_90d(filas: list[dict]) -> int:
+    return sum(f["vistas"] for f in filas if f["es_short"] and f["edad_h"] <= VENTANA_90D_H)
+
+
+def progreso_monetizacion(filas: list[dict], subs: int) -> list[str]:
+    v90 = vistas_shorts_90d(filas)
+    L = [f"Suscriptores: {subs} | Vistas de Shorts en los ultimos 90 dias: {v90:,}".replace(",", ".")]
+    for nombre, meta in METAS.items():
+        pct_subs = 100 * subs / meta["subs"]
+        pct_vistas = 100 * v90 / meta["vistas_shorts_90d"]
+        L.append(f"- {nombre}: subs {subs}/{meta['subs']} ({pct_subs:.0f}%) · "
+                 f"vistas Shorts 90d {v90:,}/{meta['vistas_shorts_90d']:,} ({pct_vistas:.1f}%)".replace(",", "."))
+    L.append("(El camino por horas de reproduccion no se puede calcular con datos publicos; "
+             "ver YouTube Studio > Analytics.)")
+    return L
+
+
+def formato(filas: list[dict], ahora: datetime, subs: int) -> str:
     maduros = [f for f in filas if f["edad_h"] >= EDAD_MIN_HORAS]
     L = [f"# Reporte {ahora:%Y-%m-%d %H:%M} UTC", "",
          f"Videos del canal: {len(filas)} | con >= {EDAD_MIN_HORAS} h (comparables): {len(maduros)}", ""]
     if maduros:
         L.append(f"Mediana del canal: {statistics.median(f['vistas'] for f in maduros):.0f} vistas por video")
         L.append("")
+    L += ["## Progreso hacia monetizacion", ""] + progreso_monetizacion(filas, subs) + [""]
     for clave, titulo in (("tema", "Por tema"), ("hook_tipo", "Por tipo de gancho")):
         res = resumen(por_grupo(filas, clave))
         v = veredicto(res) if clave == "tema" else {}
@@ -144,13 +186,19 @@ def formato(filas: list[dict], ahora: datetime) -> str:
     return "\n".join(L) + "\n"
 
 
-def resumen_telegram(filas: list[dict], ahora: datetime) -> str:
+def resumen_telegram(filas: list[dict], ahora: datetime, subs: int) -> str:
     """Version corta del reporte para mandar por Telegram (limite ~4000 caracteres)."""
     maduros = [f for f in filas if f["edad_h"] >= EDAD_MIN_HORAS]
     L = [f"📊 1Dato+ · reporte {ahora:%d/%m %H:%M} UTC",
          f"Videos: {len(filas)} · comparables (≥{EDAD_MIN_HORAS} h): {len(maduros)}"]
     if maduros:
         L.append(f"Mediana del canal: {statistics.median(f['vistas'] for f in maduros):.0f} vistas por video")
+    v90 = vistas_shorts_90d(filas)
+    L += ["", "💰 Monetizacion:"]
+    for nombre, meta in METAS.items():
+        L.append(f"• {nombre}: subs {subs}/{meta['subs']} ({100*subs/meta['subs']:.0f}%) · "
+                 f"vistas Shorts 90d {v90/1e6:.2f}M/{meta['vistas_shorts_90d']/1e6:.0f}M "
+                 f"({100*v90/meta['vistas_shorts_90d']:.1f}%)")
     res = resumen(por_grupo(filas, "tema"))
     v = veredicto(res)
     L += ["", "Por formato (vistas medias):"]
@@ -171,17 +219,19 @@ def main():
         print(f"Faltan {', '.join(faltan)} en .env. Ver la cabecera de src/monitor.py (2 minutos de setup).")
         sys.exit(1)
     cola = json.load(open(QUEUE, encoding="utf-8"))
-    videos = _subidas(os.environ["YT_CHANNEL_ID"])
+    canal_id = os.environ["YT_CHANNEL_ID"]
+    videos = _subidas(canal_id)
     stats = _estadisticas([v["id"] for v in videos])
+    subs = _canal(canal_id)["subs"]
     ahora = datetime.now(timezone.utc)
     filas = combinar(videos, stats, cola, ahora)
-    texto = formato(filas, ahora)
+    texto = formato(filas, ahora, subs)
     open(REPORTE, "w", encoding="utf-8").write(texto)
     print(texto)
     if "--telegram" in sys.argv:
         try:
             from send_telegram import enviar_mensaje_telegram
-            enviar_mensaje_telegram(resumen_telegram(filas, ahora))
+            enviar_mensaje_telegram(resumen_telegram(filas, ahora, subs))
             print("[monitor] resumen enviado por Telegram")
         except Exception as e:
             print(f"[monitor] no se pudo enviar por Telegram: {e}")
