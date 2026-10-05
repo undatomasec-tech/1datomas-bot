@@ -3096,7 +3096,7 @@
   },
   {
     "id": "109",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "cuerpo",
     "titulo": "Naciste con más huesos de los que tienes",
     "hook_tipo": "contradiccion",
@@ -3125,7 +3125,9 @@
       }
     ],
     "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "youtube_id": "5VM9sqsc-rY",
+    "fecha": "2026-10-05T17:01"
   },
   {
     "id": "097",
