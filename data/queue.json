@@ -3061,7 +3061,7 @@
   },
   {
     "id": "103",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "mascotas",
     "titulo": "Tu gato no puede saborear lo dulce",
     "hook_tipo": "cifra",
@@ -3090,7 +3090,9 @@
       }
     ],
     "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "youtube_id": "HRh_Fjsbir8",
+    "fecha": "2026-10-05T01:01"
   },
   {
     "id": "109",
