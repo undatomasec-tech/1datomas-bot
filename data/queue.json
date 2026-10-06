@@ -3169,7 +3169,7 @@
   },
   {
     "id": "104",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "mascotas",
     "titulo": "Ronronear no siempre significa felicidad",
     "hook_tipo": "contradiccion",
@@ -3198,7 +3198,9 @@
       }
     ],
     "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "youtube_id": "ikSMFJiUjJs",
+    "fecha": "2026-10-06T01:02"
   },
   {
     "id": "110",
