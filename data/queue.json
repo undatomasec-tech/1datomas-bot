@@ -3204,7 +3204,7 @@
   },
   {
     "id": "110",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "cuerpo",
     "titulo": "Tu corazón late 100.000 veces al día",
     "hook_tipo": "cifra",
@@ -3233,7 +3233,9 @@
       }
     ],
     "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "youtube_id": "Qb3EDpJ-bD8",
+    "fecha": "2026-10-06T17:02"
   },
   {
     "id": "098",
