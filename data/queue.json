@@ -3239,7 +3239,7 @@
   },
   {
     "id": "098",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "que_pasaria",
     "titulo": "¿Qué pasaría si nunca durmieras?",
     "hook_tipo": "pregunta",
@@ -3268,7 +3268,9 @@
       }
     ],
     "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "youtube_id": "SAzOyUfxODw",
+    "fecha": "2026-10-06T22:02"
   },
   {
     "id": "105",
