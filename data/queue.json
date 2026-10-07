@@ -3309,7 +3309,7 @@
   },
   {
     "id": "111",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "cuerpo",
     "titulo": "Tu lengua es única como tu huella",
     "hook_tipo": "contradiccion",
@@ -3338,7 +3338,9 @@
       }
     ],
     "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "youtube_id": "Ci-AycAHTWI",
+    "fecha": "2026-10-07T22:02"
   },
   {
     "id": "099",
