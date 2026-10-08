@@ -3417,7 +3417,7 @@
   },
   {
     "id": "112",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "cuerpo",
     "titulo": "Tus huellas se formaron antes de nacer",
     "hook_tipo": "cifra",
@@ -3450,7 +3450,9 @@
       }
     ],
     "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "youtube_id": "mX5jQ6unAFg",
+    "fecha": "2026-10-08T22:01"
   },
   {
     "id": "100",
