@@ -3344,7 +3344,7 @@
   },
   {
     "id": "099",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "que_pasaria",
     "titulo": "¿Qué pasa si caes en un agujero negro?",
     "hook_tipo": "pregunta",
@@ -3376,7 +3376,9 @@
       }
     ],
     "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "youtube_id": "SIsPBmgRWV8",
+    "fecha": "2026-10-08T01:03"
   },
   {
     "id": "106",
