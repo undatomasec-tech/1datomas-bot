@@ -3382,7 +3382,7 @@
   },
   {
     "id": "106",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "mascotas",
     "titulo": "La nariz de tu perro es como una huella dactilar",
     "hook_tipo": "cifra",
@@ -3411,7 +3411,9 @@
       }
     ],
     "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "youtube_id": "DW1yfhDLPxE",
+    "fecha": "2026-10-08T17:02"
   },
   {
     "id": "112",
