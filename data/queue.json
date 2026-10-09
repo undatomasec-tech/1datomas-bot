@@ -3456,7 +3456,7 @@
   },
   {
     "id": "100",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "que_pasaria",
     "titulo": "Si el Sol se apagara, tardarías 8 minutos en notarlo",
     "hook_tipo": "cifra",
@@ -3488,7 +3488,9 @@
       }
     ],
     "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "youtube_id": "rF7HkDE3tB8",
+    "fecha": "2026-10-09T01:03"
   },
   {
     "id": "107",
