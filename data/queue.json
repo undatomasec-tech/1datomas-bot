@@ -3494,7 +3494,7 @@
   },
   {
     "id": "107",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "mascotas",
     "titulo": "Los gatos maúllan solo para los humanos",
     "hook_tipo": "contradiccion",
@@ -3523,7 +3523,9 @@
       }
     ],
     "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "youtube_id": "d1inpWTQqcg",
+    "fecha": "2026-10-09T17:02"
   },
   {
     "id": "113",
