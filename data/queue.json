@@ -3529,7 +3529,7 @@
   },
   {
     "id": "113",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "cuerpo",
     "titulo": "Tienes tantas bacterias como células",
     "hook_tipo": "mito",
@@ -3558,7 +3558,9 @@
       }
     ],
     "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "youtube_id": "WaFb72mEpfU",
+    "fecha": "2026-10-09T22:02"
   },
   {
     "id": "101",
