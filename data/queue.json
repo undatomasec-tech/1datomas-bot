@@ -3634,7 +3634,7 @@
   },
   {
     "id": "114",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "cuerpo",
     "titulo": "Pasas casi 10% del día con los ojos cerrados",
     "hook_tipo": "cifra",
@@ -3663,7 +3663,9 @@
       }
     ],
     "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
-    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA"
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "youtube_id": "Sc5KVFll0RA",
+    "fecha": "2026-10-10T22:02"
   },
   {
     "id": "102",
