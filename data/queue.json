@@ -3599,7 +3599,7 @@
   },
   {
     "id": "108",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "mascotas",
     "titulo": "Tu perro sabe cuánto tiempo estuviste fuera",
     "hook_tipo": "pregunta",
@@ -3628,7 +3628,9 @@
       }
     ],
     "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
-    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA"
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "youtube_id": "Kv3HcusgY-8",
+    "fecha": "2026-10-10T17:02"
   },
   {
     "id": "114",
