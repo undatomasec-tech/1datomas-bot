@@ -3564,7 +3564,7 @@
   },
   {
     "id": "101",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "que_pasaria",
     "titulo": "¿Y si desaparecieran las abejas?",
     "hook_tipo": "mito",
@@ -3593,7 +3593,9 @@
       }
     ],
     "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "youtube_id": "v0D2n1vIdQw",
+    "fecha": "2026-10-10T01:09"
   },
   {
     "id": "108",
