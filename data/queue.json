@@ -3768,10 +3768,12 @@
     ],
     "hashtags": "#curiosidades #espacio #datoscuriosos #shorts #astronomia",
     "id": "062",
-    "estado": "pendiente",
+    "estado": "publicado",
     "hook_tipo": "pregunta",
     "hook_texto": "EL ESPACIO TIENE OLOR",
-    "tema": "espacio"
+    "tema": "espacio",
+    "youtube_id": "7dRQAfFJR8o",
+    "fecha": "2026-10-11T22:02"
   },
   {
     "titulo": "Tus días se están alargando",
