@@ -565,7 +565,7 @@
   },
   {
     "id": "L006",
-    "estado": "pendiente",
+    "estado": "publicado",
     "titulo": "8 objetos cotidianos con un origen sorprendente",
     "miniatura_texto": "8 ORIGENES SORPRENDENTES",
     "miniatura_segmento": 9,
@@ -652,7 +652,9 @@
         "texto": "Y esos son ocho objetos cotidianos con un origen sorprendente. ¿Cuál no sabías? Cuéntamelo en los comentarios. Y si quieres más datos como estos, suscríbete, porque aquí siempre hay un dato más.",
         "keyword_pexels": "everyday objects flat lay table"
       }
-    ]
+    ],
+    "fecha": "2026-10-11T01:39",
+    "youtube_id": "QWaV99o_fsw"
   },
   {
     "titulo": "8 inventos que nacieron de un accidente científico",
