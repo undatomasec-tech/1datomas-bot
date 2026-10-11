@@ -3669,7 +3669,7 @@
   },
   {
     "id": "102",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "que_pasaria",
     "titulo": "¿Qué pasa si la Tierra deja de girar?",
     "hook_tipo": "pregunta",
@@ -3700,7 +3700,9 @@
       }
     ],
     "hashtags": "#quepasaria #ciencia #espacio #curiosidades #shorts",
-    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA"
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "youtube_id": "I0l52399grw",
+    "fecha": "2026-10-11T01:01"
   },
   {
     "titulo": "El desierto más grande está hecho de hielo",
