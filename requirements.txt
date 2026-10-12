@@ -1,5 +1,6 @@
 edge-tts>=7.0
-piper-tts>=1.8.0
+kokoro>=0.9.4
+numpy
 requests
 google-api-python-client
 google-auth-oauthlib

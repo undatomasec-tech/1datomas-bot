@@ -20,6 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: "pip"  # Kokoro trae PyTorch, pesado: cachear acelera mucho las corridas siguientes
 
       - name: Instalar FFmpeg y fuente Poppins
         run: |
@@ -33,17 +34,11 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
 
-      - name: Cachear voz de respaldo (Piper, por si falla edge-tts)
+      - name: Cachear modelo de voz de respaldo (Kokoro, por si falla edge-tts)
         uses: actions/cache@v4
         with:
-          path: .tools/piper
-          key: piper-voice-es-mx-claude-high-v1
-
-      - name: Descargar voz de Piper si no estaba en cache
-        run: |
-          mkdir -p .tools/piper
-          [ -f .tools/piper/es_MX-claude-high.onnx ] || curl -sL -o .tools/piper/es_MX-claude-high.onnx "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_MX/claude/high/es_MX-claude-high.onnx"
-          [ -f .tools/piper/es_MX-claude-high.onnx.json ] || curl -sL -o .tools/piper/es_MX-claude-high.onnx.json "https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_MX/claude/high/es_MX-claude-high.onnx.json"
+          path: ~/.cache/huggingface
+          key: kokoro-voice-es-v1
 
       - name: Restaurar credenciales desde secretos
         env:

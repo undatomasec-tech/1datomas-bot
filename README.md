@@ -11,7 +11,7 @@ la revisión de Meta. Corre en GitHub Actions: cero servidores, cero PC prendida
 GitHub Actions (disparado por 5 cronjobs externos en cron-job.org: 8:00, 10:00, 12:00, 17:00, 20:00 Ecuador)
   └─ main.py
       ├─ queue.json ........... siguiente guion pendiente
-      ├─ tts.py ............... voz es-MX + subtítulos SRT (edge-tts, con respaldo a Piper si falla)
+      ├─ tts.py ............... voz es-MX + subtítulos SRT (edge-tts, con respaldo a Kokoro si falla)
       ├─ build_video.py ....... clips Pexels + FFmpeg -> 1080x1920 con subtítulos y marca de agua
       ├─ upload_youtube.py .... YouTube Data API v3 (oficial)
       ├─ send_telegram.py ..... manda el video a Telegram para subirlo a Facebook a mano
@@ -29,15 +29,15 @@ cron-job.org llamando a la API de `workflow_dispatch` — más info en la secci�
 de Microsoft Edge), así que de vez en cuando Microsoft cambia algo y empieza a
 devolver error 403 por un tiempo (pasó en oct-2026, ver
 [rany2/edge-tts#490](https://github.com/rany2/edge-tts/issues/490)). Para no
-depender de un solo punto de falla, `tts.py` cae automáticamente a **Piper**
-(motor local, sin servicio externo) si edge-tts falla — ver la sección "Voz
-de respaldo (Piper)" más abajo.
+depender de un solo punto de falla, `tts.py` cae automáticamente a **Kokoro**
+(motor local, sin servicio externo, voz "Alex") si edge-tts falla — ver la
+sección "Voz de respaldo (Kokoro)" más abajo.
 
 ## Costos mensuales
 
 | Componente | Costo |
 |---|---|
-| edge-tts (voz) + Piper (respaldo) | $0 |
+| edge-tts (voz) + Kokoro (respaldo) | $0 |
 | Pexels (clips) | $0 |
 | YouTube API | $0 |
 | Facebook Graph API | $0 |
@@ -213,23 +213,28 @@ renovarlo (5 min) o implementa la renovación automática más adelante.
 ## Aviso de guiones por agotarse
 `src/revisar_colas.py` corre a diario (monitor.yml) y avisa por Telegram cuando quedan <=12 guiones de Shorts (~4 dias) o <=2 largos (~1 semana); urgente a <=6 / <=1. Los guiones los redacta y verifica Claude en el chat.
 
-## Voz de respaldo (Piper)
+## Voz de respaldo (Kokoro)
 
 `tts.py` intenta primero con edge-tts (gratis, buena calidad, pero es un servicio
 no oficial que depende de que Microsoft no le cambie nada). Si falla por
-cualquier motivo, cae automáticamente a **Piper**, un motor de voz que corre
+cualquier motivo, cae automáticamente a **Kokoro**, un motor de voz que corre
 local dentro del runner de GitHub Actions, sin depender de ningún servicio
-externo.
+externo — la misma voz "Alex" que ya se usa en el otro proyecto de generación
+de video.
 
-- Voz usada: `es_MX-claude-high` (español mexicano), de
-  [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices).
-- El modelo (~63 MB) se descarga una sola vez y queda cacheado en GitHub
-  Actions (`actions/cache`, clave `piper-voice-es-mx-claude-high-v1`); no se
-  descarga en cada corrida.
-- Como Piper no da tiempos por palabra como edge-tts, `tts.py` sintetiza
-  palabra por palabra y mide la duración real de cada una, para armar un SRT
-  palabra-por-palabra igual de preciso. Es un poco más lento (~0.25 s por
-  palabra) y suena ligeramente más mecánico que edge-tts, pero mantiene el
-  canal publicando mientras el servicio principal esté caído.
-- No hace falta hacer nada manual: si ves en los logs `[tts] (piper) ...` en
+- Voz usada: `em_alex`, de [hexgrad/Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)
+  (modelo de 82M de parámetros, liviano).
+- El modelo se descarga la primera vez que hace falta (no en cada corrida) y
+  queda cacheado en GitHub Actions (`actions/cache`, clave `kokoro-voice-es-v1`).
+- Kokoro no da tiempos por palabra en español (esa función solo existe para
+  inglés), así que `tts.py` sintetiza oración por oración (voz natural, con
+  entonación real) y reparte el tiempo de cada palabra proporcionalmente a su
+  largo dentro de la duración real medida de esa oración — una aproximación,
+  pero mucho mejor que sintetizar palabra por palabra (que suena cortado).
+- **Es notablemente más lento que edge-tts en CPU** (~2x la duración del
+  audio resultante: un short de 45-60 s puede tardar 1.5-2 min extra en
+  generarse). No hay límite de tiempo que lo corte (GitHub Actions permite
+  corridas de hasta 6 horas), solo tarda más mientras dure la falla de
+  edge-tts.
+- No hace falta hacer nada manual: si ves en los logs `[tts] (kokoro) ...` en
   vez de `[tts] (edge-tts) ...`, significa que se usó el respaldo esa vez.

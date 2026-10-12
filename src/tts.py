@@ -2,19 +2,25 @@
 
 Motor principal: edge-tts (gratis, voz de Microsoft Edge). Si falla (ej. el
 error 403 que Microsoft empezo a devolver en oct-2026, ver
-github.com/rany2/edge-tts/issues/490), cae a Piper (gratis, corre local,
-sin depender de ningun servicio externo) como respaldo automatico.
+github.com/rany2/edge-tts/issues/490), cae a Kokoro (gratis, corre local sin
+depender de ningun servicio externo; misma voz "Alex" que ya se usa en el
+otro proyecto de video) como respaldo automatico. Es mas lento que edge-tts
+en CPU (~2x el tiempo del audio resultante), pero solo se usa en los dias
+que el servicio principal este caido.
 """
 import asyncio
 import os
+import re
 import subprocess
 import wave
 import edge_tts
+import numpy as np
 
 VOZ = "es-MX-JorgeNeural"  # alternativas: es-US-AlonsoNeural, es-CO-GonzaloNeural, es-MX-DaliaNeural (mujer)
 VELOCIDAD = "+8%"          # un poco mas rapido retiene mejor en shorts
 
-PIPER_MODEL = os.environ.get("PIPER_MODEL_PATH", ".tools/piper/es_MX-claude-high.onnx")
+KOKORO_VOICE = os.environ.get("KOKORO_VOICE", "em_alex")
+KOKORO_SR = 24000
 
 
 async def _generar_edge(texto: str, mp3_path: str, srt_path: str):
@@ -38,33 +44,41 @@ def _srt_tiempo(seg: float) -> str:
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
 
 
-def _generar_piper(texto: str, mp3_path: str, srt_path: str):
-    """Sintetiza palabra por palabra (mide la duracion real de cada una, en vez
-    de estimarla) y arma un SRT palabra-por-palabra igual al de edge-tts, para
-    que el resto del pipeline (subtitulos karaoke, etc.) no note la diferencia."""
-    from piper.voice import PiperVoice
+def _generar_kokoro(texto: str, mp3_path: str, srt_path: str):
+    """Sintetiza el texto oracion por oracion (voz natural, con entonacion real
+    entre palabras) y reparte el tiempo de cada palabra de forma proporcional
+    a su largo dentro de la duracion real medida de su oracion. Kokoro no da
+    tiempos por palabra en español (esa funcion solo esta implementada para
+    ingles), asi que esto es una aproximacion, igual que con Piper."""
+    from kokoro import KPipeline
 
-    voice = PiperVoice.load(PIPER_MODEL)
-    palabras = texto.split()
+    pipeline = KPipeline(lang_code="e")
+    oraciones = re.split(r"(?<=[.!?])\s+", texto.strip())
 
-    wav_path = mp3_path.rsplit(".", 1)[0] + "_piper.wav"
-    bloques, t = [], 0.0
+    wav_path = mp3_path.rsplit(".", 1)[0] + "_kokoro.wav"
+    bloques, t, n = [], 0.0, 0
     with wave.open(wav_path, "wb") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
-        primero = True
-        for i, palabra in enumerate(palabras, start=1):
-            chunks = list(voice.synthesize(palabra))
-            if primero and chunks:
-                wf.setframerate(chunks[0].sample_rate)
-                primero = False
-            dur = 0.0
-            for c in chunks:
-                wf.writeframes(c.audio_int16_bytes)
-                dur += len(c.audio_float_array) / c.sample_rate
-            inicio, fin = t, t + dur
-            bloques.append(f"{i}\n{_srt_tiempo(inicio)} --> {_srt_tiempo(fin)}\n{palabra}\n")
-            t = fin
+        wf.setframerate(KOKORO_SR)
+        for oracion in oraciones:
+            resultado = list(pipeline(oracion, voice=KOKORO_VOICE))[0]
+            audio = resultado.audio.numpy()
+            audio_int16 = np.clip(audio * 32767, -32768, 32767).astype(np.int16)
+            wf.writeframes(audio_int16.tobytes())
+            dur_oracion = len(audio) / KOKORO_SR
+
+            palabras = oracion.split()
+            pesos = [len(p) + 1 for p in palabras]
+            total_peso = sum(pesos) or 1
+            t_local = 0.0
+            for palabra, peso in zip(palabras, pesos):
+                dur_palabra = dur_oracion * peso / total_peso
+                inicio, fin = t + t_local, t + t_local + dur_palabra
+                n += 1
+                bloques.append(f"{n}\n{_srt_tiempo(inicio)} --> {_srt_tiempo(fin)}\n{palabra}\n")
+                t_local += dur_palabra
+            t += dur_oracion
 
     subprocess.run(["ffmpeg", "-y", "-i", wav_path, mp3_path], check=True,
                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -78,9 +92,9 @@ def texto_a_voz(texto: str, mp3_path: str, srt_path: str):
         asyncio.run(_generar_edge(texto, mp3_path, srt_path))
         print(f"[tts] (edge-tts) audio -> {mp3_path} | subtitulos -> {srt_path}")
     except Exception as e:
-        print(f"[tts] edge-tts fallo ({e}); usando Piper de respaldo")
-        _generar_piper(texto, mp3_path, srt_path)
-        print(f"[tts] (piper) audio -> {mp3_path} | subtitulos -> {srt_path}")
+        print(f"[tts] edge-tts fallo ({e}); usando Kokoro de respaldo")
+        _generar_kokoro(texto, mp3_path, srt_path)
+        print(f"[tts] (kokoro) audio -> {mp3_path} | subtitulos -> {srt_path}")
 
 
 if __name__ == "__main__":
