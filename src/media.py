@@ -128,7 +128,11 @@ def _nasa(query: str, cantidad: int, destino_base: str, usados: set) -> list[str
         if intentos > cantidad + 3:
             break
         destino = f"{destino_base}_{len(rutas)}.jpg"
-        if _descargar(url.replace("http://", "https://"), destino):
+        # La API de la NASA a veces devuelve URLs con espacios sin codificar
+        # (ej. nasa_id con espacios como "Moon to Mars..."); sin esto, la
+        # descarga falla con "URL can't contain control characters".
+        url_codificada = urllib.parse.quote(url.replace("http://", "https://"), safe=":/")
+        if _descargar(url_codificada, destino):
             usados.add(clave)
             rutas.append(destino)
             if len(rutas) >= cantidad:
