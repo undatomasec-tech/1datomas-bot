@@ -44,6 +44,17 @@ def _srt_tiempo(seg: float) -> str:
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
 
 
+def _duracion_sin_silencio_final(audio: np.ndarray, sr: int, umbral: float = 0.02, colchon: float = 0.08) -> float:
+    """Duracion hasta el final del sonido audible (ignora la pausa muda que
+    Kokoro deja al final de cada oracion), mas un pequeño colchon. Evita que
+    esa pausa se le sume por error a la ultima palabra al repartir tiempos."""
+    sobre_umbral = np.flatnonzero(np.abs(audio) > umbral)
+    if len(sobre_umbral) == 0:
+        return len(audio) / sr
+    fin = (sobre_umbral[-1] + 1) / sr + colchon
+    return min(fin, len(audio) / sr)
+
+
 def _generar_kokoro(texto: str, mp3_path: str, srt_path: str):
     """Sintetiza el texto oracion por oracion (voz natural, con entonacion real
     entre palabras) y reparte el tiempo de cada palabra de forma proporcional
@@ -66,7 +77,11 @@ def _generar_kokoro(texto: str, mp3_path: str, srt_path: str):
             audio = resultado.audio.numpy()
             audio_int16 = np.clip(audio * 32767, -32768, 32767).astype(np.int16)
             wf.writeframes(audio_int16.tobytes())
-            dur_oracion = len(audio) / KOKORO_SR
+            # Duracion real del audio escrito (con su pausa natural al final)...
+            dur_audio_real = len(audio) / KOKORO_SR
+            # ...pero solo repartimos las palabras hasta donde se deja de oir voz,
+            # para que la ultima palabra no se "coma" la pausa muda de despues.
+            dur_oracion = _duracion_sin_silencio_final(audio, KOKORO_SR)
 
             palabras = oracion.split()
             pesos = [len(p) + 1 for p in palabras]
@@ -78,7 +93,7 @@ def _generar_kokoro(texto: str, mp3_path: str, srt_path: str):
                 n += 1
                 bloques.append(f"{n}\n{_srt_tiempo(inicio)} --> {_srt_tiempo(fin)}\n{palabra}\n")
                 t_local += dur_palabra
-            t += dur_oracion
+            t += dur_audio_real
 
     subprocess.run(["ffmpeg", "-y", "-i", wav_path, mp3_path], check=True,
                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
