@@ -27,9 +27,14 @@ sys.path.insert(0, os.path.dirname(__file__))
 QUEUE = "data/queue.json"
 REPORTE = "data/reporte.md"
 EDAD_MIN_HORAS = 24      # un video con menos de 24 h todavia no se compara
-CONTROL = "animales"     # tema de referencia del experimento
-ESCALAR, DESCARTAR = 1.5, 0.6   # veredicto: >=1.5x el control -> escalar; <=0.6x -> descartar
+ESCALAR, DESCARTAR = 1.5, 0.6   # veredicto: >=1.5x el promedio del canal -> escalar; <=0.6x -> descartar
 MIN_VIDEOS = 3           # con menos videos maduros no se emite veredicto
+
+# El veredicto compara "vistas por dia" (no vistas totales) contra el promedio
+# general del canal, no contra un tema fijo. Un tema nuevo acumula menos vistas
+# totales solo por tener menos dias publicado, no porque rinda peor: comparar
+# vistas totales contra un tema viejo (ej. "animales") penalizaba injustamente
+# a los temas nuevos mientras el canal esta en plena curva de crecimiento.
 
 # Umbrales oficiales del Programa de Socios de YouTube (2026).
 DURACION_SHORT_MAX_S = 180   # YouTube considera "Short" un video de <=3 minutos
@@ -103,8 +108,10 @@ def combinar(videos: list[dict], stats: dict, cola: list[dict], ahora: datetime)
         g = por_yt.get(v["id"]) or por_titulo.get(_norm(v["titulo"]))
         pub = datetime.fromisoformat(v["publicado"].replace("Z", "+00:00"))
         s = stats.get(v["id"], {"vistas": 0, "likes": 0, "comentarios": 0, "duracion_s": 0})
+        edad_h = (ahora - pub).total_seconds() / 3600
         filas.append({
-            "id": v["id"], "titulo": v["titulo"], "edad_h": (ahora - pub).total_seconds() / 3600,
+            "id": v["id"], "titulo": v["titulo"], "edad_h": edad_h,
+            "vpd": s.get("vistas", 0) / max(edad_h / 24, 1 / 24),
             "tema": (g or {}).get("tema", "sin_etiqueta"), "hook_tipo": (g or {}).get("hook_tipo", "-"),
             "guion_id": (g or {}).get("id", "?"),
             "es_short": s.get("duracion_s", 0) <= DURACION_SHORT_MAX_S, **s})
@@ -123,24 +130,26 @@ def resumen(grupos: dict) -> list[dict]:
     res = []
     for nombre, fs in grupos.items():
         vistas = [f["vistas"] for f in fs]
+        vpds = [f["vpd"] for f in fs]
         res.append({"grupo": nombre, "n": len(fs), "media": statistics.mean(vistas),
                     "mediana": statistics.median(vistas), "max": max(vistas),
+                    "vpd_media": statistics.mean(vpds),
                     "likes_pct": 100 * sum(f["likes"] for f in fs) / max(sum(vistas), 1)})
-    return sorted(res, key=lambda r: -r["media"])
+    return sorted(res, key=lambda r: -r["vpd_media"])
 
 
-def veredicto(res: list[dict]) -> dict:
-    ref = next((r for r in res if r["grupo"] == CONTROL), None)
+def veredicto(res: list[dict], baseline_vpd: float) -> dict:
+    """Compara vistas/dia de cada grupo contra el promedio general del canal
+    (no contra un tema fijo), para no penalizar a los temas nuevos solo por
+    tener menos dias acumulados mientras el canal crece."""
     out = {}
     for r in res:
-        if r["grupo"] == CONTROL:
-            out[r["grupo"]] = "CONTROL"
-        elif r["n"] < MIN_VIDEOS or not ref or ref["media"] == 0:
+        if r["n"] < MIN_VIDEOS or baseline_vpd == 0:
             out[r["grupo"]] = f"faltan datos (n={r['n']}, minimo {MIN_VIDEOS})"
         else:
-            ratio = r["media"] / ref["media"]
+            ratio = r["vpd_media"] / baseline_vpd
             etiqueta = "ESCALAR" if ratio >= ESCALAR else "DESCARTAR" if ratio <= DESCARTAR else "seguir probando"
-            out[r["grupo"]] = f"{etiqueta} ({ratio:.1f}x el control)"
+            out[r["grupo"]] = f"{etiqueta} ({ratio:.1f}x el promedio del canal)"
     return out
 
 
@@ -165,16 +174,18 @@ def formato(filas: list[dict], ahora: datetime, subs: int) -> str:
     maduros = [f for f in filas if f["edad_h"] >= EDAD_MIN_HORAS]
     L = [f"# Reporte {ahora:%Y-%m-%d %H:%M} UTC", "",
          f"Videos del canal: {len(filas)} | con >= {EDAD_MIN_HORAS} h (comparables): {len(maduros)}", ""]
+    baseline_vpd = statistics.mean(f["vpd"] for f in maduros) if maduros else 0
     if maduros:
         L.append(f"Mediana del canal: {statistics.median(f['vistas'] for f in maduros):.0f} vistas por video")
+        L.append(f"Promedio general: {baseline_vpd:.0f} vistas/dia (baseline para los veredictos)")
         L.append("")
     L += ["## Progreso hacia monetizacion", ""] + progreso_monetizacion(filas, subs) + [""]
     for clave, titulo in (("tema", "Por tema"), ("hook_tipo", "Por tipo de gancho")):
         res = resumen(por_grupo(filas, clave))
-        v = veredicto(res) if clave == "tema" else {}
-        L += [f"## {titulo}", "", "| grupo | n | media | mediana | max | likes/vista | veredicto |", "|---|---|---|---|---|---|---|"]
+        v = veredicto(res, baseline_vpd) if clave == "tema" else {}
+        L += [f"## {titulo}", "", "| grupo | n | vistas/dia | media | mediana | max | likes/vista | veredicto |", "|---|---|---|---|---|---|---|---|"]
         for r in res:
-            L.append(f"| {r['grupo']} | {r['n']} | {r['media']:.0f} | {r['mediana']:.0f} | {r['max']} | "
+            L.append(f"| {r['grupo']} | {r['n']} | {r['vpd_media']:.0f} | {r['media']:.0f} | {r['mediana']:.0f} | {r['max']} | "
                      f"{r['likes_pct']:.1f}% | {v.get(r['grupo'], '')} |")
         L.append("")
     L += ["## Top 10 videos", "", "| vistas | edad | tema | titulo |", "|---|---|---|---|"]
@@ -199,11 +210,12 @@ def resumen_telegram(filas: list[dict], ahora: datetime, subs: int) -> str:
         L.append(f"• {nombre}: subs {subs}/{meta['subs']} ({100*subs/meta['subs']:.0f}%) · "
                  f"vistas Shorts 90d {v90/1e6:.2f}M/{meta['vistas_shorts_90d']/1e6:.0f}M "
                  f"({100*v90/meta['vistas_shorts_90d']:.1f}%)")
+    baseline_vpd = statistics.mean(f["vpd"] for f in maduros) if maduros else 0
     res = resumen(por_grupo(filas, "tema"))
-    v = veredicto(res)
-    L += ["", "Por formato (vistas medias):"]
+    v = veredicto(res, baseline_vpd)
+    L += ["", "Por formato (vistas/dia, controlado por antiguedad):"]
     for r in res:
-        L.append(f"• {r['grupo']}: n={r['n']} · media {r['media']:.0f} · {v.get(r['grupo'], '')}")
+        L.append(f"• {r['grupo']}: n={r['n']} · {r['vpd_media']:.0f}/dia · {v.get(r['grupo'], '')}")
     L += ["", "Top 3:"]
     for f in sorted(filas, key=lambda f: -f["vistas"])[:3]:
         L.append(f"• {f['vistas']} · {f['tema']} · {f['titulo'][:50]}")
