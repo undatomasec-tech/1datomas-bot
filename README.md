@@ -8,7 +8,7 @@ la revisión de Meta. Corre en GitHub Actions: cero servidores, cero PC prendida
 ## Arquitectura
 
 ```
-GitHub Actions (disparado por 3 cronjobs externos en cron-job.org: 12:00, 17:00, 20:00 Ecuador)
+GitHub Actions (disparado por 5 cronjobs externos en cron-job.org: 8:00, 10:00, 12:00, 17:00, 20:00 Ecuador)
   └─ main.py
       ├─ queue.json ........... siguiente guion pendiente
       ├─ tts.py ............... voz es-MX + subtítulos SRT (edge-tts, GRATIS)
@@ -66,11 +66,11 @@ cron-job.org llamando a la API de `workflow_dispatch` — más info en la secci�
    `PEXELS_API_KEY`, `YT_CLIENT_SECRETS` (contenido de client_secrets.json),
    `YT_TOKEN` (contenido de token.json), `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
    (`ANTHROPIC_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN` solo si reactivas esas partes.)
-3. Configura 3 cronjobs en cron-job.org (gratis) que hagan `POST` a
+3. Configura 5 cronjobs en cron-job.org (gratis) que hagan `POST` a
    `https://api.github.com/repos/<usuario>/<repo>/actions/workflows/daily.yml/dispatches`
    con header `Authorization: Bearer <personal access token con permiso Actions: Read and write>`
-   y body `{"ref":"master"}`, a las 12:00, 17:00 y 20:00 (Ecuador). El `schedule` nativo de
-   GitHub Actions no se usa (ver nota arriba).
+   y body `{"ref":"master"}`, a las 8:00, 10:00, 12:00, 17:00 y 20:00 (Ecuador). El `schedule`
+   nativo de GitHub Actions no se usa (ver nota arriba).
 4. Listo: cada corrida produce el video, lo publica en YouTube, y te lo manda por
    Telegram para que lo subas tú mismo a Facebook. Los guiones nuevos se piden
    manualmente (en el chat con Claude, o corriendo `generate_scripts.py` si tienes

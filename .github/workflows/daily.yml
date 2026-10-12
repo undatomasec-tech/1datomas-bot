@@ -1,5 +1,6 @@
 # workflow: publica shorts varias veces al dia en horarios pico de Ecuador
-# El disparo real viene de 3 cronjobs externos en cron-job.org (mas confiable
+# El disparo real viene de 5 cronjobs externos en cron-job.org: 8:00, 10:00,
+# 12:00, 17:00 y 20:00 Ecuador (mas confiable
 # que el "schedule" nativo de GitHub, que puede tardar horas en activarse en
 # cuentas/repos nuevos). No agregar "schedule" aqui para evitar disparos dobles.
 name: Video diario 1Dato+
