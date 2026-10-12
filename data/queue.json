@@ -3812,6 +3812,736 @@
     "fecha": "2026-10-12T01:02"
   },
   {
+    "tema": "que_pasaria",
+    "hook_tipo": "pregunta",
+    "titulo": "¿Qué pasaría si dejaras de parpadear?",
+    "hook_texto": "¿Y SI NO PARPADEAS MÁS?",
+    "guion": "¿Qué pasaría si dejaras de parpadear por completo? En cuestión de minutos, tus ojos empezarían a secarse y arderían muchísimo. El parpadeo no es solo un reflejo: limpia el polvo y reparte una capa de lágrimas que protege la córnea. Sin eso, la superficie del ojo podría dañarse de forma permanente en pocas horas. Por suerte, tu cuerpo parpadea solo unas quince veces por minuto, sin que lo pienses. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si dejaras de parpadear por completo?",
+        "keyword_pexels": "close up eye blinking"
+      },
+      {
+        "texto": "En cuestión de minutos, tus ojos empezarían a secarse y arderían muchísimo.",
+        "keyword_pexels": "dry eyes closeup"
+      },
+      {
+        "texto": "El parpadeo no es solo un reflejo: limpia el polvo y reparte una capa de lágrimas que protege la córnea.",
+        "keyword_pexels": "eye closeup macro"
+      },
+      {
+        "texto": "Sin eso, la superficie del ojo podría dañarse de forma permanente en pocas horas.",
+        "keyword_pexels": "human eye detail"
+      },
+      {
+        "texto": "Por suerte, tu cuerpo parpadea solo unas quince veces por minuto, sin que lo pienses. Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "person blinking face"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "144",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "que_pasaria",
+    "hook_tipo": "pregunta",
+    "titulo": "¿Qué pasaría si la Tierra tuviera dos lunas?",
+    "hook_texto": "¿Y SI HUBIERA DOS LUNAS?",
+    "guion": "¿Qué pasaría si la Tierra tuviera dos lunas en vez de una? Las mareas serían mucho más complicadas, con dos fuerzas gravitacionales tirando del océano en direcciones distintas. Las noches casi nunca estarían completamente oscuras, con dos fuentes de luz reflejada cruzando el cielo. Y con el tiempo, la gravedad entre ambas lunas podría volverse inestable, empujándolas a chocar o a alejarse para siempre. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si la Tierra tuviera dos lunas en vez de una?",
+        "keyword_pexels": "two moons space art",
+        "imagen": "nasa:moon"
+      },
+      {
+        "texto": "Las mareas serían mucho más complicadas, con dos fuerzas gravitacionales tirando del océano en direcciones distintas.",
+        "keyword_pexels": "ocean tide waves night"
+      },
+      {
+        "texto": "Las noches casi nunca estarían completamente oscuras, con dos fuentes de luz reflejada cruzando el cielo.",
+        "keyword_pexels": "night sky stars moon"
+      },
+      {
+        "texto": "Y con el tiempo, la gravedad entre ambas lunas podría volverse inestable, empujándolas a chocar o a alejarse para siempre.",
+        "keyword_pexels": "space planets orbit"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "full moon closeup",
+        "imagen": "nasa:full moon"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "145",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "que_pasaria",
+    "hook_tipo": "pregunta",
+    "titulo": "¿Qué pasaría si nunca sintieras dolor?",
+    "hook_texto": "¿Y SI NUNCA SINTIERAS DOLOR?",
+    "guion": "¿Qué pasaría si nunca pudieras sentir dolor? Suena como un superpoder, pero existe una condición real, llamada insensibilidad congénita al dolor, y es muy peligrosa. Las personas que la tienen pueden quemarse, cortarse o fracturarse un hueso sin darse cuenta, porque nada les avisa que algo anda mal. El dolor, aunque molesto, es en realidad una alarma que te protege de lastimarte más. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si nunca pudieras sentir dolor?",
+        "keyword_pexels": "person hand closeup"
+      },
+      {
+        "texto": "Suena como un superpoder, pero existe una condición real, llamada insensibilidad congénita al dolor, y es muy peligrosa.",
+        "keyword_pexels": "hospital medical scene"
+      },
+      {
+        "texto": "Las personas que la tienen pueden quemarse, cortarse o fracturarse un hueso sin darse cuenta, porque nada les avisa que algo anda mal.",
+        "keyword_pexels": "candle flame closeup"
+      },
+      {
+        "texto": "El dolor, aunque molesto, es en realidad una alarma que te protege de lastimarte más.",
+        "keyword_pexels": "nervous system brain"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "person thinking face"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "146",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "que_pasaria",
+    "hook_tipo": "pregunta",
+    "titulo": "¿Qué pasaría si vivieras un año entero en el espacio?",
+    "hook_texto": "¿Y SI VIVES UN AÑO EN EL ESPACIO?",
+    "guion": "¿Qué pasaría si vivieras un año entero flotando en el espacio? Sin gravedad, tus huesos y músculos empezarían a debilitarse rápido, porque dejan de tener que sostener tu propio peso. Los líquidos de tu cuerpo se redistribuyen hacia arriba, y muchos astronautas vuelven con la vista afectada por la presión extra en los ojos. El astronauta Valeri Polyakov aguantó cuatrocientos treinta y siete días seguidos en órbita, el récord más largo de la historia. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si vivieras un año entero flotando en el espacio?",
+        "keyword_pexels": "astronaut floating space station"
+      },
+      {
+        "texto": "Sin gravedad, tus huesos y músculos empezarían a debilitarse rápido, porque dejan de tener que sostener tu propio peso.",
+        "keyword_pexels": "astronaut exercise space"
+      },
+      {
+        "texto": "Los líquidos de tu cuerpo se redistribuyen hacia arriba, y muchos astronautas vuelven con la vista afectada por la presión extra en los ojos.",
+        "keyword_pexels": "astronaut face space helmet"
+      },
+      {
+        "texto": "El astronauta Valeri Polyakov aguantó cuatrocientos treinta y siete días seguidos en órbita, el récord más largo de la historia.",
+        "keyword_pexels": "space station orbit earth"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "earth from space"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "147",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "que_pasaria",
+    "hook_tipo": "pregunta",
+    "titulo": "¿Qué pasaría si el Everest estuviera en la fosa más profunda del mar?",
+    "hook_texto": "¿Y SI HUNDES EL EVEREST?",
+    "guion": "¿Qué pasaría si metieras el monte Everest dentro de la fosa más profunda del océano? El Everest mide unos ocho mil ochocientos metros de altura. La Fosa de las Marianas llega a casi once mil metros de profundidad. Eso significa que, si lo hundieras entero, la montaña más alta del mundo quedaría completamente cubierta, con más de dos kilómetros de agua encima de su cima. Así de profundo es, en realidad, el punto más hondo de la Tierra. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si metieras el monte Everest dentro de la fosa más profunda del océano?",
+        "keyword_pexels": "mount everest peak snow"
+      },
+      {
+        "texto": "El Everest mide unos ocho mil ochocientos metros de altura.",
+        "keyword_pexels": "mountain peak clouds"
+      },
+      {
+        "texto": "La Fosa de las Marianas llega a casi once mil metros de profundidad.",
+        "keyword_pexels": "deep ocean dark water"
+      },
+      {
+        "texto": "Eso significa que, si lo hundieras entero, la montaña más alta del mundo quedaría completamente cubierta, con más de dos kilómetros de agua encima de su cima.",
+        "keyword_pexels": "ocean trench deep sea"
+      },
+      {
+        "texto": "Así de profundo es, en realidad, el punto más hondo de la Tierra. Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "ocean surface aerial"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "148",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "que_pasaria",
+    "hook_tipo": "pregunta",
+    "titulo": "¿Qué pasaría si perdieras el olfato para siempre?",
+    "hook_texto": "¿Y SI PIERDES EL OLFATO?",
+    "guion": "¿Qué pasaría si perdieras el sentido del olfato para siempre? Gran parte de lo que crees que es 'sabor' en realidad viene del olfato, así que la comida te sabría mucho más plana y aburrida. También perderías una alarma natural importante: no podrías notar un gas encendido, humo o comida en mal estado. Miles de personas vivieron justo esto después de enfermarse de covid, y muchas tardaron meses en recuperar el olfato por completo. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si perdieras el sentido del olfato para siempre?",
+        "keyword_pexels": "person smelling flower"
+      },
+      {
+        "texto": "Gran parte de lo que crees que es 'sabor' en realidad viene del olfato, así que la comida te sabría mucho más plana y aburrida.",
+        "keyword_pexels": "food plate table"
+      },
+      {
+        "texto": "También perderías una alarma natural importante: no podrías notar un gas encendido, humo o comida en mal estado.",
+        "keyword_pexels": "kitchen stove gas"
+      },
+      {
+        "texto": "Miles de personas vivieron justo esto después de enfermarse de covid, y muchas tardaron meses en recuperar el olfato por completo.",
+        "keyword_pexels": "person face mask"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "nose closeup face"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "149",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "que_pasaria",
+    "hook_tipo": "pregunta",
+    "titulo": "¿Qué pasaría si la Tierra girara el doble de rápido?",
+    "hook_texto": "¿Y SI LA TIERRA GIRA MÁS RÁPIDO?",
+    "guion": "¿Qué pasaría si la Tierra girara el doble de rápido sobre su propio eje? Los días durarían solo doce horas en vez de veinticuatro, así que verías amanecer y anochecer dos veces en lo que hoy es un solo día. La fuerza del giro te haría sentir un poco más liviano cerca del ecuador, por un efecto similar al de un carrusel. Y los vientos y las tormentas serían mucho más violentos, porque la rotación influye directamente en cómo se mueve el clima del planeta. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si la Tierra girara el doble de rápido sobre su propio eje?",
+        "keyword_pexels": "earth rotation space time lapse"
+      },
+      {
+        "texto": "Los días durarían solo doce horas en vez de veinticuatro, así que verías amanecer y anochecer dos veces en lo que hoy es un solo día.",
+        "keyword_pexels": "sunrise sunset time lapse"
+      },
+      {
+        "texto": "La fuerza del giro te haría sentir un poco más liviano cerca del ecuador, por un efecto similar al de un carrusel.",
+        "keyword_pexels": "amusement park carousel spinning"
+      },
+      {
+        "texto": "Y los vientos y las tormentas serían mucho más violentos, porque la rotación influye directamente en cómo se mueve el clima del planeta.",
+        "keyword_pexels": "storm clouds wind"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "earth from space nasa"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "150",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "que_pasaria",
+    "hook_tipo": "mito",
+    "titulo": "¿Qué pasaría si te tragas un chicle?",
+    "hook_texto": "¿Y SI TE TRAGAS UN CHICLE?",
+    "guion": "¿Qué pasaría si te tragas un chicle sin querer? No, no se queda pegado siete años en tu estómago, eso es un mito muy conocido. Es verdad que tu cuerpo no puede digerir la goma del chicle como digiere otros alimentos. Pero igual avanza por todo tu sistema digestivo y sale del cuerpo en más o menos uno o dos días, igual que cualquier otra cosa que no se digiere del todo. Así que tragarte un chicle de vez en cuando no es tan grave como parecía. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si te tragas un chicle sin querer?",
+        "keyword_pexels": "chewing gum bubble"
+      },
+      {
+        "texto": "No, no se queda pegado siete años en tu estómago, eso es un mito muy conocido.",
+        "keyword_pexels": "stomach digestive system"
+      },
+      {
+        "texto": "Es verdad que tu cuerpo no puede digerir la goma del chicle como digiere otros alimentos.",
+        "keyword_pexels": "gum pack colorful"
+      },
+      {
+        "texto": "Pero igual avanza por todo tu sistema digestivo y sale del cuerpo en más o menos uno o dos días, igual que cualquier otra cosa que no se digiere del todo.",
+        "keyword_pexels": "digestive system illustration"
+      },
+      {
+        "texto": "Así que tragarte un chicle de vez en cuando no es tan grave como parecía. Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "person chewing gum smile"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "151",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "que_pasaria",
+    "hook_tipo": "pregunta",
+    "titulo": "¿Qué pasaría si no tuvieras bacterias en el cuerpo?",
+    "hook_texto": "¿Y SI NO TUVIERAS BACTERIAS?",
+    "guion": "¿Qué pasaría si de un día para otro te quedaras sin ninguna bacteria en el cuerpo? Tu digestión colapsaría casi de inmediato, porque muchas bacterias intestinales ayudan a descomponer la comida que tú solo no puedes procesar. Dejarías de producir ciertas vitaminas, como la K y varias del grupo B, que normalmente te dan esas bacterias. Y tu sistema inmune quedaría mucho más desprotegido, porque esas mismas bacterias compiten contra los gérmenes dañinos y les quitan espacio. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si de un día para otro te quedaras sin ninguna bacteria en el cuerpo?",
+        "keyword_pexels": "bacteria microscope illustration"
+      },
+      {
+        "texto": "Tu digestión colapsaría casi de inmediato, porque muchas bacterias intestinales ayudan a descomponer la comida que tú solo no puedes procesar.",
+        "keyword_pexels": "stomach digestion food"
+      },
+      {
+        "texto": "Dejarías de producir ciertas vitaminas, como la K y varias del grupo B, que normalmente te dan esas bacterias.",
+        "keyword_pexels": "vitamins supplements table"
+      },
+      {
+        "texto": "Y tu sistema inmune quedaría mucho más desprotegido, porque esas mismas bacterias compiten contra los gérmenes dañinos y les quitan espacio.",
+        "keyword_pexels": "immune system cells illustration"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "healthy person smiling"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "152",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "que_pasaria",
+    "hook_tipo": "pregunta",
+    "titulo": "¿Qué pasaría si la Luna estuviera mucho más cerca de la Tierra?",
+    "hook_texto": "¿Y SI LA LUNA SE ACERCA MÁS?",
+    "guion": "¿Qué pasaría si la Luna estuviera mucho más cerca de la Tierra de lo que está hoy? Las mareas serían muchísimo más fuertes, inundando zonas costeras dos veces al día. Se vería enorme en el cielo, varias veces más grande de lo que la ves ahora. Y si se acercara demasiado, podría cruzar un límite llamado límite de Roche, donde la gravedad de la Tierra sería tan fuerte que literalmente despedazaría a la Luna en pedazos. Y ahora que lo sabes, responde esto:",
+    "segmentos": [
+      {
+        "texto": "¿Qué pasaría si la Luna estuviera mucho más cerca de la Tierra de lo que está hoy?",
+        "keyword_pexels": "giant moon sky",
+        "imagen": "nasa:moon"
+      },
+      {
+        "texto": "Las mareas serían muchísimo más fuertes, inundando zonas costeras dos veces al día.",
+        "keyword_pexels": "ocean flood coastline"
+      },
+      {
+        "texto": "Se vería enorme en el cielo, varias veces más grande de lo que la ves ahora.",
+        "keyword_pexels": "huge moon night sky"
+      },
+      {
+        "texto": "Y si se acercara demasiado, podría cruzar un límite llamado límite de Roche, donde la gravedad de la Tierra sería tan fuerte que literalmente despedazaría a la Luna en pedazos.",
+        "keyword_pexels": "asteroid breaking space"
+      },
+      {
+        "texto": "Y ahora que lo sabes, responde esto:",
+        "keyword_pexels": "earth moon space",
+        "imagen": "nasa:earth moon"
+      }
+    ],
+    "hashtags": "#quepasaria #ciencia #curiosidades #shorts",
+    "cta_texto": "SÍGUEME:\nUN «¿Y SI…?» CADA DÍA",
+    "id": "153",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "mascotas",
+    "hook_tipo": "cifra",
+    "titulo": "Tu perro puede oler el paso del tiempo",
+    "hook_texto": "PUEDE OLER EL TIEMPO",
+    "guion": "Tu perro puede, en cierta forma, oler el paso del tiempo. Los olores se van debilitando poco a poco con las horas, y la nariz de un perro es tan sensible que distingue un rastro reciente de uno de hace varios días. Por eso los perros rastreadores pueden seguir el camino de una persona desaparecida incluso mucho después de que pasó por ahí. Para ellos, caminar por un parque es casi como leer un diario de todo lo que sucedió ese día. Así que, la próxima vez que tu perro huela el piso durante minutos, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu perro puede, en cierta forma, oler el paso del tiempo.",
+        "keyword_pexels": "dog sniffing ground park"
+      },
+      {
+        "texto": "Los olores se van debilitando poco a poco con las horas, y la nariz de un perro es tan sensible que distingue un rastro reciente de uno de hace varios días.",
+        "keyword_pexels": "dog nose closeup sniffing"
+      },
+      {
+        "texto": "Por eso los perros rastreadores pueden seguir el camino de una persona desaparecida incluso mucho después de que pasó por ahí.",
+        "keyword_pexels": "search rescue dog working"
+      },
+      {
+        "texto": "Para ellos, caminar por un parque es casi como leer un diario de todo lo que sucedió ese día.",
+        "keyword_pexels": "dog walking park grass"
+      },
+      {
+        "texto": "Así que, la próxima vez que tu perro huela el piso durante minutos, recuerda esto:",
+        "keyword_pexels": "dog outdoor happy"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "id": "154",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "mascotas",
+    "hook_tipo": "pregunta",
+    "titulo": "Por qué tu gato hace una mueca rara al oler algo",
+    "hook_texto": "LA MUECA RARA DE TU GATO",
+    "guion": "¿Alguna vez viste a tu gato quedarse con la boca entreabierta después de oler algo? No es un gesto de asco. Los gatos tienen un órgano extra en el paladar, llamado órgano de Jacobson, que les permite 'oler' de una forma mucho más detallada. Para usarlo, necesitan abrir un poco la boca y dejar que el aire pase directo hacia ese órgano. A esa expresión los científicos la llaman 'reacción de flehmen', y la usan sobre todo para analizar olores de otros gatos. Y ahora que la conoces, recuerda esta historia:",
+    "segmentos": [
+      {
+        "texto": "¿Alguna vez viste a tu gato quedarse con la boca entreabierta después de oler algo?",
+        "keyword_pexels": "cat open mouth smelling"
+      },
+      {
+        "texto": "No es un gesto de asco. Los gatos tienen un órgano extra en el paladar, llamado órgano de Jacobson, que les permite 'oler' de una forma mucho más detallada.",
+        "keyword_pexels": "cat face closeup"
+      },
+      {
+        "texto": "Para usarlo, necesitan abrir un poco la boca y dejar que el aire pase directo hacia ese órgano.",
+        "keyword_pexels": "cat sniffing air"
+      },
+      {
+        "texto": "A esa expresión los científicos la llaman 'reacción de flehmen', y la usan sobre todo para analizar olores de otros gatos.",
+        "keyword_pexels": "two cats sniffing"
+      },
+      {
+        "texto": "Y ahora que la conoces, recuerda esta historia:",
+        "keyword_pexels": "cat relaxed home"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "id": "155",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "mascotas",
+    "hook_tipo": "cifra",
+    "titulo": "Tu perro sueña, igual que tú",
+    "hook_texto": "TU PERRO SUEÑA COMO TÚ",
+    "guion": "Tu perro sueña, prácticamente igual que tú. Los estudios con sensores cerebrales muestran que los perros pasan por fases de sueño muy parecidas a las nuestras, incluida la fase donde más se sueña. Por eso a veces los ves mover las patas, mover los ojos bajo los párpados o hasta soltar pequeños ladridos mientras duermen. Los perros pequeños tienden a soñar más seguido, aunque con sueños más cortos, mientras que los grandes sueñan menos veces pero por más tiempo. Así que la próxima vez que veas a tu perro moverse dormido, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu perro sueña, prácticamente igual que tú.",
+        "keyword_pexels": "dog sleeping cozy"
+      },
+      {
+        "texto": "Los estudios con sensores cerebrales muestran que los perros pasan por fases de sueño muy parecidas a las nuestras, incluida la fase donde más se sueña.",
+        "keyword_pexels": "dog sleeping peaceful"
+      },
+      {
+        "texto": "Por eso a veces los ves mover las patas, mover los ojos bajo los párpados o hasta soltar pequeños ladridos mientras duermen.",
+        "keyword_pexels": "puppy sleeping twitching"
+      },
+      {
+        "texto": "Los perros pequeños tienden a soñar más seguido, aunque con sueños más cortos, mientras que los grandes sueñan menos veces pero por más tiempo.",
+        "keyword_pexels": "small dog sleeping bed"
+      },
+      {
+        "texto": "Así que la próxima vez que veas a tu perro moverse dormido, recuerda esto:",
+        "keyword_pexels": "dog napping sunlight"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "id": "156",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "mascotas",
+    "hook_tipo": "cifra",
+    "titulo": "Los bigotes de tu gato son como una regla",
+    "hook_texto": "SUS BIGOTES SON UNA REGLA",
+    "guion": "Los bigotes de tu gato funcionan casi como una regla para medir espacios. Miden aproximadamente el mismo ancho que el cuerpo del gato, así que los usa para calcular, sin verlo, si puede pasar por un hueco o una abertura estrecha. Además son súper sensibles: detectan cambios diminutos en el aire, como corrientes o la cercanía de un objeto, incluso en total oscuridad. Por eso nunca hay que cortarle los bigotes a un gato, aunque parezcan solo pelos largos. Así que, la próxima vez que tu gato se trabe en un espacio chico, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Los bigotes de tu gato funcionan casi como una regla para medir espacios.",
+        "keyword_pexels": "cat whiskers closeup"
+      },
+      {
+        "texto": "Miden aproximadamente el mismo ancho que el cuerpo del gato, así que los usa para calcular, sin verlo, si puede pasar por un hueco o una abertura estrecha.",
+        "keyword_pexels": "cat squeezing through gap"
+      },
+      {
+        "texto": "Además son súper sensibles: detectan cambios diminutos en el aire, como corrientes o la cercanía de un objeto, incluso en total oscuridad.",
+        "keyword_pexels": "cat face dark whiskers"
+      },
+      {
+        "texto": "Por eso nunca hay que cortarle los bigotes a un gato, aunque parezcan solo pelos largos.",
+        "keyword_pexels": "cat close up face"
+      },
+      {
+        "texto": "Así que, la próxima vez que tu gato se trabe en un espacio chico, recuerda esto:",
+        "keyword_pexels": "cat curious playful"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "id": "157",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "mascotas",
+    "hook_tipo": "pregunta",
+    "titulo": "Por qué tu perro gira en círculos antes de acostarse",
+    "hook_texto": "POR QUÉ GIRA ANTES DE ACOSTARSE",
+    "guion": "¿Por qué tu perro da vueltas en círculo antes de echarse a dormir? Es un comportamiento instintivo heredado de sus ancestros salvajes, que hacían lo mismo para aplastar el pasto o la nieve y armarse una especie de cama improvisada. Ese giro también les servía para revisar la zona alrededor antes de quedar vulnerables mientras dormían. Hoy tu perro duerma en un sillón suave y no haya pasto que aplastar, pero el instinto sigue intacto. Así que, la próxima vez que lo veas girar antes de acostarse, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué tu perro da vueltas en círculo antes de echarse a dormir?",
+        "keyword_pexels": "dog circling bed"
+      },
+      {
+        "texto": "Es un comportamiento instintivo heredado de sus ancestros salvajes, que hacían lo mismo para aplastar el pasto o la nieve y armarse una especie de cama improvisada.",
+        "keyword_pexels": "wild wolf grass field"
+      },
+      {
+        "texto": "Ese giro también les servía para revisar la zona alrededor antes de quedar vulnerables mientras dormían.",
+        "keyword_pexels": "dog alert looking around"
+      },
+      {
+        "texto": "Hoy tu perro duerma en un sillón suave y no haya pasto que aplastar, pero el instinto sigue intacto.",
+        "keyword_pexels": "dog bed cushion cozy"
+      },
+      {
+        "texto": "Así que, la próxima vez que lo veas girar antes de acostarse, recuerda esto:",
+        "keyword_pexels": "dog lying down sleepy"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "id": "158",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "mascotas",
+    "hook_tipo": "cifra",
+    "titulo": "El oído de tu perro es muchísimo más sensible que el tuyo",
+    "hook_texto": "SU OÍDO ES MUCHO MÁS SENSIBLE",
+    "guion": "El oído de tu perro es muchísimo más sensible que el tuyo. Un humano deja de escuchar sonidos agudos alrededor de los veinte mil hercios, pero un perro puede escuchar hasta cuarenta y cinco mil, frecuencias que para nosotros simplemente no existen. Además puede detectar sonidos desde una distancia hasta cuatro veces mayor que una persona. Por eso tu perro reacciona a cosas que tú ni siquiera notaste, como un auto llegando varias cuadras antes o un silbato que a ti te resulta inaudible. Así que, la próxima vez que tu perro se alerte sin razón aparente, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "El oído de tu perro es muchísimo más sensible que el tuyo.",
+        "keyword_pexels": "dog ears alert closeup"
+      },
+      {
+        "texto": "Un humano deja de escuchar sonidos agudos alrededor de los veinte mil hercios, pero un perro puede escuchar hasta cuarenta y cinco mil, frecuencias que para nosotros simplemente no existen.",
+        "keyword_pexels": "dog listening sound"
+      },
+      {
+        "texto": "Además puede detectar sonidos desde una distancia hasta cuatro veces mayor que una persona.",
+        "keyword_pexels": "dog ears perked up"
+      },
+      {
+        "texto": "Por eso tu perro reacciona a cosas que tú ni siquiera notaste, como un auto llegando varias cuadras antes o un silbato que a ti te resulta inaudible.",
+        "keyword_pexels": "dog alert street"
+      },
+      {
+        "texto": "Así que, la próxima vez que tu perro se alerte sin razón aparente, recuerda esto:",
+        "keyword_pexels": "dog looking attentive"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "id": "159",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "mascotas",
+    "hook_tipo": "pregunta",
+    "titulo": "Por qué tu gato amasa con las patas",
+    "hook_texto": "POR QUÉ AMASA CON LAS PATAS",
+    "guion": "¿Por qué tu gato empuja con las patitas delanteras sobre una manta o sobre ti, como si estuviera amasando pan? Ese gesto viene de cuando era cachorro: los gatitos amasan así contra su madre para estimular la producción de leche mientras maman. Muchos gatos adultos conservan ese comportamiento, sobre todo cuando se sienten muy cómodos y relajados. Por eso, cuando tu gato te amasa a ti, en realidad te está tratando casi como a su mamá. Así que, la próxima vez que lo veas amasar, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué tu gato empuja con las patitas delanteras sobre una manta o sobre ti, como si estuviera amasando pan?",
+        "keyword_pexels": "cat kneading blanket paws"
+      },
+      {
+        "texto": "Ese gesto viene de cuando era cachorro: los gatitos amasan así contra su madre para estimular la producción de leche mientras maman.",
+        "keyword_pexels": "kitten nursing mother cat"
+      },
+      {
+        "texto": "Muchos gatos adultos conservan ese comportamiento, sobre todo cuando se sienten muy cómodos y relajados.",
+        "keyword_pexels": "cat relaxed purring"
+      },
+      {
+        "texto": "Por eso, cuando tu gato te amasa a ti, en realidad te está tratando casi como a su mamá.",
+        "keyword_pexels": "cat paws closeup soft"
+      },
+      {
+        "texto": "Así que, la próxima vez que lo veas amasar, recuerda esto:",
+        "keyword_pexels": "cat cuddly lap"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "id": "160",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "mascotas",
+    "hook_tipo": "cifra",
+    "titulo": "Tu gato puede saltar hasta seis veces su propia altura",
+    "hook_texto": "SALTA 6 VECES SU ALTURA",
+    "guion": "Tu gato puede saltar hasta seis veces su propia altura de un solo impulso. Sus patas traseras están llenas de músculos potentes, diseñados por la evolución para cazar y escapar de peligros de un salto. Antes de saltar, calcula la distancia con una precisión impresionante, usando su vista y el sentido del equilibrio del oído interno. Por eso un gato puede subirse de un salto a una repisa o a un mueble alto casi sin esfuerzo, algo que para nosotros sería imposible. Así que, la próxima vez que tu gato salte así, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu gato puede saltar hasta seis veces su propia altura de un solo impulso.",
+        "keyword_pexels": "cat jumping high air"
+      },
+      {
+        "texto": "Sus patas traseras están llenas de músculos potentes, diseñados por la evolución para cazar y escapar de peligros de un salto.",
+        "keyword_pexels": "cat legs muscles closeup"
+      },
+      {
+        "texto": "Antes de saltar, calcula la distancia con una precisión impresionante, usando su vista y el sentido del equilibrio del oído interno.",
+        "keyword_pexels": "cat focused staring"
+      },
+      {
+        "texto": "Por eso un gato puede subirse de un salto a una repisa o a un mueble alto casi sin esfuerzo, algo que para nosotros sería imposible.",
+        "keyword_pexels": "cat jumping shelf furniture"
+      },
+      {
+        "texto": "Así que, la próxima vez que tu gato salte así, recuerda esto:",
+        "keyword_pexels": "cat sitting high perch"
+      }
+    ],
+    "hashtags": "#gatos #perros #mascotas #curiosidades #shorts",
+    "cta_texto": "SÍGUEME: UN DATO DE TU MASCOTA CADA DÍA",
+    "id": "161",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "cuerpo",
+    "hook_tipo": "cifra",
+    "titulo": "Produces saliva suficiente para llenar dos piscinas",
+    "hook_texto": "LLENAS 2 PISCINAS DE SALIVA",
+    "guion": "A lo largo de tu vida, vas a producir suficiente saliva como para llenar dos piscinas pequeñas. Tu cuerpo genera entre medio litro y litro y medio de saliva cada día, sin que lo notes casi nunca. Esa saliva no es solo agua: contiene enzimas que empiezan a digerir la comida desde el primer momento que masticas, y además protege tus dientes de las bacterias. Sumado durante setenta u ochenta años, da un volumen sorprendente. Y ahora que lo sabes, la próxima vez que mastiques algo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "A lo largo de tu vida, vas a producir suficiente saliva como para llenar dos piscinas pequeñas.",
+        "keyword_pexels": "swimming pool water"
+      },
+      {
+        "texto": "Tu cuerpo genera entre medio litro y litro y medio de saliva cada día, sin que lo notes casi nunca.",
+        "keyword_pexels": "person drinking water glass"
+      },
+      {
+        "texto": "Esa saliva no es solo agua: contiene enzimas que empiezan a digerir la comida desde el primer momento que masticas, y además protege tus dientes de las bacterias.",
+        "keyword_pexels": "person eating food closeup"
+      },
+      {
+        "texto": "Sumado durante setenta u ochenta años, da un volumen sorprendente.",
+        "keyword_pexels": "water pouring glass"
+      },
+      {
+        "texto": "Y ahora que lo sabes, la próxima vez que mastiques algo, recuerda esto:",
+        "keyword_pexels": "person smiling mouth"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "id": "162",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "cuerpo",
+    "hook_tipo": "cifra",
+    "titulo": "Tu nariz puede distinguir más de un billón de olores",
+    "hook_texto": "DISTINGUES UN BILLÓN DE OLORES",
+    "guion": "Tu nariz puede distinguir más de un billón de olores diferentes. Durante décadas se pensó que los humanos solo podíamos reconocer unos diez mil olores distintos, pero un estudio científico de dos mil catorce demostró que la capacidad real es muchísimo mayor. Cada olor es, en realidad, una mezcla de moléculas que tu cerebro aprende a reconocer como un patrón único. Por eso podés distinguir el aroma de una fruta específica entre cientos de olores parecidos, casi sin esfuerzo consciente. Y ahora que lo sabes, la próxima vez que huelas algo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tu nariz puede distinguir más de un billón de olores diferentes.",
+        "keyword_pexels": "person smelling nose closeup"
+      },
+      {
+        "texto": "Durante décadas se pensó que los humanos solo podíamos reconocer unos diez mil olores distintos, pero un estudio científico de dos mil catorce demostró que la capacidad real es muchísimo mayor.",
+        "keyword_pexels": "laboratory science research"
+      },
+      {
+        "texto": "Cada olor es, en realidad, una mezcla de moléculas que tu cerebro aprende a reconocer como un patrón único.",
+        "keyword_pexels": "brain illustration neurons"
+      },
+      {
+        "texto": "Por eso podés distinguir el aroma de una fruta específica entre cientos de olores parecidos, casi sin esfuerzo consciente.",
+        "keyword_pexels": "fruits market colorful"
+      },
+      {
+        "texto": "Y ahora que lo sabes, la próxima vez que huelas algo, recuerda esto:",
+        "keyword_pexels": "person smelling flower garden"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "id": "163",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "cuerpo",
+    "hook_tipo": "cifra",
+    "titulo": "Pierdes casi cuatro kilos de piel muerta al año",
+    "hook_texto": "PIERDES 4 KG DE PIEL AL AÑO",
+    "guion": "Cada año, tu cuerpo pierde casi cuatro kilos de piel muerta. Tu piel se renueva constantemente: las células de la capa más externa mueren y se desprenden, mientras otras nuevas las reemplazan desde abajo. Se calcula que perdés alrededor de quinientos millones de células de piel cada día, la mayoría tan pequeñas que ni las notás. Gran parte del polvo que se acumula en tu casa es, literalmente, piel humana que ya no necesitás. Y ahora que lo sabes, la próxima vez que limpies el polvo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Cada año, tu cuerpo pierde casi cuatro kilos de piel muerta.",
+        "keyword_pexels": "skin closeup texture"
+      },
+      {
+        "texto": "Tu piel se renueva constantemente: las células de la capa más externa mueren y se desprenden, mientras otras nuevas las reemplazan desde abajo.",
+        "keyword_pexels": "skin cells illustration"
+      },
+      {
+        "texto": "Se calcula que perdés alrededor de quinientos millones de células de piel cada día, la mayoría tan pequeñas que ni las notás.",
+        "keyword_pexels": "sunlight dust particles air"
+      },
+      {
+        "texto": "Gran parte del polvo que se acumula en tu casa es, literalmente, piel humana que ya no necesitás.",
+        "keyword_pexels": "dust cleaning home"
+      },
+      {
+        "texto": "Y ahora que lo sabes, la próxima vez que limpies el polvo, recuerda esto:",
+        "keyword_pexels": "cleaning house dust cloth"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "id": "164",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "cuerpo",
+    "hook_tipo": "contradiccion",
+    "titulo": "Tus huesos son más fuertes que el acero, kilo por kilo",
+    "hook_texto": "MÁS FUERTES QUE EL ACERO",
+    "guion": "Tus huesos son, proporcionalmente, más fuertes que el acero. No es que un hueso aguante más peso total que una barra de acero del mismo tamaño, pero si comparás la resistencia según el peso de cada material, el hueso gana por mucho: es muchísimo más liviano y aun así soporta cargas enormes. Esa combinación de fuerza y liviandad es posible gracias a su estructura interna, llena de espacios organizados como un panal. Por eso tu esqueleto puede sostener todo tu cuerpo durante décadas, sin pesar casi nada en comparación. Y ahora que lo sabes, la próxima vez que pienses en tus huesos, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Tus huesos son, proporcionalmente, más fuertes que el acero.",
+        "keyword_pexels": "human skeleton bone xray"
+      },
+      {
+        "texto": "No es que un hueso aguante más peso total que una barra de acero del mismo tamaño, pero si comparás la resistencia según el peso de cada material, el hueso gana por mucho.",
+        "keyword_pexels": "steel beam construction"
+      },
+      {
+        "texto": "Es muchísimo más liviano y aun así soporta cargas enormes, gracias a su estructura interna, llena de espacios organizados como un panal.",
+        "keyword_pexels": "bone structure microscope"
+      },
+      {
+        "texto": "Por eso tu esqueleto puede sostener todo tu cuerpo durante décadas, sin pesar casi nada en comparación.",
+        "keyword_pexels": "person walking silhouette"
+      },
+      {
+        "texto": "Y ahora que lo sabes, la próxima vez que pienses en tus huesos, recuerda esto:",
+        "keyword_pexels": "person stretching healthy"
+      }
+    ],
+    "hashtags": "#cuerpohumano #curiosidades #ciencia #datoscuriosos #shorts",
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "id": "165",
+    "estado": "pendiente"
+  },
+  {
     "titulo": "El plátano es una baya, la fresa no",
     "guion": "El plátano es una baya, pero la fresa no. Una baya crece de una sola flor y tiene las semillas por dentro. El plátano cumple eso perfecto. La fresa lleva sus semillas por fuera, así que no califica. Y por esa misma regla, los pepinos y las sandías sí son bayas. La botánica no se parece nada al supermercado. Así que, la próxima vez que comas fresas, recuerda esto:",
     "segmentos": [
