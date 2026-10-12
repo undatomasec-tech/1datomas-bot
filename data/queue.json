@@ -3804,10 +3804,12 @@
     ],
     "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #espacio",
     "id": "075",
-    "estado": "pendiente",
+    "estado": "publicado",
     "hook_tipo": "contradiccion",
     "hook_texto": "LOS DÍAS SE ALARGAN",
-    "tema": "espacio"
+    "tema": "espacio",
+    "youtube_id": "QBhJLIzP3O8",
+    "fecha": "2026-10-12T01:02"
   },
   {
     "titulo": "El plátano es una baya, la fresa no",
