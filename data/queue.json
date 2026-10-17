@@ -4725,7 +4725,7 @@
   },
   {
     "id": "087",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "psicologia",
     "titulo": "El placebo funciona aunque sepas que lo es",
     "hook_tipo": "contradiccion",
@@ -4754,7 +4754,9 @@
       }
     ],
     "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA",
+    "youtube_id": "j8e7wMIVO_w",
+    "fecha": "2026-10-17T17:04"
   },
   {
     "id": "088",
