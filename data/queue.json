@@ -4690,7 +4690,7 @@
   },
   {
     "id": "086",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "psicologia",
     "titulo": "Valoras más lo que armas tú mismo",
     "hook_tipo": "contradiccion",
@@ -4719,7 +4719,9 @@
       }
     ],
     "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA",
+    "youtube_id": "dYqJ8jrrKN0",
+    "fecha": "2026-10-17T15:04"
   },
   {
     "id": "087",
