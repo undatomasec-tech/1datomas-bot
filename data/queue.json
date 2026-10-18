@@ -4945,7 +4945,7 @@
   },
   {
     "id": "093",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "misterio",
     "titulo": "La computadora de hace 2.000 años",
     "hook_tipo": "historia",
@@ -4977,7 +4977,9 @@
       }
     ],
     "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "youtube_id": "XEPeDfnyocw",
+    "fecha": "2026-10-18T22:08"
   },
   {
     "id": "094",
