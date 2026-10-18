@@ -4830,7 +4830,7 @@
   },
   {
     "id": "090",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "psicologia",
     "titulo": "Tu memoria te miente",
     "hook_tipo": "contradiccion",
@@ -4859,7 +4859,9 @@
       }
     ],
     "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA",
+    "youtube_id": "KIh2IvCYDLY",
+    "fecha": "2026-10-18T13:04"
   },
   {
     "id": "091",
