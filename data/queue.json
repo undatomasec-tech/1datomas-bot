@@ -4907,7 +4907,7 @@
   },
   {
     "id": "092",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "misterio",
     "titulo": "El libro que nadie puede leer",
     "hook_tipo": "historia",
@@ -4939,7 +4939,9 @@
       }
     ],
     "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "youtube_id": "xwV-V2r1BHU",
+    "fecha": "2026-10-18T17:05"
   },
   {
     "id": "093",
