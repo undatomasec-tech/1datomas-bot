@@ -4865,7 +4865,7 @@
   },
   {
     "id": "091",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "misterio",
     "titulo": "La plaga del baile de 1518",
     "hook_tipo": "historia",
@@ -4901,7 +4901,9 @@
       }
     ],
     "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "youtube_id": "H9F_JYYNPdw",
+    "fecha": "2026-10-18T15:04"
   },
   {
     "id": "092",
