@@ -4795,7 +4795,7 @@
   },
   {
     "id": "089",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "psicologia",
     "titulo": "Este video te va a hacer bostezar",
     "hook_tipo": "pregunta",
@@ -4824,7 +4824,9 @@
       }
     ],
     "hashtags": "#psicologia #curiosidades #mente #shorts #datoscuriosos",
-    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA"
+    "cta_texto": "SÍGUEME: UN SECRETO DE LA MENTE CADA DÍA",
+    "youtube_id": "jkiST1xJPHE",
+    "fecha": "2026-10-18T01:04"
   },
   {
     "id": "090",
