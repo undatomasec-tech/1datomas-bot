@@ -4983,7 +4983,7 @@
   },
   {
     "id": "094",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "misterio",
     "titulo": "La explosión de Siberia que aplanó un bosque",
     "hook_tipo": "cifra",
@@ -5015,7 +5015,9 @@
       }
     ],
     "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "youtube_id": "O5IO69ruTfw",
+    "fecha": "2026-10-19T01:05"
   },
   {
     "id": "095",
