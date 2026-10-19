@@ -5021,7 +5021,7 @@
   },
   {
     "id": "095",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "misterio",
     "titulo": "El barco fantasma sin tripulación",
     "hook_tipo": "historia",
@@ -5054,7 +5054,9 @@
       }
     ],
     "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "youtube_id": "Ognki5BSGsw",
+    "fecha": "2026-10-19T13:05"
   },
   {
     "id": "096",
