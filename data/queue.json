@@ -5060,7 +5060,7 @@
   },
   {
     "id": "096",
-    "estado": "pendiente",
+    "estado": "publicado",
     "tema": "misterio",
     "titulo": "Un templo 6.000 años antes que Stonehenge",
     "hook_tipo": "cifra",
@@ -5092,7 +5092,9 @@
       }
     ],
     "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
-    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA"
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "youtube_id": "LX9YQnqXp8I",
+    "fecha": "2026-10-19T15:05"
   },
   {
     "titulo": "La gorila que protegió a un niño que cayó a su jaula",
