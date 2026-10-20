@@ -5204,6 +5204,365 @@
     "fecha": "2026-10-20T17:04"
   },
   {
+    "tema": "misterio",
+    "hook_tipo": "historia",
+    "titulo": "Los tres fareros que desaparecieron sin dejar rastro",
+    "hook_texto": "DESAPARECIERON DEL FARO",
+    "guion": "En diciembre de mil novecientos, un barco llegó a relevar a los tres fareros de la isla Flannan, en Escocia, y no encontró a nadie. La puerta estaba cerrada, la mesa tenía comida a medio servir, y una silla estaba tirada en el suelo. Los relojes se habían detenido, y faltaban los abrigos de dos de los tres hombres, como si hubieran salido con apuro durante una tormenta. Nunca se encontraron los cuerpos, ni una explicación oficial de qué pasó esa noche. Y así quedó registrado, según los informes:",
+    "segmentos": [
+      {
+        "texto": "En diciembre de mil novecientos, un barco llegó a relevar a los tres fareros de la isla Flannan, en Escocia, y no encontró a nadie.",
+        "keyword_pexels": "lighthouse scotland cliff",
+        "imagen": "wiki:Flannan Isles Lighthouse"
+      },
+      {
+        "texto": "La puerta estaba cerrada, la mesa tenía comida a medio servir, y una silla estaba tirada en el suelo.",
+        "keyword_pexels": "old table empty room"
+      },
+      {
+        "texto": "Los relojes se habían detenido, y faltaban los abrigos de dos de los tres hombres, como si hubieran salido con apuro durante una tormenta.",
+        "keyword_pexels": "storm ocean waves rocks"
+      },
+      {
+        "texto": "Nunca se encontraron los cuerpos, ni una explicación oficial de qué pasó esa noche.",
+        "keyword_pexels": "foggy coastline mystery"
+      },
+      {
+        "texto": "Y así quedó registrado, según los informes:",
+        "keyword_pexels": "lighthouse storm night"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "id": "166",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "misterio",
+    "hook_tipo": "historia",
+    "titulo": "Las luces que nadie ha podido explicar en un valle de Noruega",
+    "hook_texto": "LUCES SIN EXPLICACIÓN",
+    "guion": "En un valle de Noruega llamado Hessdalen, aparecen luces flotantes que ningún científico ha logrado explicar del todo. Se las ve desde hace décadas, a veces inmóviles durante minutos, a veces moviéndose a gran velocidad en el cielo. Equipos de investigadores instalaron cámaras y sensores permanentes en la zona para estudiarlas. Hay teorías sobre polvo cargado eléctricamente o reacciones químicas del terreno, pero ninguna explica todos los casos registrados. Y la zona se sigue observando, según los científicos:",
+    "segmentos": [
+      {
+        "texto": "En un valle de Noruega llamado Hessdalen, aparecen luces flotantes que ningún científico ha logrado explicar del todo.",
+        "keyword_pexels": "norway valley night sky"
+      },
+      {
+        "texto": "Se las ve desde hace décadas, a veces inmóviles durante minutos, a veces moviéndose a gran velocidad en el cielo.",
+        "keyword_pexels": "night sky lights mysterious"
+      },
+      {
+        "texto": "Equipos de investigadores instalaron cámaras y sensores permanentes en la zona para estudiarlas.",
+        "keyword_pexels": "scientific equipment night observation"
+      },
+      {
+        "texto": "Hay teorías sobre polvo cargado eléctricamente o reacciones químicas del terreno, pero ninguna explica todos los casos registrados.",
+        "keyword_pexels": "mountain valley fog night"
+      },
+      {
+        "texto": "Y la zona se sigue observando, según los científicos:",
+        "keyword_pexels": "aurora night sky norway"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "id": "167",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "misterio",
+    "hook_tipo": "historia",
+    "titulo": "La bestia que aterrorizó una región de Francia durante tres años",
+    "hook_texto": "LA BESTIA SIN IDENTIFICAR",
+    "guion": "Entre mil setecientos sesenta y cuatro y mil setecientos sesenta y siete, una criatura desconocida atacó a más de cien personas en la región de Gévaudan, Francia. Los testigos la describían más grande que un lobo común, con un pelaje extraño y una fuerza inusual. El propio rey de Francia mandó cazadores profesionales para encontrarla, sin éxito durante años. Finalmente mataron a varios lobos grandes y los ataques cesaron, pero nunca se confirmó con certeza qué animal era en realidad. Y así se cuenta la historia, según los registros de la época:",
+    "segmentos": [
+      {
+        "texto": "Entre mil setecientos sesenta y cuatro y mil setecientos sesenta y siete, una criatura desconocida atacó a más de cien personas en la región de Gévaudan, Francia.",
+        "keyword_pexels": "dark forest france old"
+      },
+      {
+        "texto": "Los testigos la describían más grande que un lobo común, con un pelaje extraño y una fuerza inusual.",
+        "keyword_pexels": "wolf forest shadow"
+      },
+      {
+        "texto": "El propio rey de Francia mandó cazadores profesionales para encontrarla, sin éxito durante años.",
+        "keyword_pexels": "hunters forest historical"
+      },
+      {
+        "texto": "Finalmente mataron a varios lobos grandes y los ataques cesaron, pero nunca se confirmó con certeza qué animal era en realidad.",
+        "keyword_pexels": "wolf eyes closeup dark"
+      },
+      {
+        "texto": "Y así se cuenta la historia, según los registros de la época:",
+        "keyword_pexels": "old french countryside"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "id": "168",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "misterio",
+    "hook_tipo": "historia",
+    "titulo": "El hombre que apareció muerto en una playa sin que nadie supiera quién era",
+    "hook_texto": "NUNCA SUPIERON QUIÉN ERA",
+    "guion": "En mil novecientos cuarenta y ocho, encontraron el cuerpo de un hombre bien vestido en una playa de Australia, sin ninguna identificación encima. En el bolsillo secreto de su pantalón había un papel enrollado con las palabras 'Tamam Shud', el final de un poema persa. Nadie reclamó el cuerpo, ninguna base de datos mundial logró identificarlo, ni siquiera comparando sus huellas digitales. En dos mil veintidós, gracias a pruebas de ADN modernas, finalmente se reveló su nombre, más de setenta años después. Y así empezó el misterio, según los registros policiales:",
+    "segmentos": [
+      {
+        "texto": "En mil novecientos cuarenta y ocho, encontraron el cuerpo de un hombre bien vestido en una playa de Australia, sin ninguna identificación encima.",
+        "keyword_pexels": "beach australia empty morning"
+      },
+      {
+        "texto": "En el bolsillo secreto de su pantalón había un papel enrollado con las palabras 'Tamam Shud', el final de un poema persa.",
+        "keyword_pexels": "old paper note mystery"
+      },
+      {
+        "texto": "Nadie reclamó el cuerpo, ninguna base de datos mundial logró identificarlo, ni siquiera comparando sus huellas digitales.",
+        "keyword_pexels": "police archive files old"
+      },
+      {
+        "texto": "En dos mil veintidós, gracias a pruebas de ADN modernas, finalmente se reveló su nombre, más de setenta años después.",
+        "keyword_pexels": "dna laboratory science"
+      },
+      {
+        "texto": "Y así empezó el misterio, según los registros policiales:",
+        "keyword_pexels": "beach sunset mystery"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "id": "169",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "misterio",
+    "hook_tipo": "historia",
+    "titulo": "El niño que apareció de la nada en una plaza de Alemania",
+    "hook_texto": "APARECIÓ DE LA NADA",
+    "guion": "En mil ochocientos veintiocho, un adolescente apareció caminando solo por una plaza de Núremberg, Alemania, apenas sabiendo hablar. Decía llamarse Kaspar Hauser, y aseguraba haber pasado toda su vida encerrado en un cuarto oscuro, sin ver a nadie. La ciudad entera se interesó en su caso, y varias familias intentaron adoptarlo y educarlo. Años después, apareció gravemente herido en un parque, con una historia confusa sobre un desconocido que lo había atacado, y murió poco después. Nunca se confirmó de dónde venía en realidad. Y así se registró su historia, según los documentos de la época:",
+    "segmentos": [
+      {
+        "texto": "En mil ochocientos veintiocho, un adolescente apareció caminando solo por una plaza de Núremberg, Alemania, apenas sabiendo hablar.",
+        "keyword_pexels": "old german town square"
+      },
+      {
+        "texto": "Decía llamarse Kaspar Hauser, y aseguraba haber pasado toda su vida encerrado en un cuarto oscuro, sin ver a nadie.",
+        "keyword_pexels": "dark empty room old"
+      },
+      {
+        "texto": "La ciudad entera se interesó en su caso, y varias familias intentaron adoptarlo y educarlo.",
+        "keyword_pexels": "historic european street"
+      },
+      {
+        "texto": "Años después, apareció gravemente herido en un parque, con una historia confusa sobre un desconocido que lo había atacado, y murió poco después.",
+        "keyword_pexels": "park trees fog mystery"
+      },
+      {
+        "texto": "Nunca se confirmó de dónde venía en realidad. Y así se registró su historia, según los documentos de la época:",
+        "keyword_pexels": "old documents archive"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "id": "170",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "misterio",
+    "hook_tipo": "historia",
+    "titulo": "El mensaje cifrado de un asesino que nadie pudo descifrar por 51 años",
+    "hook_texto": "51 AÑOS SIN DESCIFRAR",
+    "guion": "A fines de los años sesenta, un asesino sin identificar en California empezó a mandar cartas cifradas a los periódicos, firmando como 'Zodiac'. Uno de esos mensajes, de solo trescientos cuarenta símbolos, resistió todos los intentos de descifrarlo durante décadas, incluso de expertos del FBI. Recién en dos mil veinte, un equipo de aficionados de distintos países logró resolverlo trabajando juntos por internet. El mensaje no reveló su identidad real, y el caso Zodiac sigue oficialmente sin resolver hasta hoy. Y así quedó registrado el caso, según los archivos policiales:",
+    "segmentos": [
+      {
+        "texto": "A fines de los años sesenta, un asesino sin identificar en California empezó a mandar cartas cifradas a los periódicos, firmando como 'Zodiac'.",
+        "keyword_pexels": "old newspaper letters typewriter"
+      },
+      {
+        "texto": "Uno de esos mensajes, de solo trescientos cuarenta símbolos, resistió todos los intentos de descifrarlo durante décadas, incluso de expertos del FBI.",
+        "keyword_pexels": "cipher code symbols closeup"
+      },
+      {
+        "texto": "Recién en dos mil veinte, un equipo de aficionados de distintos países logró resolverlo trabajando juntos por internet.",
+        "keyword_pexels": "computer screen code typing"
+      },
+      {
+        "texto": "El mensaje no reveló su identidad real, y el caso Zodiac sigue oficialmente sin resolver hasta hoy.",
+        "keyword_pexels": "police file folder closed"
+      },
+      {
+        "texto": "Y así quedó registrado el caso, según los archivos policiales:",
+        "keyword_pexels": "california night street old"
+      }
+    ],
+    "hashtags": "#misterio #historia #curiosidades #shorts #misterios",
+    "cta_texto": "SÍGUEME: UN MISTERIO REAL CADA DÍA",
+    "id": "171",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "ciencia",
+    "hook_tipo": "contradiccion",
+    "titulo": "En el espacio no se escucha ningún sonido",
+    "hook_texto": "EN EL ESPACIO NO HAY SONIDO",
+    "guion": "En el espacio, por más que algo explote cerca tuyo, no vas a escuchar absolutamente nada. El sonido necesita un medio, como el aire o el agua, para viajar en forma de ondas que se propagan de partícula en partícula. El espacio es prácticamente un vacío, sin suficientes partículas como para transportar esas ondas. Por eso, en las películas, las explosiones espaciales suenan solo para que nosotros disfrutemos la escena, pero en la vida real serían completamente silenciosas. Así que, la próxima vez que veas una película espacial, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "En el espacio, por más que algo explote cerca tuyo, no vas a escuchar absolutamente nada.",
+        "keyword_pexels": "space explosion stars"
+      },
+      {
+        "texto": "El sonido necesita un medio, como el aire o el agua, para viajar en forma de ondas que se propagan de partícula en partícula.",
+        "keyword_pexels": "sound waves visualization"
+      },
+      {
+        "texto": "El espacio es prácticamente un vacío, sin suficientes partículas como para transportar esas ondas.",
+        "keyword_pexels": "space stars galaxy"
+      },
+      {
+        "texto": "Por eso, en las películas, las explosiones espaciales suenan solo para que nosotros disfrutemos la escena, pero en la vida real serían completamente silenciosas.",
+        "keyword_pexels": "spaceship space scene"
+      },
+      {
+        "texto": "Así que, la próxima vez que veas una película espacial, recuerda esto:",
+        "keyword_pexels": "astronaut space silence"
+      }
+    ],
+    "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #naturaleza",
+    "id": "172",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "ciencia",
+    "hook_tipo": "contradiccion",
+    "titulo": "A veces el agua caliente se congela más rápido que la fría",
+    "hook_texto": "LO CALIENTE SE CONGELA ANTES",
+    "guion": "En ciertas condiciones, el agua caliente puede congelarse más rápido que el agua fría, algo que parece imposible a primera vista. Este fenómeno se llama efecto Mpemba, y lo documentaron científicos desde hace siglos, aunque recién se hizo famoso en los años sesenta. Hay varias explicaciones posibles: el agua caliente pierde más vapor, lo que reduce el volumen a congelar, y también puede tener menos gases disueltos que afectan el proceso. Hasta hoy, los científicos siguen discutiendo exactamente cuándo y por qué pasa, sin un consenso total. Así que, la próxima vez que metas agua al congelador, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "En ciertas condiciones, el agua caliente puede congelarse más rápido que el agua fría, algo que parece imposible a primera vista.",
+        "keyword_pexels": "ice water freezing closeup"
+      },
+      {
+        "texto": "Este fenómeno se llama efecto Mpemba, y lo documentaron científicos desde hace siglos, aunque recién se hizo famoso en los años sesenta.",
+        "keyword_pexels": "science laboratory water"
+      },
+      {
+        "texto": "Hay varias explicaciones posibles: el agua caliente pierde más vapor, lo que reduce el volumen a congelar, y también puede tener menos gases disueltos que afectan el proceso.",
+        "keyword_pexels": "steam hot water glass"
+      },
+      {
+        "texto": "Hasta hoy, los científicos siguen discutiendo exactamente cuándo y por qué pasa, sin un consenso total.",
+        "keyword_pexels": "frozen ice crystals macro"
+      },
+      {
+        "texto": "Así que, la próxima vez que metas agua al congelador, recuerda esto:",
+        "keyword_pexels": "freezer ice cubes"
+      }
+    ],
+    "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #naturaleza",
+    "id": "173",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "ciencia",
+    "hook_tipo": "cifra",
+    "titulo": "Los diamantes se pueden quemar como si fueran carbón",
+    "hook_texto": "LOS DIAMANTES SE QUEMAN",
+    "guion": "Un diamante, la piedra más dura que existe de forma natural, en realidad se puede quemar por completo. Esto pasa porque un diamante está hecho de carbono puro, el mismo elemento que forma el carbón o el grafito de un lápiz. Si lo calentás a más de setecientos grados en presencia de oxígeno, el carbono reacciona y se convierte en dióxido de carbono, el mismo gas que exhalás al respirar. Al final, del diamante no queda absolutamente nada visible, solo gas invisible en el aire. Así que, la próxima vez que veas un diamante, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Un diamante, la piedra más dura que existe de forma natural, en realidad se puede quemar por completo.",
+        "keyword_pexels": "diamond sparkle closeup"
+      },
+      {
+        "texto": "Esto pasa porque un diamante está hecho de carbono puro, el mismo elemento que forma el carbón o el grafito de un lápiz.",
+        "keyword_pexels": "pencil graphite closeup"
+      },
+      {
+        "texto": "Si lo calentás a más de setecientos grados en presencia de oxígeno, el carbono reacciona y se convierte en dióxido de carbono, el mismo gas que exhalás al respirar.",
+        "keyword_pexels": "fire flame burning closeup"
+      },
+      {
+        "texto": "Al final, del diamante no queda absolutamente nada visible, solo gas invisible en el aire.",
+        "keyword_pexels": "smoke air invisible"
+      },
+      {
+        "texto": "Así que, la próxima vez que veas un diamante, recuerda esto:",
+        "keyword_pexels": "diamond ring jewelry"
+      }
+    ],
+    "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #naturaleza",
+    "id": "174",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "ciencia",
+    "hook_tipo": "cifra",
+    "titulo": "Un plátano es ligeramente radiactivo",
+    "hook_texto": "EL PLÁTANO ES RADIACTIVO",
+    "guion": "Un plátano común es, técnicamente, un alimento radiactivo. Contiene potasio, y una pequeñísima parte de ese potasio es un isótopo inestable llamado potasio cuarenta, que emite radiación de forma natural. La cantidad es tan mínima que comer plátanos todos los días no representa ningún riesgo para tu salud. De hecho, los científicos usan el término 'dosis equivalente de plátano' como una forma informal de comparar niveles muy bajos de radiación. Así que, la próxima vez que comas un plátano, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Un plátano común es, técnicamente, un alimento radiactivo.",
+        "keyword_pexels": "banana fruit yellow"
+      },
+      {
+        "texto": "Contiene potasio, y una pequeñísima parte de ese potasio es un isótopo inestable llamado potasio cuarenta, que emite radiación de forma natural.",
+        "keyword_pexels": "science atom illustration"
+      },
+      {
+        "texto": "La cantidad es tan mínima que comer plátanos todos los días no representa ningún riesgo para tu salud.",
+        "keyword_pexels": "bananas bunch market"
+      },
+      {
+        "texto": "De hecho, los científicos usan el término 'dosis equivalente de plátano' como una forma informal de comparar niveles muy bajos de radiación.",
+        "keyword_pexels": "laboratory scientist measuring"
+      },
+      {
+        "texto": "Así que, la próxima vez que comas un plátano, recuerda esto:",
+        "keyword_pexels": "banana peeled eating"
+      }
+    ],
+    "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #naturaleza",
+    "id": "175",
+    "estado": "pendiente"
+  },
+  {
+    "tema": "ciencia",
+    "hook_tipo": "cifra",
+    "titulo": "Un rayo es más caliente que la superficie del Sol",
+    "hook_texto": "UN RAYO ES MÁS CALIENTE QUE EL SOL",
+    "guion": "Un rayo común puede alcanzar temperaturas de hasta treinta mil grados, bastante más caliente que la superficie del Sol, que ronda los cinco mil quinientos grados. Esa temperatura extrema calienta el aire a su alrededor tan rápido, que el aire se expande de golpe y genera la onda sonora que conocemos como trueno. Por eso un rayo puede fundir arena y convertirla en un tubo de vidrio, algo que se llama fulgurita. Todo ese calor dura solo una fracción de segundo, pero es suficiente para dejar huella. Así que, la próxima vez que veas un rayo, recuerda esto:",
+    "segmentos": [
+      {
+        "texto": "Un rayo común puede alcanzar temperaturas de hasta treinta mil grados, bastante más caliente que la superficie del Sol, que ronda los cinco mil quinientos grados.",
+        "keyword_pexels": "lightning storm sky"
+      },
+      {
+        "texto": "Esa temperatura extrema calienta el aire a su alrededor tan rápido, que el aire se expande de golpe y genera la onda sonora que conocemos como trueno.",
+        "keyword_pexels": "thunderstorm clouds dark"
+      },
+      {
+        "texto": "Por eso un rayo puede fundir arena y convertirla en un tubo de vidrio, algo que se llama fulgurita.",
+        "keyword_pexels": "sand desert closeup"
+      },
+      {
+        "texto": "Todo ese calor dura solo una fracción de segundo, pero es suficiente para dejar huella.",
+        "keyword_pexels": "lightning bolt night"
+      },
+      {
+        "texto": "Así que, la próxima vez que veas un rayo, recuerda esto:",
+        "keyword_pexels": "storm lightning field"
+      }
+    ],
+    "hashtags": "#curiosidades #ciencia #datoscuriosos #shorts #naturaleza",
+    "id": "176",
+    "estado": "pendiente"
+  },
+  {
     "titulo": "El hipopótamo bebé que adoptó a una tortuga de cien años",
     "hook_texto": "LOS UNIÓ UN TSUNAMI",
     "guion": "Un hipopótamo bebé que perdió a toda su familia en un tsunami adoptó como padre a una tortuga gigante de cien años. Pasó en Kenia, en el año dos mil cuatro. El hipopótamo, llamado Owen, quedó separado de su manada por las olas y fue rescatado exhausto en la costa. Apenas llegó a un santuario, se pegó a Mzee, la tortuga más vieja del lugar, y empezó a seguirlo a todos lados como si fuera su cría. Comían juntos, dormían juntos, y Mzee terminó aceptándolo como si fuera suyo. Y ahora que la conoces, recuerda esta historia:",
