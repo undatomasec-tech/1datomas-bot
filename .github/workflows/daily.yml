@@ -69,11 +69,12 @@ jobs:
 
       - name: Subir video como artifact (para el boton de Facebook en Telegram)
         if: steps.guion.outputs.id != ''
+        continue-on-error: true  # si falla (ej. cuota de artifacts agotada), NO debe bloquear el guardado de la cola
         uses: actions/upload-artifact@v4
         with:
           name: video-${{ steps.guion.outputs.id }}
           path: output/${{ steps.guion.outputs.id }}.mp4
-          retention-days: 3
+          retention-days: 1
 
       - name: Reporte diario + revision de colas (solo en la corrida de mediodia)
         if: always()
@@ -92,6 +93,8 @@ jobs:
           fi
 
       - name: Guardar estado de la cola
+        if: always()  # CRITICO: debe correr pase lo que pase en pasos anteriores, o un guion ya
+                      # publicado en YouTube puede quedar "pendiente" y volver a subirse duplicado
         run: |
           git config user.name "1datomas-bot"
           git config user.email "bot@1datomas"
