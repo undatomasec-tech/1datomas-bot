@@ -2375,10 +2375,12 @@
     ],
     "hashtags": "#curiosidades #arte #datoscuriosos #shorts #historia",
     "id": "069",
-    "estado": "pendiente",
+    "estado": "publicado",
     "hook_tipo": "pregunta",
     "hook_texto": "LA MONA LISA NO TIENE CEJAS",
-    "motivo": "dato discutido (cejas de la Mona Lisa); mejor no arriesgar"
+    "motivo": "dato discutido (cejas de la Mona Lisa); mejor no arriesgar",
+    "youtube_id": "gpMGT4JjR0U",
+    "fecha": "2026-10-31T17:06"
   },
   {
     "titulo": "El animal nacional que no existe",
