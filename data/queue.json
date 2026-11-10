@@ -8216,7 +8216,8 @@
     "segmentos": [
       {
         "texto": "¿Por qué dicen que este animal microscópico podría sobrevivir incluso al fin del mundo?",
-        "keyword_pexels": "tardigrade microscope macro"
+        "keyword_pexels": "tardigrade microscope macro",
+        "archivo_local": "assets/ia/242_gancho.png"
       },
       {
         "texto": "El tardígrado, también llamado oso de agua, mide menos de un milímetro, y vive en musgo húmedo, charcos y hasta en el fondo del océano. A simple vista, parece un gusano gordito con ocho patas torpes.",
@@ -8248,7 +8249,8 @@
     "hashtags": "#animales #curiosidades #ciencia #datoscuriosos #shorts",
     "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
     "id": "242",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién ve mejor de noche, el gato o el búho?",
@@ -8257,7 +8259,8 @@
     "segmentos": [
       {
         "texto": "¿Qué tan bien ven en la oscuridad estos animales?",
-        "keyword_pexels": "animal eyes dark closeup"
+        "keyword_pexels": "animal eyes dark closeup",
+        "archivo_local": "assets/ia/243_gancho.png"
       },
       {
         "texto": "El gato: ve hasta seis veces mejor que un humano con poca luz, gracias a una capa reflectante detrás de la retina llamada tapetum lucidum.",
@@ -8289,7 +8292,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "243",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién aguanta más la respiración bajo el agua?",
@@ -8298,7 +8302,8 @@
     "segmentos": [
       {
         "texto": "¿Cuánto tiempo puede aguantar la respiración cada uno bajo el agua?",
-        "keyword_pexels": "underwater bubbles closeup"
+        "keyword_pexels": "underwater bubbles closeup",
+        "archivo_local": "assets/ia/244_gancho.png"
       },
       {
         "texto": "Un humano promedio sin entrenar: apenas un minuto, antes de sentir una necesidad urgente de respirar.",
@@ -8330,7 +8335,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "244",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién es más venenoso, la rana o la medusa?",
@@ -8339,7 +8345,8 @@
     "segmentos": [
       {
         "texto": "¿Qué tan venenoso es cada uno de estos animales?",
-        "keyword_pexels": "poisonous animal closeup"
+        "keyword_pexels": "poisonous animal closeup",
+        "archivo_local": "assets/ia/245_gancho.png"
       },
       {
         "texto": "La rana dorada venenosa: el veneno de un solo ejemplar silvestre podría ser suficiente para matar a varios humanos adultos.",
@@ -8371,7 +8378,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "245",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién pone más huevos, el pulpo o el salmón?",
@@ -8380,7 +8388,8 @@
     "segmentos": [
       {
         "texto": "¿Cuántos huevos pone cada uno de estos animales?",
-        "keyword_pexels": "eggs nest closeup"
+        "keyword_pexels": "eggs nest closeup",
+        "archivo_local": "assets/ia/246_gancho.png"
       },
       {
         "texto": "La gallina: puede poner alrededor de trescientos huevos al año.",
@@ -8412,7 +8421,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "246",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién tiene más cerebro en proporción a su cuerpo?",
@@ -8421,7 +8431,8 @@
     "segmentos": [
       {
         "texto": "¿En qué animal el cerebro ocupa más, en proporción a su propio cuerpo?",
-        "keyword_pexels": "brain illustration proportion"
+        "keyword_pexels": "brain illustration proportion",
+        "archivo_local": "assets/ia/247_gancho.png"
       },
       {
         "texto": "El humano: el cerebro representa cerca de un dos por ciento de su peso corporal total, una de las proporciones más altas entre los mamíferos grandes.",
@@ -8453,7 +8464,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "247",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién aguanta más tiempo sin comer?",
@@ -8462,7 +8474,8 @@
     "segmentos": [
       {
         "texto": "¿Cuánto tiempo puede aguantar cada uno sin comer?",
-        "keyword_pexels": "desert animal closeup"
+        "keyword_pexels": "desert animal closeup",
+        "archivo_local": "assets/ia/248_gancho.png"
       },
       {
         "texto": "El camello: puede pasar varias semanas sin beber agua, usando la grasa de su joroba como reserva de energía.",
@@ -8494,7 +8507,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "248",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién es más rápido en tierra, el chita o el avestruz?",
@@ -8503,7 +8517,8 @@
     "segmentos": [
       {
         "texto": "¿Qué tan rápido se mueve cada uno de estos animales en tierra?",
-        "keyword_pexels": "animal running fast"
+        "keyword_pexels": "animal running fast",
+        "archivo_local": "assets/ia/249_gancho.png"
       },
       {
         "texto": "El chita: puede superar los cien kilómetros por hora en tramos cortos, el animal terrestre más rápido del planeta.",
@@ -8535,7 +8550,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "249",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién tiene más dientes, el perro o el tiburón?",
@@ -8544,7 +8560,8 @@
     "segmentos": [
       {
         "texto": "¿Cuántos dientes tiene cada uno de estos?",
-        "keyword_pexels": "teeth closeup animal"
+        "keyword_pexels": "teeth closeup animal",
+        "archivo_local": "assets/ia/250_gancho.png"
       },
       {
         "texto": "Un humano adulto: treinta y dos dientes en total, contando las muelas del fondo.",
@@ -8576,7 +8593,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "250",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién se regenera mejor, la estrella de mar o el ajolote?",
@@ -8585,7 +8603,8 @@
     "segmentos": [
       {
         "texto": "¿Qué tan bien se regeneran estos animales?",
-        "keyword_pexels": "regeneration animal closeup"
+        "keyword_pexels": "regeneration animal closeup",
+        "archivo_local": "assets/ia/251_gancho.png"
       },
       {
         "texto": "La estrella de mar: puede regenerar un brazo perdido, y algunas especies pueden regenerar el cuerpo entero a partir de un solo brazo con un trozo del centro.",
@@ -8617,7 +8636,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "251",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién tiene más crías a la vez, la ratona o la elefanta?",
@@ -8626,7 +8646,8 @@
     "segmentos": [
       {
         "texto": "¿Cuántas crías tiene cada uno de estos animales a la vez?",
-        "keyword_pexels": "baby animals group cute"
+        "keyword_pexels": "baby animals group cute",
+        "archivo_local": "assets/ia/252_gancho.png"
       },
       {
         "texto": "La osa panda: suele tener solo una o dos crías, y apenas una cada dos años.",
@@ -8658,7 +8679,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "252",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién tiene el agarre más fuerte, el gorila o el águila?",
@@ -8667,7 +8689,8 @@
     "segmentos": [
       {
         "texto": "¿Qué tan fuerte es el agarre de cada uno de estos?",
-        "keyword_pexels": "animal grip closeup"
+        "keyword_pexels": "animal grip closeup",
+        "archivo_local": "assets/ia/253_gancho.png"
       },
       {
         "texto": "La boa constrictor: no aplasta huesos como dice el mito, pero aprieta con la fuerza justa para evitar que su presa pueda volver a inhalar, hasta que deja de respirar.",
@@ -8699,7 +8722,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "253",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "¿Quién migra más lejos, la ballena o la mariposa monarca?",
@@ -8708,7 +8732,8 @@
     "segmentos": [
       {
         "texto": "¿Cuántos kilómetros migra cada uno de estos animales en un año?",
-        "keyword_pexels": "migration animals flying"
+        "keyword_pexels": "migration animals flying",
+        "archivo_local": "assets/ia/254_gancho.png"
       },
       {
         "texto": "El charrán ártico: vuela cerca de setenta mil kilómetros al año yendo y viniendo entre el Ártico y la Antártida, la migración más larga conocida de cualquier animal.",
@@ -8740,7 +8765,8 @@
     "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "254",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "Un punto de luz que parece moverse solo",
@@ -8749,7 +8775,8 @@
     "segmentos": [
       {
         "texto": "Puedes hacer que un punto de luz fijo parezca moverse solo, sin tocar nada.",
-        "keyword_pexels": "flashlight dark room"
+        "keyword_pexels": "flashlight dark room",
+        "archivo_local": "assets/ia/255_gancho.png"
       },
       {
         "texto": "Apaga todas las luces de tu cuarto hasta quedar en oscuridad casi total.",
@@ -8777,7 +8804,8 @@
     "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
     "id": "255",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "El truco para que tu brazo se levante solo",
@@ -8786,7 +8814,8 @@
     "segmentos": [
       {
         "texto": "Puedes hacer que tu propio brazo se levante solo, sin que tú lo muevas a propósito.",
-        "keyword_pexels": "person doorway standing"
+        "keyword_pexels": "person doorway standing",
+        "archivo_local": "assets/ia/256_gancho.png"
       },
       {
         "texto": "Párate en el marco de una puerta y empuja con fuerza el dorso de tu mano contra el marco, hacia afuera, durante unos treinta segundos.",
@@ -8818,7 +8847,8 @@
     "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
     "id": "256",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "El dedo que casi no puedes mover solo",
@@ -8827,7 +8857,8 @@
     "segmentos": [
       {
         "texto": "Hay un dedo de tu mano que casi no puedes mover solo, sin que los demás se muevan contigo.",
-        "keyword_pexels": "hand fingers table closeup"
+        "keyword_pexels": "hand fingers table closeup",
+        "archivo_local": "assets/ia/257_gancho.png"
       },
       {
         "texto": "Pon la mano abierta sobre una mesa, con la palma hacia abajo.",
@@ -8859,7 +8890,8 @@
     "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
     "id": "257",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "Cierra los ojos y párate en un pie",
@@ -8868,7 +8900,8 @@
     "segmentos": [
       {
         "texto": "Puedes comprobar cuánto depende tu equilibrio de la vista, sin moverte del mismo lugar.",
-        "keyword_pexels": "person balance standing"
+        "keyword_pexels": "person balance standing",
+        "archivo_local": "assets/ia/258_gancho.png"
       },
       {
         "texto": "Párate derecho, levanta un pie del suelo, y mantén el equilibrio sobre la otra pierna con los ojos abiertos durante treinta segundos.",
@@ -8900,7 +8933,8 @@
     "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
     "id": "258",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "Siente dos cosas donde solo hay una",
@@ -8909,7 +8943,8 @@
     "segmentos": [
       {
         "texto": "Puedes sentir dos objetos donde solo hay uno, cruzando dos dedos de tu propia mano.",
-        "keyword_pexels": "fingers crossed hand closeup"
+        "keyword_pexels": "fingers crossed hand closeup",
+        "archivo_local": "assets/ia/259_gancho.png"
       },
       {
         "texto": "Cruza el dedo medio sobre el índice, formando una equis con las puntas separadas.",
@@ -8937,7 +8972,8 @@
     "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
     "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
     "id": "259",
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "prueba_gancho_ia": true
   },
   {
     "titulo": "Parpadeas mucho menos cuando lees",
