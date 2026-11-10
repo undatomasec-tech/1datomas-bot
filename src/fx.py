@@ -18,6 +18,23 @@ BLANCO = "&H00FFFFFF"
 CONTORNO = "&H00101010"
 FONTS_DIR = "assets/fonts"
 
+# Palabras capitalizadas comunes (inicio de frase) que NO se destacan como si fueran nombres
+# propios o lugares, para que "El elefante..." no se resalte entero por error.
+_MAYUS_COMUNES = {
+    "EL", "LA", "LOS", "LAS", "UN", "UNA", "UNOS", "UNAS", "Y", "O", "PERO", "ASÍ", "HOY",
+    "HAY", "EN", "CON", "POR", "SEGÚN", "ESA", "ESE", "ESTO", "ESTA", "ESTOS", "ESTAS",
+    "SU", "SUS", "CADA", "MÁS", "MUY", "NO", "SE", "LE", "LES", "QUE", "CUANDO", "DONDE",
+    "COMO", "SI", "TODO", "TODA", "TODOS", "TODAS", "OTRO", "OTRA", "CASI", "AUN", "AÚN",
+    "DESPUÉS", "ANTES", "ENTONCES", "DESDE", "HASTA", "PARA", "SIN",
+}
+
+
+def _es_destacable(palabra: str) -> bool:
+    """Nombres propios / lugares (capitalizados en el guion original, fuera de la lista de
+    arranques de frase comunes): se resaltan en amarillo aunque no sea la palabra activa."""
+    limpio = palabra.strip(".,;:!?¿¡\"'()")
+    return bool(limpio) and limpio[0].isupper() and len(limpio) > 2 and limpio.upper() not in _MAYUS_COMUNES
+
 GRADE = "eq=contrast=1.06:saturation=1.12:gamma=0.98,vignette=angle=PI/6"
 
 
@@ -89,6 +106,7 @@ def agrupar(palabras, max_palabras=3, max_chars=15, pausa=0.30):
 def escribir_ass(ruta, palabras, W, H, dur, *, cap_size, cap_marginv, mayus=True,
                  hook_texto=None, hook_fin=3.0, hook_size=None, hook_marginv=None,
                  cta_texto=None, cta_ini=None, cta_size=None, cta_marginv=None,
+                 flash_ini=None, flash_dur=0.12,
                  max_palabras=3, max_chars=15):
     hook_size = hook_size or int(cap_size * 1.45)
     hook_marginv = hook_marginv or int(H * 0.17)
@@ -118,10 +136,13 @@ def escribir_ass(ruta, palabras, W, H, dur, *, cap_size, cap_marginv, mayus=True
         for i, (ini, fin, _) in enumerate(g):
             fin_ev = g[i + 1][0] if i + 1 < len(g) else fin_grupo
             partes = []
-            for j, (_, _, w) in enumerate(g):
-                w = w.upper() if mayus else w
+            for j, (_, _, w_orig) in enumerate(g):
+                w = w_orig.upper() if mayus else w_orig
                 if j == i:
                     partes.append(f"{{\\1c{AMARILLO}&\\fscx100\\fscy100\\t(0,90,\\fscx112\\fscy112)}}{w}{{\\r}}")
+                elif _es_destacable(w_orig):
+                    # nombre propio / lugar: amarillo fijo aunque no sea la palabra activa
+                    partes.append(f"{{\\1c{AMARILLO}&}}{w}{{\\r}}")
                 else:
                     partes.append(w)
             L.append(f"Dialogue: 0,{_ass_t(ini)},{_ass_t(fin_ev)},Cap,,0,0,0,,{' '.join(partes)}")
@@ -131,6 +152,14 @@ def escribir_ass(ruta, palabras, W, H, dur, *, cap_size, cap_marginv, mayus=True
     if cta_texto and cta_ini is not None:
         L.append(f"Dialogue: 1,{_ass_t(cta_ini)},{_ass_t(dur + 0.1)},Cta,,0,0,0,,"
                  f"{{\\fad(220,0)}}{cta_texto.replace(chr(10), '\\N')}")
+    if flash_ini is not None:
+        # destello blanco en el corte del gancho a la revelacion (como en "Planeta Sin Explicar"):
+        # un rectangulo dibujado a pantalla completa que arranca opaco y se desvanece rapido
+        ms = max(int(flash_dur * 1000), 1)
+        L.append(
+            f"Dialogue: 5,{_ass_t(flash_ini)},{_ass_t(flash_ini + flash_dur)},Cap,,0,0,0,,"
+            f"{{\\an7\\pos(0,0)\\bord0\\shad0\\1c&HFFFFFF&\\alpha&H00&\\t(0,{ms},\\alpha&HFF&)\\p1}}"
+            f"m 0 0 l {W} 0 l {W} {H} l 0 {H}")
     open(ruta, "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 

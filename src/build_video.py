@@ -25,6 +25,8 @@ W, H = 1080, 1920
 CORTE = 2.2         # segundos por clip: un cambio visual cada ~2 s retiene mas en Shorts
 MAX_CORTES = 5      # maximo de clips por tramo narrado
 HOOK_SEGUNDOS = 3.0 # cuanto dura el texto-gancho en pantalla al inicio
+HOOK_CORTES_MIN = 3 # el gancho fuerza al menos 3 cortes rapidos (ver canal "Planeta Sin Explicar": 3
+                    # cortes en los primeros 3 s retienen mas que un solo plano fijo)
 ZOOM = 0.10          # cuanto se acerca/aleja la camara en cada corte (10%)
 MAX_UNA_PASADA = 14  # con mas cortes que esto se renderiza cada uno por separado (evita quedarse sin memoria)
 CTA_SEGUNDOS = 2.0  # cuanto dura el "sigueme" escrito al final
@@ -159,8 +161,17 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
     # distintos de Pexels de ~CORTE segundos. partes = (tipo, ruta, inicio, duracion)
     partes = []
     usados, usados_img = set(), set()
+    n_segmentos = len(guion["segmentos"])
     for i, (seg, dur) in enumerate(zip(guion["segmentos"], duraciones)):
-        n_cortes = min(MAX_CORTES, max(1, round(dur / CORTE)))
+        es_ultimo = i == n_segmentos - 1
+        if es_ultimo and n_segmentos > 1 and partes:
+            # bucle visual: el cierre repite el primer plano del gancho, para que el video se
+            # sienta continuo si alguien lo vuelve a ver desde el inicio (loop del feed de Shorts)
+            tipo0, ruta0, _, _ = partes[0]
+            partes.append((tipo0, ruta0, 0.0, dur))
+            continue
+        piso_cortes = HOOK_CORTES_MIN if i == 0 else 1
+        n_cortes = min(MAX_CORTES, max(piso_cortes, round(dur / CORTE)))
         imgs = []
         if seg.get("imagen"):
             imgs = buscar_imagenes(seg["imagen"], n_cortes, os.path.join(workdir, f"img{i}"), usados_img)
@@ -218,7 +229,7 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
         ass, palabras_srt(srt), W, H, dur_audio, cap_size=132, cap_marginv=470, hook_size=190, cta_size=86,
         hook_texto=(guion.get("hook_texto") or "").strip().upper() or None, hook_fin=HOOK_SEGUNDOS,
         cta_texto=guion.get("cta_texto") or CTA_TEXTO, cta_ini=max(dur_audio - CTA_SEGUNDOS, 0),
-        cta_marginv=290)
+        cta_marginv=290, flash_ini=duraciones[0] if len(duraciones) > 1 else None)
     ass_ff = ass.replace("\\", "/")
 
     def _filtros(zoom: float) -> str:
