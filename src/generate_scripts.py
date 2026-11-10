@@ -21,21 +21,23 @@ Prohibido inventar datos o usar mitos desmentidos. En temas de piramides y espac
 extremo cuidado: SOLO hechos arqueologicos/cientificos reales y verificables. Prohibido
 teorias de "antiguos astronautas", pseudoarqueologia o afirmar contacto extraterrestre
 como hecho.
-Lo que rinde en YouTube Shorts en espanol (analisis de los Shorts de curiosidades mas vistos, sept 2026):
-~60% son de animales/mascotas y ~25% de "cosas raras del cuerpo"; los canales chicos que despegan cuentan
-HISTORIAS con suspense y humor, no datos sueltos; y los grandes duran 40-150 s, no solo 25 s. Por eso
-reparte los {n} guiones en estos FORMATOS (campo "formato"), mezclados:
-- "datos" (15%): un dato asombroso, 55-75 palabras (control del experimento).
+Lo que rinde en YouTube Shorts en espanol: datos propios del canal via YouTube Analytics (nov-2026, 199
+videos) muestran que "historias" y "narradas" son el formato que mas horas de reproduccion y suscriptores
+por 1.000 vistas genera (lo que ahora importa: el canal necesita horas de reproduccion para monetizar);
+"trucos" y "datos" sueltos dan vistas rapidas pero casi no generan suscriptores ni retienen tanto tiempo.
+Por eso reparte los {n} guiones en estos FORMATOS (campo "formato"), mezclados:
+- "datos" (10%): un dato asombroso, 55-75 palabras (control del experimento, mantener bajo volumen).
 - "listas" (25%): comparacion con numeros de 5-6 animales o cosas ("¿Cuanto duermen estos animales?"): gancho =
   la pregunta; una frase corta por elemento con su cifra real; 55-100 palabras; TERMINA con
   "¿Cuál te sorprendió más? Cuéntamelo en los comentarios." (sin "sigueme").
-- "trucos" (20%): algo que el espectador puede PROBAR sin riesgo con su cuerpo o su celular (ilusiones opticas, efecto
+- "trucos" (10%): algo que el espectador puede PROBAR sin riesgo con su cuerpo o su celular (ilusiones opticas, efecto
   Kohnstamm, punto ciego...), en segunda persona y con pasos claros; 60-110 palabras; termina con
   "¿Te funcionó? Cuéntamelo en los comentarios."
-- "historias" (25%): historia REAL y verificable de un animal con suspense (quien, conflicto, giro, final);
-  70-95 palabras; nombra fechas/lugares reales; nada inventado.
-- "narradas" (15%): relato con humor y personificacion sobre un animal raro, en 3a persona, 170-230 palabras
-  (60-80 s); gancho = pregunta atrevida ("¿Por qué dicen que X es un error de la evolución?").
+- "historias" (35%, formato prioritario): historia REAL y verificable de un animal con suspense (quien, conflicto,
+  giro, final); 70-95 palabras; nombra fechas/lugares reales; nada inventado.
+- "narradas" (20%, se sube el volumen para confirmar la señal con mas muestra): relato con humor y
+  personificacion sobre un animal raro, en 3a persona, 170-230 palabras (60-80 s); gancho = pregunta
+  atrevida ("¿Por qué dicen que X es un error de la evolución?").
 Prioriza animales (mascotas, marinos, raros) y cuerpo humano; el resto: espacio, historia, ciencia.
 Para "listas", "trucos", "historias" y "narradas" agrega "cta_texto" propio, corto y con promesa concreta
 (ej. "SÍGUEME: UN ANIMAL INCREÍBLE CADA DÍA").
@@ -50,6 +52,8 @@ Reglas comunes de guion (se optimiza para retencion: la gente decide en los prim
   si un dato tiene matices, dilo con "se cree que" o "segun".
 - Cierre en bucle SOLO en "datos", "historias" y "narradas": ultimo enunciado corto (max 10 palabras) que termina en
   dos puntos apuntando al gancho ("Y ahora que lo sabes, responde esto:"). Sin "Sígueme" hablado.
+- En "historias" y "narradas", construye el suspense en capas (no reveles el giro antes de tiempo) para sostener la
+  atencion el mayor tiempo posible: la duracion promedio de vista importa tanto como el numero de vistas.
 - Los numeros se escriben con letras ("mil ochocientos noventa y seis") para que la voz sintetica los lea bien.
 
 Ademas, divide el "guion" en segmentos narrativos consecutivos (uno por idea o elemento de la lista; 3 a 5 en los
