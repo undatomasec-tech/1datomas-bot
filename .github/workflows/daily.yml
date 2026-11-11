@@ -14,6 +14,8 @@ permissions:
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 30  # respaldo: sin esto, un cuelgue (ej. DNS de los espejos de Ubuntu) puede
+                         # tapar el runner horas en silencio en vez de fallar rapido y liberar el slot
     steps:
       - uses: actions/checkout@v4
 
@@ -31,11 +33,14 @@ jobs:
 
       - name: Instalar FFmpeg y fuente Poppins
         run: |
-          sudo apt-get update -q
-          sudo apt-get install -y -q ffmpeg
+          # timeouts cortos: si el runner no puede resolver los espejos de Ubuntu (pasa de vez en
+          # cuando), que falle rapido en unos minutos y no se quede colgado 40+ min en silencio
+          APT_OPTS="-o Acquire::Retries=2 -o Acquire::http::Timeout=8 -o Acquire::https::Timeout=8"
+          sudo apt-get update -q $APT_OPTS
+          sudo apt-get install -y -q $APT_OPTS ffmpeg
           mkdir -p ~/.fonts
-          curl -sL -o ~/.fonts/Poppins-Regular.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Regular.ttf"
-          curl -sL -o ~/.fonts/Poppins-Bold.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf"
+          curl -sL --max-time 20 -o ~/.fonts/Poppins-Regular.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Regular.ttf"
+          curl -sL --max-time 20 -o ~/.fonts/Poppins-Bold.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf"
           fc-cache -f ~/.fonts
 
       - name: Instalar dependencias
