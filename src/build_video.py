@@ -170,6 +170,16 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
             tipo0, ruta0, _, _ = partes[0]
             partes.append((tipo0, ruta0, 0.0, dur))
             continue
+        if seg.get("archivo_local"):
+            # material editorial elegido expresamente (ej. gancho generado con IA), dentro de assets/
+            raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+            ruta_local = os.path.abspath(os.path.join(raiz, seg["archivo_local"]))
+            if not ruta_local.startswith(os.path.join(raiz, "assets")):
+                raise ValueError("archivo_local debe estar dentro de assets/")
+            if not os.path.isfile(ruta_local):
+                raise FileNotFoundError(f"Falta el material editorial: {seg['archivo_local']}")
+            partes.append(("imagen", ruta_local, 0.0, dur))
+            continue
         piso_cortes = HOOK_CORTES_MIN if i == 0 else 1
         n_cortes = min(MAX_CORTES, max(piso_cortes, round(dur / CORTE)))
         imgs = []
