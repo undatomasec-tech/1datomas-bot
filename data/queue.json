@@ -8250,9 +8250,10 @@
     "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
     "id": "242",
     "estado": "publicado",
-    "prueba_gancho_ia": true,
+    "prueba_gancho_ia": false,
     "youtube_id": "gDpn1yYJJrE",
-    "fecha": "2026-11-10T17:11"
+    "fecha": "2026-11-10T17:11",
+    "nota_experimento": "bug: archivo_local no se aplico en produccion, salio con stock Pexels normal (fix en commit 7a678c8)"
   },
   {
     "titulo": "¿Quién ve mejor de noche, el gato o el búho?",
@@ -8295,9 +8296,10 @@
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "243",
     "estado": "publicado",
-    "prueba_gancho_ia": true,
+    "prueba_gancho_ia": false,
     "youtube_id": "4dOwE1iPjyc",
-    "fecha": "2026-11-10T22:07"
+    "fecha": "2026-11-10T22:07",
+    "nota_experimento": "bug: archivo_local no se aplico en produccion, salio con stock Pexels normal (fix en commit 7a678c8)"
   },
   {
     "titulo": "¿Quién aguanta más la respiración bajo el agua?",
@@ -8340,9 +8342,10 @@
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "244",
     "estado": "publicado",
-    "prueba_gancho_ia": true,
+    "prueba_gancho_ia": false,
     "youtube_id": "8pJgPBvevTs",
-    "fecha": "2026-11-11T01:07"
+    "fecha": "2026-11-11T01:07",
+    "nota_experimento": "bug: archivo_local no se aplico en produccion, salio con stock Pexels normal (fix en commit 7a678c8)"
   },
   {
     "titulo": "¿Quién es más venenoso, la rana o la medusa?",
@@ -8385,9 +8388,10 @@
     "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
     "id": "245",
     "estado": "publicado",
-    "prueba_gancho_ia": true,
+    "prueba_gancho_ia": false,
     "youtube_id": "TkoBlc_beRs",
-    "fecha": "2026-11-11T13:09"
+    "fecha": "2026-11-11T13:09",
+    "nota_experimento": "bug: archivo_local no se aplico en produccion, salio con stock Pexels normal (fix en commit 7a678c8)"
   },
   {
     "titulo": "¿Quién pone más huevos, el pulpo o el salmón?",
