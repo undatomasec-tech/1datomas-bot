@@ -46,6 +46,13 @@ def _duracion(path: str) -> float:
     return float(json.loads(out.stdout)["format"]["duration"])
 
 
+DURACION_FUENTE_MAX_S = 40   # saltar clips fuente mas largos que esto (ej. timelapses/dron de varios
+                             # minutos): solo usamos 2-5 s pero Pexels siempre manda el archivo completo,
+                             # y uno de estos puede tardar varios minutos en descargarse por nada
+DESCARGA_MAX_BYTES = 60 * 1024 * 1024   # respaldo si "duration" viene mal o la pista no coincide: aborta
+                                        # la descarga si un solo clip pasa de 60 MB
+
+
 def _buscar_clips_pexels(keyword: str, destino_base: str, cantidad: int, usados: set,
                          orientacion: str = "portrait", alto: int = H) -> list[str]:
     """Descarga hasta `cantidad` clips DISTINTOS para la keyword (los ids en `usados`
@@ -54,10 +61,12 @@ def _buscar_clips_pexels(keyword: str, destino_base: str, cantidad: int, usados:
         f"https://api.pexels.com/videos/search?query={urllib.parse.quote(keyword)}"
         f"&orientation={orientacion}&per_page=15",
         headers={"Authorization": PEXELS_KEY, "User-Agent": UA})
-    data = json.loads(urllib.request.urlopen(req).read())
+    data = json.loads(urllib.request.urlopen(req, timeout=15).read())
     rutas = []
     for video in data.get("videos", []):
         if video["id"] in usados:
+            continue
+        if (video.get("duration") or 0) > DURACION_FUENTE_MAX_S:
             continue
         # Seguridad de marca: Pexels no filtra contenido; se descartan clips cuyo titulo (slug de la url)
         # sugiere ropa de bano, desnudez o contenido sugerente.
@@ -69,10 +78,27 @@ def _buscar_clips_pexels(keyword: str, destino_base: str, cantidad: int, usados:
         destino = f"{destino_base}_{len(rutas)}.mp4"
         try:
             clip_req = urllib.request.Request(files[0]["link"], headers={"User-Agent": UA})
-            with urllib.request.urlopen(clip_req) as resp, open(destino, "wb") as f:
-                f.write(resp.read())
+            with urllib.request.urlopen(clip_req, timeout=30) as resp, open(destino, "wb") as f:
+                esperado = resp.headers.get("Content-Length")
+                esperado = int(esperado) if esperado else None
+                descargado = 0
+                while True:
+                    chunk = resp.read(1024 * 1024)
+                    if not chunk:
+                        break
+                    descargado += len(chunk)
+                    if descargado > DESCARGA_MAX_BYTES:
+                        raise ValueError(f"clip demasiado pesado (>{DESCARGA_MAX_BYTES // (1024*1024)} MB), se descarta")
+                    f.write(chunk)
+                # una conexion que se corta a medias (ej. problema de red momentaneo) puede devolver
+                # menos bytes de los anunciados sin lanzar una excepcion; sin esto, ese archivo truncado
+                # pasaba como valido y rompia ffmpeg mas adelante (NAL unit invalido) al leerlo
+                if esperado is not None and descargado < esperado:
+                    raise ValueError(f"descarga incompleta ({descargado}/{esperado} bytes)")
         except Exception as e:
             print(f"[video] fallo descarga de clip para '{keyword}': {e}")
+            if os.path.exists(destino):
+                os.remove(destino)
             continue
         usados.add(video["id"])
         rutas.append(destino)

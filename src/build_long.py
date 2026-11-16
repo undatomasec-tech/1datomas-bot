@@ -7,6 +7,7 @@ todos a la vez en un mismo filter_complex agotaria la memoria del runner de GitH
 """
 import os
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 
 from build_video import (
     _buscar_clips_pexels, _duracion, _duraciones_por_segmento, _parse_srt, _verificar_video,
@@ -15,9 +16,13 @@ from fx import FONTS_DIR, GRADE, cadena_video, elegir_musica, escribir_ass, mezc
 from media import buscar_imagenes
 
 W, H = 1920, 1080
-CORTE = 5.0      # segundos por clip (ritmo de video largo, mas calmado que un short)
+CORTE = 8.0      # segundos por clip (antes 5.0: a esta escala -de hasta 1h- cada clip de mas cuesta
+                 # ~20s de busqueda+descarga+normalizado, asi que menos cortes importa mucho mas que
+                 # el ritmo visual; 8s sigue siendo un video "calmado" tipo compilacion de datos)
 MAX_CORTES = 4   # maximo de clips por tramo narrado
 ZOOM = 0.06      # zoom lento y sutil en cada corte
+HILOS_RED = 6    # para buscar/descargar clips e imagenes (espera de red, no de CPU)
+HILOS_FFMPEG = 4 # para normalizar cortes (CPU; los runners de GitHub Actions tienen pocos nucleos)
 
 
 def _normalizar(tipo: str, entrada: str, inicio: float, dur: float, modo: str, salida: str):
@@ -68,18 +73,22 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
     cues = _parse_srt(srt)
     duraciones = _duraciones_por_segmento(guion["segmentos"], cues, dur_audio)
 
-    # 1. Por cada tramo narrado: imagenes reales (si el guion las pide) o clips de Pexels,
-    # cada corte normalizado a un archivo.
-    partes = []
-    primera_parte = []   # indice de la primera parte de cada tramo (para elegir el fotograma de la miniatura)
+    # 1. Por cada tramo narrado: imagenes reales (si el guion las pide) o clips de Pexels.
+    # Fase A (paralela, espera de red): buscar y descargar el material de cada tramo.
+    # Fase B (paralela, CPU): normalizar cada corte a un archivo. Separado en dos fases porque
+    # un video largo (~1h) puede tener cientos de cortes, y hacerlo en serie (como el short, que
+    # tiene decenas) tardaria horas: ver pruebas de la Fase 1 del plan de escalamiento.
+    # usados/usados_img se comparten entre hilos sin lock a proposito: lo unico que protegerian es
+    # que dos tramos no usen por casualidad el mismo clip (un detalle cosmetico, no de correctitud), y
+    # un lock que envuelva la descarga entera serializaria todo el paralelismo (ver prueba anterior:
+    # se colgo 9 min por una sola conexion lenta bloqueando a los demas hilos detras del lock).
     usados, usados_img = set(), set()
-    for i, (seg, dur) in enumerate(zip(guion["segmentos"], duraciones)):
-        primera_parte.append(len(partes))
+
+    def _buscar_tramo(i, seg, dur):
         n_cortes = min(MAX_CORTES, max(1, round(dur / CORTE)))
-        imgs = []
+        imgs, rutas = [], []
         if seg.get("imagen"):
             imgs = buscar_imagenes(seg["imagen"], n_cortes, os.path.join(workdir, f"img{i:02d}"), usados_img)
-        rutas = []
         if not imgs:
             try:
                 rutas = _buscar_clips_pexels(seg["keyword_pexels"], os.path.join(workdir, f"src{i:02d}"),
@@ -89,22 +98,38 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
         if imgs:
             # una imagen fija aguanta menos cortes que un video: el tramo se reparte entre las que haya
             dur_corte = dur / len(imgs)
-            plan = [("imagen", r, 0.0) for r in imgs]
-        elif rutas:
+            return i, [("imagen", r, 0.0, dur_corte) for r in imgs]
+        if rutas:
             dur_corte = dur / n_cortes
-            plan = [("video", rutas[k % len(rutas)], (k // len(rutas)) * dur_corte) for k in range(n_cortes)]
-        elif partes:
-            dur_corte = dur                                    # sin material: se repite el ultimo corte
-            plan = [("video", partes[-1], 0.0)]
-        else:
-            continue
-        for tipo, ruta, inicio in plan:
-            destino = os.path.join(workdir, f"parte{len(partes):03d}.mp4")
-            _normalizar(tipo, ruta, inicio, dur_corte, "in" if len(partes) % 2 == 0 else "out", destino)
-            partes.append(destino)
-        print(f"[largo] tramo {i + 1}/{len(guion['segmentos'])} listo ({len(partes)} cortes)")
-    if not partes:
+            return i, [("video", rutas[k % len(rutas)], (k // len(rutas)) * dur_corte, dur_corte) for k in range(n_cortes)]
+        return i, None   # sin material: se resuelve despues repitiendo el ultimo corte disponible
+
+    with ThreadPoolExecutor(max_workers=HILOS_RED) as ex:
+        resultados = list(ex.map(lambda args: _buscar_tramo(*args),
+                                  [(i, seg, dur) for i, (seg, dur) in enumerate(zip(guion["segmentos"], duraciones))]))
+    resultados.sort(key=lambda r: r[0])
+
+    # Con los planes ya resueltos en orden, se arma la lista final de cortes (con nombre de archivo
+    # ya fijo) y se resuelven los tramos sin material repitiendo el corte anterior.
+    planes = []   # (destino, tipo, ruta, inicio, dur_corte, modo)
+    primera_parte = []
+    for i, plan in resultados:
+        primera_parte.append(len(planes))
+        if plan is None:
+            if not planes:
+                continue
+            plan = [(planes[-1][1], planes[-1][2], 0.0, duraciones[i])]
+        for tipo, ruta, inicio, dur_corte in plan:
+            destino = os.path.join(workdir, f"parte{len(planes):03d}.mp4")
+            modo = "in" if len(planes) % 2 == 0 else "out"
+            planes.append((destino, tipo, ruta, inicio, dur_corte, modo))
+    if not planes:
         raise RuntimeError("No se pudo conseguir ningun clip ni imagen")
+
+    with ThreadPoolExecutor(max_workers=HILOS_FFMPEG) as ex:
+        list(ex.map(lambda p: _normalizar(p[1], p[2], p[3], p[4], p[5], p[0]), planes))
+    partes = [p[0] for p in planes]
+    print(f"[largo] {len(guion['segmentos'])} tramos listos ({len(partes)} cortes)")
 
     # 2. Lista de concatenacion + render final (gradacion, subtitulos karaoke, marca de agua y audio).
     lista = os.path.join(workdir, "lista.txt")
