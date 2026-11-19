@@ -1556,6 +1556,651 @@
     "youtube_id": "qPzPZz0cYuE"
   },
   {
+    "titulo": "30 MINUTOS DE DATOS CURIOSOS QUE NO SABÍAS",
+    "miniatura_texto": "30 MIN DE DATOS CURIOSOS",
+    "miniatura_segmento": 8,
+    "hashtags": "#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "descripcion": "30 minutos seguidos de los datos curiosos más increíbles sobre animales, el cuerpo humano, el espacio, la ciencia y el océano. Sin pausas, un dato atrás de otro.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "segmentos": [
+      {
+        "texto": "El pulpo tiene tres corazones y sangre azul. Dos bombean sangre hacia las branquias y uno hacia el resto del cuerpo; cuando nada rápido, el corazón principal deja de latir, por eso se cansa tan rápido.",
+        "keyword_pexels": "octopus swimming ocean"
+      },
+      {
+        "texto": "La jirafa tiene la misma cantidad de huesos en el cuello que tú. Tanto los humanos como las jirafas tienen siete vértebras cervicales, solo que las de la jirafa son muchísimo más largas.",
+        "keyword_pexels": "giraffe neck closeup"
+      },
+      {
+        "texto": "Las nutrias marinas se toman de las manos mientras duermen. Lo hacen para no separarse flotando por la corriente mientras descansan juntas en grupos llamados balsas.",
+        "keyword_pexels": "sea otter swimming"
+      },
+      {
+        "texto": "El colibrí es la única ave que puede volar hacia atrás. Gracias a la forma en que mueve sus alas en forma de ocho, puede retroceder en el aire con total control.",
+        "keyword_pexels": "hummingbird flying flower"
+      },
+      {
+        "texto": "Un caracol puede dormir durante años seguidos. Algunas especies entran en un estado de hibernación prolongada para sobrevivir sequías o frío extremo, retomando actividad cuando las condiciones mejoran.",
+        "keyword_pexels": "snail closeup garden"
+      },
+      {
+        "texto": "El ojo del avestruz es más grande que su propio cerebro. Cada ojo mide unos cinco centímetros de diámetro, más grande que el cerebro del ave, adaptado para detectar depredadores a gran distancia.",
+        "keyword_pexels": "ostrich bird closeup"
+      },
+      {
+        "texto": "Los pulpos pueden abrir frascos con tapa de rosca. En experimentos de laboratorio, aprendieron a girar la tapa desde adentro del frasco para alcanzar comida escondida.",
+        "keyword_pexels": "octopus closeup aquarium"
+      },
+      {
+        "texto": "Un elefante nunca puede saltar con las cuatro patas a la vez. Su anatomía y peso no le permiten despegar del suelo por completo, así que siempre tiene al menos una pata tocando el piso.",
+        "keyword_pexels": "elephant walking savanna"
+      },
+      {
+        "texto": "Los flamencos no nacen de color rosado. Nacen grises, y se vuelven rosados con el tiempo por los pigmentos de los camarones y algas que comen en su dieta diaria.",
+        "keyword_pexels": "flamingo bird pink"
+      },
+      {
+        "texto": "Las abejas pueden reconocer rostros humanos individuales. En estudios de laboratorio, las abejas aprendieron a distinguir fotos de caras distintas asociándolas con una recompensa de azúcar.",
+        "keyword_pexels": "bee flower closeup"
+      },
+      {
+        "texto": "Los perros pueden detectar ciertos tipos de cáncer con el olfato. Entrenados específicamente, algunos perros identifican muestras de aliento o de piel con una precisión sorprendente en estudios clínicos.",
+        "keyword_pexels": "dog nose closeup"
+      },
+      {
+        "texto": "El corazón de una ballena azul pesa como un auto pequeño. Late apenas unas diez veces por minuto cuando el animal está buceando profundo, mucho más lento que en la superficie.",
+        "keyword_pexels": "blue whale swimming"
+      },
+      {
+        "texto": "Un grupo de flamencos se llama bandada, pero también colonia. Pueden reunirse en colonias de miles de individuos, sincronizando movimientos de cortejo casi como una coreografía grupal.",
+        "keyword_pexels": "flamingo group water"
+      },
+      {
+        "texto": "El rinoceronte tiene la piel muy gruesa pero sensible al tacto. Puede medir hasta cinco centímetros de grosor, y aun así siente una mosca posándose encima.",
+        "keyword_pexels": "rhino skin closeup"
+      },
+      {
+        "texto": "El pangolín es el único mamífero cubierto de escamas duras. Esas escamas están hechas del mismo material que las uñas humanas: queratina pura.",
+        "keyword_pexels": "pangolin closeup scales"
+      },
+      {
+        "texto": "El hipopótamo produce su propio protector solar natural. Su piel secreta un líquido rojizo que protege contra el sol y tiene propiedades antibacterianas.",
+        "keyword_pexels": "hippo skin closeup"
+      },
+      {
+        "texto": "El buitre de Rüppell vuela más alto que cualquier avión comercial baja. Hay un registro de uno chocando contra un avión a once mil trescientos metros de altura.",
+        "keyword_pexels": "vulture flying sky"
+      },
+      {
+        "texto": "El cóndor andino puede volar días sin batir las alas. Aprovecha corrientes de aire ascendentes para planear por horas gastando muy poca energía.",
+        "keyword_pexels": "andean condor flying"
+      },
+      {
+        "texto": "Algunas polillas desarrollaron oído solo para escapar de murciélagos. Pueden detectar las mismas frecuencias de ultrasonido que usan los murciélagos para cazarlas.",
+        "keyword_pexels": "moth closeup wings"
+      },
+      {
+        "texto": "El pez vela es de los animales más rápidos del océano. Se le atribuyen ráfagas cercanas a los cien diez kilómetros por hora en distancias cortas.",
+        "keyword_pexels": "sailfish ocean swimming"
+      },
+      {
+        "texto": "Y esto apenas empieza: lo que viene es todavía más raro.",
+        "keyword_pexels": "curious face reaction"
+      },
+      {
+        "texto": "Tu cerebro consume una quinta parte de toda la energía de tu cuerpo. Aunque pesa solo un dos por ciento del peso corporal total, gasta cerca del veinte por ciento de la energía diaria que consumes.",
+        "keyword_pexels": "brain illustration science"
+      },
+      {
+        "texto": "Un corazón humano puede seguir latiendo fuera del cuerpo por un rato. Mientras reciba oxígeno y nutrientes de forma artificial, el músculo cardíaco sigue contrayéndose por sí solo gracias a su propio sistema eléctrico.",
+        "keyword_pexels": "heart anatomy illustration"
+      },
+      {
+        "texto": "El cuerpo humano produce suficiente calor para hervir agua en poco tiempo. En teoría, el calor que libera una persona en unos treinta minutos alcanzaría para hervir casi dos litros de agua fría.",
+        "keyword_pexels": "human body heat"
+      },
+      {
+        "texto": "Respiras mucho más por una fosa nasal que por la otra en este momento. El interior de la nariz se hincha y se desinfla por turnos entre ambos lados cada pocas horas, un ciclo natural que casi nadie nota.",
+        "keyword_pexels": "person nose closeup"
+      },
+      {
+        "texto": "Tus huesos son más resistentes que el acero en proporción a su peso. Un hueso del mismo peso que una barra de acero puede soportar más presión antes de romperse, gracias a su estructura interna.",
+        "keyword_pexels": "bone anatomy illustration"
+      },
+      {
+        "texto": "El ácido de tu estómago podría disolver metal. Es tan fuerte que, fuera del cuerpo, puede corroer algunos metales, pero el estómago se protege con una capa de moco que se renueva constantemente.",
+        "keyword_pexels": "stomach anatomy illustration"
+      },
+      {
+        "texto": "Tus pulmones tienen una superficie interna del tamaño de una cancha de tenis. Gracias a millones de diminutos sacos de aire, el área total donde ocurre el intercambio de oxígeno es enorme, aunque el pulmón entre en el pecho.",
+        "keyword_pexels": "lungs anatomy illustration"
+      },
+      {
+        "texto": "Una persona adulta produce suficiente saliva en su vida para llenar dos piscinas. La saliva ayuda a digerir, proteger los dientes y facilitar el habla, y se produce todo el día sin que lo notes.",
+        "keyword_pexels": "person drinking water"
+      },
+      {
+        "texto": "Tu piel se renueva por completo cada pocas semanas. Pierdes miles de células de piel muerta cada día, y buena parte del polvo de una casa es, en realidad, piel humana.",
+        "keyword_pexels": "skin closeup texture"
+      },
+      {
+        "texto": "El hígado puede regenerarse incluso si se pierde una buena parte de él. Es el único órgano interno capaz de volver a crecer casi hasta su tamaño original después de una cirugía o una donación.",
+        "keyword_pexels": "liver anatomy illustration"
+      },
+      {
+        "texto": "Tus huellas dactilares se forman antes de que nazcas. Se terminan de definir en el útero, entre el tercer y cuarto mes de embarazo, y no cambian el resto de tu vida.",
+        "keyword_pexels": "fingerprint closeup macro"
+      },
+      {
+        "texto": "Parpadeas mucho menos cuando lees o usas una pantalla. El parpadeo baja de forma natural cuando te concentras visualmente, lo que puede resecar los ojos después de rato.",
+        "keyword_pexels": "person reading screen"
+      },
+      {
+        "texto": "Puedes sentir tu propio pulso si te tapas bien los oídos. Al tapar el oído, el sonido de la sangre moviéndose cerca del tímpano se queda atrapado adentro y se hace audible.",
+        "keyword_pexels": "person covering ears"
+      },
+      {
+        "texto": "Tu nariz puede distinguir más de un billón de olores distintos. El sistema olfativo humano es mucho más sensible de lo que se pensaba hace unas décadas, según estudios recientes.",
+        "keyword_pexels": "person smelling flower"
+      },
+      {
+        "texto": "Los bebés nacen con más huesos que los adultos. Un bebé nace con alrededor de trescientos, y con el tiempo muchos se funden entre sí hasta quedar en los doscientos seis de un adulto.",
+        "keyword_pexels": "baby closeup newborn"
+      },
+      {
+        "texto": "Tu cuerpo entero se reemplaza casi por completo con los años. La mayoría de tus células se renuevan cada cierto tiempo, aunque algunas, como las neuronas, duran toda la vida.",
+        "keyword_pexels": "human cells illustration"
+      },
+      {
+        "texto": "Puedes hacer que tu cerebro vea un color que no existe. Si miras fijo un color fuerte por treinta segundos y luego ves una superficie blanca, tu cerebro proyecta el color opuesto por unos segundos.",
+        "keyword_pexels": "person staring color"
+      },
+      {
+        "texto": "El cuerpo humano tiene más bacterias que células propias. Conviven contigo billones de microorganismos, la mayoría en el intestino, y muchos de ellos te ayudan a digerir y a defenderte.",
+        "keyword_pexels": "microscope bacteria illustration"
+      },
+      {
+        "texto": "Tus uñas crecen más rápido en la mano que más usas. El flujo de sangre y el uso repetido de los dedos aceleran ligeramente el crecimiento de esa mano.",
+        "keyword_pexels": "fingernails closeup hand"
+      },
+      {
+        "texto": "Te voy a hacer bostezar solo con mencionarlo: el bostezo es contagioso. Ver, escuchar o incluso leer sobre bostezos activa una respuesta automática en el cerebro relacionada con la empatía.",
+        "keyword_pexels": "person yawning closeup"
+      },
+      {
+        "texto": "Ahora vamos al espacio, porque ahí las cosas se ponen todavía más extrañas.",
+        "keyword_pexels": "space stars night sky"
+      },
+      {
+        "texto": "Un día en Venus dura más que un año en Venus. Venus tarda doscientos cuarenta y tres días terrestres en girar sobre su propio eje, pero solo ciento veinticinco días en dar la vuelta al Sol.",
+        "keyword_pexels": "venus planet space"
+      },
+      {
+        "texto": "Los astronautas pueden crecer varios centímetros en el espacio. Sin la gravedad comprimiendo la columna vertebral, esta se estira un poco durante la misión y los astronautas vuelven más altos a la Tierra.",
+        "keyword_pexels": "astronaut space station"
+      },
+      {
+        "texto": "Marte tiene el volcán más grande conocido de todo el sistema solar. El Monte Olimpo mide unos veintidós kilómetros de altura, casi tres veces más que el Monte Everest medido desde el nivel del mar.",
+        "keyword_pexels": "mars planet volcano"
+      },
+      {
+        "texto": "El sonido no se puede escuchar en el vacío del espacio. Sin un medio como el aire o el agua para transportar las ondas sonoras, las explosiones y motores en el espacio son completamente silenciosos.",
+        "keyword_pexels": "space stars galaxy"
+      },
+      {
+        "texto": "La Luna se aleja de la Tierra un poco cada año. Se aleja unos tres centímetros y medio por año debido a fuerzas de marea, algo similar a la velocidad con la que crecen tus uñas.",
+        "keyword_pexels": "moon earth space"
+      },
+      {
+        "texto": "Saturno podría flotar en una tina de agua gigante. Su densidad promedio es menor a la del agua, así que en teoría el planeta entero flotaría si existiera un recipiente tan grande.",
+        "keyword_pexels": "saturn planet rings"
+      },
+      {
+        "texto": "Un rayo es más caliente que la superficie del Sol. Un rayo puede alcanzar unos treinta mil grados Celsius en una fracción de segundo, mientras que la superficie del Sol ronda los cinco mil quinientos grados.",
+        "keyword_pexels": "lightning storm sky"
+      },
+      {
+        "texto": "Hay más árboles en la Tierra que estrellas en la Vía Láctea. Se estima que existen unos tres billones de árboles, frente a unos cien mil a cuatrocientos mil millones de estrellas en nuestra galaxia.",
+        "keyword_pexels": "forest trees aerial"
+      },
+      {
+        "texto": "El primer animal en orbitar la Tierra fue una perra callejera de Moscú. Se llamaba Laika, y en mil novecientos cincuenta y siete viajó en el satélite soviético Sputnik dos, abriendo camino a los vuelos espaciales humanos.",
+        "keyword_pexels": "soviet space dog vintage"
+      },
+      {
+        "texto": "Hay un planeta hecho casi por completo de diamante, según estudios recientes. Se trata de un exoplaneta llamado cincuenta cancri e, cuya densidad y composición sugieren una enorme proporción de carbono cristalizado.",
+        "keyword_pexels": "exoplanet space illustration"
+      },
+      {
+        "texto": "El telescopio espacial Hubble lleva más de tres décadas observando el universo. Fue lanzado en mil novecientos noventa, y sigue mandando imágenes del espacio profundo décadas después, mucho más de lo planeado originalmente.",
+        "keyword_pexels": "hubble telescope space"
+      },
+      {
+        "texto": "En Júpiter hay una tormenta que lleva siglos activa. La Gran Mancha Roja es una tormenta gigante, más grande que la Tierra, observada por astrónomos desde hace más de ciento cincuenta años.",
+        "keyword_pexels": "jupiter planet storm"
+      },
+      {
+        "texto": "Una cucharada de estrella de neutrones pesaría miles de millones de toneladas. Estas estrellas son tan densas que comprimen una masa enorme en un espacio diminuto, algo imposible de replicar en la Tierra.",
+        "keyword_pexels": "neutron star space illustration"
+      },
+      {
+        "texto": "El espacio no empieza donde crees: la línea oficial está a cien kilómetros de altura. Se llama línea de Kármán, y es el punto donde la atmósfera es tan delgada que ya no sirve para sostener un vuelo normal.",
+        "keyword_pexels": "earth atmosphere space"
+      },
+      {
+        "texto": "Los anillos de Saturno están hechos casi por completo de hielo. Son fragmentos de hielo y roca de distintos tamaños, desde polvo hasta pedazos de varios metros, orbitando el planeta.",
+        "keyword_pexels": "saturn rings closeup"
+      },
+      {
+        "texto": "La Estación Espacial Internacional da la vuelta a la Tierra muchas veces al día. Completa una órbita cada noventa minutos aproximadamente, lo que significa que sus tripulantes ven salir el sol varias veces en un solo día.",
+        "keyword_pexels": "international space station"
+      },
+      {
+        "texto": "El Sol pierde masa todo el tiempo, aunque no lo notemos. A través de las reacciones nucleares que lo hacen brillar, convierte una enorme cantidad de materia en energía cada segundo.",
+        "keyword_pexels": "sun solar flare space"
+      },
+      {
+        "texto": "Hay un agujero negro en el centro de casi cada galaxia grande. Los astrónomos creen que estos agujeros negros supermasivos influyen en cómo se forman y se mantienen unidas las galaxias.",
+        "keyword_pexels": "black hole space illustration"
+      },
+      {
+        "texto": "La sonda Voyager uno ya salió del sistema solar y sigue mandando datos. Lanzada en mil novecientos setenta y siete, es el objeto hecho por humanos que más lejos ha llegado en el espacio.",
+        "keyword_pexels": "voyager space probe"
+      },
+      {
+        "texto": "Mercurio, el planeta más cercano al Sol, no es el más caliente. Venus lo supera, porque su atmósfera espesa atrapa el calor como un invernadero gigante, mientras Mercurio pierde calor rápido al no tener atmósfera.",
+        "keyword_pexels": "mercury planet space"
+      },
+      {
+        "texto": "Volvamos a la Tierra, porque la ciencia de aquí abajo también tiene sorpresas.",
+        "keyword_pexels": "earth planet view space"
+      },
+      {
+        "texto": "La miel nunca se pudre si se guarda bien. Arqueólogos encontraron miel dentro de tumbas egipcias de más de tres mil años, todavía comestible, porque casi no tiene agua y es demasiado ácida para las bacterias.",
+        "keyword_pexels": "honey jar closeup"
+      },
+      {
+        "texto": "Compartes alrededor del sesenta por ciento de tu ADN con un plátano. Muchos genes básicos para que una célula funcione son los mismos en plantas y animales, porque vienen de ancestros comunes muy antiguos.",
+        "keyword_pexels": "banana fruit closeup"
+      },
+      {
+        "texto": "El agua caliente se puede congelar más rápido que el agua fría. Este fenómeno, llamado efecto Mpemba, ocurre bajo ciertas condiciones y todavía no tiene una explicación científica totalmente cerrada.",
+        "keyword_pexels": "ice water freezing"
+      },
+      {
+        "texto": "Caen cerca de ocho millones de rayos cada día en la Tierra. Eso equivale a unos cien rayos por segundo en promedio, repartidos entre tormentas de todo el planeta a la vez.",
+        "keyword_pexels": "lightning storm clouds"
+      },
+      {
+        "texto": "El desierto del Sahara fue alguna vez una sabana verde y húmeda. Hace unos seis mil años, cambios en la órbita terrestre llevaron más lluvias a la región, cubriéndola de pastizales y lagos.",
+        "keyword_pexels": "sahara desert landscape"
+      },
+      {
+        "texto": "El Sahara produce polvo que termina fertilizando la selva amazónica. Vientos cruzan el océano Atlántico cargando minerales del desierto que llegan hasta Sudamérica y nutren el suelo de la selva.",
+        "keyword_pexels": "desert sand dunes"
+      },
+      {
+        "texto": "La Antártida es técnicamente el desierto más grande del mundo. Un desierto se define por la poca precipitación que recibe, y la Antártida cumple esa definición pese a estar cubierta de hielo.",
+        "keyword_pexels": "antarctica ice landscape"
+      },
+      {
+        "texto": "El diamante y el grafito de un lápiz están hechos del mismo elemento. Ambos son carbono puro, solo que organizado de formas distintas: una lo hace extremadamente duro y el otro extremadamente blando.",
+        "keyword_pexels": "diamond closeup mineral"
+      },
+      {
+        "texto": "Una sola nube de tormenta puede pesar millones de kilogramos. Aunque parezca ligera flotando en el cielo, el agua condensada dentro de una tormenta grande puede pesar tanto como varios aviones juntos.",
+        "keyword_pexels": "storm clouds sky"
+      },
+      {
+        "texto": "El vidrio es, técnicamente, un líquido que se mueve extremadamente despacio. Aunque se ve y se comporta como un sólido en la vida diaria, a nivel molecular no tiene la estructura ordenada de un cristal típico.",
+        "keyword_pexels": "glass window closeup"
+      },
+      {
+        "texto": "Los plátanos son ligeramente radiactivos, y es completamente normal. Contienen potasio, un elemento del que una pequeña parte es radiactiva de forma natural, en una cantidad demasiado baja para hacer daño.",
+        "keyword_pexels": "banana fruit yellow"
+      },
+      {
+        "texto": "El primer correo electrónico se envió en mil novecientos setenta y uno. Ray Tomlinson probó el sistema enviándose un mensaje a sí mismo entre dos computadoras conectadas en la misma habitación.",
+        "keyword_pexels": "vintage computer technology"
+      },
+      {
+        "texto": "La primera programadora de computadoras vivió en el siglo diecinueve. Ada Lovelace escribió en mil ochocientos cuarenta y tres el primer algoritmo pensado para ser ejecutado por una máquina.",
+        "keyword_pexels": "vintage computer science"
+      },
+      {
+        "texto": "Una actriz de Hollywood ayudó a inventar una tecnología detrás del wifi. Hedy Lamarr co-inventó en los años cuarenta un sistema de salto de frecuencia que hoy es base de varias tecnologías inalámbricas.",
+        "keyword_pexels": "vintage hollywood actress"
+      },
+      {
+        "texto": "Hubo un tiempo en que la Gran Muralla China no existía como una sola muralla. En realidad es una serie de murallas construidas y reconstruidas en distintas épocas por distintas dinastías, no una obra de una sola vez.",
+        "keyword_pexels": "great wall china"
+      },
+      {
+        "texto": "La Torre Eiffel crece varios centímetros en los días calurosos. El metal se expande con el calor, así que la torre puede ser hasta quince centímetros más alta en verano que en invierno.",
+        "keyword_pexels": "eiffel tower paris"
+      },
+      {
+        "texto": "Existen más posibles combinaciones en una partida de ajedrez que átomos en el universo observable. La cantidad de partidas distintas que se pueden jugar es tan enorme que supera por mucho cualquier cantidad física conocida.",
+        "keyword_pexels": "chess board game"
+      },
+      {
+        "texto": "El sonido viaja mucho más rápido en el agua que en el aire. Bajo el agua, el sonido se mueve unas cuatro veces más rápido, por eso las ballenas pueden comunicarse a distancias enormes en el océano.",
+        "keyword_pexels": "underwater sound wave"
+      },
+      {
+        "texto": "Dos metales iguales pueden soldarse solos en el vacío del espacio. Sin aire ni óxido en medio, las superficies de dos piezas del mismo metal pueden fusionarse al simple contacto, un fenómeno llamado soldadura fría.",
+        "keyword_pexels": "metal surface closeup"
+      },
+      {
+        "texto": "Un rayo puede caer en el mismo lugar más de una vez, y de hecho pasa seguido. Las estructuras altas, como antenas o rascacielos, reciben muchos impactos de rayos a lo largo de los años, justamente por su altura.",
+        "keyword_pexels": "lightning tall building"
+      },
+      {
+        "texto": "Para cerrar, una selección de historias y datos del fondo del océano que pocos conocen.",
+        "keyword_pexels": "ocean waves underwater"
+      },
+      {
+        "texto": "El punto más profundo del océano es más alto que el Everest, pero al revés. La fosa de las Marianas tiene casi once mil metros de profundidad, más de lo que mide el Everest de altura.",
+        "keyword_pexels": "ocean deep trench"
+      },
+      {
+        "texto": "Conocemos mejor la superficie de la Luna que el fondo de nuestros propios océanos. Una gran parte del fondo marino todavía no ha sido mapeado en detalle, pese a estar mucho más cerca que el espacio.",
+        "keyword_pexels": "ocean floor exploration"
+      },
+      {
+        "texto": "Hay montañas, volcanes y cañones enteros escondidos bajo el mar. La cordillera submarina más larga del planeta recorre el fondo oceánico por decenas de miles de kilómetros, invisible desde la superficie.",
+        "keyword_pexels": "underwater mountain range"
+      },
+      {
+        "texto": "El pez linterna produce su propia luz en la oscuridad total del fondo marino. Usa reacciones químicas dentro de su cuerpo para generar luz y atraer presas o parejas en la profundidad donde nunca llega el sol.",
+        "keyword_pexels": "anglerfish deep sea"
+      },
+      {
+        "texto": "Algunas medusas son prácticamente inmortales en condiciones ideales. Una especie en particular puede revertir su proceso de envejecimiento y volver a una etapa anterior de su vida una y otra vez.",
+        "keyword_pexels": "jellyfish ocean glowing"
+      },
+      {
+        "texto": "El calamar gigante tiene los ojos más grandes de todo el reino animal. Pueden medir hasta casi treinta centímetros de diámetro, del tamaño de un plato, para detectar la poca luz de las profundidades.",
+        "keyword_pexels": "giant squid illustration"
+      },
+      {
+        "texto": "El tiburón de Groenlandia puede vivir varios siglos. Algunos estudios estiman que ciertos ejemplares superan los trescientos años de edad, uno de los animales vertebrados más longevos conocidos.",
+        "keyword_pexels": "greenland shark ocean"
+      },
+      {
+        "texto": "Hay más especies sin descubrir en el océano que en toda la selva amazónica. Los científicos calculan que la gran mayoría de las especies marinas del planeta todavía no tienen ni siquiera un nombre.",
+        "keyword_pexels": "ocean coral reef"
+      },
+      {
+        "texto": "El sonido de una ballena puede viajar miles de kilómetros bajo el agua. En ciertas condiciones, el canto de una ballena grande puede ser detectado por otras ballenas al otro lado de un océano entero.",
+        "keyword_pexels": "whale swimming ocean"
+      },
+      {
+        "texto": "Las corrientes oceánicas mueven más energía que toda la electricidad generada por los humanos. El sistema de corrientes marinas redistribuye calor por todo el planeta en una escala muchísimo más grande que cualquier central eléctrica.",
+        "keyword_pexels": "ocean current waves"
+      },
+      {
+        "texto": "Hay peces que pueden sobrevivir fuera del agua por horas. Algunas especies, como ciertos peces anfibios, pueden respirar aire directamente y moverse brevemente sobre tierra firme.",
+        "keyword_pexels": "mudskipper fish amphibious"
+      },
+      {
+        "texto": "El coral no es una planta ni una roca: es un animal. Cada arrecife de coral está formado por miles de pequeños animales llamados pólipos, que construyen juntos esas estructuras gigantes con el tiempo.",
+        "keyword_pexels": "coral reef closeup"
+      },
+      {
+        "texto": "El agua del mar se recicla constantemente entre océano, nube y lluvia. Una sola gota de agua puede pasar por el ciclo del mar al cielo y de vuelta innumerables veces a lo largo de miles de años.",
+        "keyword_pexels": "ocean waves clouds"
+      },
+      {
+        "texto": "Existen lagos de agua dulce escondidos bajo capas de hielo en la Antártida. Debajo de kilómetros de hielo hay cuerpos de agua líquida que llevan aislados del resto del mundo por millones de años.",
+        "keyword_pexels": "antarctica ice lake"
+      },
+      {
+        "texto": "El pulpo mimo puede imitar la forma de otros animales marinos para protegerse. Puede aplanar su cuerpo y mover sus brazos para parecerse a una serpiente venenosa o a un pez plano, según lo que más le convenga.",
+        "keyword_pexels": "mimic octopus ocean"
+      },
+      {
+        "texto": "Las profundidades del océano están en completa oscuridad casi todo el tiempo. Pasada cierta profundidad, la luz del sol simplemente no llega, y los animales que viven ahí dependen de su propia luz o de otros sentidos.",
+        "keyword_pexels": "deep ocean dark"
+      },
+      {
+        "texto": "El agua de mar es azul por la forma en que absorbe la luz, no por reflejar el cielo. El agua absorbe los colores rojos de la luz solar y refleja principalmente el azul, lo que le da ese color característico.",
+        "keyword_pexels": "ocean water blue"
+      },
+      {
+        "texto": "Hay volcanes activos en el fondo del océano ahora mismo. Buena parte de la actividad volcánica del planeta ocurre bajo el agua, formando nuevas montañas submarinas sin que nadie lo note desde la superficie.",
+        "keyword_pexels": "underwater volcano eruption"
+      },
+      {
+        "texto": "El pez globo se infla tragando agua, no aire, la mayoría de las veces. Cuando se siente amenazado, traga grandes cantidades de agua para triplicar su tamaño en segundos y desanimar a los depredadores.",
+        "keyword_pexels": "pufferfish ocean inflated"
+      },
+      {
+        "texto": "Y pensar que todo esto pasa todos los días, bajo nuestros pies o sobre nuestras cabezas, sin que lo notemos. La próxima vez que mires el cielo o el mar, recuerda que ahí sigue pasando algo asombroso.",
+        "keyword_pexels": "ocean sunset horizon"
+      },
+      {
+        "texto": "Y todavía quedan historias de la humanidad que pocos conocen.",
+        "keyword_pexels": "history vintage archive"
+      },
+      {
+        "texto": "La Gran Muralla China no se ve a simple vista desde el espacio. Es muy angosta comparada con la distancia orbital, y varios astronautas confirmaron que no es visible sin ayuda de cámaras con zoom.",
+        "keyword_pexels": "great wall china aerial"
+      },
+      {
+        "texto": "El primer mensaje de texto de la historia se envió en mil novecientos noventa y dos. Un ingeniero británico mandó la frase 'Feliz Navidad' desde una computadora a un teléfono móvil, dando inicio a los mensajes de texto.",
+        "keyword_pexels": "vintage mobile phone"
+      },
+      {
+        "texto": "Cleopatra vivió más cerca en el tiempo de la llegada del hombre a la Luna que de la construcción de las pirámides. Entre Cleopatra y las primeras grandes pirámides de Egipto pasaron más siglos que entre Cleopatra y la actualidad.",
+        "keyword_pexels": "egypt pyramids ancient"
+      },
+      {
+        "texto": "La Torre Eiffel iba a ser desarmada apenas veinte años después de construirse. Se salvó porque empezó a usarse como antena de radio, lo que la volvió útil más allá de ser solo una atracción.",
+        "keyword_pexels": "eiffel tower vintage"
+      },
+      {
+        "texto": "El primer video subido a YouTube dura menos de un minuto. Se llama 'Me at the zoo' y muestra a uno de los fundadores del sitio frente a los elefantes de un zoológico, en el año dos mil cinco.",
+        "keyword_pexels": "vintage video camera"
+      },
+      {
+        "texto": "Hubo una guerra que oficialmente duró solo treinta y ocho minutos. La guerra entre Reino Unido y Zanzíbar en mil ochocientos noventa y seis es considerada la más corta documentada en la historia.",
+        "keyword_pexels": "vintage naval ship"
+      },
+      {
+        "texto": "Los antiguos romanos usaban orina como parte de su rutina de limpieza. La usaban, diluida y procesada, como ingrediente en algunos jabones y para blanquear ropa, por sus propiedades químicas.",
+        "keyword_pexels": "ancient rome ruins"
+      },
+      {
+        "texto": "El reloj de pulsera se popularizó gracias a los pilotos y soldados de guerra. Antes se consideraba poco práctico, hasta que los militares necesitaron revisar la hora sin soltar las manos durante los combates.",
+        "keyword_pexels": "vintage wristwatch closeup"
+      },
+      {
+        "texto": "La primera fotografía permanente de la historia tardó varias horas en exponerse. Tomada en Francia en la década de mil ochocientos veinte, la larga exposición hizo que algunos elementos en movimiento ni siquiera aparecieran en la imagen final.",
+        "keyword_pexels": "vintage photography camera"
+      },
+      {
+        "texto": "El código Morse todavía se usa hoy en ciertas situaciones de emergencia. A pesar de tener más de ciento ochenta años, sigue siendo útil cuando no hay forma de comunicarse por voz o texto normal.",
+        "keyword_pexels": "vintage telegraph morse"
+      },
+      {
+        "texto": "Napoleón no era especialmente bajo de estatura para su época. La confusión viene de una diferencia entre el sistema de medidas francés y el inglés de esa época; en realidad medía una estatura bastante promedio.",
+        "keyword_pexels": "napoleon vintage portrait"
+      },
+      {
+        "texto": "La Estatua de la Libertad fue un regalo de Francia a Estados Unidos. Se construyó en Francia, se desarmó en piezas, se envió por barco, y se volvió a armar en Nueva York en mil ochocientos ochenta y seis.",
+        "keyword_pexels": "statue of liberty"
+      },
+      {
+        "texto": "Hubo un periodo en que se podía enviar por correo a un ser humano. A inicios del siglo veinte, antes de que existieran reglas claras, algunas personas lograron enviarse a sí mismas, o a niños, como paquetes postales.",
+        "keyword_pexels": "vintage post office"
+      },
+      {
+        "texto": "El primer semáforo del mundo se instaló antes de que existieran los autos modernos. Se instaló en Londres en mil ochocientos sesenta y ocho para ordenar el tráfico de carruajes y peatones, y funcionaba con gas.",
+        "keyword_pexels": "vintage traffic signal"
+      },
+      {
+        "texto": "Las momias egipcias se exportaron en algún momento como mercancía médica. En ciertos siglos pasados, partes de momias egipcias se vendían en Europa porque se creía, sin ninguna base real, que tenían propiedades curativas.",
+        "keyword_pexels": "egyptian mummy museum"
+      },
+      {
+        "texto": "La Coca-Cola se inventó originalmente como un remedio medicinal. A finales del siglo diecinueve se vendía en farmacias como un tónico, antes de convertirse en la bebida que conocemos hoy.",
+        "keyword_pexels": "vintage soda bottle"
+      },
+      {
+        "texto": "El Imperio Romano tenía un sistema de calefacción bajo el piso en algunas casas. Se llamaba hipocausto, y usaba el calor de hornos para calentar el aire que circulaba debajo del suelo de los cuartos.",
+        "keyword_pexels": "ancient rome architecture"
+      },
+      {
+        "texto": "La Segunda Guerra Mundial aceleró inventos que hoy usamos sin pensarlo, como el microondas. Un ingeniero notó que un radar militar derritió una barra de chocolate en su bolsillo, lo que llevó al desarrollo del horno microondas.",
+        "keyword_pexels": "vintage microwave invention"
+      },
+      {
+        "texto": "Durante siglos, se pensó que los tomates eran venenosos en buena parte de Europa. La creencia venía de que su acidez reaccionaba con platos de peltre de la época, liberando plomo, no por el tomate en sí.",
+        "keyword_pexels": "tomato plant closeup"
+      },
+      {
+        "texto": "El primer mapa conocido del mundo es mucho más antiguo de lo que parece. Tablillas de arcilla de Babilonia, de hace casi tres mil años, muestran representaciones del mundo conocido en esa época.",
+        "keyword_pexels": "ancient map vintage"
+      },
+      {
+        "texto": "Para terminar, algo de tecnología que probablemente usas todos los días sin saber su origen.",
+        "keyword_pexels": "technology innovation closeup"
+      },
+      {
+        "texto": "El símbolo arroba existía mucho antes de que se usara en los correos electrónicos. Se usaba desde hace siglos en el comercio para indicar precios por unidad, y Ray Tomlinson lo reutilizó para separar usuario y dominio en el correo.",
+        "keyword_pexels": "at symbol vintage"
+      },
+      {
+        "texto": "La primera computadora ocupaba un cuarto entero y pesaba toneladas. Construida en los años cuarenta, tenía miles de tubos de vacío y hacía cálculos mucho más lentos que un celular actual.",
+        "keyword_pexels": "vintage computer room"
+      },
+      {
+        "texto": "Los códigos QR se inventaron para la industria automotriz, no para menús de restaurantes. Se crearon en Japón en los años noventa para rastrear piezas de autos en fábricas, mucho antes de volverse populares para pagos y publicidad.",
+        "keyword_pexels": "qr code scanning"
+      },
+      {
+        "texto": "El primer mensaje enviado por internet se cortó a la mitad. En mil novecientos sesenta y nueve, un equipo intentó escribir la palabra 'login' entre dos computadoras, pero el sistema falló justo después de las primeras letras.",
+        "keyword_pexels": "vintage computer network"
+      },
+      {
+        "texto": "Las contraseñas más usadas del mundo siguen siendo extremadamente simples. Año tras año, combinaciones como números consecutivos o palabras comunes encabezan las listas de contraseñas más filtradas en internet.",
+        "keyword_pexels": "password security lock"
+      },
+      {
+        "texto": "El primer 'me gusta' de redes sociales, tal como lo conocemos, apareció hace poco más de una década. Botones similares existían antes, pero el formato popular de 'like' se extendió ampliamente a partir de finales de los años dos mil.",
+        "keyword_pexels": "social media icon"
+      },
+      {
+        "texto": "Hay más dispositivos conectados a internet que personas en el planeta. Entre celulares, computadoras, relojes inteligentes y electrodomésticos conectados, la cantidad de aparatos en línea ya superó hace años a la población mundial.",
+        "keyword_pexels": "smart devices technology"
+      },
+      {
+        "texto": "El GPS que usas en el celular depende de satélites que corrigen el tiempo por relatividad. Los relojes de esos satélites avanzan a un ritmo ligeramente distinto al de la Tierra, y hay que ajustarlo o el GPS se desviaría varios kilómetros al día.",
+        "keyword_pexels": "satellite gps space"
+      },
+      {
+        "texto": "La primera cámara digital se inventó en los años setenta y era enorme. Tomaba fotos en blanco y negro, pesaba varios kilos, y tardaba segundos en guardar una sola imagen en cinta.",
+        "keyword_pexels": "vintage digital camera"
+      },
+      {
+        "texto": "El teclado que usas todos los días no está ordenado por frecuencia de letras. El diseño QWERTY se popularizó en máquinas de escribir mecánicas para evitar que ciertas teclas se trabaran al escribir rápido, no para ser más eficiente.",
+        "keyword_pexels": "keyboard closeup typing"
+      },
+      {
+        "texto": "Los primeros videojuegos caseros se conectaban directamente al televisor familiar. Consolas de los años setenta ofrecían juegos simples, como tenis de mesa en pantalla, en una época sin gráficos ni sonido complejos.",
+        "keyword_pexels": "vintage video game console"
+      },
+      {
+        "texto": "Una sola búsqueda en internet consume electricidad, aunque sea una cantidad diminuta. Cada consulta implica que servidores en algún lugar del mundo procesen y respondan datos, lo que tiene un costo energético real, aunque pequeño.",
+        "keyword_pexels": "data center servers"
+      },
+      {
+        "texto": "El primer smartphone, tal como se entiende hoy, salió a la venta en los años noventa. Combinaba funciones de teléfono con calendario, correo electrónico y pantalla táctil, una década antes de que el término se popularizara.",
+        "keyword_pexels": "vintage smartphone device"
+      },
+      {
+        "texto": "Las baterías de litio que usas en tu celular tardaron décadas en desarrollarse. La investigación detrás de esta tecnología, que hoy damos por sentada, comenzó en los años setenta y se perfeccionó a lo largo de muchos años.",
+        "keyword_pexels": "battery technology closeup"
+      },
+      {
+        "texto": "El wifi no significa, en realidad, nada en particular como sigla. Aunque mucha gente cree que es una abreviación técnica, el nombre se eligió principalmente porque sonaba bien junto a otras marcas de la época.",
+        "keyword_pexels": "wifi router technology"
+      },
+      {
+        "texto": "Y pensar que toda esta tecnología empezó con ideas que parecían imposibles en su momento. La próxima vez que uses tu celular, piensa en todo lo que tuvo que inventarse antes para que exista.",
+        "keyword_pexels": "technology future closeup"
+      },
+      {
+        "texto": "Y antes de terminar, unas últimas curiosidades que casi nadie conoce.",
+        "keyword_pexels": "curious wonder reaction"
+      },
+      {
+        "texto": "Un rayo puede dejar una marca permanente en la piel de una persona. Se llaman figuras de Lichtenberg, patrones en forma de rama que aparecen temporalmente en la piel tras ser alcanzada por un rayo.",
+        "keyword_pexels": "lightning skin pattern"
+      },
+      {
+        "texto": "La Torre de Pisa sigue inclinándose, aunque mucho más lento que antes. Trabajos de restauración a finales del siglo veinte lograron frenar buena parte de la inclinación, pero no detenerla por completo.",
+        "keyword_pexels": "leaning tower pisa"
+      },
+      {
+        "texto": "El número cero no se usó en todas las civilizaciones antiguas al mismo tiempo. Civilizaciones como la maya y la de la India desarrollaron el concepto de cero de forma independiente, en épocas distintas.",
+        "keyword_pexels": "ancient numbers mathematics"
+      },
+      {
+        "texto": "Groenlandia se ve mucho más grande de lo que realmente es en la mayoría de los mapas. Los mapas tradicionales distorsionan el tamaño de las zonas cercanas a los polos, haciendo que Groenlandia parezca casi del tamaño de África.",
+        "keyword_pexels": "greenland map globe"
+      },
+      {
+        "texto": "El arcoíris no tiene un punto fijo en el espacio: depende de dónde estés parado. Cada persona ve un arcoíris ligeramente distinto, formado por la luz que llega exactamente a sus propios ojos en ese ángulo.",
+        "keyword_pexels": "rainbow sky nature"
+      },
+      {
+        "texto": "Las cebras tienen rayas únicas, como si fueran huellas dactilares. Ningún patrón de rayas se repite exactamente igual entre dos cebras, lo que ayuda a las crías a reconocer a su madre.",
+        "keyword_pexels": "zebra stripes closeup"
+      },
+      {
+        "texto": "El chicle más antiguo encontrado tiene miles de años. Arqueólogos hallaron trozos de una sustancia masticada hace miles de años, hecha de resina de abedul, posiblemente usada como un chicle primitivo.",
+        "keyword_pexels": "ancient artifact archaeology"
+      },
+      {
+        "texto": "Una persona promedio camina una distancia enorme a lo largo de toda su vida. Sumando todos los pasos de una vida entera, una persona puede recorrer una distancia equivalente a dar varias vueltas al planeta.",
+        "keyword_pexels": "person walking path"
+      },
+      {
+        "texto": "El café fue descubierto, según la leyenda, gracias a unas cabras muy activas. Cuenta la historia que un pastor notó que sus cabras se ponían especialmente enérgicas después de comer ciertos granos rojos de un arbusto.",
+        "keyword_pexels": "coffee beans closeup"
+      },
+      {
+        "texto": "Los pingüinos no viven en el Polo Norte, solo en el hemisferio sur. Los osos polares, en cambio, solo viven en el Ártico, así que estos dos animales nunca se han encontrado de forma natural.",
+        "keyword_pexels": "penguin antarctica snow"
+      },
+      {
+        "texto": "El papel higiénico moderno es un invento relativamente reciente en la historia humana. Se popularizó apenas a finales del siglo diecinueve, mucho después de que existieran otros inventos que hoy consideramos más complejos.",
+        "keyword_pexels": "vintage paper roll"
+      },
+      {
+        "texto": "Una nube común puede flotar a pesar de contener agua, por lo ligera que es la distribución de sus gotas. Las gotitas de agua dentro de una nube son tan pequeñas y están tan dispersas que el aire las sostiene con facilidad.",
+        "keyword_pexels": "clouds sky white"
+      },
+      {
+        "texto": "El primer libro impreso con tipos móviles masivos cambió la historia de la información. La imprenta de Gutenberg, en el siglo quince, permitió copiar textos mucho más rápido que escribiéndolos a mano, uno por uno.",
+        "keyword_pexels": "vintage printing press"
+      },
+      {
+        "texto": "Un grupo de cuervos puede recordar rostros humanos específicos durante años. Estudios demostraron que los cuervos reconocen y evitan a personas que alguna vez los trataron mal, incluso mucho tiempo después.",
+        "keyword_pexels": "crow bird closeup"
+      },
+      {
+        "texto": "Y con esto cerramos treinta minutos seguidos de datos curiosos: gracias por quedarte hasta el final. Si llegaste hasta aquí, ya sabes más curiosidades que la mayoría de las personas que conoces.",
+        "keyword_pexels": "sunset nature closeup"
+      }
+    ],
+    "id": "L018",
+    "estado": "publicado",
+    "fecha": "2026-11-16T22:19",
+    "youtube_id": "bh_5uGEcXoo"
+  },
+  {
     "titulo": "8 datos del espacio que parecen ciencia ficción",
     "miniatura_texto": "8 DATOS DEL ESPACIO",
     "miniatura_segmento": 16,
