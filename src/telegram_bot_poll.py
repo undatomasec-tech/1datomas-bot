@@ -1,94 +1,246 @@
-"""Revisa si el usuario presiono el boton "Subir a Facebook" en Telegram y,
-si es asi, descarga el video desde los artifacts de GitHub Actions (Telegram
-no deja descargar archivos de mas de 20MB, así que no se puede recuperar el
-video desde ahi) y lo publica como reel en la pagina de Facebook.
+"""Revisa los botones de Telegram y publica el video en Facebook y/o TikTok.
 
-Pensado para correr cada pocos minutos via un cronjob externo (cron-job.org)
-que dispare este workflow con workflow_dispatch.
+Dos modos:
+  python src/telegram_bot_poll.py          -> revisa una vez y termina
+  python src/telegram_bot_poll.py --loop    -> corre indefinidamente en esta
+                                                PC, revisando cada pocos
+                                                segundos (Ctrl+C para salir)
+
+Pensado para correr LOCAL en la PC (antes corria via un cronjob externo
+disparando un workflow de GitHub Actions; eso se retiro, ver telegram_bot.yml.git
+en el historial si hace falta volver atras).
+
+El video sale primero de output/<id>.mp4 si ya esta en esta PC (p. ej. un
+video largo renderizado localmente); si no esta, se descarga del artifact de
+GitHub Actions del dia (los shorts se renderizan en la nube via daily.yml).
+Ese artifact dura 1 dia -- hay que tocar el boton dentro de ese dia o el
+video fuente se pierde y hay que re-renderizar.
+
+Requiere en .env: TELEGRAM_BOT_TOKEN. Para el fallback de artifacts tambien
+GITHUB_TOKEN (personal access token con permiso "Actions: Read-only") y
+GITHUB_REPOSITORY (p.ej. "undatomasec-tech/1datomas-bot").
 """
 import os
 import io
 import json
+import time
 import zipfile
+import subprocess
 import requests
+from dotenv import load_dotenv
+
+load_dotenv()
 
 TELEGRAM_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 API = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}"
 OFFSET_FILE = "data/telegram_offset.json"
 PENDING_FILE = "data/telegram_pending.json"
 
-GITHUB_TOKEN = os.environ["GITHUB_TOKEN"]
-GITHUB_REPO = os.environ["GITHUB_REPOSITORY"]
-GH_API = f"https://api.github.com/repos/{GITHUB_REPO}"
-GH_HEADERS = {"Authorization": f"Bearer {GITHUB_TOKEN}", "Accept": "application/vnd.github+json"}
+REDES = {"f": ["facebook"], "t": ["tiktok"], "a": ["facebook", "tiktok"]}
+NOMBRES = {"facebook": "Facebook", "tiktok": "TikTok"}
+
+
+# ------------------------------------------------------------------ video fuente
+def _github_headers():
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    if not token or not repo:
+        raise RuntimeError(
+            "Falta GITHUB_TOKEN/GITHUB_REPOSITORY en .env para descargar el video "
+            "(solo hace falta si el video no esta ya en output/)")
+    return repo, {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
 
 
 def _descargar_video_artifact(guion_id: str, destino: str):
-    r = requests.get(f"{GH_API}/actions/artifacts", headers=GH_HEADERS,
+    repo, headers = _github_headers()
+    gh_api = f"https://api.github.com/repos/{repo}"
+    r = requests.get(f"{gh_api}/actions/artifacts", headers=headers,
                       params={"name": f"video-{guion_id}"})
     r.raise_for_status()
     artifacts = r.json()["artifacts"]
     if not artifacts:
-        raise RuntimeError(f"No se encontro el artifact video-{guion_id} (¿ya expiro?)")
-    zip_resp = requests.get(artifacts[0]["archive_download_url"], headers=GH_HEADERS)
+        raise RuntimeError(f"No se encontro el artifact video-{guion_id} (¿ya expiro? dura 1 dia)")
+    zip_resp = requests.get(artifacts[0]["archive_download_url"], headers=headers)
     zip_resp.raise_for_status()
     with zipfile.ZipFile(io.BytesIO(zip_resp.content)) as z:
         with z.open(z.namelist()[0]) as f_in, open(destino, "wb") as f_out:
             f_out.write(f_in.read())
 
 
+def _video_de(guion_id: str) -> tuple[str, bool]:
+    """Devuelve (ruta, es_temporal). es_temporal=True si se descargo de un
+    artifact y conviene borrarla despues de usarla."""
+    local = os.path.join("output", f"{guion_id}.mp4")
+    if os.path.exists(local):
+        return local, False
+    destino = f"tmp_pub_{guion_id}.mp4"
+    _descargar_video_artifact(guion_id, destino)
+    return destino, True
+
+
+# ------------------------------------------------------------------ Telegram helpers
 def _responder(callback_id: str, texto: str):
     requests.post(f"{API}/answerCallbackQuery",
-                  data={"callback_query_id": callback_id, "text": texto})
+                  data={"callback_query_id": callback_id, "text": texto[:200]})
 
 
-def _marcar_hecho(chat_id: int, message_id: int, texto_boton: str):
+def _mandar_texto(chat_id: int, texto: str):
+    requests.post(f"{API}/sendMessage", data={"chat_id": chat_id, "text": texto})
+
+
+def _actualizar_botones(chat_id: int, message_id: int, guion_id: str, publicado: dict):
+    fila = []
+    if not publicado.get("facebook"):
+        fila.append({"text": "📘 Facebook", "callback_data": f"pub|f|{guion_id}"})
+    if not publicado.get("tiktok"):
+        fila.append({"text": "🎵 TikTok", "callback_data": f"pub|t|{guion_id}"})
+    botones = [fila] if fila else []
+    if len(fila) == 2:
+        botones.append([{"text": "✅ Publicar en las dos", "callback_data": f"pub|a|{guion_id}"}])
+    if not botones:
+        botones = [[{"text": "✅ Publicado en Facebook y TikTok", "callback_data": "noop"}]]
     requests.post(f"{API}/editMessageReplyMarkup", data={
-        "chat_id": chat_id,
-        "message_id": message_id,
-        "reply_markup": json.dumps({"inline_keyboard": [[{"text": texto_boton, "callback_data": "noop"}]]}),
+        "chat_id": chat_id, "message_id": message_id,
+        "reply_markup": json.dumps({"inline_keyboard": botones}),
     })
 
 
-def procesar():
+def _texto_tiktok(caption: str) -> str:
+    partes = caption.split("\n\n")
+    titulo, hashtags = partes[0], partes[-1]
+    return f"{titulo}\n{hashtags}"
+
+
+# ------------------------------------------------------------------ publicadores
+def _publicar_facebook(video_path: str, caption: str):
+    from upload_facebook import subir_facebook_reel
+    subir_facebook_reel(video_path, caption)
+
+
+def _publicar_tiktok(video_path: str, caption: str):
+    from upload_tiktok import subir_tiktok_borrador
+    subir_tiktok_borrador(video_path, caption)
+
+
+PUBLICAR = {"facebook": _publicar_facebook, "tiktok": _publicar_tiktok}
+
+
+# ------------------------------------------------------------------ procesamiento
+def _codigo_y_id(data: str):
+    """Acepta el esquema nuevo 'pub|f|<id>' y, por compatibilidad con
+    mensajes viejos sin tocar, el esquema antiguo 'fb_<id>' (solo Facebook)."""
+    if data.startswith("pub|"):
+        _, codigo, guion_id = data.split("|", 2)
+        return codigo, guion_id
+    if data.startswith("fb_"):
+        return "f", data.split("_", 1)[1]
+    return None, None
+
+
+def procesar() -> bool:
+    """Revisa updates nuevos de Telegram y publica lo que corresponda.
+    Devuelve True si hubo cambios que conviene guardar/subir a git."""
     offset = json.load(open(OFFSET_FILE))["offset"] if os.path.exists(OFFSET_FILE) else 0
     pendientes = json.load(open(PENDING_FILE, encoding="utf-8")) if os.path.exists(PENDING_FILE) else {}
 
-    r = requests.get(f"{API}/getUpdates", params={"offset": offset, "timeout": 0})
+    r = requests.get(f"{API}/getUpdates", params={"offset": offset, "timeout": 25})
     r.raise_for_status()
     updates = r.json()["result"]
+    if not updates:
+        return False
 
     for u in updates:
         offset = u["update_id"] + 1
         cq = u.get("callback_query")
-        if not cq or not cq.get("data", "").startswith("fb_"):
+        if not cq:
+            continue
+        codigo, guion_id = _codigo_y_id(cq.get("data", ""))
+        if codigo is None:
             continue
 
-        guion_id = cq["data"].split("_", 1)[1]
         chat_id = cq["message"]["chat"]["id"]
         message_id = cq["message"]["message_id"]
         info = pendientes.get(guion_id)
 
         if not info:
-            _responder(cq["id"], "Ya no encuentro ese video (¿ya se subio o expiro?).")
+            _responder(cq["id"], "Ya no encuentro ese video (¿expiro o ya se proceso?).")
+            continue
+
+        info.setdefault("publicado", {})
+        redes = [red for red in REDES.get(codigo, []) if not info["publicado"].get(red)]
+        if not redes:
+            _responder(cq["id"], "Ya estaba publicado ahi")
             continue
 
         try:
-            destino = f"tmp_fb_{guion_id}.mp4"
-            _descargar_video_artifact(guion_id, destino)
-            from upload_facebook import subir_facebook_reel
-            subir_facebook_reel(destino, info["caption"])
-            _responder(cq["id"], "Publicado en Facebook")
-            _marcar_hecho(chat_id, message_id, "✅ Subido a Facebook")
-            del pendientes[guion_id]
-            print(f"[telegram] guion {guion_id} publicado en Facebook por boton")
+            video_path, es_temporal = _video_de(guion_id)
         except Exception as e:
-            _responder(cq["id"], f"Error: {e}"[:200])
-            print(f"[telegram] fallo publicando guion {guion_id}: {e}")
+            _responder(cq["id"], f"Error: {e}")
+            print(f"[telegram] fallo descargando video de {guion_id}: {e}")
+            continue
+
+        hechos = []
+        try:
+            for red in redes:
+                try:
+                    PUBLICAR[red](video_path, info["caption"])
+                    info["publicado"][red] = True
+                    hechos.append(red)
+                    if red == "tiktok":
+                        _mandar_texto(chat_id, "📥 TikTok: ya esta en tus borradores. Pega este texto y publica:")
+                        _mandar_texto(chat_id, _texto_tiktok(info["caption"]))
+                    print(f"[telegram] guion {guion_id} publicado en {red} por boton")
+                except Exception as e:
+                    _responder(cq["id"], f"{NOMBRES[red]}: {e}")
+                    print(f"[telegram] fallo publicando {guion_id} en {red}: {e}")
+        finally:
+            if es_temporal and os.path.exists(video_path):
+                try:
+                    os.remove(video_path)
+                except OSError:
+                    pass
+
+        if hechos:
+            _responder(cq["id"], f"Publicado en {', '.join(NOMBRES[r] for r in hechos)}")
+            _actualizar_botones(chat_id, message_id, guion_id, info["publicado"])
+            if all(info["publicado"].get(red) for red in REDES["a"]):
+                del pendientes[guion_id]
 
     json.dump({"offset": offset}, open(OFFSET_FILE, "w", encoding="utf-8"))
     json.dump(pendientes, open(PENDING_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    return True
+
+
+# ------------------------------------------------------------------ loop local
+def _git(*args) -> subprocess.CompletedProcess:
+    return subprocess.run(["git", *args], capture_output=True, text=True)
+
+
+def loop(intervalo: int = 3):
+    print("[telegram] bot local corriendo (Ctrl+C para salir)")
+    while True:
+        try:
+            pull = _git("pull", "--rebase", "--autostash", "-q")
+            if pull.returncode != 0:
+                print(f"[telegram] git pull fallo, reintento: {pull.stderr.strip()[:300]}")
+                _git("rebase", "--abort")
+            else:
+                cambio = procesar()
+                if cambio:
+                    _git("add", PENDING_FILE, OFFSET_FILE)
+                    commit = _git("commit", "-m", "telegram: procesar botones (local)")
+                    if commit.returncode == 0:
+                        push = _git("push", "-q")
+                        if push.returncode != 0:
+                            print(f"[telegram] git push fallo: {push.stderr.strip()[:300]}")
+        except Exception as e:
+            print(f"[telegram] error en el loop: {e}")
+        time.sleep(intervalo)
 
 
 if __name__ == "__main__":
-    procesar()
+    import sys
+    if "--loop" in sys.argv:
+        loop()
+    else:
+        procesar()

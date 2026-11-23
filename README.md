@@ -1,9 +1,9 @@
 # 1Dato+ Bot — Fábrica automática de shorts
 
 Pipeline que cada día toma un guion de la cola, genera la voz, ensambla el video
-vertical con clips de stock y subtítulos, y lo publica en YouTube Shorts. Facebook
-queda manual por ahora (ver sección "Facebook" más abajo) mientras la app espera
-la revisión de Meta. Corre en GitHub Actions: cero servidores, cero PC prendida.
+vertical con clips de stock y subtítulos, y lo publica en YouTube Shorts. Corre en
+GitHub Actions: cero servidores, cero PC prendida. Facebook y TikTok se publican
+con un botón de Telegram desde un bot local en tu PC (ver sección más abajo).
 
 ## Arquitectura
 
@@ -13,9 +13,14 @@ GitHub Actions (disparado por 5 cronjobs externos en cron-job.org: 8:00, 10:00, 
       ├─ queue.json ........... siguiente guion pendiente
       ├─ tts.py ............... voz es-MX + subtítulos SRT (edge-tts, con respaldo a Kokoro si falla)
       ├─ build_video.py ....... clips Pexels + FFmpeg -> 1080x1920 con subtítulos y marca de agua
-      ├─ upload_youtube.py .... YouTube Data API v3 (oficial)
-      ├─ send_telegram.py ..... manda el video a Telegram para subirlo a Facebook a mano
-      └─ upload_facebook.py ... Graph API reels (oficial, en pausa hasta pasar App Review)
+      ├─ upload_youtube.py .... YouTube Data API v3 (oficial) -- esto es lo único 100% automático
+      └─ send_telegram.py ..... manda el video a Telegram con botones Facebook/TikTok
+
+PC local (bot persistente, python src/telegram_bot_poll.py --loop)
+  └─ telegram_bot_poll.py .... escucha los botones y publica a mano-asistido:
+      ├─ upload_facebook.py ... Graph API reels (oficial, alcance restringido hasta pasar App Review)
+      └─ upload_tiktok.py ..... Content Posting API, sube a la bandeja de BORRADORES
+                                 (toca "Publicar" en la app, ~15s; evita la auditoría de TikTok)
 
 generate_scripts.py (semanal, manual) -> guiones nuevos con la API de Claude (o pedidos en el chat, gratis)
 ```
@@ -80,39 +85,62 @@ sección "Voz de respaldo (Kokoro)" más abajo.
    y body `{"ref":"master"}`, a las 8:00, 10:00, 12:00, 17:00 y 20:00 (Ecuador). El `schedule`
    nativo de GitHub Actions no se usa (ver nota arriba).
 4. Listo: cada corrida produce el video, lo publica en YouTube, y te lo manda por
-   Telegram para que lo subas tú mismo a Facebook. Los guiones nuevos se piden
-   manualmente (en el chat con Claude, o corriendo `generate_scripts.py` si tienes
+   Telegram con botones para publicar en Facebook y/o TikTok (ver sección más abajo).
+   Los guiones nuevos se piden manualmente (en el chat con Claude, o corriendo `generate_scripts.py` si tienes
    la API key de Anthropic).
 
-## Facebook (nota honesta)
+## Facebook y TikTok: publicar con un botón de Telegram
 
-Los reels publicados por la API de Graph mientras la app siga en modo "Desarrollo"
-(sin pasar la revisión/App Review de Meta) quedan técnicamente públicos, pero Meta
-restringe su alcance real a solo los administradores del app/página — nadie más los ve,
-aunque digan "público". Lo confirmamos comparando un reel subido a mano (sí se veía
-para terceros) contra uno subido por API (no se veía).
+`main.py` publica en YouTube automático y manda el video a tu Telegram con tres
+botones: **📘 Facebook**, **🎵 TikTok** y **✅ Publicar en las dos**. Al tocar uno,
+el bot local (`src/telegram_bot_poll.py`) lo publica por API:
 
-Por eso, mientras no se complete la revisión de Meta:
+- **Facebook**: se publica como Reel en la página 1Dato+ vía Graph API
+  (`upload_facebook.py`).
+- **TikTok**: llega a la bandeja de **borradores** de la app (`upload_tiktok.py`,
+  Content Posting API, modo Upload) — el bot te manda el texto por Telegram
+  para pegarlo, abres la app y tocas Publicar (~15s).
 
-1. `main.py` publica en YouTube normal, y manda el video + descripción a tu Telegram
-   (`send_telegram.py`) en vez de intentar a Facebook.
-2. Tú lo subes manualmente a Facebook desde el celular (2 min), igual que TikTok.
-3. Cuando quieras automatizar Facebook de nuevo: completa la App Review en
-   developers.facebook.com (verificación de negocio + política de privacidad +
-   video de demostración; Meta tarda de días a semanas en aprobar), y reactiva
-   la llamada a `upload_facebook.py` en `main.py`.
+**Correrlo**: deja esto abierto en una terminal de tu PC (requiere `git` configurado
+en el repo, para sincronizar qué ya se publicó):
 
-## TikTok (nota honesta)
+```
+python src/telegram_bot_poll.py --loop
+```
 
-La API oficial de publicación de TikTok exige registrar una app y pasar una auditoría
-(días/semanas de espera y requisitos). Opciones, de más simple a más pro:
+Antes corría como un workflow de GitHub Actions disparado cada pocos minutos por un
+cronjob externo (`telegram_bot.yml`); se retiró a favor de este bot local — si usabas
+ese cronjob en cron-job.org, bórralo o desactívalo para que no compita con el bot local.
 
-1. **Semiautomática (recomendada para empezar)**: el video del día queda en `output/`;
-   súbelo a TikTok desde el celular en 2 minutos (o desde tiktok.com). Único paso manual.
-2. **Programador externo**: conecta TikTok a Metricool o Buffer (planes gratis/baratos)
-   y programa desde ahí.
-3. **API oficial**: cuando el canal tenga tracción, registra la app en
-   developers.tiktok.com (Content Posting API) y agregamos `upload_tiktok.py`.
+**Setup de Facebook** (ya hecho, en pausa por App Review): developers.facebook.com ->
+app tipo Business -> Graph API Explorer -> Page Access Token con permisos
+`pages_manage_posts` + `pages_read_engagement` -> intercambiar por token de larga
+duración -> `FB_PAGE_ID`/`FB_PAGE_TOKEN` en `.env`.
+
+**Nota honesta sobre Facebook**: mientras la app no pase la revisión/App Review de
+Meta (verificación de negocio + política de privacidad + video de demostración; tarda
+de días a semanas), los reels publicados por API quedan técnicamente públicos pero
+Meta restringe su alcance real a solo los administradores del app/página — nadie más
+los ve, aunque digan "público". Lo confirmamos comparando un reel subido a mano (sí se
+veía para terceros) contra uno subido por API (no se veía).
+
+**Setup de TikTok** (una sola vez, ~15 min, sin auditoría gracias al Sandbox):
+1. Política de privacidad publicada con enlace público (p. ej. Google Docs ->
+   Publicar en la Web).
+2. developers.tiktok.com -> app tipo "Other" (no "Mini game") -> productos
+   "Login Kit" (Redirect URI = ese enlace) + "Content Posting API" (Direct Post
+   apagado) -> modo Sandbox -> Target Users -> agrega la cuenta de TikTok de 1DatoMas.
+3. Credenciales del **Sandbox** a `.env`: `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`,
+   `TIKTOK_REDIRECT_URI`.
+4. `python src/upload_tiktok.py --autorizar` (una vez; el token se renueva solo
+   durante 1 año).
+
+**Para que el bot local pueda descargar los shorts del día** (se renderizan en la
+nube vía `daily.yml`, no en tu PC): agrega a `.env` un `GITHUB_TOKEN` (personal access
+token con permiso "Actions: Read-only") y `GITHUB_REPOSITORY`. El artifact del video
+dura 1 día — toca el botón dentro de ese plazo o hay que re-renderizar. Si el video es
+de un render local (p. ej. uno largo producido a mano), el bot lo toma directo de
+`output/` y no necesita nada de esto.
 
 ## Mantenimiento semanal (10 min, domingo)
 
@@ -123,6 +151,21 @@ La API oficial de publicación de TikTok exige registrar una app y pasar una aud
    Publicar datos falsos mata el canal. Este es tu único trabajo real.
 
 ## Efectos visuales (Shorts y videos largos)
+
+### Lote editorial de crecimiento · octubre 2026
+
+El primer lote nuevo tiene seis Shorts y un largo alrededor de preguntas concretas,
+con fuentes científicas, diagramas propios y miniatura elegida por el editor.
+[Abrir la revisión local](reports/piloto-2026-10-16/index.html) ·
+[guiones y fuentes](reports/piloto-2026-10-16/Guiones.md) ·
+[lanzamiento y medición](reports/piloto-2026-10-16/Lanzamiento.md).
+
+Los borradores están separados en `data/pilotos/2026-10-16/`. No se han añadido a
+las colas activas ni se ha cambiado el cron externo. `src/pilot.py --render todos`
+produce sin publicar; necesita el material que prepara `src/preparar_piloto.py`
+y `Pillow` de `requirements-pilot.txt`, además de las dependencias habituales.
+Los segmentos admiten `archivo_local` dentro de `assets/` para usar material
+editorial concreto. Si ese archivo falta, el render se detiene y permite corregirlo.
 
 Todo está en `src/fx.py` (efectos) y `src/media.py` (imágenes reales):
 - **Subtítulos karaoke** (ASS): grupos de 2-3 palabras, la palabra que se dice se resalta en

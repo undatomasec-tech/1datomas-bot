@@ -1,6 +1,7 @@
-"""Envia el video generado a Telegram con un boton "Subir a Facebook".
-Guarda la descripcion en data/telegram_pending.json (keyed por id de guion)
-para que telegram_bot_poll.py sepa que caption usar cuando se presione el boton."""
+"""Envia el video generado a Telegram con botones para publicar en Facebook
+y/o TikTok. Guarda la descripcion en data/telegram_pending.json (keyed por id
+de guion) para que telegram_bot_poll.py sepa que texto usar cuando se
+presione un boton."""
 import os
 import json
 import requests
@@ -12,9 +13,11 @@ PENDING = "data/telegram_pending.json"
 
 
 def enviar_video_telegram(video_path: str, caption: str, guion_id: str):
-    keyboard = {"inline_keyboard": [[
-        {"text": "📘 Subir a Facebook", "callback_data": f"fb_{guion_id}"}
-    ]]}
+    keyboard = {"inline_keyboard": [
+        [{"text": "📘 Facebook", "callback_data": f"pub|f|{guion_id}"},
+         {"text": "🎵 TikTok", "callback_data": f"pub|t|{guion_id}"}],
+        [{"text": "✅ Publicar en las dos", "callback_data": f"pub|a|{guion_id}"}],
+    ]}
     with open(video_path, "rb") as f:
         r = requests.post(f"{API}/sendVideo", data={
             "chat_id": TELEGRAM_CHAT_ID,
@@ -24,9 +27,9 @@ def enviar_video_telegram(video_path: str, caption: str, guion_id: str):
     r.raise_for_status()
 
     pendientes = json.load(open(PENDING, encoding="utf-8")) if os.path.exists(PENDING) else {}
-    pendientes[guion_id] = {"caption": caption}
+    pendientes[guion_id] = {"caption": caption, "publicado": {}}
     json.dump(pendientes, open(PENDING, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-    print("[telegram] video enviado con boton de Facebook")
+    print("[telegram] video enviado con botones de Facebook/TikTok")
 
 
 def enviar_mensaje_telegram(texto: str):

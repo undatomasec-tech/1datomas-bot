@@ -6,6 +6,8 @@ tmp/
 __pycache__/
 tmp_long/
 data/cache_media/
+data/tokens/
 .tools/
 tmp_test_piper.py
 tmp_test_fase1/
+tmp_pub_*.mp4
