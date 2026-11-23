@@ -112,14 +112,16 @@ def _texto_tiktok(caption: str) -> str:
 
 
 # ------------------------------------------------------------------ publicadores
-def _publicar_facebook(video_path: str, caption: str):
+def _publicar_facebook(video_path: str, caption: str) -> str:
     from upload_facebook import subir_facebook_reel
-    subir_facebook_reel(video_path, caption)
+    video_id = subir_facebook_reel(video_path, caption)
+    return f"✅ Publicado en Facebook: https://www.facebook.com/reel/{video_id}"
 
 
-def _publicar_tiktok(video_path: str, caption: str):
+def _publicar_tiktok(video_path: str, caption: str) -> str:
     from upload_tiktok import subir_tiktok_borrador
     subir_tiktok_borrador(video_path, caption)
+    return "✅ Subido a TikTok (como borrador, falta abrir la app y darle publicar)"
 
 
 PUBLICAR = {"facebook": _publicar_facebook, "tiktok": _publicar_tiktok}
@@ -183,11 +185,12 @@ def procesar() -> bool:
         try:
             for red in redes:
                 try:
-                    PUBLICAR[red](video_path, info["caption"])
+                    confirmacion = PUBLICAR[red](video_path, info["caption"])
                     info["publicado"][red] = True
                     hechos.append(red)
+                    _mandar_texto(chat_id, confirmacion)
                     if red == "tiktok":
-                        _mandar_texto(chat_id, "📥 TikTok: ya esta en tus borradores. Pega este texto y publica:")
+                        _mandar_texto(chat_id, "📥 Pega este texto en el borrador y publica:")
                         _mandar_texto(chat_id, _texto_tiktok(info["caption"]))
                     print(f"[telegram] guion {guion_id} publicado en {red} por boton")
                 except Exception as e:
