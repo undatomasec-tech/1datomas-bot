@@ -2296,5 +2296,744 @@
     "estado": "publicado",
     "fecha": "2026-11-18T04:11",
     "youtube_id": "MmAM4IT-kRw"
+  },
+  {
+    "titulo": "30 MINUTOS MÁS DE DATOS CURIOSOS INCREÍBLES",
+    "miniatura_texto": "30 MIN DE DATOS CURIOSOS",
+    "miniatura_segmento": 8,
+    "hashtags": "#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "descripcion": "Otros 30 minutos seguidos de datos curiosos increíbles sobre animales, el cuerpo humano, el espacio, la ciencia, el océano, la historia y la tecnología. Sin pausas, un dato atrás de otro.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "segmentos": [
+      {
+        "texto": "El camaleón cambia de color sobre todo por su estado de ánimo y la temperatura. No es, como mucha gente cree, principalmente para camuflarse del entorno.",
+        "keyword_pexels": "chameleon color change"
+      },
+      {
+        "texto": "Las arañas pueden viajar largas distancias sin caminar nada. Sueltan un hilo de seda al viento y se dejan llevar como si fuera un paracaídas diminuto.",
+        "keyword_pexels": "spider web closeup"
+      },
+      {
+        "texto": "El oso polar tiene la piel completamente negra. Está escondida debajo de un pelaje que se ve blanco, pero que en realidad es transparente.",
+        "keyword_pexels": "polar bear closeup"
+      },
+      {
+        "texto": "Las hormigas pueden cargar objetos muchísimo más pesados que ellas. Algunas especies levantan cargas de varias veces su propio peso corporal sin esfuerzo aparente.",
+        "keyword_pexels": "ants carrying leaf"
+      },
+      {
+        "texto": "El koala duerme hasta veinte horas al día. Su dieta de hojas de eucalipto le da muy poca energía, así que ahorra todo lo que puede durmiendo.",
+        "keyword_pexels": "koala sleeping tree"
+      },
+      {
+        "texto": "Los cuervos usan herramientas para conseguir comida. Han demostrado en estudios que pueden resolver acertijos de varios pasos para alcanzar algo escondido.",
+        "keyword_pexels": "crow using tool"
+      },
+      {
+        "texto": "El pez payaso puede cambiar de sexo a lo largo de su vida. Lo hace según lo que necesite el grupo social en el que vive dentro del arrecife.",
+        "keyword_pexels": "clownfish coral reef"
+      },
+      {
+        "texto": "Las abejas le indican a otras abejas dónde están las flores. Lo hacen moviéndose en una especie de baile con un patrón específico que las demás entienden.",
+        "keyword_pexels": "bee hive closeup"
+      },
+      {
+        "texto": "El tiburón ballena es el pez más grande del mundo. Y aun así, se alimenta casi por completo de plancton diminuto, no de presas grandes.",
+        "keyword_pexels": "whale shark ocean"
+      },
+      {
+        "texto": "Los elefantes sienten vibraciones del suelo con las patas. Así logran comunicarse entre manadas que están a kilómetros de distancia una de otra.",
+        "keyword_pexels": "elephant herd walking"
+      },
+      {
+        "texto": "El koala tiene huellas dactilares casi idénticas a las de un humano. Es tan parecido que, en teoría, podrían confundir una escena si se mezclaran por error.",
+        "keyword_pexels": "koala closeup face"
+      },
+      {
+        "texto": "Ciertas ranas pueden congelarse casi por completo en invierno. Su cuerpo entra en un estado tan extremo que parecen muertas, y vuelven a la vida cuando llega la primavera.",
+        "keyword_pexels": "frog winter snow"
+      },
+      {
+        "texto": "El pulpo puede regenerar por completo un brazo que pierda. Le vuelve a crecer con todas sus funciones normales, algo que pocos animales logran así de bien.",
+        "keyword_pexels": "octopus arm closeup"
+      },
+      {
+        "texto": "Las crías de cebra memorizan el patrón de rayas de su madre. Lo hacen en los primeros días de vida, para no perderla entre el resto de la manada.",
+        "keyword_pexels": "zebra foal closeup"
+      },
+      {
+        "texto": "El canguro no puede caminar hacia atrás. La forma en que están hechas sus patas y su cola se lo impide por completo.",
+        "keyword_pexels": "kangaroo hopping outdoor"
+      },
+      {
+        "texto": "Las tortugas marinas regresan a desovar en la misma playa donde nacieron. Lo hacen años después, guiándose por mecanismos que todavía no se entienden del todo.",
+        "keyword_pexels": "sea turtle beach"
+      },
+      {
+        "texto": "El pez globo lleva uno de los venenos más potentes que se conocen. Es miles de veces más fuerte que el cianuro, aunque el animal en sí parezca inofensivo.",
+        "keyword_pexels": "pufferfish closeup ocean"
+      },
+      {
+        "texto": "Las luciérnagas producen luz mediante una reacción química. Esa luz casi no genera calor, al contrario de una bombilla normal que sí se calienta mucho.",
+        "keyword_pexels": "firefly glowing night"
+      },
+      {
+        "texto": "El oso hormiguero no tiene dientes. Usa una lengua larguísima y pegajosa para atrapar miles de insectos al día sin necesitar masticar nada.",
+        "keyword_pexels": "anteater closeup wildlife"
+      },
+      {
+        "texto": "Los delfines tienen silbidos únicos, como si fueran su propio nombre. Los usan para identificarse entre ellos dentro del grupo, incluso después de años separados.",
+        "keyword_pexels": "dolphin pod swimming"
+      },
+      {
+        "texto": "Y esto apenas empieza: lo que viene es todavía más raro.",
+        "keyword_pexels": "curious face reaction"
+      },
+      {
+        "texto": "El esmalte de tus dientes es el tejido más duro de todo tu cuerpo. Es más resistente incluso que tus propios huesos, aunque se puede desgastar con el tiempo.",
+        "keyword_pexels": "teeth closeup smile"
+      },
+      {
+        "texto": "Los recién nacidos no producen lágrimas de verdad al llorar. Tardan varias semanas en desarrollar la capacidad de producir lágrimas reales con su llanto.",
+        "keyword_pexels": "baby crying closeup"
+      },
+      {
+        "texto": "Tu cuerpo contiene suficiente hierro para fabricar un clavo pequeño. Está repartido en tu sangre y tus tejidos, cumpliendo funciones esenciales para transportar oxígeno.",
+        "keyword_pexels": "iron nail closeup"
+      },
+      {
+        "texto": "El revestimiento de tu estómago se renueva cada pocos días. Así evita que el ácido que digiere tu comida termine dañando el propio estómago por dentro.",
+        "keyword_pexels": "stomach anatomy illustration"
+      },
+      {
+        "texto": "Los humanos compartimos más del noventa por ciento del ADN con los chimpancés. La diferencia genética entre ambas especies es menor de lo que mucha gente imagina.",
+        "keyword_pexels": "chimpanzee closeup face"
+      },
+      {
+        "texto": "El ojo humano puede distinguir aproximadamente diez millones de colores distintos. Esa cifra depende de cómo trabajan juntos los distintos tipos de receptores dentro del ojo.",
+        "keyword_pexels": "human eye closeup"
+      },
+      {
+        "texto": "Tu intestino delgado mide unos seis metros de largo. Está enrollado dentro de tu abdomen, ocupando mucho menos espacio del que esa longitud sugiere.",
+        "keyword_pexels": "intestine anatomy illustration"
+      },
+      {
+        "texto": "Tu esqueleto se va reemplazando célula por célula a lo largo de los años. El proceso es tan gradual que nunca lo sientes, aunque tu hueso de hoy no sea el mismo material de hace años.",
+        "keyword_pexels": "skeleton anatomy illustration"
+      },
+      {
+        "texto": "Reírte de verdad quema una pequeña cantidad extra de calorías. Es poco comparado con hacer ejercicio, pero más que simplemente estar sentado en reposo.",
+        "keyword_pexels": "person laughing closeup"
+      },
+      {
+        "texto": "Los músculos que mueven tus ojos están entre los más activos de tu cuerpo. Se mueven miles de veces al día, incluso cuando no te das cuenta de que lo hacen.",
+        "keyword_pexels": "eye movement closeup"
+      },
+      {
+        "texto": "En tu cerebro hay más conexiones entre neuronas que estrellas en varias galaxias juntas. Esa cantidad de conexiones es parte de lo que hace tan compleja la forma en que piensas.",
+        "keyword_pexels": "brain neurons illustration"
+      },
+      {
+        "texto": "Tu piel se renueva por completo en cuestión de semanas. Vas perdiendo células muertas todo el tiempo sin notarlo, y se reemplazan por otras nuevas.",
+        "keyword_pexels": "skin texture closeup"
+      },
+      {
+        "texto": "Las cicatrices nunca vuelven a generar pelo nuevo. El tejido que se forma al cicatrizar es distinto al de la piel original que rodea la herida.",
+        "keyword_pexels": "scar skin closeup"
+      },
+      {
+        "texto": "Puedes distinguir miles de olores distintos, incluso con un resfriado leve. Lo que suele fallar en esos casos es más el sabor de la comida que el olfato en sí.",
+        "keyword_pexels": "person smelling flower"
+      },
+      {
+        "texto": "Tu corazón late alrededor de cien mil veces en un solo día. Lo hace sin que tengas que pensarlo ni una sola vez, gracias a su propio sistema eléctrico interno.",
+        "keyword_pexels": "heart anatomy illustration"
+      },
+      {
+        "texto": "Las señales eléctricas de tus nervios funcionan de forma parecida a una batería pequeña. Ese impulso eléctrico es lo que permite que tu cerebro mande órdenes a todo el cuerpo casi al instante.",
+        "keyword_pexels": "nerve cell illustration"
+      },
+      {
+        "texto": "Tu bazo guarda una reserva extra de sangre. La libera de golpe en momentos de emergencia, cuando el cuerpo necesita más oxígeno circulando rápido.",
+        "keyword_pexels": "spleen anatomy illustration"
+      },
+      {
+        "texto": "Tu cerebro sigue generando neuronas nuevas incluso en la edad adulta. Esto pasa en ciertas zonas específicas, algo que durante mucho tiempo se creyó imposible.",
+        "keyword_pexels": "brain illustration science"
+      },
+      {
+        "texto": "Contrario a lo que mucha gente cree, sí es posible estornudar con los ojos abiertos. El reflejo de cerrarlos es automático, pero no imposible de evitar en ciertos casos.",
+        "keyword_pexels": "person sneezing closeup"
+      },
+      {
+        "texto": "Y pensar que tu propio cuerpo hace todo esto sin que lo notes: La próxima vez que respires, piensa en todo lo que está pasando adentro en ese instante.",
+        "keyword_pexels": "human silhouette illustration"
+      },
+      {
+        "texto": "Ahora vamos al espacio, porque ahí las cosas se ponen todavía más extrañas.",
+        "keyword_pexels": "space stars night sky"
+      },
+      {
+        "texto": "Plutón tiene montañas hechas de hielo de agua. Con el frío extremo de ese lugar, ese hielo se comporta tan duro como la roca en la Tierra.",
+        "keyword_pexels": "pluto planet space"
+      },
+      {
+        "texto": "Un año completo en Neptuno dura ciento sesenta y cinco años terrestres. Eso significa que, desde su descubrimiento, Neptuno apenas ha completado una sola vuelta alrededor del Sol.",
+        "keyword_pexels": "neptune planet space"
+      },
+      {
+        "texto": "Nuestra galaxia choca muy lentamente con la galaxia de Andrómeda. Es una fusión que ya está en marcha, aunque tardará miles de millones de años en completarse.",
+        "keyword_pexels": "galaxy space stars"
+      },
+      {
+        "texto": "En cráteres permanentemente oscuros de la Luna hay más hielo del que se pensaba. Esas zonas nunca reciben luz solar directa, así que el hielo se conserva ahí desde hace muchísimo tiempo.",
+        "keyword_pexels": "moon crater surface"
+      },
+      {
+        "texto": "El telescopio espacial James Webb observa luz muy antigua. Esa luz salió de galaxias hace miles de millones de años, y apenas ahora nos está llegando.",
+        "keyword_pexels": "james webb telescope"
+      },
+      {
+        "texto": "Un día en la Tierra se alarga apenas unos milisegundos cada siglo. Es un frenado tan lento que no lo notamos, pero se acumula a lo largo de miles de años.",
+        "keyword_pexels": "earth rotation space"
+      },
+      {
+        "texto": "Titán, una luna de Saturno, tiene lagos y ríos en su superficie. No son de agua, sino de metano líquido, algo único entre los cuerpos conocidos del sistema solar.",
+        "keyword_pexels": "titan moon saturn"
+      },
+      {
+        "texto": "Europa, una luna de Júpiter, podría esconder un océano entero. Estaría bajo su corteza de hielo, protegido de la radiación y el frío extremo de la superficie.",
+        "keyword_pexels": "europa moon jupiter"
+      },
+      {
+        "texto": "Las estrellas fugaces no son estrellas de verdad. Son granos diminutos de polvo espacial quemándose al entrar en la atmósfera terrestre a gran velocidad.",
+        "keyword_pexels": "shooting star night sky"
+      },
+      {
+        "texto": "El Sol concentra más del noventa y nueve por ciento de toda la masa del sistema solar. Todos los planetas, lunas y asteroides juntos apenas representan una fracción mínima de esa masa total.",
+        "keyword_pexels": "sun solar space"
+      },
+      {
+        "texto": "Marte tuvo ríos y lagos de agua líquida corriendo por su superficie. Eso ocurrió hace miles de millones de años, cuando el planeta era muy distinto al desierto rojo de hoy.",
+        "keyword_pexels": "mars planet surface"
+      },
+      {
+        "texto": "La gravedad en la Luna es apenas una sexta parte de la terrestre. Por eso los astronautas podían dar esos saltos tan grandes caminando por su superficie.",
+        "keyword_pexels": "astronaut moon surface"
+      },
+      {
+        "texto": "En el fondo del océano Pacífico hay una zona especial. Ahí se dejan caer deliberadamente satélites y naves fuera de servicio al final de su vida útil.",
+        "keyword_pexels": "ocean satellite debris"
+      },
+      {
+        "texto": "Algunas estrellas de neutrones giran sobre sí mismas cientos de veces por segundo. Se llaman púlsares, y su velocidad de rotación es difícil de imaginar para algo tan masivo.",
+        "keyword_pexels": "neutron star space illustration"
+      },
+      {
+        "texto": "El cinturón de asteroides entre Marte y Júpiter tiene mucha menos masa de la que parece. Las ilustraciones suelen mostrarlo mucho más denso de lo que realmente es en el espacio real.",
+        "keyword_pexels": "asteroid belt space"
+      },
+      {
+        "texto": "La Estación Espacial Internacional viaja a unos veintiocho mil kilómetros por hora. A esa velocidad, le da la vuelta completa a la Tierra en poco más de hora y media.",
+        "keyword_pexels": "international space station"
+      },
+      {
+        "texto": "El universo observable tiene un diámetro de unos noventa y tres mil millones de años luz. Es la parte del universo que podemos estudiar; el universo completo podría ser mucho más grande.",
+        "keyword_pexels": "universe galaxies space"
+      },
+      {
+        "texto": "Algunas galaxias se alejan de nosotros más rápido que la velocidad de la luz. Esto pasa por la expansión del espacio mismo, no porque esas galaxias se muevan tan rápido por sí solas.",
+        "keyword_pexels": "deep space galaxies"
+      },
+      {
+        "texto": "Un cometa puede desarrollar dos colas distintas al acercarse al Sol. Una está hecha de polvo y otra de gas ionizado, y cada una apunta en una dirección ligeramente distinta.",
+        "keyword_pexels": "comet space tail"
+      },
+      {
+        "texto": "Los anillos de Urano son casi verticales. Esto pasa porque el planeta entero gira recostado de lado, a diferencia del resto del sistema solar.",
+        "keyword_pexels": "uranus planet rings"
+      },
+      {
+        "texto": "Volvamos a la Tierra, porque la ciencia de aquí abajo también tiene sorpresas.",
+        "keyword_pexels": "earth planet view space"
+      },
+      {
+        "texto": "En gravedad cero, el fuego se comporta distinto. Las llamas se vuelven casi esféricas, en vez de alargarse hacia arriba como en la Tierra.",
+        "keyword_pexels": "fire flame closeup"
+      },
+      {
+        "texto": "Hay más bacterias en una sola cucharadita de tierra que seres humanos en todo el planeta. Esa cantidad enorme de microorganismos es parte clave de cómo se mantiene fértil el suelo.",
+        "keyword_pexels": "soil microscope illustration"
+      },
+      {
+        "texto": "El bambú es una de las plantas de crecimiento más rápido del mundo. Algunas especies pueden crecer casi un metro completo en un solo día bajo condiciones ideales.",
+        "keyword_pexels": "bamboo forest growing"
+      },
+      {
+        "texto": "Un rayo puede crear vidrio natural al caer sobre la arena. El calor extremo del impacto derrite la arena al instante y la convierte en una estructura de vidrio.",
+        "keyword_pexels": "lightning sand desert"
+      },
+      {
+        "texto": "El hielo flota porque es menos denso que el agua líquida. Es un comportamiento poco común entre sólidos y líquidos de una misma sustancia en la naturaleza.",
+        "keyword_pexels": "ice floating water"
+      },
+      {
+        "texto": "Durante una erupción, un volcán puede generar sus propios relámpagos. Ocurren dentro de la nube de ceniza, por la fricción de las partículas que salen expulsadas.",
+        "keyword_pexels": "volcano eruption lightning"
+      },
+      {
+        "texto": "Las auroras boreales aparecen por partículas que vienen del Sol. Esas partículas chocan con la atmósfera terrestre y producen esos colores que se ven en el cielo.",
+        "keyword_pexels": "aurora borealis sky"
+      },
+      {
+        "texto": "El oro es un metal extremadamente maleable. Se puede estirar en láminas tan delgadas que llegan a verse casi transparentes a la luz.",
+        "keyword_pexels": "gold leaf closeup"
+      },
+      {
+        "texto": "Algunas plantas carnívoras pueden distinguir cuántas veces las toca un insecto. Solo se cierran sobre él después de cierto número de toques, para no gastar energía en falsas alarmas.",
+        "keyword_pexels": "venus flytrap closeup"
+      },
+      {
+        "texto": "El desierto de Atacama es uno de los lugares más secos del planeta. Hay zonas ahí sin lluvia registrada en varias décadas seguidas.",
+        "keyword_pexels": "atacama desert landscape"
+      },
+      {
+        "texto": "La mayoría de las rocas nuevas de la corteza terrestre se forman bajo el agua. Se originan en volcanes submarinos, lejos de cualquier vista directa desde la superficie.",
+        "keyword_pexels": "underwater volcano rock"
+      },
+      {
+        "texto": "La miel de distintas flores puede tener colores naturales muy distintos entre sí. El color depende directamente del tipo de flor de la que las abejas sacaron el néctar.",
+        "keyword_pexels": "honey jars colors"
+      },
+      {
+        "texto": "Escuchas el trueno después de ver el rayo. Pasa porque la luz viaja mucho más rápido que el sonido, aunque ambos salgan del mismo lugar al mismo tiempo.",
+        "keyword_pexels": "lightning storm thunder"
+      },
+      {
+        "texto": "El permafrost de Siberia conserva restos de animales de la edad de hielo. Algunos aparecen casi intactos bajo el suelo congelado, después de miles de años enterrados ahí.",
+        "keyword_pexels": "siberia frozen landscape"
+      },
+      {
+        "texto": "El campo magnético de la Tierra nos protege de la radiación solar. Sin ese escudo invisible, la vida en la superficie sería mucho más difícil de lo que es hoy.",
+        "keyword_pexels": "earth magnetic field illustration"
+      },
+      {
+        "texto": "Existen hongos capaces de alterar el comportamiento de ciertos insectos. Los controlan desde adentro hasta llevarlos a lugares que favorecen la propagación del propio hongo.",
+        "keyword_pexels": "fungus insect closeup"
+      },
+      {
+        "texto": "El salar de Uyuni se convierte en el espejo natural más grande del mundo. Basta una fina capa de agua sobre la sal para que refleje el cielo casi a la perfección.",
+        "keyword_pexels": "salt flat mirror landscape"
+      },
+      {
+        "texto": "Una gota de lluvia no cae con forma de lágrima. En realidad tiene una forma más parecida a la de un panecillo achatado mientras cae por el aire.",
+        "keyword_pexels": "raindrop closeup macro"
+      },
+      {
+        "texto": "Las placas de la corteza terrestre se mueven apenas unos centímetros al año. Es un ritmo similar al que crecen tus propias uñas, aunque el efecto acumulado sea enorme con el tiempo.",
+        "keyword_pexels": "tectonic plates illustration"
+      },
+      {
+        "texto": "Y pensar que todo esto pasa bajo tus pies sin que lo notes: La próxima vez que camines afuera, recuerda todo lo que ocurre bajo la superficie en silencio.",
+        "keyword_pexels": "earth landscape nature"
+      },
+      {
+        "texto": "Para seguir, una selección de datos del fondo del océano que pocos conocen.",
+        "keyword_pexels": "ocean waves underwater"
+      },
+      {
+        "texto": "El mar Muerto tiene tanta sal disuelta que es casi imposible hundirse en él. La densidad del agua es tan alta que el cuerpo flota sin ningún esfuerzo extra.",
+        "keyword_pexels": "dead sea floating"
+      },
+      {
+        "texto": "Las olas más grandes jamás registradas por instrumentos superaron los treinta metros de altura. Son olas gigantes, medidas en mar abierto durante tormentas extremas, no cerca de ninguna costa.",
+        "keyword_pexels": "ocean big wave"
+      },
+      {
+        "texto": "Dentro del océano existen ríos y lagos submarinos. Se forman por agua mucho más densa y salada que el resto, visible como una capa distinta bajo el agua.",
+        "keyword_pexels": "underwater brine pool"
+      },
+      {
+        "texto": "El pez murciélago de labios rojos casi no nada. Camina por el fondo marino usando sus aletas como si fueran patas pequeñas.",
+        "keyword_pexels": "red lipped batfish"
+      },
+      {
+        "texto": "Las ballenas jorobadas cantan canciones que van cambiando con los años. Esas melodías se transmiten entre distintas poblaciones de ballenas a lo largo del tiempo.",
+        "keyword_pexels": "humpback whale ocean"
+      },
+      {
+        "texto": "El estrecho de Gibraltar conecta dos grandes cuerpos de agua. Une el océano Atlántico con el mar Mediterráneo por un paso de apenas unos catorce kilómetros de ancho.",
+        "keyword_pexels": "ocean strait coastline"
+      },
+      {
+        "texto": "Los cangrejos ermitaños pasan toda su vida cambiando de casa. Usan caparazones prestados de otros animales, mudándose a uno más grande a medida que crecen.",
+        "keyword_pexels": "hermit crab shell"
+      },
+      {
+        "texto": "En el fondo del océano hay fuentes hidrotermales. Ahí viven ecosistemas enteros sin necesitar luz solar, usando el calor y los minerales como fuente de energía.",
+        "keyword_pexels": "hydrothermal vent ocean"
+      },
+      {
+        "texto": "Las tortugas marinas pueden contener la respiración por horas. Lo hacen mientras duermen bajo el agua, bajando su ritmo metabólico para aguantar sin salir a respirar.",
+        "keyword_pexels": "sea turtle sleeping ocean"
+      },
+      {
+        "texto": "El agua del océano contiene oro disuelto. Está en cantidades mínimas, repartido por todo el planeta, demasiado disperso para poder recolectarlo de forma rentable.",
+        "keyword_pexels": "ocean water sparkle"
+      },
+      {
+        "texto": "Las mareas suben y bajan principalmente por la Luna. Su atracción gravitacional sobre los océanos es lo que genera ese movimiento constante del agua.",
+        "keyword_pexels": "ocean tide beach"
+      },
+      {
+        "texto": "El calamar vampiro no es ni calamar ni pulpo. Es un linaje aparte que casi no ha cambiado en millones de años de evolución.",
+        "keyword_pexels": "vampire squid deep sea"
+      },
+      {
+        "texto": "Los arrecifes de coral ocupan menos del uno por ciento del fondo oceánico. Aun así, sostienen una parte enorme de toda la vida marina conocida.",
+        "keyword_pexels": "coral reef colorful"
+      },
+      {
+        "texto": "El pez remo puede medir varios metros de largo. Vive en aguas profundas y rara vez se le ve cerca de la superficie del mar.",
+        "keyword_pexels": "oarfish deep ocean"
+      },
+      {
+        "texto": "Las corrientes marinas ayudan a regular el clima de continentes enteros. Mueven enormes cantidades de calor de una parte del planeta a otra sin que lo notemos.",
+        "keyword_pexels": "ocean current map"
+      },
+      {
+        "texto": "Se calcula que hay más historia humana hundida en el mar que en todos los museos juntos. Miles de naufragios a lo largo de los siglos guardan objetos que nunca se han recuperado.",
+        "keyword_pexels": "shipwreck ocean floor"
+      },
+      {
+        "texto": "El plancton microscópico produce una gran parte del oxígeno que respiramos. Aunque no se vea a simple vista, cumple un papel enorme en el equilibrio de todo el planeta.",
+        "keyword_pexels": "plankton microscope ocean"
+      },
+      {
+        "texto": "Las anguilas eléctricas pueden generar descargas de varios cientos de voltios. Las usan tanto para cazar a sus presas como para defenderse de posibles depredadores.",
+        "keyword_pexels": "electric eel closeup"
+      },
+      {
+        "texto": "El océano Antártico rodea un continente entero. No tiene interrupciones de tierra firme a su alrededor, algo único entre los océanos del planeta.",
+        "keyword_pexels": "antarctica ocean ice"
+      },
+      {
+        "texto": "Las estrellas de mar no tienen un cerebro centralizado. Aun así, logran moverse y reaccionar de forma coordinada gracias a un sistema nervioso repartido por todo su cuerpo.",
+        "keyword_pexels": "starfish ocean floor"
+      },
+      {
+        "texto": "Y todavía quedan historias de la humanidad que pocos conocen.",
+        "keyword_pexels": "history vintage archive"
+      },
+      {
+        "texto": "Los antiguos egipcios usaban almohadas talladas en piedra. Eran duras en vez de suaves, pensadas para mantener fresco el cuello durante la noche en el calor del desierto.",
+        "keyword_pexels": "ancient egypt artifact"
+      },
+      {
+        "texto": "El tratado de paz documentado más antiguo que se conoce tiene más de tres mil años. Se firmó entre egipcios e hititas, y hoy se conserva una copia en piedra.",
+        "keyword_pexels": "ancient egypt tablet"
+      },
+      {
+        "texto": "La Biblioteca de Alejandría llegó a reunir cientos de miles de textos antiguos. Era considerada uno de los mayores centros de conocimiento de todo el mundo antiguo en su época.",
+        "keyword_pexels": "ancient library books"
+      },
+      {
+        "texto": "Evidencia arqueológica sugiere que los vikingos llegaron a América del Norte siglos antes que Colón. Se han encontrado restos de asentamientos vikingos en lo que hoy es Canadá.",
+        "keyword_pexels": "viking ship vintage"
+      },
+      {
+        "texto": "El ajedrez se originó en la India hace más de mil años. En ese entonces se jugaba bajo un nombre distinto al que usamos hoy en día.",
+        "keyword_pexels": "chess board vintage"
+      },
+      {
+        "texto": "Durante la peste negra, algunas ciudades europeas perdieron más de la mitad de su población. Fue una de las pandemias más devastadoras documentadas en toda la historia humana.",
+        "keyword_pexels": "medieval city vintage"
+      },
+      {
+        "texto": "Los romanos construyeron carreteras extremadamente sólidas. Algunas de esas rutas antiguas todavía sirven hoy como base para calles y caminos modernos.",
+        "keyword_pexels": "ancient roman road"
+      },
+      {
+        "texto": "La máquina Enigma, usada por Alemania en la Segunda Guerra Mundial, fue descifrada por los Aliados. Un equipo liderado por el matemático Alan Turing logró romper su código secreto.",
+        "keyword_pexels": "vintage enigma machine"
+      },
+      {
+        "texto": "El Taj Mahal se construyó como un mausoleo. Fue hecho en honor a una esposa fallecida, como un gesto de amor que se volvió monumento histórico.",
+        "keyword_pexels": "taj mahal india"
+      },
+      {
+        "texto": "En la antigua Roma, el color púrpura estaba reservado casi solo para emperadores. Era tan caro de producir que casi nadie más podía permitirse usarlo en su ropa.",
+        "keyword_pexels": "ancient rome purple"
+      },
+      {
+        "texto": "La Revolución Industrial cambió radicalmente la velocidad de vida de las personas. Todo ese cambio ocurrió en apenas un par de generaciones, algo muy rápido para la época.",
+        "keyword_pexels": "industrial revolution vintage"
+      },
+      {
+        "texto": "El primer zoológico público abierto al mundo se inauguró en Viena. Ocurrió en el siglo dieciocho, mucho antes de que este tipo de lugares se volvieran comunes.",
+        "keyword_pexels": "vintage zoo illustration"
+      },
+      {
+        "texto": "Los navegantes antiguos usaban las estrellas para orientarse en el mar. Lograban una precisión sorprendente sin tener ningún instrumento moderno de navegación.",
+        "keyword_pexels": "stars night navigation"
+      },
+      {
+        "texto": "El Coliseo romano podía llenarse y vaciarse de miles de espectadores. Lo hacía en cuestión de minutos, gracias a un sistema de entradas y pasillos muy bien pensado.",
+        "keyword_pexels": "colosseum rome ancient"
+      },
+      {
+        "texto": "La escritura cuneiforme es uno de los sistemas de escritura más antiguos conocidos. Tiene miles de años de antigüedad y se hacía presionando símbolos sobre tablillas de arcilla.",
+        "keyword_pexels": "cuneiform tablet ancient"
+      },
+      {
+        "texto": "Durante siglos, el chocolate se consumió solo como una bebida amarga. No era el dulce que conocemos hoy, sino una preparación líquida y sin azúcar.",
+        "keyword_pexels": "vintage chocolate cacao"
+      },
+      {
+        "texto": "El Imperio Mongol llegó a ser el territorio continuo más grande jamás gobernado por un solo poder. Se extendía por buena parte de Asia y Europa oriental en su momento de mayor tamaño.",
+        "keyword_pexels": "mongol empire vintage"
+      },
+      {
+        "texto": "La historia de la Torre de Babel es un relato antiguo, no un hecho documentado. Aun así, inspiró expresiones que seguimos usando hoy para hablar de confusión de idiomas.",
+        "keyword_pexels": "ancient tower illustration"
+      },
+      {
+        "texto": "Los primeros Juegos Olímpicos documentados se celebraron en Grecia. Ocurrieron hace más de dos mil setecientos años, dando inicio a una tradición que sigue hasta hoy.",
+        "keyword_pexels": "ancient greece olympics"
+      },
+      {
+        "texto": "El papel, tal como lo conocemos, se inventó en China. Eso pasó hace casi dos mil años, mucho antes de que la técnica llegara a Europa.",
+        "keyword_pexels": "ancient paper vintage"
+      },
+      {
+        "texto": "Para terminar, algo de tecnología que probablemente usas todos los días sin saber su origen.",
+        "keyword_pexels": "technology innovation closeup"
+      },
+      {
+        "texto": "La idea de un robot programable es mucho más antigua de lo que parece. Existen diseños conceptuales desde la antigüedad helenística, miles de años antes de la tecnología moderna.",
+        "keyword_pexels": "ancient gears mechanism"
+      },
+      {
+        "texto": "Internet empezó como un proyecto militar y académico. Nació en los años sesenta, mucho antes de convertirse en algo comercial y de uso diario.",
+        "keyword_pexels": "vintage computer network"
+      },
+      {
+        "texto": "Los primeros buscadores de internet apenas indexaban una fracción mínima de las páginas existentes. La web creció tan rápido que ningún buscador lograba cubrirla por completo.",
+        "keyword_pexels": "vintage computer screen"
+      },
+      {
+        "texto": "Los primeros discos duros pesaban varias toneladas. Y aun así, almacenaban mucha menos información que una memoria USB actual del tamaño de un dedo.",
+        "keyword_pexels": "vintage hard drive"
+      },
+      {
+        "texto": "El primer virus informático se creó como un experimento. No tenía intención real de causar daño, a diferencia de muchos virus actuales.",
+        "keyword_pexels": "computer code screen"
+      },
+      {
+        "texto": "Las impresoras 3D construyen objetos capa por capa. Parten de un diseño hecho en computadora y lo convierten en un objeto físico real.",
+        "keyword_pexels": "3d printer closeup"
+      },
+      {
+        "texto": "Los chips de las computadoras modernas contienen miles de millones de transistores diminutos. Cada uno es tan pequeño que no se puede ver sin un microscopio especializado.",
+        "keyword_pexels": "computer chip closeup"
+      },
+      {
+        "texto": "La fibra óptica transmite información usando pulsos de luz. Lo hace en vez de electricidad por un cable normal, permitiendo velocidades mucho más altas.",
+        "keyword_pexels": "fiber optic cable"
+      },
+      {
+        "texto": "El primer control remoto de televisión estaba conectado por un cable. No era inalámbrico como los actuales, así que limitaba bastante dónde podías sentarte para usarlo.",
+        "keyword_pexels": "vintage tv remote"
+      },
+      {
+        "texto": "Los códigos de barras se diseñaron pensando en supermercados. Fue mucho antes de que se volvieran algo tan común en casi cualquier producto que compramos.",
+        "keyword_pexels": "barcode scanner product"
+      },
+      {
+        "texto": "La inteligencia artificial actual se basa en redes que imitan las neuronas. Lo hacen de forma simplificada, inspirándose en cómo funciona el cerebro humano a su manera.",
+        "keyword_pexels": "artificial intelligence illustration"
+      },
+      {
+        "texto": "El primer disquete comercial guardaba una cantidad mínima de información. Era muchísimo menos de lo que cabe hoy en un solo celular moderno.",
+        "keyword_pexels": "vintage floppy disk"
+      },
+      {
+        "texto": "Las tarjetas con banda magnética reemplazaron sistemas mucho más lentos. Antes, verificar un pago implicaba procesos manuales que tardaban bastante más tiempo.",
+        "keyword_pexels": "credit card closeup"
+      },
+      {
+        "texto": "El láser se inventó antes de tener una aplicación práctica clara. Durante un tiempo fue, literalmente, una solución buscando un problema que resolver.",
+        "keyword_pexels": "laser light beam"
+      },
+      {
+        "texto": "Los satélites de comunicación permiten que una llamada cruce medio planeta. Lo hacen en una fracción de segundo, algo que hace apenas un siglo era impensable.",
+        "keyword_pexels": "satellite communication space"
+      },
+      {
+        "texto": "Y pensar que toda esta tecnología empezó con ideas que parecían imposibles. La próxima vez que uses tu celular, piensa en todo lo que tuvo que inventarse antes para que exista.",
+        "keyword_pexels": "technology future closeup"
+      },
+      {
+        "texto": "Y antes de terminar, unas últimas curiosidades que casi nadie conoce.",
+        "keyword_pexels": "curious wonder reaction"
+      },
+      {
+        "texto": "El papel de los billetes no está hecho de papel normal. Es una mezcla especial de fibras mucho más resistente, pensada para durar y no romperse fácil.",
+        "keyword_pexels": "money bills closeup"
+      },
+      {
+        "texto": "En varios idiomas, los días de la semana llevan el nombre de un dios o un cuerpo celeste. Esa costumbre viene de culturas antiguas que asociaban cada día con una divinidad distinta.",
+        "keyword_pexels": "calendar days closeup"
+      },
+      {
+        "texto": "En encuestas alrededor del mundo, el azul suele ser el color favorito más mencionado. Aparece consistentemente arriba en listas de distintos países y culturas.",
+        "keyword_pexels": "blue color palette"
+      },
+      {
+        "texto": "La Mona Lisa es bastante más pequeña en persona de lo que la mayoría espera. Mucha gente se sorprende la primera vez que la ve de cerca en el museo.",
+        "keyword_pexels": "mona lisa painting museum"
+      },
+      {
+        "texto": "Las abejas necesitan visitar millones de flores distintas. Todo ese trabajo es solo para producir apenas un kilo de miel al final.",
+        "keyword_pexels": "bee flower pollinating"
+      },
+      {
+        "texto": "El primer emoji simple de texto nació casi por accidente. Un arreglo de dos puntos y un paréntesis se propuso como broma en un mensaje de los años ochenta.",
+        "keyword_pexels": "vintage computer message"
+      },
+      {
+        "texto": "Los espejos reflejan casi toda la luz que reciben. Por eso se ven tan brillantes comparados con cualquier otra superficie normal a su alrededor.",
+        "keyword_pexels": "mirror reflection closeup"
+      },
+      {
+        "texto": "El cielo cambia de azul a naranja al atardecer. Pasa por cómo se dispersa la luz del sol al cruzar una capa más gruesa de atmósfera.",
+        "keyword_pexels": "sunset sky colors"
+      },
+      {
+        "texto": "Un arcoíris completo en realidad es un círculo entero. Desde el suelo solo alcanzamos a ver la mitad de arriba, nunca el círculo completo.",
+        "keyword_pexels": "rainbow sky nature"
+      },
+      {
+        "texto": "En la cima de montañas muy altas el clima puede ser drásticamente distinto al de su base. Pasa aunque estén a pocos kilómetros de distancia una zona de la otra.",
+        "keyword_pexels": "mountain peak snow"
+      },
+      {
+        "texto": "El primer parque temático moderno abrió hace apenas unas décadas. Cambió por completo la forma en que se piensa la industria del entretenimiento familiar.",
+        "keyword_pexels": "amusement park lights"
+      },
+      {
+        "texto": "Las huellas de tus pies son tan únicas como las de tus dedos. Ningún otro ser humano en el mundo tiene exactamente el mismo patrón que el tuyo.",
+        "keyword_pexels": "footprint sand closeup"
+      },
+      {
+        "texto": "En el desierto puede haber noches heladas aunque los días sean extremadamente calurosos. Pasa por la falta de humedad en el aire, que normalmente ayuda a retener el calor acumulado.",
+        "keyword_pexels": "desert night sky"
+      },
+      {
+        "texto": "Los relojes de arena antiguos se calibraban completamente a mano. Su precisión podía variar bastante entre un reloj y otro, a diferencia de los relojes modernos.",
+        "keyword_pexels": "hourglass sand vintage"
+      },
+      {
+        "texto": "Un bloque más antes de llegar a los datos del cierre.",
+        "keyword_pexels": "curious reaction surprised"
+      },
+      {
+        "texto": "Tu sentido del olfato está directamente conectado con tus recuerdos más antiguos. Por eso un olor específico puede traerte de golpe un recuerdo de hace muchos años.",
+        "keyword_pexels": "person smelling memory"
+      },
+      {
+        "texto": "El cuerpo humano puede sobrevivir semanas sin comer, pero solo días sin agua. La deshidratación afecta al cuerpo mucho más rápido que la falta total de alimento.",
+        "keyword_pexels": "water glass closeup"
+      },
+      {
+        "texto": "Bostezar ayuda a enfriar el cerebro, según algunas investigaciones. Al abrir tanto la boca, entra más aire fresco que ayuda a regular la temperatura interna de la cabeza.",
+        "keyword_pexels": "person yawning closeup"
+      },
+      {
+        "texto": "La Luna siempre muestra la misma cara hacia la Tierra. Esto pasa porque su rotación está sincronizada exactamente con el tiempo que tarda en orbitarnos.",
+        "keyword_pexels": "moon surface closeup"
+      },
+      {
+        "texto": "Un cuerpo humano adulto contiene suficiente carbono para varios lápices de grafito. Es uno de los elementos más abundantes dentro de los tejidos de tu propio cuerpo.",
+        "keyword_pexels": "pencil graphite closeup"
+      },
+      {
+        "texto": "Las estrellas que ves de noche en realidad muestran cómo se veían hace años o siglos. Su luz tarda tanto en llegar hasta nosotros que vemos el pasado de cada estrella, no su presente.",
+        "keyword_pexels": "stars night sky"
+      },
+      {
+        "texto": "Tu cuerpo libera sustancias que generan bienestar cuando haces ejercicio. Es parte de la razón por la que moverte seguido puede mejorar tu ánimo general.",
+        "keyword_pexels": "person exercising outdoor"
+      },
+      {
+        "texto": "El agua pura, sin ningún mineral disuelto, en realidad no conduce bien la electricidad. Lo que normalmente conduce la corriente son las sales y minerales que trae disueltos el agua común.",
+        "keyword_pexels": "water droplet closeup"
+      },
+      {
+        "texto": "Marte tiene las tormentas de polvo más grandes de todo el sistema solar. Algunas llegan a cubrir el planeta entero durante semanas seguidas.",
+        "keyword_pexels": "mars dust storm"
+      },
+      {
+        "texto": "Tu cerebro usa más energía resolviendo problemas nuevos que repitiendo tareas que ya domina. Por eso aprender algo distinto puede cansarte más mentalmente que hacer tu rutina de siempre.",
+        "keyword_pexels": "brain thinking illustration"
+      },
+      {
+        "texto": "Y pensar que el cuerpo y el espacio guardan tantos secretos parecidos: Entre lo más pequeño y lo más grande, siempre hay algo nuevo por entender.",
+        "keyword_pexels": "space brain illustration"
+      },
+      {
+        "texto": "El armadillo puede caminar bajo el agua, en el fondo de ríos poco profundos. Su cuerpo denso le permite hundirse y caminar por el lecho en vez de nadar.",
+        "keyword_pexels": "armadillo walking river"
+      },
+      {
+        "texto": "El pez arquero derriba insectos con un chorro de agua certero. Escupe con tanta precisión que puede acertarle a una presa parada a buena distancia sobre el agua.",
+        "keyword_pexels": "archerfish shooting water"
+      },
+      {
+        "texto": "Las nubes pueden pesar muchísimo aunque floten en el cielo. El agua condensada dentro de una tormenta grande puede pesar tanto como varios aviones juntos.",
+        "keyword_pexels": "storm clouds heavy sky"
+      },
+      {
+        "texto": "El buitre tiene un sistema digestivo tan fuerte que mata bacterias peligrosas. Puede comer carne en descomposición sin enfermarse, algo que mataría a la mayoría de los animales.",
+        "keyword_pexels": "vulture closeup wildlife"
+      },
+      {
+        "texto": "Las plantas de bambú florecen casi todas a la vez después de décadas. Algunas especies florecen una sola vez cada varias décadas, y luego mueren tras liberar sus semillas.",
+        "keyword_pexels": "bamboo flower rare"
+      },
+      {
+        "texto": "El pez cofre expulsa una toxina cuando se siente amenazado dentro de su propio tanque. Esa sustancia puede incluso afectarlo a él mismo si no hay suficiente agua para diluirla.",
+        "keyword_pexels": "boxfish aquarium closeup"
+      },
+      {
+        "texto": "Las hormigas cortadoras de hojas cultivan su propio alimento bajo tierra. Usan las hojas que cortan para cultivar un hongo especial del que después se alimentan.",
+        "keyword_pexels": "leafcutter ants trail"
+      },
+      {
+        "texto": "El glaciar más grande del mundo está en la Antártida y se mueve todo el tiempo. Aunque parezca inmóvil, el hielo fluye lentamente como si fuera un río congelado.",
+        "keyword_pexels": "antarctica glacier ice"
+      },
+      {
+        "texto": "Las semillas de algunas plantas pueden sobrevivir miles de años antes de germinar. Se han hecho crecer semillas antiguas encontradas en excavaciones arqueológicas, mucho después de ser enterradas.",
+        "keyword_pexels": "ancient seed sprout"
+      },
+      {
+        "texto": "El pulpo tiene neuronas repartidas por todo su cuerpo, no solo en la cabeza. Buena parte de ellas están en sus propios brazos, que pueden reaccionar casi de forma independiente.",
+        "keyword_pexels": "octopus arms closeup"
+      },
+      {
+        "texto": "Las ballenas grises hacen una de las migraciones más largas entre los mamíferos. Recorren miles de kilómetros cada año entre sus zonas de alimentación y de reproducción.",
+        "keyword_pexels": "gray whale migration ocean"
+      },
+      {
+        "texto": "El sonido de un volcán en erupción puede escucharse a cientos de kilómetros de distancia. Algunas erupciones históricas se oyeron en lugares sorprendentemente lejos del lugar exacto del estallido.",
+        "keyword_pexels": "volcano eruption sound"
+      },
+      {
+        "texto": "Y con esto cerramos otros treinta minutos de datos curiosos. Gracias por quedarte hasta el final, siempre hay un dato más, nos vemos en el próximo video.",
+        "keyword_pexels": "sunset nature closeup"
+      }
+    ],
+    "id": "L019",
+    "estado": "pendiente"
   }
 ]
