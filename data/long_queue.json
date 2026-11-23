@@ -3037,5 +3037,768 @@
     "estado": "publicado",
     "fecha": "2026-11-22T21:22",
     "youtube_id": "iJHEtm85y2Q"
+  },
+  {
+    "id": "L020",
+    "titulo": "30 MINUTOS DE DATOS QUE TE VAN A SORPRENDER",
+    "miniatura_texto": "30 MIN DE DATOS CURIOSOS",
+    "miniatura_segmento": 8,
+    "hashtags": "#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "descripcion": "30 minutos seguidos de datos curiosos sobre animales, el cuerpo humano, el espacio, la ciencia, el océano, la historia y la tecnología. Datos nuevos, reales y directos, uno detrás de otro, sin pausas.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "estado": "pendiente",
+    "segmentos": [
+      {
+        "texto": "El loro gris africano puede aprender a usar palabras con sentido en el contexto correcto, no solo repetirlas al azar.",
+        "keyword_pexels": "african grey parrot closeup"
+      },
+      {
+        "texto": "La libélula puede mover cada una de sus cuatro alas de forma independiente, lo que le permite volar hacia los costados y quedarse suspendida en el aire.",
+        "keyword_pexels": "dragonfly flying macro"
+      },
+      {
+        "texto": "El oso hormiguero gigante puede sacar la lengua más de cuarenta centímetros en una sola pasada para atrapar insectos.",
+        "keyword_pexels": "anteater tongue closeup"
+      },
+      {
+        "texto": "Las ranas arborícolas de cristal tienen la piel tan transparente que se pueden ver sus órganos internos y hasta los huevos dentro de su cuerpo.",
+        "keyword_pexels": "glass frog transparent macro"
+      },
+      {
+        "texto": "El escarabajo pelotero se guía por la Vía Láctea para caminar en línea recta durante la noche.",
+        "keyword_pexels": "dung beetle night"
+      },
+      {
+        "texto": "El pulpo dumbo vive a miles de metros de profundidad y nada moviendo dos aletas que parecen orejas.",
+        "keyword_pexels": "deep sea octopus"
+      },
+      {
+        "texto": "Las arañas saltarinas pueden calcular la distancia de un salto casi como si tuvieran visión en tres dimensiones.",
+        "keyword_pexels": "jumping spider macro"
+      },
+      {
+        "texto": "El tiburón martillo tiene los ojos tan separados que puede ver trescientos sesenta grados a su alrededor, incluso arriba y abajo al mismo tiempo.",
+        "keyword_pexels": "hammerhead shark closeup"
+      },
+      {
+        "texto": "El ñandú, pariente del avestruz en Sudamérica, puede criar solo a todas las crías de varias hembras distintas en un mismo nido.",
+        "keyword_pexels": "rhea bird south america"
+      },
+      {
+        "texto": "Las medusas no tienen cerebro, corazón ni huesos, y aun así existen desde antes que los dinosaurios.",
+        "keyword_pexels": "jellyfish floating ocean"
+      },
+      {
+        "texto": "El pez payaso sobrevive dentro de los tentáculos venenosos de la anémona gracias a una capa de moco especial que lo protege de las picaduras.",
+        "keyword_pexels": "clownfish anemone macro"
+      },
+      {
+        "texto": "El pájaro carpintero golpea la madera miles de veces al día sin lastimarse el cerebro gracias a una estructura especial de hueso esponjoso alrededor del cráneo.",
+        "keyword_pexels": "woodpecker pecking tree"
+      },
+      {
+        "texto": "El oso grizzly puede detectar el olor de comida a varios kilómetros de distancia gracias a un olfato mucho más sensible que el de un perro.",
+        "keyword_pexels": "grizzly bear closeup"
+      },
+      {
+        "texto": "Las abejas melíferas pueden morir después de picar una sola vez, porque su aguijón queda enganchado y arrancan parte de su propio cuerpo al salir volando.",
+        "keyword_pexels": "honeybee sting macro"
+      },
+      {
+        "texto": "El calamar común puede cambiar de color y textura de piel en fracciones de segundo gracias a células especiales llamadas cromatóforos.",
+        "keyword_pexels": "squid color change"
+      },
+      {
+        "texto": "El tiburón blanco puede detectar una sola gota de sangre diluida en una piscina olímpica de agua.",
+        "keyword_pexels": "great white shark closeup"
+      },
+      {
+        "texto": "El panda rojo no está emparentado con el panda gigante, pese al nombre parecido: pertenece a una familia completamente distinta.",
+        "keyword_pexels": "red panda closeup"
+      },
+      {
+        "texto": "El cachalote tiene el cerebro más grande conocido entre todos los animales del planeta, incluso más grande que el de la ballena azul.",
+        "keyword_pexels": "sperm whale ocean"
+      },
+      {
+        "texto": "Las jirafas solo necesitan dormir unas pocas horas al día, y muchas veces lo hacen de pie para poder huir rápido de depredadores.",
+        "keyword_pexels": "giraffe standing savanna"
+      },
+      {
+        "texto": "El guepardo no puede rugir como otros felinos grandes; en cambio, hace un sonido parecido a un maullido o un chirrido agudo.",
+        "keyword_pexels": "cheetah closeup face"
+      },
+      {
+        "texto": "El pulpo puede \"probar\" lo que toca directamente con las ventosas de sus brazos, que están llenas de receptores de sabor.",
+        "keyword_pexels": "octopus suckers macro"
+      },
+      {
+        "texto": "Las hormigas reina pueden vivir varias décadas, mucho más tiempo que la mayoría de los insectos, mientras las obreras viven apenas meses.",
+        "keyword_pexels": "ant queen colony macro"
+      },
+      {
+        "texto": "El zorro ártico cambia el color de su pelaje con las estaciones, de blanco en invierno a marrón grisáceo en verano, para camuflarse todo el año.",
+        "keyword_pexels": "arctic fox snow"
+      },
+      {
+        "texto": "El tití pigmeo es uno de los primates más pequeños del mundo, y puede sostenerse entero en la palma de una mano humana.",
+        "keyword_pexels": "pygmy marmoset closeup"
+      },
+      {
+        "texto": "El pez payaso del tipo cirujano, como el de la película, cambia de color al pasar de joven a adulto.",
+        "keyword_pexels": "surgeonfish reef blue"
+      },
+      {
+        "texto": "El erizo de mar puede regenerar sus propias espinas si pierde algunas al rozar contra una roca.",
+        "keyword_pexels": "sea urchin macro"
+      },
+      {
+        "texto": "Ahora vamos directo al espacio, porque ahí las cosas se ponen todavía más extrañas.",
+        "keyword_pexels": "space stars night sky"
+      },
+      {
+        "texto": "Tu lengua tiene una huella única, tan distinta entre personas como las huellas dactilares de los dedos.",
+        "keyword_pexels": "tongue closeup human"
+      },
+      {
+        "texto": "El cuerpo humano genera alrededor de un litro y medio de moco al día, incluso cuando no estás enfermo, como parte de su sistema de defensa.",
+        "keyword_pexels": "human nose closeup"
+      },
+      {
+        "texto": "Tus oídos nunca dejan de crecer a lo largo de toda tu vida, aunque sea de forma muy lenta.",
+        "keyword_pexels": "human ear closeup"
+      },
+      {
+        "texto": "El lado derecho de tu cerebro controla principalmente el lado izquierdo de tu cuerpo, y viceversa.",
+        "keyword_pexels": "brain illustration human"
+      },
+      {
+        "texto": "Una persona promedio produce suficiente gas intestinal a lo largo del día para llenar un globo pequeño, aunque casi nunca lo note.",
+        "keyword_pexels": "digestive system illustration"
+      },
+      {
+        "texto": "Tus pulmones no son del mismo tamaño: el derecho es ligeramente más grande que el izquierdo porque el corazón ocupa espacio del lado izquierdo del pecho.",
+        "keyword_pexels": "lungs illustration human"
+      },
+      {
+        "texto": "El cuerpo humano tarda en promedio unas doce horas en digerir por completo una comida normal, aunque se sienta digerida mucho antes.",
+        "keyword_pexels": "stomach digestion illustration"
+      },
+      {
+        "texto": "Tus dientes son la única parte de tu cuerpo que no puede repararse sola si se daña, porque el esmalte no tiene células vivas.",
+        "keyword_pexels": "human teeth closeup"
+      },
+      {
+        "texto": "La persona promedio pasa alrededor de un tercio de toda su vida durmiendo, sin contar siestas extra.",
+        "keyword_pexels": "person sleeping bed"
+      },
+      {
+        "texto": "Tu sentido del equilibrio depende de líquido moviéndose dentro de tres canales diminutos en tu oído interno.",
+        "keyword_pexels": "inner ear illustration"
+      },
+      {
+        "texto": "El cerebro humano sigue activo durante el sueño profundo, aunque consuma algo menos de energía que cuando estás despierto.",
+        "keyword_pexels": "brain activity illustration"
+      },
+      {
+        "texto": "Tus pies tienen más glándulas de sudor por centímetro cuadrado que casi cualquier otra parte de tu cuerpo.",
+        "keyword_pexels": "human feet closeup"
+      },
+      {
+        "texto": "Una persona adulta tiene aproximadamente cinco litros de sangre circulando por todo el cuerpo en todo momento.",
+        "keyword_pexels": "blood cells illustration"
+      },
+      {
+        "texto": "El músculo más fuerte de tu cuerpo, en relación a su tamaño, es la mandíbula, capaz de generar una mordida con bastante fuerza.",
+        "keyword_pexels": "human jaw closeup"
+      },
+      {
+        "texto": "Tu cuerpo reemplaza casi todo el revestimiento de tus intestinos cada pocos días, para que no se desgaste por el roce constante de la digestión.",
+        "keyword_pexels": "intestine illustration human"
+      },
+      {
+        "texto": "El cerebro humano no termina de desarrollarse por completo hasta bien entrados los veinticinco años.",
+        "keyword_pexels": "human brain development"
+      },
+      {
+        "texto": "Hombres y mujeres tienen, en promedio, la misma cantidad de folículos pilosos en el cuerpo; solo se ven distinto según el grosor y color del vello.",
+        "keyword_pexels": "skin hair follicle macro"
+      },
+      {
+        "texto": "Tu corazón cambia ligeramente de posición cuando te acuestas, comparado con cuando estás de pie.",
+        "keyword_pexels": "heart illustration human"
+      },
+      {
+        "texto": "El cuerpo humano produce lágrimas incluso sin llorar, para mantener los ojos húmedos y limpios todo el día.",
+        "keyword_pexels": "human eye closeup tears"
+      },
+      {
+        "texto": "Las cejas existen principalmente para evitar que el sudor y la lluvia te entren directamente a los ojos.",
+        "keyword_pexels": "human eyebrow closeup"
+      },
+      {
+        "texto": "Tu cuerpo pierde calor mucho más rápido en agua que en aire a la misma temperatura, por eso el agua fría se siente tan intensa.",
+        "keyword_pexels": "person cold water"
+      },
+      {
+        "texto": "El apéndice, durante mucho tiempo considerado inútil, podría tener un papel real almacenando bacterias beneficiosas para el intestino.",
+        "keyword_pexels": "human abdomen illustration"
+      },
+      {
+        "texto": "Los recién nacidos pueden reconocer la voz de su madre desde antes de nacer, porque ya la escuchaban dentro del útero.",
+        "keyword_pexels": "newborn baby closeup"
+      },
+      {
+        "texto": "Tu cuerpo tarda distintos tiempos en absorber distintos tipos de alimento: los líquidos se procesan mucho más rápido que las grasas.",
+        "keyword_pexels": "food digestion illustration"
+      },
+      {
+        "texto": "Las personas parpadean en promedio varias veces por minuto, y cada parpadeo dura apenas una fracción de segundo.",
+        "keyword_pexels": "human eye blinking"
+      },
+      {
+        "texto": "El cuerpo humano genera electricidad propia de forma constante, suficiente para encender un pequeño foco LED si se pudiera aprovechar toda a la vez.",
+        "keyword_pexels": "electricity spark closeup"
+      },
+      {
+        "texto": "Volvamos a la Tierra, porque la ciencia de aquí abajo también tiene sorpresas.",
+        "keyword_pexels": "earth planet view space"
+      },
+      {
+        "texto": "El Sol tarda unos ocho minutos en que su luz llegue hasta la Tierra, así que siempre lo vemos como era hace ocho minutos.",
+        "keyword_pexels": "sun closeup space"
+      },
+      {
+        "texto": "La Estrella Polar no es la estrella más brillante del cielo nocturno, aunque mucha gente crea que sí.",
+        "keyword_pexels": "night sky stars"
+      },
+      {
+        "texto": "El planeta enano Eris es casi tan grande como Plutón, y fue uno de los motivos por los que Plutón perdió su categoría de planeta en dos mil seis.",
+        "keyword_pexels": "dwarf planet space illustration"
+      },
+      {
+        "texto": "En Júpiter, los vientos pueden superar los seis mil kilómetros por hora en ciertas bandas de su atmósfera.",
+        "keyword_pexels": "jupiter planet closeup"
+      },
+      {
+        "texto": "La cara oculta de la Luna tiene el cráter de impacto más grande conocido de todo el sistema solar, de casi dos mil quinientos kilómetros de ancho.",
+        "keyword_pexels": "moon surface craters"
+      },
+      {
+        "texto": "La galaxia de Andrómeda es visible a simple vista desde la Tierra en una noche muy oscura, y es el objeto más lejano que el ojo humano puede ver sin telescopio.",
+        "keyword_pexels": "andromeda galaxy night sky"
+      },
+      {
+        "texto": "Un año en Mercurio dura apenas ochenta y ocho días terrestres, el más corto de todo el sistema solar.",
+        "keyword_pexels": "mercury planet space"
+      },
+      {
+        "texto": "La sonda Parker Solar Probe es el objeto más rápido construido por humanos, y ha llegado a viajar a cientos de miles de kilómetros por hora acercándose al Sol.",
+        "keyword_pexels": "spacecraft sun closeup"
+      },
+      {
+        "texto": "El cinturón de Kuiper, más allá de Neptuno, contiene miles de objetos helados, entre ellos Plutón.",
+        "keyword_pexels": "kuiper belt space illustration"
+      },
+      {
+        "texto": "La Nebulosa del Cangrejo es el resto de una explosión de supernova que los astrónomos chinos registraron en el año mil cincuenta y cuatro.",
+        "keyword_pexels": "nebula space telescope"
+      },
+      {
+        "texto": "En el espacio, los astronautas no pueden llorar de forma normal: las lágrimas no caen y se quedan pegadas alrededor del ojo por la falta de gravedad.",
+        "keyword_pexels": "astronaut face closeup"
+      },
+      {
+        "texto": "La Tierra es el único planeta del sistema solar que no lleva el nombre de un dios de la mitología grecorromana.",
+        "keyword_pexels": "earth from space"
+      },
+      {
+        "texto": "Hay más satélites artificiales orbitando la Tierra hoy que en cualquier otro momento de la historia, y la cifra sigue subiendo cada año.",
+        "keyword_pexels": "satellite orbit earth"
+      },
+      {
+        "texto": "El cometa Halley se puede ver desde la Tierra aproximadamente cada setenta y seis años, y ha sido observado por la humanidad desde hace siglos.",
+        "keyword_pexels": "comet night sky"
+      },
+      {
+        "texto": "La atmósfera de Marte es tan delgada que el agua líquida se evapora casi de inmediato en su superficie.",
+        "keyword_pexels": "mars surface closeup"
+      },
+      {
+        "texto": "Un agujero negro no \"chupa\" todo lo que está cerca: solo lo que cruza un límite específico, el horizonte de eventos, queda atrapado para siempre.",
+        "keyword_pexels": "black hole illustration space"
+      },
+      {
+        "texto": "La Vía Láctea tiene forma de espiral y gira completa alrededor de su centro una vez cada varios cientos de millones de años.",
+        "keyword_pexels": "milky way galaxy night"
+      },
+      {
+        "texto": "La sonda soviética Venera fue de las primeras en aterrizar en otro planeta, Venus, en los años setenta, aunque dejó de funcionar casi al instante por las condiciones extremas.",
+        "keyword_pexels": "venus planet space"
+      },
+      {
+        "texto": "Algunas de las estrellas más grandes conocidas son tan enormes que, si reemplazaran al Sol, su superficie llegaría más allá de la órbita de Júpiter.",
+        "keyword_pexels": "giant star space illustration"
+      },
+      {
+        "texto": "La Luna tiene terremotos propios, llamados sismos lunares, aunque mucho más débiles y menos frecuentes que los de la Tierra.",
+        "keyword_pexels": "moon surface space"
+      },
+      {
+        "texto": "En el espacio no hay arriba ni abajo real: esas direcciones solo existen en relación a algo, como una nave o un planeta cercano.",
+        "keyword_pexels": "astronaut floating space"
+      },
+      {
+        "texto": "El planeta más denso del sistema solar no es uno de los gigantes gaseosos, sino la Tierra misma.",
+        "keyword_pexels": "earth planet space"
+      },
+      {
+        "texto": "La sonda Cassini terminó su misión hundiéndose deliberadamente en la atmósfera de Saturno, para no contaminar sus lunas con restos terrestres.",
+        "keyword_pexels": "saturn rings space"
+      },
+      {
+        "texto": "El telescopio espacial Kepler descubrió miles de planetas fuera de nuestro sistema solar durante los años que estuvo en funcionamiento.",
+        "keyword_pexels": "space telescope illustration"
+      },
+      {
+        "texto": "Si pudieras caminar hasta el Sol a paso normal, tardarías miles de años en llegar, aunque la luz lo haga en minutos.",
+        "keyword_pexels": "sun space closeup"
+      },
+      {
+        "texto": "Los anillos de Saturno podrían desaparecer en unos cientos de millones de años, porque el planeta los está absorbiendo poco a poco con su gravedad.",
+        "keyword_pexels": "saturn planet rings"
+      },
+      {
+        "texto": "Y antes de bajar al océano, un último repaso por la ciencia que pasa justo bajo tus pies.",
+        "keyword_pexels": "earth landscape nature"
+      },
+      {
+        "texto": "El oro que existe en la Tierra llegó, según los científicos, principalmente de impactos de meteoritos hace miles de millones de años, porque el oro original del planeta se hundió hacia el núcleo cuando este todavía estaba fundido.",
+        "keyword_pexels": "gold nugget closeup"
+      },
+      {
+        "texto": "El diamante no es, como mucha gente cree, la sustancia más dura jamás creada por el ser humano; existen materiales artificiales todavía más resistentes a la rayadura.",
+        "keyword_pexels": "diamond closeup macro"
+      },
+      {
+        "texto": "El agua del grifo en muchas ciudades pasa por procesos de filtración que eliminan partículas miles de veces más pequeñas que un grano de arena.",
+        "keyword_pexels": "water tap closeup"
+      },
+      {
+        "texto": "Un terremoto no se siente igual en todos lados: la misma energía liberada puede sacudir fuertemente una zona y pasar casi desapercibida a pocos kilómetros, según el tipo de suelo.",
+        "keyword_pexels": "earthquake crack ground"
+      },
+      {
+        "texto": "El vidrio templado, como el de algunas pantallas o puertas, se rompe en pedazos pequeños y romos en vez de astillas filosas, por cómo se enfría durante su fabricación.",
+        "keyword_pexels": "glass shattering closeup"
+      },
+      {
+        "texto": "La Tierra tiene un campo magnético que cambia de dirección por completo cada cierto número de miles o millones de años, un proceso llamado inversión geomagnética.",
+        "keyword_pexels": "earth magnetic field illustration"
+      },
+      {
+        "texto": "El punto de ebullición del agua cambia según la altitud: en la cima de una montaña muy alta, el agua hierve a una temperatura más baja de lo normal.",
+        "keyword_pexels": "boiling water pot"
+      },
+      {
+        "texto": "Los científicos han logrado crear en laboratorio la temperatura más fría registrada, muy por debajo de lo que existe de forma natural en cualquier parte del universo conocido.",
+        "keyword_pexels": "laboratory science closeup"
+      },
+      {
+        "texto": "El cuarzo es uno de los minerales más comunes de la corteza terrestre, y está presente en buena parte de la arena de las playas del mundo.",
+        "keyword_pexels": "quartz crystal closeup"
+      },
+      {
+        "texto": "El fuego necesita oxígeno para mantenerse encendido; por eso cubrir una llama pequeña con algo que bloquee el aire puede apagarla sin usar agua.",
+        "keyword_pexels": "fire flame closeup"
+      },
+      {
+        "texto": "La presión del agua ya cambia, aunque sea mínima, entre la superficie y el fondo de una piscina olímpica, solo por el peso del agua encima.",
+        "keyword_pexels": "swimming pool underwater"
+      },
+      {
+        "texto": "Los relámpagos en bola, un fenómeno poco común y difícil de estudiar, han sido reportados durante siglos sin que la ciencia tenga todavía una explicación completamente aceptada.",
+        "keyword_pexels": "lightning storm sky"
+      },
+      {
+        "texto": "La electricidad estática que sientes al tocar una perilla metálica en invierno se acumula por la fricción entre distintos materiales, como la ropa y el aire seco.",
+        "keyword_pexels": "static electricity spark"
+      },
+      {
+        "texto": "El acero inoxidable no se oxida como el hierro normal porque contiene cromo, que forma una capa protectora invisible en la superficie del metal.",
+        "keyword_pexels": "stainless steel closeup"
+      },
+      {
+        "texto": "Las estalactitas de una cueva pueden tardar cientos o miles de años en crecer solo unos centímetros, gota de agua con minerales por gota.",
+        "keyword_pexels": "cave stalactites closeup"
+      },
+      {
+        "texto": "El sonido de un avión supersónico rompiendo la barrera del sonido genera una onda de choque que se escucha como una explosión seca desde el suelo.",
+        "keyword_pexels": "jet airplane sky"
+      },
+      {
+        "texto": "Los copos de nieve, según la ciencia popular, no se repiten exactamente iguales entre sí porque se forman bajo condiciones de temperatura y humedad siempre distintas.",
+        "keyword_pexels": "snowflake macro closeup"
+      },
+      {
+        "texto": "El magma que sale de un volcán puede alcanzar temperaturas de más de mil grados Celsius, suficiente para derretir casi cualquier metal común.",
+        "keyword_pexels": "volcano lava closeup"
+      },
+      {
+        "texto": "La luz visible que ves es solo una pequeña parte de todo el espectro electromagnético, que incluye ondas de radio, rayos X y mucho más.",
+        "keyword_pexels": "light spectrum prism"
+      },
+      {
+        "texto": "El aluminio fue considerado un metal más valioso que el oro en algún momento del siglo diecinueve, porque era extremadamente difícil de separar de otros minerales.",
+        "keyword_pexels": "aluminum metal closeup"
+      },
+      {
+        "texto": "La sal común es uno de los pocos minerales que los humanos consumen directamente de la naturaleza casi sin procesar desde hace miles de años.",
+        "keyword_pexels": "salt crystals closeup"
+      },
+      {
+        "texto": "El efecto invernadero no es, en sí mismo, algo negativo: sin él, la Tierra sería demasiado fría para sostener la vida como la conocemos; el problema es su exceso.",
+        "keyword_pexels": "earth atmosphere clouds"
+      },
+      {
+        "texto": "Un iceberg solo muestra una pequeña parte de su tamaño real sobre el agua; la mayor parte de su masa queda escondida bajo la superficie.",
+        "keyword_pexels": "iceberg ocean closeup"
+      },
+      {
+        "texto": "El punto más caliente jamás registrado de forma confiable en la superficie terrestre superó los cincuenta grados Celsius en pleno desierto.",
+        "keyword_pexels": "desert heat closeup"
+      },
+      {
+        "texto": "El grafeno, un material hecho de una sola capa de átomos de carbono, es considerado uno de los materiales más resistentes jamás medidos en un laboratorio.",
+        "keyword_pexels": "carbon material science"
+      },
+      {
+        "texto": "La corteza terrestre es, en proporción, más delgada que la cáscara de una manzana comparada con el resto de la fruta.",
+        "keyword_pexels": "earth cross section illustration"
+      },
+      {
+        "texto": "Bajemos ahora al fondo del océano, donde todavía hay muchísimo más por descubrir.",
+        "keyword_pexels": "ocean waves underwater"
+      },
+      {
+        "texto": "El pez piedra es uno de los peces más venenosos del mundo y es casi imposible de distinguir del fondo marino, porque su textura y color imitan perfectamente una roca.",
+        "keyword_pexels": "stonefish camouflage ocean"
+      },
+      {
+        "texto": "Las ballenas necesitan subir a la superficie para respirar porque, a diferencia de los peces, no tienen branquias: son mamíferos con pulmones.",
+        "keyword_pexels": "whale surface breathing"
+      },
+      {
+        "texto": "El Triángulo de las Bermudas no tiene, según estudios serios, una tasa de desapariciones mayor a la de cualquier otra zona de tráfico marítimo similar en el mundo.",
+        "keyword_pexels": "ocean horizon ship"
+      },
+      {
+        "texto": "Las orcas cazan en grupo siguiendo estrategias coordinadas, algunas de las cuales se transmiten de generación en generación dentro de la misma familia.",
+        "keyword_pexels": "orca whale ocean"
+      },
+      {
+        "texto": "El agua del océano Pacífico tarda siglos en mezclarse por completo con la del Atlántico, debido a la lentitud de las corrientes profundas globales.",
+        "keyword_pexels": "ocean current aerial"
+      },
+      {
+        "texto": "El pulpo puede escapar por espacios diminutos porque no tiene ningún hueso en todo su cuerpo, solo un pequeño pico duro en la boca.",
+        "keyword_pexels": "octopus squeeze rock"
+      },
+      {
+        "texto": "Las medusas se mueven principalmente dejándose llevar por las corrientes, más que nadando de forma activa hacia un destino.",
+        "keyword_pexels": "jellyfish drifting ocean"
+      },
+      {
+        "texto": "El fondo del mar Caribe esconde cientos de naufragios de barcos antiguos cargados de objetos que nunca llegaron a su destino original.",
+        "keyword_pexels": "shipwreck underwater"
+      },
+      {
+        "texto": "El krill, un diminuto crustáceo, es la base de la alimentación de animales tan grandes como las ballenas azules, los animales más pesados conocidos.",
+        "keyword_pexels": "krill ocean closeup"
+      },
+      {
+        "texto": "Las tortugas marinas pueden navegar usando el campo magnético de la Tierra como si fuera un mapa invisible.",
+        "keyword_pexels": "sea turtle swimming"
+      },
+      {
+        "texto": "El agua de mar es ligeramente más densa que el agua dulce, lo que facilita flotar más fácilmente en el océano que en un lago o una piscina normal.",
+        "keyword_pexels": "ocean water surface"
+      },
+      {
+        "texto": "El pepino de mar, pariente lejano de la estrella de mar, puede expulsar parte de sus propios órganos internos como defensa ante un depredador.",
+        "keyword_pexels": "sea cucumber ocean floor"
+      },
+      {
+        "texto": "Los delfines duermen con un hemisferio del cerebro despierto a la vez, para poder seguir respirando y vigilando mientras descansan.",
+        "keyword_pexels": "dolphin swimming ocean"
+      },
+      {
+        "texto": "El cachalote puede bucear a más de mil metros de profundidad en busca de calamares gigantes, aguantando la respiración por más de una hora.",
+        "keyword_pexels": "sperm whale diving"
+      },
+      {
+        "texto": "Las focas elefante pueden bucear a profundidades extremas, superando a la mayoría de los mamíferos marinos conocidos.",
+        "keyword_pexels": "elephant seal ocean"
+      },
+      {
+        "texto": "El atún rojo puede nadar a velocidades que superan los setenta kilómetros por hora en distancias cortas.",
+        "keyword_pexels": "bluefin tuna swimming"
+      },
+      {
+        "texto": "Hay zonas del océano llamadas \"zonas muertas\", donde casi no hay oxígeno suficiente para sostener vida marina normal.",
+        "keyword_pexels": "ocean deep dark water"
+      },
+      {
+        "texto": "El tiburón peregrino es uno de los peces más grandes del mundo, y, como el tiburón ballena, se alimenta filtrando plancton del agua.",
+        "keyword_pexels": "basking shark ocean"
+      },
+      {
+        "texto": "Las barreras de coral más grandes del mundo, como la Gran Barrera de Coral australiana, pueden verse incluso desde el espacio.",
+        "keyword_pexels": "coral reef aerial"
+      },
+      {
+        "texto": "El agua helada de los polos es, en realidad, más rica en nutrientes que muchas aguas tropicales, lo que explica la abundancia de vida marina en esas zonas frías.",
+        "keyword_pexels": "polar ocean ice water"
+      },
+      {
+        "texto": "El pez globo puede ser mortal si se come mal preparado, pero en algunos países se considera un platillo gourmet preparado por chefs especialmente entrenados.",
+        "keyword_pexels": "pufferfish closeup"
+      },
+      {
+        "texto": "Las algas marinas producen una parte enorme del oxígeno disponible en la atmósfera del planeta, junto con el plancton microscópico.",
+        "keyword_pexels": "seaweed kelp underwater"
+      },
+      {
+        "texto": "El pez sapo puede \"caminar\" por el fondo marino usando sus aletas como extremidades, en lugar de nadar la mayor parte del tiempo.",
+        "keyword_pexels": "frogfish ocean floor"
+      },
+      {
+        "texto": "Las rayas, parientes de los tiburones, pueden detectar los campos eléctricos diminutos que generan otros animales al moverse bajo la arena.",
+        "keyword_pexels": "stingray ocean floor"
+      },
+      {
+        "texto": "El fondo del océano Índico esconde montañas submarinas tan grandes como algunas cordilleras continentales.",
+        "keyword_pexels": "underwater mountain ocean"
+      },
+      {
+        "texto": "Los corales pueden \"blanquearse\" y morir cuando el agua del mar se calienta más de lo normal durante periodos prolongados.",
+        "keyword_pexels": "coral bleaching ocean"
+      },
+      {
+        "texto": "Y todavía quedan historias de la humanidad que pocos conocen.",
+        "keyword_pexels": "history vintage archive"
+      },
+      {
+        "texto": "El Imperio Inca construyó miles de kilómetros de caminos de piedra a través de los Andes sin usar ruedas ni animales de tiro como los caballos.",
+        "keyword_pexels": "inca ruins mountains"
+      },
+      {
+        "texto": "La Gran Esfinge de Giza fue tallada a partir de un solo bloque de roca natural que ya estaba en el lugar, no traída desde otro sitio.",
+        "keyword_pexels": "sphinx egypt closeup"
+      },
+      {
+        "texto": "En la antigua Roma, los gladiadores no siempre luchaban a muerte; muchos combates terminaban sin que ninguno muriera, porque entrenarlos costaba demasiado dinero.",
+        "keyword_pexels": "roman colosseum ruins"
+      },
+      {
+        "texto": "El primer tratado internacional sobre derechos de autor, firmado en el siglo diecinueve, buscaba proteger obras literarias y artísticas entre distintos países europeos.",
+        "keyword_pexels": "old document vintage paper"
+      },
+      {
+        "texto": "La ciudad de Pompeya quedó enterrada casi intacta bajo cenizas volcánicas en el año setenta y nueve, lo que permitió conservar edificios, objetos y hasta pan carbonizado.",
+        "keyword_pexels": "pompeii ruins ancient"
+      },
+      {
+        "texto": "El Imperio Otomano controló territorios en tres continentes distintos durante varios siglos de su historia.",
+        "keyword_pexels": "ottoman architecture historic"
+      },
+      {
+        "texto": "La primera vacuna de la historia, contra la viruela, se desarrolló a finales del siglo dieciocho usando material de otra enfermedad similar pero mucho más leve.",
+        "keyword_pexels": "vintage medicine history"
+      },
+      {
+        "texto": "Machu Picchu permaneció prácticamente oculto para el mundo exterior durante siglos, escondido entre montañas, hasta principios del siglo veinte.",
+        "keyword_pexels": "machu picchu mountains"
+      },
+      {
+        "texto": "El Imperio Bizantino sobrevivió casi mil años después de la caída del Imperio Romano de Occidente.",
+        "keyword_pexels": "byzantine architecture ancient"
+      },
+      {
+        "texto": "La antigua ciudad de Cartago fue, durante un tiempo, una de las potencias comerciales más fuertes del Mediterráneo, antes de ser destruida por Roma.",
+        "keyword_pexels": "ancient ruins mediterranean"
+      },
+      {
+        "texto": "El primer periódico impreso regularmente en el mundo apareció en Europa a inicios del siglo diecisiete.",
+        "keyword_pexels": "old newspaper print vintage"
+      },
+      {
+        "texto": "Stonehenge, en Inglaterra, fue construido en distintas etapas a lo largo de varios siglos, y todavía no se sabe con certeza total para qué se usaba exactamente.",
+        "keyword_pexels": "stonehenge england closeup"
+      },
+      {
+        "texto": "Los samuráis de Japón seguían un código de honor estricto que regulaba casi todos los aspectos de su vida diaria, no solo el combate.",
+        "keyword_pexels": "samurai armor historic"
+      },
+      {
+        "texto": "La Ruta de la Seda no era un solo camino, sino una red de rutas comerciales que conectaban Asia, Oriente Medio y Europa durante siglos.",
+        "keyword_pexels": "silk road desert caravan"
+      },
+      {
+        "texto": "El primer banco central del mundo, tal como se entiende hoy, se estableció en Europa a finales del siglo diecisiete.",
+        "keyword_pexels": "old bank building vintage"
+      },
+      {
+        "texto": "La Peste Negra, aunque devastadora, también provocó cambios económicos que a largo plazo mejoraron las condiciones de muchos trabajadores sobrevivientes en Europa.",
+        "keyword_pexels": "medieval europe historic"
+      },
+      {
+        "texto": "El Partenón de Atenas, aunque hoy se ve blanco, estuvo originalmente pintado con colores brillantes en su fachada y esculturas.",
+        "keyword_pexels": "parthenon athens closeup"
+      },
+      {
+        "texto": "La civilización maya desarrolló uno de los sistemas de escritura más complejos de América antes de la llegada de los europeos.",
+        "keyword_pexels": "mayan ruins temple"
+      },
+      {
+        "texto": "El canal de Suez, inaugurado en el siglo diecinueve, cambió por completo las rutas comerciales entre Europa y Asia al evitar rodear África.",
+        "keyword_pexels": "suez canal ship"
+      },
+      {
+        "texto": "La Revolución Francesa cambió por un tiempo el calendario oficial del país, con meses y semanas organizados de forma completamente distinta a la actual.",
+        "keyword_pexels": "french revolution historic"
+      },
+      {
+        "texto": "El Imperio Persa aqueménida llegó a gobernar uno de los territorios más extensos y diversos culturalmente de la antigüedad.",
+        "keyword_pexels": "persian ruins ancient"
+      },
+      {
+        "texto": "La primera universidad del mundo que sigue funcionando de forma ininterrumpida se fundó en el norte de África, en el siglo noveno.",
+        "keyword_pexels": "ancient university library"
+      },
+      {
+        "texto": "El término \"cuarentena\" viene de la práctica medieval de aislar barcos durante cuarenta días antes de permitirles entrar a un puerto, por miedo a enfermedades.",
+        "keyword_pexels": "old ship harbor historic"
+      },
+      {
+        "texto": "La dinastía Han de China gobernó durante varios siglos y se considera una de las épocas de mayor expansión cultural y territorial del país.",
+        "keyword_pexels": "ancient china architecture"
+      },
+      {
+        "texto": "El primer reloj mecánico público, sin usar agua ni sol para medir el tiempo, apareció en Europa durante la Edad Media.",
+        "keyword_pexels": "medieval clock tower"
+      },
+      {
+        "texto": "La Torre de Londres ha sido, a lo largo de su historia, palacio, prisión, zoológico real y hasta casa de la moneda, mucho más que solo una fortaleza.",
+        "keyword_pexels": "tower of london historic"
+      },
+      {
+        "texto": "Para terminar, algo de tecnología que probablemente usas todos los días sin saber su origen.",
+        "keyword_pexels": "technology innovation closeup"
+      },
+      {
+        "texto": "El primer tuit de la historia, publicado en dos mil seis, decía simplemente que su autor estaba configurando su cuenta, sin saber lo que se volvería la plataforma.",
+        "keyword_pexels": "smartphone screen closeup"
+      },
+      {
+        "texto": "Los primeros cables submarinos de telégrafo que cruzaron el océano Atlántico se instalaron en el siglo diecinueve, décadas antes de la invención del teléfono.",
+        "keyword_pexels": "underwater cable ocean"
+      },
+      {
+        "texto": "El código binario, compuesto solo de unos y ceros, es la base de cómo funcionan internamente casi todos los dispositivos digitales actuales.",
+        "keyword_pexels": "binary code screen"
+      },
+      {
+        "texto": "La palabra \"robot\" se usó por primera vez en una obra de teatro checa de los años veinte, mucho antes de que existieran las máquinas que hoy llamamos así.",
+        "keyword_pexels": "robot machine closeup"
+      },
+      {
+        "texto": "El primer walkman portátil, lanzado a finales de los años setenta, cambió la forma en que la gente escuchaba música fuera de casa.",
+        "keyword_pexels": "cassette player vintage"
+      },
+      {
+        "texto": "Las impresoras láser, hoy comunes en oficinas, usan electricidad estática para fijar la tinta en polvo sobre el papel antes de aplicar calor.",
+        "keyword_pexels": "printer office closeup"
+      },
+      {
+        "texto": "Uno de los primeros sitios de compras en línea surgió apenas unos años después de que internet comenzara a volverse accesible al público general.",
+        "keyword_pexels": "computer screen vintage"
+      },
+      {
+        "texto": "Las pantallas táctiles que usas en el celular funcionan, en la mayoría de los casos, detectando cambios diminutos de electricidad cuando tu dedo toca la superficie.",
+        "keyword_pexels": "smartphone touchscreen closeup"
+      },
+      {
+        "texto": "Los primeros controles remotos infrarrojos, los que usamos hoy para la tele, reemplazaron a versiones antiguas que funcionaban con ultrasonido.",
+        "keyword_pexels": "tv remote control closeup"
+      },
+      {
+        "texto": "Los códigos de seguridad de las tarjetas bancarias actuales usan algoritmos matemáticos tan complejos que tardarían siglos en descifrarse por fuerza bruta con la tecnología actual.",
+        "keyword_pexels": "credit card closeup"
+      },
+      {
+        "texto": "La primera transmisión de televisión en vivo ocurrió décadas antes de que la mayoría de los hogares tuviera un televisor propio.",
+        "keyword_pexels": "vintage television closeup"
+      },
+      {
+        "texto": "El término \"bug\", usado para describir un error informático, se popularizó después de que literalmente se encontrara un insecto atascado en una computadora antigua de los años cuarenta.",
+        "keyword_pexels": "old computer vintage"
+      },
+      {
+        "texto": "Los auriculares inalámbricos actuales usan ondas de radio de corto alcance para transmitir el sonido sin ningún cable físico de por medio.",
+        "keyword_pexels": "wireless earbuds closeup"
+      },
+      {
+        "texto": "El primer cajero automático del mundo se instaló en Londres a finales de los años sesenta.",
+        "keyword_pexels": "atm machine closeup"
+      },
+      {
+        "texto": "Las memorias USB actuales pueden guardar, en un espacio diminuto, una cantidad de información que hace unas décadas habría necesitado toda una habitación llena de equipos.",
+        "keyword_pexels": "usb drive closeup"
+      },
+      {
+        "texto": "El concepto de \"nube\" para guardar archivos en internet no significa que los datos estén literalmente en el cielo, sino en enormes centros de servidores repartidos por el mundo.",
+        "keyword_pexels": "server room data center"
+      },
+      {
+        "texto": "La primera computadora portátil comercial, lanzada en los años ochenta, pesaba varios kilos más que cualquier laptop actual.",
+        "keyword_pexels": "old laptop vintage computer"
+      },
+      {
+        "texto": "Los códigos de verificación que recibes por mensaje de texto suelen expirar en pocos minutos por razones de seguridad.",
+        "keyword_pexels": "phone text message closeup"
+      },
+      {
+        "texto": "El primer dominio de internet registrado en la historia sigue existiendo, aunque ya no se usa para lo mismo que en sus inicios.",
+        "keyword_pexels": "internet website screen"
+      },
+      {
+        "texto": "Las pantallas OLED de algunos celulares y televisores pueden apagar píxeles individuales por completo para lograr negros más profundos.",
+        "keyword_pexels": "smartphone screen dark"
+      },
+      {
+        "texto": "El teclado numérico de los teléfonos antiguos influyó en cómo mucha gente todavía recuerda números de teléfono agrupados en patrones.",
+        "keyword_pexels": "old phone keypad closeup"
+      },
+      {
+        "texto": "La inteligencia artificial que reconoce rostros en fotos aprende comparando patrones en millones de imágenes de entrenamiento, no \"viendo\" como lo hace un ojo humano.",
+        "keyword_pexels": "facial recognition technology"
+      },
+      {
+        "texto": "El primer correo masivo no deseado, lo que hoy llamamos spam, se envió a finales de los años setenta a un grupo reducido de usuarios de una red muy anterior a internet.",
+        "keyword_pexels": "email inbox screen"
+      },
+      {
+        "texto": "Las baterías de los celulares se degradan con el tiempo principalmente por los ciclos completos de carga y descarga, no solo por la edad del dispositivo.",
+        "keyword_pexels": "phone battery charging"
+      },
+      {
+        "texto": "El primer drone comercial para uso civil, fuera del ámbito militar, se popularizó recién a inicios de la década de dos mil diez.",
+        "keyword_pexels": "drone flying closeup"
+      },
+      {
+        "texto": "Y con esto llegamos al final de otros treinta minutos de datos curiosos. Gracias por quedarte hasta aquí, y recuerda: siempre hay un dato más.",
+        "keyword_pexels": "sunset nature closeup"
+      }
+    ]
   }
 ]
