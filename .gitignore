@@ -11,3 +11,5 @@ data/tokens/
 tmp_test_piper.py
 tmp_test_fase1/
 tmp_pub_*.mp4
+iniciar_telegram_bot.bat
+data/telegram_bot.log
