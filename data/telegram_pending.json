@@ -858,6 +858,8 @@
   },
   "998": {
     "caption": "PRUEBA 2 de botones (TikTok)\n\n👉 Suscríbete y sigue @soy1datomas: un dato más cada día.\n\n#prueba #test",
-    "publicado": {}
+    "publicado": {
+      "tiktok": true
+    }
   }
 }
