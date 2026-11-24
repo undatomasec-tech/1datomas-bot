@@ -36,6 +36,10 @@ API = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}"
 OFFSET_FILE = "data/telegram_offset.json"
 PENDING_FILE = "data/telegram_pending.json"
 
+
+def _ocultar_token(texto: str) -> str:
+    return texto.replace(TELEGRAM_TOKEN, "***")
+
 REDES = {"f": ["facebook"], "t": ["tiktok"], "a": ["facebook", "tiktok"]}
 NOMBRES = {"facebook": "Facebook", "tiktok": "TikTok"}
 
@@ -237,7 +241,7 @@ def loop(intervalo: int = 3):
                         if push.returncode != 0:
                             print(f"[telegram] git push fallo: {push.stderr.strip()[:300]}")
         except Exception as e:
-            print(f"[telegram] error en el loop: {e}")
+            print(f"[telegram] error en el loop: {_ocultar_token(str(e))}")
         time.sleep(intervalo)
 
 
