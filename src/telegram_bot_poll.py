@@ -223,6 +223,27 @@ def _git(*args) -> subprocess.CompletedProcess:
     return subprocess.run(["git", *args], capture_output=True, text=True)
 
 
+def _resolver_conflicto_de_autostash():
+    """git pull --rebase --autostash puede dejar 'unmerged files' si el
+    stash-pop automatico al final choca con un archivo que tambien cambio en
+    origin (ej. data/reporte.md, que se regenera tanto a mano como por el
+    workflow de GitHub) -- NO es un rebase en curso, asi que 'git rebase
+    --abort' no lo arregla y el loop se queda repitiendo el mismo error para
+    siempre sin llegar nunca a revisar los botones de Telegram.
+    Se resuelve quedandose con la version de HEAD (origin) en los archivos en
+    conflicto: son datos regenerables, nunca el estado propio del bot
+    (PENDING_FILE/OFFSET_FILE ya quedan commiteados al final de cada vuelta
+    exitosa, antes de que el autostash pueda agarrarlos)."""
+    sin_resolver = _git("diff", "--name-only", "--diff-filter=U").stdout.split()
+    if not sin_resolver:
+        return
+    print(f"[telegram] conflicto de autostash en {', '.join(sin_resolver)}; me quedo con la version de origin")
+    for ruta in sin_resolver:
+        _git("checkout", "HEAD", "--", ruta)
+        _git("add", ruta)
+    _git("stash", "drop")
+
+
 def loop(intervalo: int = 3):
     print("[telegram] bot local corriendo (Ctrl+C para salir)")
     while True:
@@ -231,6 +252,7 @@ def loop(intervalo: int = 3):
             if pull.returncode != 0:
                 print(f"[telegram] git pull fallo, reintento: {pull.stderr.strip()[:300]}")
                 _git("rebase", "--abort")
+                _resolver_conflicto_de_autostash()
             else:
                 cambio = procesar()
                 if cambio:
