@@ -21,7 +21,7 @@ permissions:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120  # los largos de 30 min (L019, L020) tardan mas de 40 min en renderizar en el runner
     steps:
       - uses: actions/checkout@v4
 
@@ -58,7 +58,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PRIVACIDAD: ${{ github.event_name == 'schedule' && 'public' || inputs.privacidad || 'unlisted' }}
-        run: python src/main_long.py
+        run: python -u src/main_long.py  # -u: el log muestra el avance en vivo, no vacio hasta el final
 
       - name: Guardar estado de la cola larga
         run: |

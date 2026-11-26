@@ -11254,8 +11254,9 @@
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
     "hashtags": "#animales #historia #datoscuriosos #curiosidades #shorts",
     "id": "314",
-    "estado": "pendiente",
-    "tema": "historias"
+    "estado": "descartado",
+    "tema": "historias",
+    "motivo_descarte": "repite tema ya publicado (ver src/duplicados.py)"
   },
   {
     "formato": "historias",
@@ -11343,8 +11344,9 @@
     "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
     "hashtags": "#animales #oceano #curiosidades #datoscuriosos #shorts",
     "id": "316",
-    "estado": "pendiente",
-    "tema": "narradas"
+    "estado": "descartado",
+    "tema": "narradas",
+    "motivo_descarte": "repite tema ya publicado (ver src/duplicados.py)"
   },
   {
     "formato": "narradas",
@@ -11393,8 +11395,9 @@
     "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
     "hashtags": "#animales #curiosidades #datoscuriosos #naturaleza #shorts",
     "id": "317",
-    "estado": "pendiente",
-    "tema": "narradas"
+    "estado": "descartado",
+    "tema": "narradas",
+    "motivo_descarte": "repite tema ya publicado (ver src/duplicados.py)"
   },
   {
     "formato": "narradas",
@@ -11443,8 +11446,9 @@
     "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
     "hashtags": "#animales #curiosidades #datoscuriosos #naturaleza #shorts",
     "id": "318",
-    "estado": "pendiente",
-    "tema": "narradas"
+    "estado": "descartado",
+    "tema": "narradas",
+    "motivo_descarte": "repite tema ya publicado (ver src/duplicados.py)"
   },
   {
     "formato": "narradas",
@@ -11495,5 +11499,1202 @@
     "id": "319",
     "estado": "pendiente",
     "tema": "narradas"
+  },
+  {
+    "formato": "historias",
+    "titulo": "La perrita de dos kilos que salvó una pista aérea",
+    "hook_tipo": "historia",
+    "hook_texto": "UNA PERRITA DE DOS KILOS",
+    "guion": "Una perrita de menos de dos kilos hizo en minutos un trabajo de tres días. Se llamaba Smoky, una yorkshire que unos soldados encontraron en mil novecientos cuarenta y cuatro dentro de un hoyo, en la selva de Nueva Guinea. Un soldado estadounidense la adoptó, y ella sobrevivió con su unidad a más de cien ataques aéreos. En Filipinas, los ingenieros necesitaban pasar un cable por un tubo de unos veinte metros enterrado bajo una pista de aterrizaje. Smoky cruzó el tubo arrastrando el cable atado a su collar. Así, cientos de hombres y decenas de aviones no quedaron expuestos al enemigo mientras cavaban. Después de la guerra visitó hospitales, y hoy se la considera una de las primeras perras de terapia. Y pensar que pesaba menos que una botella de agua:",
+    "segmentos": [
+      {
+        "texto": "Una perrita de menos de dos kilos hizo en minutos un trabajo de tres días.",
+        "keyword_pexels": "yorkshire terrier closeup",
+        "imagen": "wiki:Smoky (dog)"
+      },
+      {
+        "texto": "Se llamaba Smoky, una yorkshire que unos soldados encontraron en mil novecientos cuarenta y cuatro dentro de un hoyo, en la selva de Nueva Guinea.",
+        "keyword_pexels": "tropical jungle dense"
+      },
+      {
+        "texto": "Un soldado estadounidense la adoptó, y ella sobrevivió con su unidad a más de cien ataques aéreos.",
+        "keyword_pexels": "vintage military airplane"
+      },
+      {
+        "texto": "En Filipinas, los ingenieros necesitaban pasar un cable por un tubo de unos veinte metros enterrado bajo una pista de aterrizaje.",
+        "keyword_pexels": "airfield runway aerial"
+      },
+      {
+        "texto": "Smoky cruzó el tubo arrastrando el cable atado a su collar.",
+        "keyword_pexels": "small dog crawling tunnel"
+      },
+      {
+        "texto": "Así, cientos de hombres y decenas de aviones no quedaron expuestos al enemigo mientras cavaban.",
+        "keyword_pexels": "vintage soldiers digging"
+      },
+      {
+        "texto": "Después de la guerra visitó hospitales, y hoy se la considera una de las primeras perras de terapia.",
+        "keyword_pexels": "dog visiting hospital"
+      },
+      {
+        "texto": "Y pensar que pesaba menos que una botella de agua:",
+        "keyword_pexels": "yorkshire terrier sitting"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "320",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "listas",
+    "titulo": "¿Cuánto pesan estos animales al nacer?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿CUÁNTO PESAN AL NACER?",
+    "guion": "¿Cuánto pesa cada uno de estos animales al nacer? La ballena azul: unas dos toneladas y media, y ya mide unos siete metros. El elefante: alrededor de cien kilos. La jirafa: unos sesenta kilos, y nace cayendo desde casi dos metros de altura. El humano: unos tres kilos. El panda gigante: entre cien y doscientos gramos, unas novecientas veces menos que su madre. El canguro rojo: menos de un gramo, más o menos como un frijol. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "¿Cuánto pesa cada uno de estos animales al nacer?",
+        "keyword_pexels": "newborn animal baby"
+      },
+      {
+        "texto": "La ballena azul: unas dos toneladas y media, y ya mide unos siete metros.",
+        "keyword_pexels": "blue whale underwater",
+        "imagen": "wiki:Blue whale"
+      },
+      {
+        "texto": "El elefante: alrededor de cien kilos.",
+        "keyword_pexels": "baby elephant walking"
+      },
+      {
+        "texto": "La jirafa: unos sesenta kilos, y nace cayendo desde casi dos metros de altura.",
+        "keyword_pexels": "baby giraffe mother"
+      },
+      {
+        "texto": "El humano: unos tres kilos.",
+        "keyword_pexels": "newborn baby sleeping"
+      },
+      {
+        "texto": "El panda gigante: entre cien y doscientos gramos, unas novecientas veces menos que su madre.",
+        "keyword_pexels": "panda mother cub",
+        "imagen": "wiki:Giant panda cub"
+      },
+      {
+        "texto": "El canguro rojo: menos de un gramo, más o menos como un frijol.",
+        "keyword_pexels": "kangaroo joey pouch"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "wild animals mother baby"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "id": "321",
+    "estado": "pendiente",
+    "tema": "listas"
+  },
+  {
+    "formato": "narradas",
+    "titulo": "El pájaro que puede sonar como una motosierra",
+    "hook_tipo": "pregunta",
+    "hook_texto": "IMITA UNA MOTOSIERRA",
+    "guion": "¿Por qué dicen que este pájaro puede sonar como una motosierra? El ave lira vive en los bosques del sureste de Australia, y a primera vista parece un pájaro marrón bastante común. Hasta que abre el pico. El macho es uno de los mejores imitadores del planeta: copia el canto de decenas de especies de aves, con tanta precisión que a veces engaña a los propios pájaros. Pero no se queda ahí. Algunos ejemplares, sobre todo en zoológicos y cerca de zonas con obras, han imitado alarmas de autos, el obturador de una cámara de fotos y hasta motosierras. Lo hace para impresionar a las hembras. En temporada de cortejo arma un pequeño escenario en el suelo del bosque, abre su cola enorme sobre la cabeza como un abanico plateado, y da un espectáculo completo, con canto, baile y efectos de sonido. Su cola tiene la forma de una lira, el antiguo instrumento griego, y de ahí viene su nombre. Es tan querido en Australia que aparece en la moneda de diez centavos. Es, básicamente, un concierto entero metido en un pájaro. Y pensar que puede sonar como una motosierra:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué dicen que este pájaro puede sonar como una motosierra?",
+        "keyword_pexels": "lyrebird",
+        "imagen": "wiki:Superb lyrebird"
+      },
+      {
+        "texto": "El ave lira vive en los bosques del sureste de Australia, y a primera vista parece un pájaro marrón bastante común. Hasta que abre el pico.",
+        "keyword_pexels": "australian rainforest"
+      },
+      {
+        "texto": "El macho es uno de los mejores imitadores del planeta: copia el canto de decenas de especies de aves, con tanta precisión que a veces engaña a los propios pájaros.",
+        "keyword_pexels": "bird singing branch"
+      },
+      {
+        "texto": "Pero no se queda ahí. Algunos ejemplares, sobre todo en zoológicos y cerca de zonas con obras, han imitado alarmas de autos, el obturador de una cámara de fotos y hasta motosierras.",
+        "keyword_pexels": "chainsaw cutting tree"
+      },
+      {
+        "texto": "Lo hace para impresionar a las hembras.",
+        "keyword_pexels": "bird courtship display"
+      },
+      {
+        "texto": "En temporada de cortejo arma un pequeño escenario en el suelo del bosque, abre su cola enorme sobre la cabeza como un abanico plateado, y da un espectáculo completo, con canto, baile y efectos de sonido.",
+        "keyword_pexels": "lyrebird display",
+        "imagen": "wiki:Lyrebird tail display"
+      },
+      {
+        "texto": "Su cola tiene la forma de una lira, el antiguo instrumento griego, y de ahí viene su nombre.",
+        "keyword_pexels": "lyre instrument",
+        "imagen": "wiki:Lyre"
+      },
+      {
+        "texto": "Es tan querido en Australia que aparece en la moneda de diez centavos.",
+        "keyword_pexels": "australian coins"
+      },
+      {
+        "texto": "Es, básicamente, un concierto entero metido en un pájaro.",
+        "keyword_pexels": "forest bird closeup"
+      },
+      {
+        "texto": "Y pensar que puede sonar como una motosierra:",
+        "keyword_pexels": "lyrebird closeup"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
+    "hashtags": "#animales #naturaleza #datoscuriosos #curiosidades #shorts",
+    "id": "322",
+    "estado": "pendiente",
+    "tema": "narradas"
+  },
+  {
+    "formato": "historias",
+    "titulo": "Las orcas que hicieron un trato con humanos",
+    "hook_tipo": "historia",
+    "hook_texto": "UN TRATO CON ORCAS",
+    "guion": "Unas orcas hicieron un trato con humanos que duró décadas. En la bahía de Eden, en Australia, las orcas acorralaban ballenas y avisaban a los balleneros golpeando el agua con la cola frente a su estación. A cambio, los balleneros les dejaban la lengua y los labios de la presa. Lo llamaban la ley de la lengua. La orca más famosa se llamaba Old Tom, y según los relatos llegaba a tirar de las cuerdas de los botes con los dientes. Tras su muerte, en mil novecientos treinta, las orcas dejaron de venir. Su esqueleto todavía se exhibe en un museo del pueblo, con los dientes gastados por las cuerdas. Y pensar que era un trato entre orcas y humanos:",
+    "segmentos": [
+      {
+        "texto": "Unas orcas hicieron un trato con humanos que duró décadas.",
+        "keyword_pexels": "orca jumping ocean",
+        "imagen": "wiki:Old Tom (orca)"
+      },
+      {
+        "texto": "En la bahía de Eden, en Australia, las orcas acorralaban ballenas y avisaban a los balleneros golpeando el agua con la cola frente a su estación.",
+        "keyword_pexels": "orca tail slap"
+      },
+      {
+        "texto": "A cambio, los balleneros les dejaban la lengua y los labios de la presa. Lo llamaban la ley de la lengua.",
+        "keyword_pexels": "old wooden whaling boat"
+      },
+      {
+        "texto": "La orca más famosa se llamaba Old Tom, y según los relatos llegaba a tirar de las cuerdas de los botes con los dientes.",
+        "keyword_pexels": "orca swimming surface"
+      },
+      {
+        "texto": "Tras su muerte, en mil novecientos treinta, las orcas dejaron de venir.",
+        "keyword_pexels": "empty bay ocean"
+      },
+      {
+        "texto": "Su esqueleto todavía se exhibe en un museo del pueblo, con los dientes gastados por las cuerdas.",
+        "keyword_pexels": "whale skeleton museum",
+        "imagen": "wiki:Eden Killer Whale Museum"
+      },
+      {
+        "texto": "Y pensar que era un trato entre orcas y humanos:",
+        "keyword_pexels": "orca pod ocean"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "323",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "trucos",
+    "titulo": "Tu mano puede cambiarle la dirección a tu pie",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "TU PIE NO TE OBEDECE",
+    "guion": "Tu mano puede obligar a tu pie a cambiar de dirección, aunque no quieras. Siéntate y levanta un poco el pie derecho del suelo. Empieza a girarlo en círculos, en el mismo sentido que las agujas del reloj. Sin detener el pie, dibuja un número seis en el aire con tu mano derecha. Lo más probable es que tu pie cambie de dirección solo, sin que puedas evitarlo. Según la explicación más aceptada, la misma zona de tu cerebro coordina los movimientos de ese lado del cuerpo, y le cuesta mandar dos ritmos opuestos a la vez. ¿Te funcionó? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Tu mano puede obligar a tu pie a cambiar de dirección, aunque no quieras.",
+        "keyword_pexels": "person sitting feet"
+      },
+      {
+        "texto": "Siéntate y levanta un poco el pie derecho del suelo.",
+        "keyword_pexels": "foot raised floor"
+      },
+      {
+        "texto": "Empieza a girarlo en círculos, en el mismo sentido que las agujas del reloj.",
+        "keyword_pexels": "clock hands moving"
+      },
+      {
+        "texto": "Sin detener el pie, dibuja un número seis en el aire con tu mano derecha.",
+        "keyword_pexels": "hand drawing air"
+      },
+      {
+        "texto": "Lo más probable es que tu pie cambie de dirección solo, sin que puedas evitarlo.",
+        "keyword_pexels": "person surprised laughing"
+      },
+      {
+        "texto": "Según la explicación más aceptada, la misma zona de tu cerebro coordina los movimientos de ese lado del cuerpo, y le cuesta mandar dos ritmos opuestos a la vez.",
+        "keyword_pexels": "brain illustration science"
+      },
+      {
+        "texto": "¿Te funcionó? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "person surprised reaction"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
+    "id": "324",
+    "estado": "pendiente",
+    "tema": "trucos"
+  },
+  {
+    "formato": "historias",
+    "titulo": "El delfín que salía a recibir a cada barco",
+    "hook_tipo": "historia",
+    "hook_texto": "SALÍA A RECIBIR BARCOS",
+    "guion": "Un delfín salió a recibir a los barcos durante veinticuatro años. Se llamaba Pelorus Jack, y apareció en mil ochocientos ochenta y ocho en Nueva Zelanda, cerca de un estrecho lleno de rocas y corrientes. Cada vez que pasaba un barco, nadaba junto a la proa durante kilómetros, y los pasajeros empezaron a viajar solo para verlo. Se volvió tan famoso que en mil novecientos cuatro el gobierno aprobó una ley solo para protegerlo. Según se cuenta, fue después de que un pasajero le disparara, y el delfín nunca volvió a acompañar a ese barco. En mil novecientos doce dejó de aparecer, y nunca se supo qué le pasó. Y pensar que tuvo su propia ley:",
+    "segmentos": [
+      {
+        "texto": "Un delfín salió a recibir a los barcos durante veinticuatro años.",
+        "keyword_pexels": "dolphin swimming bow ship",
+        "imagen": "wiki:Pelorus Jack"
+      },
+      {
+        "texto": "Se llamaba Pelorus Jack, y apareció en mil ochocientos ochenta y ocho en Nueva Zelanda, cerca de un estrecho lleno de rocas y corrientes.",
+        "keyword_pexels": "new zealand coast rocks"
+      },
+      {
+        "texto": "Cada vez que pasaba un barco, nadaba junto a la proa durante kilómetros, y los pasajeros empezaron a viajar solo para verlo.",
+        "keyword_pexels": "ship sailing sea"
+      },
+      {
+        "texto": "Se volvió tan famoso que en mil novecientos cuatro el gobierno aprobó una ley solo para protegerlo.",
+        "keyword_pexels": "vintage document signing"
+      },
+      {
+        "texto": "Según se cuenta, fue después de que un pasajero le disparara, y el delfín nunca volvió a acompañar a ese barco.",
+        "keyword_pexels": "old steamship"
+      },
+      {
+        "texto": "En mil novecientos doce dejó de aparecer, y nunca se supo qué le pasó.",
+        "keyword_pexels": "empty ocean horizon"
+      },
+      {
+        "texto": "Y pensar que tuvo su propia ley:",
+        "keyword_pexels": "dolphin underwater"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "325",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "listas",
+    "titulo": "¿Cuánto dura el embarazo de estos animales?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿CUÁNTO DURA EL EMBARAZO?",
+    "guion": "¿Cuánto dura el embarazo de cada uno de estos animales? El elefante africano: unos veintidós meses, casi dos años. La jirafa: unos quince meses. La ballena azul: cerca de once meses. El humano: nueve meses. El perro: apenas dos meses. El hámster: unos dieciséis días, de los más cortos entre los mamíferos. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "¿Cuánto dura el embarazo de cada uno de estos animales?",
+        "keyword_pexels": "pregnant animal"
+      },
+      {
+        "texto": "El elefante africano: unos veintidós meses, casi dos años.",
+        "keyword_pexels": "african elephant herd"
+      },
+      {
+        "texto": "La jirafa: unos quince meses.",
+        "keyword_pexels": "giraffe savanna"
+      },
+      {
+        "texto": "La ballena azul: cerca de once meses.",
+        "keyword_pexels": "whale underwater"
+      },
+      {
+        "texto": "El humano: nueve meses.",
+        "keyword_pexels": "pregnant woman belly"
+      },
+      {
+        "texto": "El perro: apenas dos meses.",
+        "keyword_pexels": "dog puppies mother"
+      },
+      {
+        "texto": "El hámster: unos dieciséis días, de los más cortos entre los mamíferos.",
+        "keyword_pexels": "hamster closeup"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "animal mother baby"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "id": "326",
+    "estado": "pendiente",
+    "tema": "listas"
+  },
+  {
+    "formato": "datos",
+    "titulo": "Los koalas tienen huellas como las tuyas",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "HUELLAS COMO LAS TUYAS",
+    "guion": "Las huellas dactilares de un koala se parecen tanto a las tuyas que podrían confundirse en la escena de un crimen. Investigadores de la Universidad de Adelaida, en Australia, encontraron que sus crestas y espirales son casi idénticas a las humanas, incluso bajo el microscopio. Es un caso raro, porque los koalas no son parientes cercanos nuestros: desarrollaron esas huellas por su cuenta, seguramente para agarrar mejor las ramas. Y pensar que nadie revisa huellas de koalas:",
+    "segmentos": [
+      {
+        "texto": "Las huellas dactilares de un koala se parecen tanto a las tuyas que podrían confundirse en la escena de un crimen.",
+        "keyword_pexels": "koala closeup",
+        "imagen": "wiki:Koala"
+      },
+      {
+        "texto": "Investigadores de la Universidad de Adelaida, en Australia, encontraron que sus crestas y espirales son casi idénticas a las humanas, incluso bajo el microscopio.",
+        "keyword_pexels": "fingerprint closeup"
+      },
+      {
+        "texto": "Es un caso raro, porque los koalas no son parientes cercanos nuestros: desarrollaron esas huellas por su cuenta, seguramente para agarrar mejor las ramas.",
+        "keyword_pexels": "koala climbing tree"
+      },
+      {
+        "texto": "Y pensar que nadie revisa huellas de koalas:",
+        "keyword_pexels": "koala eucalyptus"
+      }
+    ],
+    "hashtags": "#animales #curiosidades #datoscuriosos #naturaleza #shorts",
+    "id": "327",
+    "estado": "pendiente",
+    "tema": "datos"
+  },
+  {
+    "formato": "historias",
+    "titulo": "La yegua que llegó a ser sargento",
+    "hook_tipo": "historia",
+    "hook_texto": "UNA YEGUA SARGENTO",
+    "guion": "Una yegua llegó a ser sargento del ejército de Estados Unidos. Se llamaba Reckless, y en mil novecientos cincuenta y dos unos marines la compraron en Corea por doscientos cincuenta dólares. Su dueño, un joven que corría carreras con ella, necesitaba el dinero para pagar una pierna ortopédica para su hermana. Aprendió a cargar munición para cañones, y a hacer el camino sola, sin nadie que la guiara. En un solo día de batalla, en mil novecientos cincuenta y tres, hizo cincuenta y un viajes bajo fuego enemigo. La hirieron dos veces, y aun así siguió. Después fue ascendida a sargento y recibió varias condecoraciones. Y pensar que costó doscientos cincuenta dólares:",
+    "segmentos": [
+      {
+        "texto": "Una yegua llegó a ser sargento del ejército de Estados Unidos.",
+        "keyword_pexels": "horse portrait",
+        "imagen": "wiki:Sergeant Reckless"
+      },
+      {
+        "texto": "Se llamaba Reckless, y en mil novecientos cincuenta y dos unos marines la compraron en Corea por doscientos cincuenta dólares.",
+        "keyword_pexels": "korean mountains"
+      },
+      {
+        "texto": "Su dueño, un joven que corría carreras con ella, necesitaba el dinero para pagar una pierna ortopédica para su hermana.",
+        "keyword_pexels": "horse racing vintage"
+      },
+      {
+        "texto": "Aprendió a cargar munición para cañones, y a hacer el camino sola, sin nadie que la guiara.",
+        "keyword_pexels": "horse carrying load mountain"
+      },
+      {
+        "texto": "En un solo día de batalla, en mil novecientos cincuenta y tres, hizo cincuenta y un viajes bajo fuego enemigo.",
+        "keyword_pexels": "horse running hill"
+      },
+      {
+        "texto": "La hirieron dos veces, y aun así siguió. Después fue ascendida a sargento y recibió varias condecoraciones.",
+        "keyword_pexels": "military medals"
+      },
+      {
+        "texto": "Y pensar que costó doscientos cincuenta dólares:",
+        "keyword_pexels": "horse closeup"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "328",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "narradas",
+    "titulo": "El animal que se defiende con baba",
+    "hook_tipo": "pregunta",
+    "hook_texto": "SE DEFIENDE CON BABA",
+    "guion": "¿Por qué dicen que este animal se defiende con baba? El mixino, o pez bruja, vive en el fondo del mar, y existe desde hace unos trescientos millones de años casi sin cambiar. Tiene cráneo, pero no tiene mandíbula: en su lugar usa unas placas con dientes que raspan como una lija. Cuando un tiburón intenta morderlo, el mixino suelta una baba que en segundos se mezcla con el agua y forma una masa gelatinosa enorme. Un solo mixino puede convertir un balde de agua en baba. El tiburón termina con la boca y las branquias tapadas, y tiene que escupirlo para poder respirar. ¿Y cómo se limpia él mismo? Se hace un nudo con su propio cuerpo y lo desliza de la cabeza a la cola, raspando toda la baba. Usa el mismo nudo para hacer fuerza cuando arranca pedazos de comida. Se alimenta de animales muertos que caen al fondo, a veces se mete dentro de ellos para comer desde adentro, y hasta puede absorber nutrientes a través de la piel. En dos mil diecisiete, un camión que transportaba mixinos volcó en una carretera de Estados Unidos, y dejó autos enteros cubiertos de baba. Y pensar que su mejor arma es moco:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué dicen que este animal se defiende con baba?",
+        "keyword_pexels": "hagfish",
+        "imagen": "wiki:Hagfish"
+      },
+      {
+        "texto": "El mixino, o pez bruja, vive en el fondo del mar, y existe desde hace unos trescientos millones de años casi sin cambiar.",
+        "keyword_pexels": "deep sea floor"
+      },
+      {
+        "texto": "Tiene cráneo, pero no tiene mandíbula: en su lugar usa unas placas con dientes que raspan como una lija.",
+        "keyword_pexels": "eel closeup"
+      },
+      {
+        "texto": "Cuando un tiburón intenta morderlo, el mixino suelta una baba que en segundos se mezcla con el agua y forma una masa gelatinosa enorme. Un solo mixino puede convertir un balde de agua en baba.",
+        "keyword_pexels": "slime closeup"
+      },
+      {
+        "texto": "El tiburón termina con la boca y las branquias tapadas, y tiene que escupirlo para poder respirar.",
+        "keyword_pexels": "shark underwater"
+      },
+      {
+        "texto": "¿Y cómo se limpia él mismo? Se hace un nudo con su propio cuerpo y lo desliza de la cabeza a la cola, raspando toda la baba. Usa el mismo nudo para hacer fuerza cuando arranca pedazos de comida.",
+        "keyword_pexels": "rope knot tying"
+      },
+      {
+        "texto": "Se alimenta de animales muertos que caen al fondo, a veces se mete dentro de ellos para comer desde adentro, y hasta puede absorber nutrientes a través de la piel.",
+        "keyword_pexels": "whale carcass ocean floor"
+      },
+      {
+        "texto": "En dos mil diecisiete, un camión que transportaba mixinos volcó en una carretera de Estados Unidos, y dejó autos enteros cubiertos de baba.",
+        "keyword_pexels": "highway accident cars"
+      },
+      {
+        "texto": "Y pensar que su mejor arma es moco:",
+        "keyword_pexels": "hagfish closeup"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
+    "hashtags": "#animales #naturaleza #datoscuriosos #curiosidades #shorts",
+    "id": "329",
+    "estado": "pendiente",
+    "tema": "narradas"
+  },
+  {
+    "formato": "historias",
+    "titulo": "El perro que caminó 4.000 km para volver a casa",
+    "hook_tipo": "historia",
+    "hook_texto": "CAMINÓ 4.000 KM",
+    "guion": "Un perro perdido caminó más de cuatro mil kilómetros para volver a casa. Se llamaba Bobbie, y en mil novecientos veintitrés se perdió durante un viaje familiar en Indiana, en Estados Unidos. Su familia lo buscó durante días, y volvió a Oregón convencida de que no lo vería nunca más. Seis meses después, en pleno invierno, Bobbie apareció en la puerta de su casa, flaco y con las patas lastimadas. Lo reconocieron por sus cicatrices. Después, personas de varios estados contaron que lo habían alimentado en el camino, y así se pudo reconstruir su ruta. Y pensar que cruzó casi todo el país solo:",
+    "segmentos": [
+      {
+        "texto": "Un perro perdido caminó más de cuatro mil kilómetros para volver a casa.",
+        "keyword_pexels": "collie dog walking road",
+        "imagen": "wiki:Bobbie the Wonder Dog"
+      },
+      {
+        "texto": "Se llamaba Bobbie, y en mil novecientos veintitrés se perdió durante un viaje familiar en Indiana, en Estados Unidos.",
+        "keyword_pexels": "vintage car road trip"
+      },
+      {
+        "texto": "Su familia lo buscó durante días, y volvió a Oregón convencida de que no lo vería nunca más.",
+        "keyword_pexels": "family sad home"
+      },
+      {
+        "texto": "Seis meses después, en pleno invierno, Bobbie apareció en la puerta de su casa, flaco y con las patas lastimadas. Lo reconocieron por sus cicatrices.",
+        "keyword_pexels": "dog at door winter"
+      },
+      {
+        "texto": "Después, personas de varios estados contaron que lo habían alimentado en el camino, y así se pudo reconstruir su ruta.",
+        "keyword_pexels": "map route usa"
+      },
+      {
+        "texto": "Y pensar que cruzó casi todo el país solo:",
+        "keyword_pexels": "dog walking alone road"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "330",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "trucos",
+    "titulo": "Cómo ver un agujero en tu propia mano",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "UN AGUJERO EN TU MANO",
+    "guion": "Puedes ver un agujero en tu propia mano, sin hacerte ni un rasguño. Enrolla una hoja de papel hasta formar un tubo. Ponlo frente a tu ojo derecho y mira a lo lejos a través de él, con los dos ojos abiertos. Ahora coloca tu mano izquierda abierta junto al tubo, a mitad de su largo, con la palma hacia ti. Vas a ver un agujero justo en el centro de tu palma. Pasa porque cada ojo ve una imagen distinta, y tu cerebro las une en una sola, mezclando el túnel con tu mano. ¿Te funcionó? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Puedes ver un agujero en tu propia mano, sin hacerte ni un rasguño.",
+        "keyword_pexels": "hand palm closeup"
+      },
+      {
+        "texto": "Enrolla una hoja de papel hasta formar un tubo.",
+        "keyword_pexels": "rolling paper sheet"
+      },
+      {
+        "texto": "Ponlo frente a tu ojo derecho y mira a lo lejos a través de él, con los dos ojos abiertos.",
+        "keyword_pexels": "looking through paper tube"
+      },
+      {
+        "texto": "Ahora coloca tu mano izquierda abierta junto al tubo, a mitad de su largo, con la palma hacia ti.",
+        "keyword_pexels": "open hand palm"
+      },
+      {
+        "texto": "Vas a ver un agujero justo en el centro de tu palma.",
+        "keyword_pexels": "person amazed"
+      },
+      {
+        "texto": "Pasa porque cada ojo ve una imagen distinta, y tu cerebro las une en una sola, mezclando el túnel con tu mano.",
+        "keyword_pexels": "eyes closeup"
+      },
+      {
+        "texto": "¿Te funcionó? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "person surprised reaction"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
+    "id": "331",
+    "estado": "pendiente",
+    "tema": "trucos"
+  },
+  {
+    "formato": "historias",
+    "titulo": "El babuino que trabajó nueve años en un tren",
+    "hook_tipo": "historia",
+    "hook_texto": "UN BABUINO EMPLEADO",
+    "guion": "Un babuino trabajó nueve años en un ferrocarril, y según se cuenta nunca cometió un error. En Sudáfrica, en los años mil ochocientos ochenta, un guardavías llamado James Wide perdió las dos piernas en un accidente. Para seguir trabajando, adoptó a un babuino llamado Jack, y lo entrenó para mover las palancas de las señales. Cuando un tren se acercaba, el maquinista silbaba, y Jack accionaba la palanca correcta. Un pasajero denunció que un mono manejaba las señales, y la empresa investigó. Después de ponerlo a prueba, le dieron empleo oficial. Le pagaban veinte centavos al día, y trabajó hasta su muerte, en mil ochocientos noventa. Y pensar que el empleado más confiable era un babuino:",
+    "segmentos": [
+      {
+        "texto": "Un babuino trabajó nueve años en un ferrocarril, y según se cuenta nunca cometió un error.",
+        "keyword_pexels": "baboon closeup",
+        "imagen": "wiki:Jack (baboon)"
+      },
+      {
+        "texto": "En Sudáfrica, en los años mil ochocientos ochenta, un guardavías llamado James Wide perdió las dos piernas en un accidente.",
+        "keyword_pexels": "vintage railway tracks"
+      },
+      {
+        "texto": "Para seguir trabajando, adoptó a un babuino llamado Jack, y lo entrenó para mover las palancas de las señales.",
+        "keyword_pexels": "railway signal lever"
+      },
+      {
+        "texto": "Cuando un tren se acercaba, el maquinista silbaba, y Jack accionaba la palanca correcta.",
+        "keyword_pexels": "steam train vintage"
+      },
+      {
+        "texto": "Un pasajero denunció que un mono manejaba las señales, y la empresa investigó. Después de ponerlo a prueba, le dieron empleo oficial.",
+        "keyword_pexels": "old train station"
+      },
+      {
+        "texto": "Le pagaban veinte centavos al día, y trabajó hasta su muerte, en mil ochocientos noventa.",
+        "keyword_pexels": "vintage coins"
+      },
+      {
+        "texto": "Y pensar que el empleado más confiable era un babuino:",
+        "keyword_pexels": "baboon sitting"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "332",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "listas",
+    "titulo": "¿Cuántos ojos tienen estos animales?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿CUÁNTOS OJOS TIENEN?",
+    "guion": "¿Cuántos ojos tiene cada uno de estos animales? El humano: dos. La mantis religiosa: cinco, dos grandes y tres diminutos entre ellos. La araña saltadora: ocho, y dos de ellos funcionan casi como binoculares. El escorpión: puede tener hasta doce. La vieira, ese molusco de concha: hasta doscientos ojos alrededor del borde de su concha. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "¿Cuántos ojos tiene cada uno de estos animales?",
+        "keyword_pexels": "animal eye macro"
+      },
+      {
+        "texto": "El humano: dos.",
+        "keyword_pexels": "human eye closeup"
+      },
+      {
+        "texto": "La mantis religiosa: cinco, dos grandes y tres diminutos entre ellos.",
+        "keyword_pexels": "praying mantis closeup"
+      },
+      {
+        "texto": "La araña saltadora: ocho, y dos de ellos funcionan casi como binoculares.",
+        "keyword_pexels": "jumping spider macro",
+        "imagen": "wiki:Jumping spider eyes"
+      },
+      {
+        "texto": "El escorpión: puede tener hasta doce.",
+        "keyword_pexels": "scorpion closeup"
+      },
+      {
+        "texto": "La vieira, ese molusco de concha: hasta doscientos ojos alrededor del borde de su concha.",
+        "keyword_pexels": "scallop eyes",
+        "imagen": "wiki:Scallop eyes"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "insect macro"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "id": "333",
+    "estado": "pendiente",
+    "tema": "listas"
+  },
+  {
+    "formato": "historias",
+    "titulo": "La gata que salvó una línea de tren",
+    "hook_tipo": "historia",
+    "hook_texto": "SALVÓ UN TREN",
+    "guion": "Una gata salvó una línea de tren que estaba a punto de cerrar. Se llamaba Tama, y vivía en la estación de Kishi, en Japón, una parada pequeña con cada vez menos pasajeros. En dos mil siete, la empresa la nombró jefa de estación, con gorra oficial incluida. Turistas de todo el país empezaron a viajar solo para verla, y los pasajeros aumentaron. Se calcula que generó millones de dólares para la economía de la región. Cuando murió, en dos mil quince, una multitud asistió a su funeral, y la nombraron jefa de estación honoraria para siempre. Y pensar que su único trabajo era estar ahí:",
+    "segmentos": [
+      {
+        "texto": "Una gata salvó una línea de tren que estaba a punto de cerrar.",
+        "keyword_pexels": "calico cat closeup",
+        "imagen": "wiki:Tama (cat)"
+      },
+      {
+        "texto": "Se llamaba Tama, y vivía en la estación de Kishi, en Japón, una parada pequeña con cada vez menos pasajeros.",
+        "keyword_pexels": "small train station japan"
+      },
+      {
+        "texto": "En dos mil siete, la empresa la nombró jefa de estación, con gorra oficial incluida.",
+        "keyword_pexels": "cat wearing hat"
+      },
+      {
+        "texto": "Turistas de todo el país empezaron a viajar solo para verla, y los pasajeros aumentaron.",
+        "keyword_pexels": "japan train passengers"
+      },
+      {
+        "texto": "Se calcula que generó millones de dólares para la economía de la región.",
+        "keyword_pexels": "japanese countryside train"
+      },
+      {
+        "texto": "Cuando murió, en dos mil quince, una multitud asistió a su funeral, y la nombraron jefa de estación honoraria para siempre.",
+        "keyword_pexels": "japanese shrine"
+      },
+      {
+        "texto": "Y pensar que su único trabajo era estar ahí:",
+        "keyword_pexels": "cat sitting station"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "334",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "narradas",
+    "titulo": "El animal que se defiende tirando sus tripas",
+    "hook_tipo": "pregunta",
+    "hook_texto": "TIRA SUS PROPIAS TRIPAS",
+    "guion": "¿Por qué dicen que este animal se defiende tirando sus propias tripas? El pepino de mar vive en el fondo de casi todos los océanos, y parece exactamente lo que su nombre dice: un pepino que se arrastra muy despacio. No tiene cerebro, no tiene ojos, y su plan de vida es tragar arena y quedarse con los restos de comida que trae. Cuando algo lo ataca, algunas especies hacen algo difícil de creer: expulsan parte de sus órganos internos, para que el depredador se distraiga comiéndolos. Después, en unas semanas, los vuelven a fabricar. Otras especies, en vez de tripas, disparan unos hilos pegajosos que enredan al atacante. Y eso no es lo más raro. Muchos pepinos de mar respiran por el ano: bombean agua hacia adentro por ahí, hacia unos órganos que funcionan como pulmones. Y hay un pez pequeño, el pez perla, que aprovecha esa entrada para vivir adentro del pepino, y sale de noche a buscar comida. El pepino no puede hacer nada para impedirlo. Lleva toda su vida con un inquilino que entra por el lugar menos elegante posible. Y pensar que sigue tranquilo, arrastrándose:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué dicen que este animal se defiende tirando sus propias tripas?",
+        "keyword_pexels": "sea cucumber",
+        "imagen": "wiki:Sea cucumber"
+      },
+      {
+        "texto": "El pepino de mar vive en el fondo de casi todos los océanos, y parece exactamente lo que su nombre dice: un pepino que se arrastra muy despacio.",
+        "keyword_pexels": "sea cucumber ocean floor"
+      },
+      {
+        "texto": "No tiene cerebro, no tiene ojos, y su plan de vida es tragar arena y quedarse con los restos de comida que trae.",
+        "keyword_pexels": "sandy sea floor"
+      },
+      {
+        "texto": "Cuando algo lo ataca, algunas especies hacen algo difícil de creer: expulsan parte de sus órganos internos, para que el depredador se distraiga comiéndolos. Después, en unas semanas, los vuelven a fabricar.",
+        "keyword_pexels": "fish eating underwater"
+      },
+      {
+        "texto": "Otras especies, en vez de tripas, disparan unos hilos pegajosos que enredan al atacante.",
+        "keyword_pexels": "sticky threads underwater"
+      },
+      {
+        "texto": "Y eso no es lo más raro. Muchos pepinos de mar respiran por el ano: bombean agua hacia adentro por ahí, hacia unos órganos que funcionan como pulmones.",
+        "keyword_pexels": "sea cucumber closeup"
+      },
+      {
+        "texto": "Y hay un pez pequeño, el pez perla, que aprovecha esa entrada para vivir adentro del pepino, y sale de noche a buscar comida.",
+        "keyword_pexels": "pearlfish",
+        "imagen": "wiki:Pearlfish"
+      },
+      {
+        "texto": "El pepino no puede hacer nada para impedirlo. Lleva toda su vida con un inquilino que entra por el lugar menos elegante posible.",
+        "keyword_pexels": "coral reef night"
+      },
+      {
+        "texto": "Y pensar que sigue tranquilo, arrastrándose:",
+        "keyword_pexels": "sea cucumber moving"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
+    "hashtags": "#animales #naturaleza #datoscuriosos #curiosidades #shorts",
+    "id": "335",
+    "estado": "pendiente",
+    "tema": "narradas"
+  },
+  {
+    "formato": "historias",
+    "titulo": "El delfín que rescató a dos ballenas",
+    "hook_tipo": "historia",
+    "hook_texto": "UN DELFÍN AL RESCATE",
+    "guion": "Un delfín rescató a dos ballenas que los humanos no pudieron salvar. En dos mil ocho, en una playa de Nueva Zelanda, dos cachalotes pigmeos, una madre y su cría, quedaron varados junto a un banco de arena. Los rescatistas pasaron más de una hora intentando devolverlos al mar, pero siempre volvían a encallar. Ya pensaban sacrificarlos para que no sufrieran, cuando apareció un delfín conocido en la zona, llamado Moko. Las ballenas se le acercaron, y Moko las guió a lo largo de la playa hasta un canal que llevaba a mar abierto. No volvieron a varar. Y pensar que nadie le enseñó a hacerlo:",
+    "segmentos": [
+      {
+        "texto": "Un delfín rescató a dos ballenas que los humanos no pudieron salvar.",
+        "keyword_pexels": "bottlenose dolphin",
+        "imagen": "wiki:Moko (dolphin)"
+      },
+      {
+        "texto": "En dos mil ocho, en una playa de Nueva Zelanda, dos cachalotes pigmeos, una madre y su cría, quedaron varados junto a un banco de arena.",
+        "keyword_pexels": "whale stranded beach"
+      },
+      {
+        "texto": "Los rescatistas pasaron más de una hora intentando devolverlos al mar, pero siempre volvían a encallar.",
+        "keyword_pexels": "people rescue beach"
+      },
+      {
+        "texto": "Ya pensaban sacrificarlos para que no sufrieran, cuando apareció un delfín conocido en la zona, llamado Moko.",
+        "keyword_pexels": "dolphin swimming shore"
+      },
+      {
+        "texto": "Las ballenas se le acercaron, y Moko las guió a lo largo de la playa hasta un canal que llevaba a mar abierto.",
+        "keyword_pexels": "dolphin leading ocean"
+      },
+      {
+        "texto": "No volvieron a varar.",
+        "keyword_pexels": "open ocean waves"
+      },
+      {
+        "texto": "Y pensar que nadie le enseñó a hacerlo:",
+        "keyword_pexels": "dolphin jumping"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "336",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "listas",
+    "titulo": "¿Cuántas patas tienen estos animales?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿CUÁNTAS PATAS TIENEN?",
+    "guion": "¿Cuántas patas tiene cada uno de estos animales? Un insecto: siempre seis. Una araña: ocho. Un cangrejo: diez, contando sus dos pinzas. Un ciempiés: nunca exactamente cien, porque siempre tiene un número impar de pares de patas. Y el récord: un milpiés descubierto en dos mil veintiuno bajo tierra en Australia, con mil trescientas seis patas. Es el primero conocido que de verdad supera las mil. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "¿Cuántas patas tiene cada uno de estos animales?",
+        "keyword_pexels": "bug legs macro"
+      },
+      {
+        "texto": "Un insecto: siempre seis.",
+        "keyword_pexels": "beetle walking macro"
+      },
+      {
+        "texto": "Una araña: ocho.",
+        "keyword_pexels": "spider closeup"
+      },
+      {
+        "texto": "Un cangrejo: diez, contando sus dos pinzas.",
+        "keyword_pexels": "crab beach"
+      },
+      {
+        "texto": "Un ciempiés: nunca exactamente cien, porque siempre tiene un número impar de pares de patas.",
+        "keyword_pexels": "centipede"
+      },
+      {
+        "texto": "Y el récord: un milpiés descubierto en dos mil veintiuno bajo tierra en Australia, con mil trescientas seis patas. Es el primero conocido que de verdad supera las mil.",
+        "keyword_pexels": "millipede",
+        "imagen": "wiki:Eumillipes persephone"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "insect macro"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "id": "337",
+    "estado": "pendiente",
+    "tema": "listas"
+  },
+  {
+    "formato": "historias",
+    "titulo": "El loro que se despidió con un te quiero",
+    "hook_tipo": "historia",
+    "hook_texto": "SUS ÚLTIMAS PALABRAS",
+    "guion": "Un loro se despidió de su dueña con las mismas palabras de siempre, y a la mañana siguiente lo encontraron muerto. Se llamaba Alex, un loro gris que la científica Irene Pepperberg compró en una tienda en mil novecientos setenta y siete. Durante treinta años aprendió más de cien palabras, siete colores, cinco formas, y a contar hasta seis. Llegó a entender algo parecido al cero: cuando no había diferencia entre dos objetos, respondía: ninguna. Cada noche, cuando ella se iba del laboratorio, Alex le decía: pórtate bien, te veo mañana, te quiero. En dos mil siete se lo dijo como siempre. Y pensar que esas fueron sus últimas palabras:",
+    "segmentos": [
+      {
+        "texto": "Un loro se despidió de su dueña con las mismas palabras de siempre, y a la mañana siguiente lo encontraron muerto.",
+        "keyword_pexels": "african grey parrot",
+        "imagen": "wiki:Alex (parrot)"
+      },
+      {
+        "texto": "Se llamaba Alex, un loro gris que la científica Irene Pepperberg compró en una tienda en mil novecientos setenta y siete.",
+        "keyword_pexels": "parrot pet shop"
+      },
+      {
+        "texto": "Durante treinta años aprendió más de cien palabras, siete colores, cinco formas, y a contar hasta seis.",
+        "keyword_pexels": "colorful shapes toys"
+      },
+      {
+        "texto": "Llegó a entender algo parecido al cero: cuando no había diferencia entre dos objetos, respondía: ninguna.",
+        "keyword_pexels": "parrot looking objects"
+      },
+      {
+        "texto": "Cada noche, cuando ella se iba del laboratorio, Alex le decía: pórtate bien, te veo mañana, te quiero.",
+        "keyword_pexels": "laboratory night"
+      },
+      {
+        "texto": "En dos mil siete se lo dijo como siempre.",
+        "keyword_pexels": "parrot closeup"
+      },
+      {
+        "texto": "Y pensar que esas fueron sus últimas palabras:",
+        "keyword_pexels": "grey parrot portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "338",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "trucos",
+    "titulo": "Por qué tu voz grabada te suena rara",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "TU VOZ NO ES ASÍ",
+    "guion": "Tu voz no suena como tú crees, y puedes comprobarlo ahora mismo. Tápate los oídos con los dedos y di algo en voz alta. Vas a escuchar tu voz más grave y más fuerte, como si hablaras desde adentro de tu cabeza. Eso pasa porque parte de tu voz te llega vibrando a través de los huesos del cráneo, no solo por el aire. Esos huesos refuerzan los sonidos graves. Por eso tu voz grabada te suena tan rara: en la grabación solo está la parte que viaja por el aire, la que escuchan los demás. ¿Te funcionó? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Tu voz no suena como tú crees, y puedes comprobarlo ahora mismo.",
+        "keyword_pexels": "person speaking closeup"
+      },
+      {
+        "texto": "Tápate los oídos con los dedos y di algo en voz alta.",
+        "keyword_pexels": "person covering ears"
+      },
+      {
+        "texto": "Vas a escuchar tu voz más grave y más fuerte, como si hablaras desde adentro de tu cabeza.",
+        "keyword_pexels": "person talking"
+      },
+      {
+        "texto": "Eso pasa porque parte de tu voz te llega vibrando a través de los huesos del cráneo, no solo por el aire. Esos huesos refuerzan los sonidos graves.",
+        "keyword_pexels": "skull anatomy"
+      },
+      {
+        "texto": "Por eso tu voz grabada te suena tan rara: en la grabación solo está la parte que viaja por el aire, la que escuchan los demás.",
+        "keyword_pexels": "voice recording phone"
+      },
+      {
+        "texto": "¿Te funcionó? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "person surprised reaction"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA COSA RARA DE TU CUERPO CADA DÍA",
+    "hashtags": "#cuerpohumano #truco #pruebalo #curiosidades #shorts",
+    "id": "339",
+    "estado": "pendiente",
+    "tema": "trucos"
+  },
+  {
+    "formato": "narradas",
+    "titulo": "El insecto con un cañón en el trasero",
+    "hook_tipo": "pregunta",
+    "hook_texto": "TIENE UN CAÑÓN",
+    "guion": "¿Por qué dicen que este insecto tiene un cañón en el trasero? El escarabajo bombardero mide apenas uno o dos centímetros, y vive escondido bajo piedras y hojas en casi todo el mundo. Parece un bocado fácil. No lo es. Dentro de su abdomen guarda dos sustancias químicas en compartimentos separados. Cuando algo lo amenaza, las mezcla en una cámara blindada con unas enzimas, y la reacción es tan violenta que el líquido llega casi a cien grados. Entonces lo dispara, hirviendo y con olor fuerte, directo a la cara del atacante. Y no sale de un solo chorro: sale en cientos de pulsos por segundo, como una ametralladora diminuta. Encima, puede girar la punta del abdomen para apuntar hacia casi cualquier lado. En dos mil dieciocho, unos científicos japoneses vieron algo increíble: sapos que se tragaban un escarabajo bombardero, y después lo vomitaban. Muchos escarabajos salían caminando, vivos, como si nada. Algunos habían pasado más de una hora dentro del estómago del sapo. Es, básicamente, el insecto que ni siquiera tragado deja de pelear. Y pensar que mide un par de centímetros:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué dicen que este insecto tiene un cañón en el trasero?",
+        "keyword_pexels": "bombardier beetle",
+        "imagen": "wiki:Bombardier beetle"
+      },
+      {
+        "texto": "El escarabajo bombardero mide apenas uno o dos centímetros, y vive escondido bajo piedras y hojas en casi todo el mundo. Parece un bocado fácil. No lo es.",
+        "keyword_pexels": "beetle under rock"
+      },
+      {
+        "texto": "Dentro de su abdomen guarda dos sustancias químicas en compartimentos separados.",
+        "keyword_pexels": "beetle macro"
+      },
+      {
+        "texto": "Cuando algo lo amenaza, las mezcla en una cámara blindada con unas enzimas, y la reacción es tan violenta que el líquido llega casi a cien grados.",
+        "keyword_pexels": "chemical reaction steam"
+      },
+      {
+        "texto": "Entonces lo dispara, hirviendo y con olor fuerte, directo a la cara del atacante. Y no sale de un solo chorro: sale en cientos de pulsos por segundo, como una ametralladora diminuta.",
+        "keyword_pexels": "spray mist closeup"
+      },
+      {
+        "texto": "Encima, puede girar la punta del abdomen para apuntar hacia casi cualquier lado.",
+        "keyword_pexels": "beetle walking leaf"
+      },
+      {
+        "texto": "En dos mil dieciocho, unos científicos japoneses vieron algo increíble: sapos que se tragaban un escarabajo bombardero, y después lo vomitaban.",
+        "keyword_pexels": "toad closeup"
+      },
+      {
+        "texto": "Muchos escarabajos salían caminando, vivos, como si nada. Algunos habían pasado más de una hora dentro del estómago del sapo.",
+        "keyword_pexels": "beetle walking ground"
+      },
+      {
+        "texto": "Es, básicamente, el insecto que ni siquiera tragado deja de pelear.",
+        "keyword_pexels": "beetle closeup macro"
+      },
+      {
+        "texto": "Y pensar que mide un par de centímetros:",
+        "keyword_pexels": "bombardier beetle closeup"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
+    "hashtags": "#animales #naturaleza #datoscuriosos #curiosidades #shorts",
+    "id": "340",
+    "estado": "pendiente",
+    "tema": "narradas"
+  },
+  {
+    "formato": "historias",
+    "titulo": "La perra que sabía el nombre de mil juguetes",
+    "hook_tipo": "historia",
+    "hook_texto": "SABÍA MIL NOMBRES",
+    "guion": "Una perra aprendió el nombre de más de mil juguetes, y los distinguía uno por uno. Se llamaba Chaser, una border collie de Estados Unidos entrenada por John Pilley, un profesor de psicología jubilado. Durante tres años, él le enseñó nombres nuevos varias horas al día. En dos mil once publicó el estudio: Chaser reconocía mil veintidós objetos por su nombre. Y algo más: si le pedían un juguete con un nombre que nunca había oído, elegía el único juguete nuevo del montón. Es una forma de razonar que se creía propia de los niños pequeños. Y pensar que empezó como una cachorra más:",
+    "segmentos": [
+      {
+        "texto": "Una perra aprendió el nombre de más de mil juguetes, y los distinguía uno por uno.",
+        "keyword_pexels": "border collie toys",
+        "imagen": "wiki:Chaser (dog)"
+      },
+      {
+        "texto": "Se llamaba Chaser, una border collie de Estados Unidos entrenada por John Pilley, un profesor de psicología jubilado.",
+        "keyword_pexels": "border collie running"
+      },
+      {
+        "texto": "Durante tres años, él le enseñó nombres nuevos varias horas al día.",
+        "keyword_pexels": "dog training play"
+      },
+      {
+        "texto": "En dos mil once publicó el estudio: Chaser reconocía mil veintidós objetos por su nombre.",
+        "keyword_pexels": "pile of dog toys"
+      },
+      {
+        "texto": "Y algo más: si le pedían un juguete con un nombre que nunca había oído, elegía el único juguete nuevo del montón.",
+        "keyword_pexels": "dog choosing toy"
+      },
+      {
+        "texto": "Es una forma de razonar que se creía propia de los niños pequeños.",
+        "keyword_pexels": "child playing toys"
+      },
+      {
+        "texto": "Y pensar que empezó como una cachorra más:",
+        "keyword_pexels": "border collie puppy"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "341",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "listas",
+    "titulo": "¿Cuánto comen estos animales en un día?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿CUÁNTO COMEN AL DÍA?",
+    "guion": "¿Cuánto come cada uno de estos animales en un día? El elefante: unos ciento cincuenta kilos de plantas. El panda gigante: hasta casi cuarenta kilos de bambú, y pasa más de diez horas comiendo. La ballena azul: varias toneladas de kril en temporada de alimentación. El colibrí: más de la mitad de su peso en néctar. La musaraña: casi su propio peso, y si pasa unas horas sin comer puede morir. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "¿Cuánto come cada uno de estos animales en un día?",
+        "keyword_pexels": "animal eating closeup"
+      },
+      {
+        "texto": "El elefante: unos ciento cincuenta kilos de plantas.",
+        "keyword_pexels": "elephant eating grass"
+      },
+      {
+        "texto": "El panda gigante: hasta casi cuarenta kilos de bambú, y pasa más de diez horas comiendo.",
+        "keyword_pexels": "panda eating bamboo"
+      },
+      {
+        "texto": "La ballena azul: varias toneladas de kril en temporada de alimentación.",
+        "keyword_pexels": "blue whale feeding"
+      },
+      {
+        "texto": "El colibrí: más de la mitad de su peso en néctar.",
+        "keyword_pexels": "hummingbird feeding flower"
+      },
+      {
+        "texto": "La musaraña: casi su propio peso, y si pasa unas horas sin comer puede morir.",
+        "keyword_pexels": "shrew",
+        "imagen": "wiki:Common shrew"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "wild animals eating"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "id": "342",
+    "estado": "pendiente",
+    "tema": "listas"
+  },
+  {
+    "formato": "datos",
+    "titulo": "Las nutrias tienen bolsillos y una piedra favorita",
+    "hook_tipo": "contradiccion",
+    "hook_texto": "TIENEN BOLSILLOS",
+    "guion": "Las nutrias marinas tienen bolsillos. Debajo de cada brazo tienen un pliegue de piel suelta donde guardan la comida que encuentran en el fondo del mar. Pero también guardan algo más: una piedra favorita. Flotando boca arriba, la usan como martillo para romper conchas sobre su pecho. Son de los pocos mamíferos, además de los primates, que usan herramientas. Y pensar que siempre llevan su piedra:",
+    "segmentos": [
+      {
+        "texto": "Las nutrias marinas tienen bolsillos.",
+        "keyword_pexels": "sea otter floating"
+      },
+      {
+        "texto": "Debajo de cada brazo tienen un pliegue de piel suelta donde guardan la comida que encuentran en el fondo del mar.",
+        "keyword_pexels": "sea otter eating"
+      },
+      {
+        "texto": "Pero también guardan algo más: una piedra favorita. Flotando boca arriba, la usan como martillo para romper conchas sobre su pecho.",
+        "keyword_pexels": "sea otter rock tool",
+        "imagen": "wiki:Sea otter using rock"
+      },
+      {
+        "texto": "Son de los pocos mamíferos, además de los primates, que usan herramientas.",
+        "keyword_pexels": "sea otter closeup"
+      },
+      {
+        "texto": "Y pensar que siempre llevan su piedra:",
+        "keyword_pexels": "sea otter swimming"
+      }
+    ],
+    "hashtags": "#animales #curiosidades #datoscuriosos #naturaleza #shorts",
+    "id": "343",
+    "estado": "pendiente",
+    "tema": "datos"
+  },
+  {
+    "formato": "historias",
+    "titulo": "El caballo que parecía saber matemáticas",
+    "hook_tipo": "historia",
+    "hook_texto": "UN CABALLO QUE SUMABA",
+    "guion": "Un caballo parecía resolver sumas, y engañó a medio país sin querer. Se llamaba Hans y vivía en Berlín. Su dueño, un profesor de matemáticas, le hacía preguntas, y el caballo respondía golpeando el suelo con la pata. Sumaba, restaba y hasta decía la hora. En mil novecientos cuatro, una comisión de expertos no encontró ningún truco. Pero en mil novecientos siete, un psicólogo descubrió el secreto: si quien preguntaba no sabía la respuesta, Hans fallaba. El caballo leía cambios mínimos en la cara y el cuerpo de las personas, y dejaba de golpear justo cuando se relajaban. Hoy los científicos diseñan sus experimentos para evitar justo eso, y lo llaman el efecto Clever Hans. Y pensar que no sabía contar, sino leer personas:",
+    "segmentos": [
+      {
+        "texto": "Un caballo parecía resolver sumas, y engañó a medio país sin querer.",
+        "keyword_pexels": "horse portrait",
+        "imagen": "wiki:Clever Hans"
+      },
+      {
+        "texto": "Se llamaba Hans y vivía en Berlín. Su dueño, un profesor de matemáticas, le hacía preguntas, y el caballo respondía golpeando el suelo con la pata.",
+        "keyword_pexels": "horse hoof ground"
+      },
+      {
+        "texto": "Sumaba, restaba y hasta decía la hora. En mil novecientos cuatro, una comisión de expertos no encontró ningún truco.",
+        "keyword_pexels": "vintage crowd"
+      },
+      {
+        "texto": "Pero en mil novecientos siete, un psicólogo descubrió el secreto: si quien preguntaba no sabía la respuesta, Hans fallaba.",
+        "keyword_pexels": "old notebook writing"
+      },
+      {
+        "texto": "El caballo leía cambios mínimos en la cara y el cuerpo de las personas, y dejaba de golpear justo cuando se relajaban.",
+        "keyword_pexels": "horse eye closeup"
+      },
+      {
+        "texto": "Hoy los científicos diseñan sus experimentos para evitar justo eso, y lo llaman el efecto Clever Hans.",
+        "keyword_pexels": "scientist laboratory"
+      },
+      {
+        "texto": "Y pensar que no sabía contar, sino leer personas:",
+        "keyword_pexels": "horse closeup"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
+    "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
+    "id": "344",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "narradas",
+    "titulo": "El animal que se hace el muerto sin querer",
+    "hook_tipo": "pregunta",
+    "hook_texto": "SE HACE EL MUERTO",
+    "guion": "¿Por qué dicen que este animal es el mejor actor de la naturaleza? La zarigüeya de Virginia vive en América del Norte y Central, y es el único marsupial de Estados Unidos y Canadá. Cuando un depredador la acorrala, primero le muestra sus cincuenta dientes y sisea. Si eso no funciona, se hace la muerta. Y lo hace en serio: cae de lado, se pone rígida, saca la lengua, babea, y suelta por detrás un líquido con olor a podrido. Lo más curioso es que no lo decide: es una reacción involuntaria, casi como un desmayo, y puede durar desde unos minutos hasta horas. Muchos depredadores prefieren presas vivas, así que la huelen, pierden el interés y se van. Pero sus talentos no terminan ahí. Es bastante resistente al veneno de muchas serpientes de su región, y es raro que contraiga la rabia, en parte porque su cuerpo es más frío que el de otros mamíferos. Y sus crías nacen apenas unos doce días después del embarazo, del tamaño de una abeja, y trepan solas hasta la bolsa de su madre. Es, básicamente, el animal que gana las peleas haciéndose el muerto. Y pensar que ni siquiera lo hace a propósito:",
+    "segmentos": [
+      {
+        "texto": "¿Por qué dicen que este animal es el mejor actor de la naturaleza?",
+        "keyword_pexels": "opossum",
+        "imagen": "wiki:Virginia opossum"
+      },
+      {
+        "texto": "La zarigüeya de Virginia vive en América del Norte y Central, y es el único marsupial de Estados Unidos y Canadá.",
+        "keyword_pexels": "opossum night"
+      },
+      {
+        "texto": "Cuando un depredador la acorrala, primero le muestra sus cincuenta dientes y sisea.",
+        "keyword_pexels": "opossum teeth"
+      },
+      {
+        "texto": "Si eso no funciona, se hace la muerta. Y lo hace en serio: cae de lado, se pone rígida, saca la lengua, babea, y suelta por detrás un líquido con olor a podrido.",
+        "keyword_pexels": "opossum playing dead"
+      },
+      {
+        "texto": "Lo más curioso es que no lo decide: es una reacción involuntaria, casi como un desmayo, y puede durar desde unos minutos hasta horas.",
+        "keyword_pexels": "animal lying ground"
+      },
+      {
+        "texto": "Muchos depredadores prefieren presas vivas, así que la huelen, pierden el interés y se van.",
+        "keyword_pexels": "fox walking away"
+      },
+      {
+        "texto": "Pero sus talentos no terminan ahí. Es bastante resistente al veneno de muchas serpientes de su región, y es raro que contraiga la rabia, en parte porque su cuerpo es más frío que el de otros mamíferos.",
+        "keyword_pexels": "rattlesnake"
+      },
+      {
+        "texto": "Y sus crías nacen apenas unos doce días después del embarazo, del tamaño de una abeja, y trepan solas hasta la bolsa de su madre.",
+        "keyword_pexels": "opossum babies"
+      },
+      {
+        "texto": "Es, básicamente, el animal que gana las peleas haciéndose el muerto.",
+        "keyword_pexels": "opossum closeup"
+      },
+      {
+        "texto": "Y pensar que ni siquiera lo hace a propósito:",
+        "keyword_pexels": "opossum tree"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UN ANIMAL RARO CADA DÍA",
+    "hashtags": "#animales #naturaleza #datoscuriosos #curiosidades #shorts",
+    "id": "345",
+    "estado": "pendiente",
+    "tema": "narradas"
+  },
+  {
+    "formato": "listas",
+    "titulo": "¿Qué tan grandes son los huevos de estas aves?",
+    "hook_tipo": "pregunta",
+    "hook_texto": "¿QUÉ TAN GRANDES SON?",
+    "guion": "¿Qué tan grande es el huevo de cada una de estas aves? La gallina: unos sesenta gramos. El avestruz: cerca de un kilo y medio, como dos docenas de huevos de gallina. El kiwi: su huevo pesa cerca de una quinta parte del cuerpo de la madre. El zunzuncito, el colibrí más pequeño, de Cuba: un huevo del tamaño de un frijol, de menos de medio gramo. El pingüino emperador: pone uno solo, y el macho lo incuba sobre sus patas unos dos meses, sin comer. ¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "¿Qué tan grande es el huevo de cada una de estas aves?",
+        "keyword_pexels": "bird eggs nest"
+      },
+      {
+        "texto": "La gallina: unos sesenta gramos.",
+        "keyword_pexels": "chicken egg"
+      },
+      {
+        "texto": "El avestruz: cerca de un kilo y medio, como dos docenas de huevos de gallina.",
+        "keyword_pexels": "ostrich egg"
+      },
+      {
+        "texto": "El kiwi: su huevo pesa cerca de una quinta parte del cuerpo de la madre.",
+        "keyword_pexels": "kiwi bird",
+        "imagen": "wiki:Kiwi egg"
+      },
+      {
+        "texto": "El zunzuncito, el colibrí más pequeño, de Cuba: un huevo del tamaño de un frijol, de menos de medio gramo.",
+        "keyword_pexels": "hummingbird nest eggs"
+      },
+      {
+        "texto": "El pingüino emperador: pone uno solo, y el macho lo incuba sobre sus patas unos dos meses, sin comer.",
+        "keyword_pexels": "emperor penguin egg feet"
+      },
+      {
+        "texto": "¿Cuál te sorprendió más? Cuéntamelo en los comentarios.",
+        "keyword_pexels": "bird nest"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA COMPARACIÓN ASOMBROSA CADA DÍA",
+    "hashtags": "#animales #comparacion #datoscuriosos #curiosidades #shorts",
+    "id": "346",
+    "estado": "pendiente",
+    "tema": "listas"
   }
 ]

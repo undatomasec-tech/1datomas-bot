@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 
 # (archivo, nombre, publicaciones por semana, avisar cuando queden <= AVISO, urgente cuando queden <= URGENTE)
 COLAS = [
-    ("data/queue.json", "Shorts", 21, 12, 6),        # 3 al dia -> 12 = 4 dias de margen
+    ("data/queue.json", "Shorts", 35, 20, 10),       # 5 al dia (cron-job.org) -> 20 = 4 dias de margen
     ("data/long_queue.json", "videos LARGOS", 2, 2, 1),   # 2 por semana -> 2 = 1 semana de margen
 ]
 
@@ -34,6 +34,11 @@ def revisar(hoy: date) -> list[str]:
         avisos.append(
             f"{nivel} 1Dato+: quedan {n} guiones de {nombre} y alcanzan hasta ~{fin:%d/%m}. "
             f"Abre Claude Code y escribe: \"escribe guiones nuevos de {nombre}\" (los redacto y verifico).")
+    from duplicados import pendientes_repetidos
+    for g, sim, otro in pendientes_repetidos(json.load(open("data/queue.json", encoding="utf-8"))):
+        avisos.append(
+            f"🔁 1Dato+: el Short pendiente {g['id']} '{g['titulo']}' repite a {otro['id']} "
+            f"'{otro['titulo']}' (similitud {sim:.2f}). Márcalo como descartado o reescríbelo.")
     return avisos
 
 

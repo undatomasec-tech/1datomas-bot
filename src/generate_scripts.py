@@ -76,20 +76,44 @@ Responde SOLO con un array JSON valido (sin markdown, sin texto extra), cada ite
 "hashtags" (5 hashtags en espanol incluyendo #curiosidades y #shorts)."""
 
 
+def _temas_usados(cola: list[dict]) -> list[str]:
+    """Titulo + primera frase de TODOS los guiones: los titulos solos esconden el tema
+    ("El animal que golpea como una bala"), y antes solo se pasaban los ultimos 60, asi que se repetian
+    historias enteras (Inky, Paul el pulpo, Hachiko...)."""
+    out = []
+    for g in cola:
+        if g.get("estado") == "descartado":
+            continue
+        primera = g.get("guion", "").split(".")[0][:90]
+        out.append(f"{g['titulo']} ({primera})")
+    return out
+
+
 def generar(n: int = 21):
+    from duplicados import Indice
+
     usados = []
     if os.path.exists(HISTORIAL):
         usados = json.load(open(HISTORIAL, encoding="utf-8"))
+    cola = json.load(open(QUEUE, encoding="utf-8")) if os.path.exists(QUEUE) else []
 
     client = anthropic.Anthropic()  # usa ANTHROPIC_API_KEY del entorno
     msg = client.messages.create(
         model="claude-sonnet-4-6",
         max_tokens=16000,
-        messages=[{"role": "user", "content": PROMPT.format(n=n, usados=", ".join(usados[-60:]) or "ninguno")}],
+        messages=[{"role": "user", "content": PROMPT.format(n=n, usados="; ".join(_temas_usados(cola)) or "ninguno")}],
     )
-    nuevos = json.loads(msg.content[0].text)
+    generados = json.loads(msg.content[0].text)
 
-    cola = json.load(open(QUEUE, encoding="utf-8")) if os.path.exists(QUEUE) else []
+    # filtro duro: descarta lo que repita un guion existente o de esta misma tanda
+    idx, nuevos = Indice(cola), []
+    for g in generados:
+        rep = idx.parecidos(g) + (Indice(nuevos).parecidos(g) if nuevos else [])
+        if rep:
+            print(f"[guiones] descartado por repetido: '{g['titulo']}' ~ '{rep[0][1]['titulo']}' ({rep[0][0]:.2f})")
+            continue
+        nuevos.append(g)
+
     ultimo_id = max((int(i["id"]) for i in cola), default=0)
     for i, g in enumerate(nuevos, start=1):
         g["id"] = f"{ultimo_id + i:03d}"
