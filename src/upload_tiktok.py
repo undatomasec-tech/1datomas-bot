@@ -80,11 +80,24 @@ def _access_token() -> str:
     return d["access_token"]
 
 
+def _con_reintentos(fn, intentos: int = 4, espera: int = 5):
+    """El internet de la PC del bot se corta a ratos (ConnectionReset, DNS): reintenta
+    solo los errores de RED, no las respuestas de error de TikTok."""
+    for i in range(intentos):
+        try:
+            return fn()
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if i == intentos - 1:
+                raise
+            print(f"[tiktok] se corto la conexion ({type(e).__name__}), reintento {i + 2}/{intentos} en {espera * (i + 1)} s")
+            time.sleep(espera * (i + 1))
+
+
 def _api(ruta: str, cuerpo: dict, paso: str) -> dict:
-    r = requests.post(f"{API}{ruta}", json=cuerpo, headers={
+    r = _con_reintentos(lambda: requests.post(f"{API}{ruta}", json=cuerpo, timeout=60, headers={
         "Authorization": f"Bearer {_access_token()}",
         "Content-Type": "application/json; charset=UTF-8",
-    })
+    }))
     d = r.json() if r.content else {}
     err = d.get("error") or {}
     if r.status_code >= 400 or err.get("code") not in (None, "ok"):
@@ -121,10 +134,11 @@ def subir_tiktok_borrador(video_path: str, texto: str = "") -> str:
             inicio = i * chunk
             fin = tam - 1 if i == total - 1 else inicio + chunk - 1
             f.seek(inicio)
-            r = requests.put(upload_url, data=f.read(fin - inicio + 1), headers={
+            trozo = f.read(fin - inicio + 1)
+            r = _con_reintentos(lambda: requests.put(upload_url, data=trozo, timeout=300, headers={
                 "Content-Type": "video/mp4",
                 "Content-Range": f"bytes {inicio}-{fin}/{tam}",
-            })
+            }))
             if r.status_code not in (200, 201, 206):
                 raise RuntimeError(f"TikTok (subir trozo {i + 1}/{total}): {r.status_code}")
 
