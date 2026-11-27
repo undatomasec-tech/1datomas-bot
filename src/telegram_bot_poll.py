@@ -124,8 +124,9 @@ def _publicar_facebook(video_path: str, caption: str) -> str:
 
 def _publicar_tiktok(video_path: str, caption: str) -> str:
     from upload_tiktok import subir_tiktok_borrador
-    subir_tiktok_borrador(video_path, caption)
-    return "✅ Subido a TikTok (como borrador, falta abrir la app y darle publicar)"
+    publish_id = subir_tiktok_borrador(video_path, caption)
+    return ("✅ Subido a TikTok (como borrador, falta abrir la app y darle publicar)\n"
+            f"Código de envío: {publish_id}")
 
 
 PUBLICAR = {"facebook": _publicar_facebook, "tiktok": _publicar_tiktok}

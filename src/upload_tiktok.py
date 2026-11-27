@@ -142,7 +142,35 @@ def subir_tiktok_borrador(video_path: str, texto: str = "") -> str:
         espera += 10
 
     print(f"[tiktok] enviado a borradores, publish_id={publish_id}")
+    _registrar_envio(publish_id, video_path, texto, st)
     return publish_id
+
+
+ENVIOS_PATH = "data/tiktok_envios.jsonl"  # historial local (no se versiona) para consultar con --estado
+
+
+def _registrar_envio(publish_id: str, video_path: str, texto: str, st: dict):
+    try:
+        with open(ENVIOS_PATH, "a", encoding="utf-8") as f:
+            f.write(json.dumps({"fecha": time.strftime("%Y-%m-%d %H:%M"), "publish_id": publish_id,
+                                "video": os.path.basename(video_path), "titulo": texto.split("\n")[0],
+                                "estado": st}, ensure_ascii=False) + "\n")
+    except OSError as e:
+        print(f"[tiktok] no pude guardar el historial: {e}")
+
+
+def estado_envios(n: int = 10):
+    """Consulta a TikTok el estado actual de los ultimos n envios guardados."""
+    if not os.path.exists(ENVIOS_PATH):
+        print("Todavia no hay envios registrados (se guardan desde el 27-nov-2026).")
+        return
+    lineas = [json.loads(l) for l in open(ENVIOS_PATH, encoding="utf-8") if l.strip()][-n:]
+    for e in lineas:
+        try:
+            st = _api("/v2/post/publish/status/fetch/", {"publish_id": e["publish_id"]}, "estado")
+        except RuntimeError as err:
+            st = {"error": str(err)}
+        print(f"{e['fecha']}  {e['titulo'][:50]:50s}  {json.dumps(st, ensure_ascii=False)}")
 
 
 # ---------------------------------------------------------------- autorizacion (una vez)
@@ -188,5 +216,7 @@ if __name__ == "__main__":
     load_dotenv()
     if "--autorizar" in sys.argv:
         autorizar()
+    elif "--estado" in sys.argv:
+        estado_envios()
     else:
-        print("Uso: python src/upload_tiktok.py --autorizar")
+        print("Uso: python src/upload_tiktok.py --autorizar | --estado")

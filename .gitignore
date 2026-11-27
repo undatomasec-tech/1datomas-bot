@@ -13,3 +13,4 @@ tmp_test_fase1/
 tmp_pub_*.mp4
 iniciar_telegram_bot.bat
 data/telegram_bot.log
+data/tiktok_envios.jsonl
