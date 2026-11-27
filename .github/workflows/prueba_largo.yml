@@ -1,0 +1,66 @@
+# workflow: PRUEBA de un video largo. Renderiza el guion indicado de data/long_queue.json SIN publicarlo
+# y SIN tocar la cola; el mp4 y la miniatura quedan como artifact (3 dias) para revisarlos antes.
+# Uso: gh workflow run prueba_largo.yml -f id=L021
+name: Prueba video largo (sin publicar)
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Id del guion largo a renderizar (ej. L021)"
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar FFmpeg y fuente Poppins
+        run: |
+          APT_OPTS="-o Acquire::Retries=2 -o Acquire::http::Timeout=8 -o Acquire::https::Timeout=8"
+          sudo apt-get update -q $APT_OPTS
+          sudo apt-get install -y -q $APT_OPTS ffmpeg
+          mkdir -p ~/.fonts
+          curl -sL --max-time 20 -o ~/.fonts/Poppins-Regular.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Regular.ttf"
+          curl -sL --max-time 20 -o ~/.fonts/Poppins-Bold.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf"
+          fc-cache -f ~/.fonts
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Renderizar (sin publicar)
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          ID: ${{ inputs.id }}
+        run: |
+          python -u - <<'EOF'
+          import os, sys, json
+          sys.path.insert(0, "src")
+          from tts import texto_a_voz
+          from build_long import construir_video_largo
+          g = next(x for x in json.load(open("data/long_queue.json", encoding="utf-8")) if x["id"] == os.environ["ID"])
+          os.makedirs("output", exist_ok=True)
+          b = f"output/{g['id']}"
+          texto_a_voz(" ".join(s["texto"] for s in g["segmentos"]), b + ".mp3", b + ".srt")
+          _, mini = construir_video_largo(g, b + ".mp3", b + ".srt", b + ".mp4")
+          print("listo", b + ".mp4", mini)
+          EOF
+
+      - name: Subir video de prueba
+        uses: actions/upload-artifact@v4
+        with:
+          name: prueba-${{ inputs.id }}
+          path: |
+            output/${{ inputs.id }}.mp4
+            output/${{ inputs.id }}_thumb.jpg
+          retention-days: 3
