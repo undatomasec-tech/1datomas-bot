@@ -270,6 +270,16 @@ def loop(intervalo: int = 3):
 if __name__ == "__main__":
     import sys
     if "--loop" in sys.argv:
+        # Una sola instancia: Telegram responde 409 Conflict si dos procesos piden getUpdates a la vez
+        # (paso el 26-nov: el acceso directo de Inicio y un arranque manual quedaron corriendo juntos).
+        # El puerto local queda tomado mientras el proceso viva y se libera solo si muere.
+        import socket
+        _candado = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        try:
+            _candado.bind(("127.0.0.1", 47653))
+        except OSError:
+            print("[telegram] ya hay otro bot corriendo; esta copia se cierra.")
+            sys.exit(3)  # iniciar_telegram_bot.bat no reintenta con este codigo
         loop()
     else:
         procesar()
