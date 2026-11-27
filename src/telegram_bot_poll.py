@@ -202,17 +202,57 @@ def _error_de_cuenta(red: str, e: Exception) -> str | None:
     return None
 
 
+def _boton_reenviar(chat_id: int, texto: str, guion_id: str):
+    """TikTok a veces responde 'enviado a tu bandeja' y el borrador nunca aparece en la app (paso 3 veces
+    el 27-nov; el reenvio siempre llego). No hay forma de detectarlo desde la API, asi que el usuario
+    tiene un boton para reenviar con un toque."""
+    _post_seguro("sendMessage", {"chat_id": chat_id, "text": texto, "reply_markup": json.dumps(
+        {"inline_keyboard": [[{"text": "🔁 No me llegó: reenviar a TikTok", "callback_data": f"pub|r|{guion_id}"}]]})},
+        intentos=5)
+
+
+def _caption_desde_cola(guion_id: str) -> str | None:
+    for g in leer_json(QUEUE_FILE, []):
+        if g.get("id") == guion_id:
+            return f"{g['titulo']}\n\n{g.get('hashtags', '')}"
+    return None
+
+
 def _publicar_en(red: str, guion_id: str, info: dict, chat_id: int, video_path: str):
     confirmacion = PUBLICAR[red](video_path, info["caption"])
     info["publicado"][red] = True
     log(f"[telegram] guion {guion_id} publicado en {red}")
     # A partir de aqui YA esta publicado: si el aviso por Telegram falla (corte de internet) NO debe
     # contar como fallo de publicacion, o el reintento lo subiria duplicado.
-    mensajes = [confirmacion]
     if red == "tiktok":
-        mensajes += ["📥 Pega este texto en el borrador y publica:", _texto_tiktok(info["caption"])]
-    for m in mensajes:
-        _mandar_texto(chat_id, m)  # nunca lanza excepcion (ver _post_seguro)
+        _mandar_texto(chat_id, confirmacion)
+        _mandar_texto(chat_id, _texto_tiktok(info["caption"]))
+        _boton_reenviar(chat_id, "📥 Pega el texto de arriba en el borrador y publica. Si en unos minutos el "
+                                 "borrador no aparece en TikTok, toca este botón:", guion_id)
+    else:
+        _mandar_texto(chat_id, confirmacion)  # nunca lanza excepcion (ver _post_seguro)
+
+
+def _reenviar_tiktok(cq: dict, guion_id: str, pendientes: dict):
+    chat_id = cq["message"]["chat"]["id"]
+    info = pendientes.get(guion_id)
+    caption = (info or {}).get("caption") or _caption_desde_cola(guion_id)
+    if not caption:
+        _responder(cq["id"], "No encuentro ese video en la cola.")
+        return
+    _responder(cq["id"], "Reenviando a TikTok…")
+    try:
+        video_path, temporal = _video_de(guion_id)
+        try:
+            _publicar_en("tiktok", guion_id, {"caption": caption, "publicado": {}}, chat_id, video_path)
+        finally:
+            if temporal and os.path.exists(video_path):
+                os.remove(video_path)
+        log(f"[telegram] {guion_id} reenviado a TikTok a pedido del usuario")
+    except Exception as e:
+        log(f"[telegram] fallo el reenvio de {guion_id} a TikTok: {e}")
+        _mandar_texto(chat_id, f"❌ No pude reenviar {guion_id} a TikTok ({str(e)[:150]}). "
+                               "Vuelve a tocar el botón en unos minutos.")
 
 
 # ------------------------------------------------------------------ cola de reintentos
@@ -320,6 +360,10 @@ def procesar() -> bool:
             continue
         codigo, guion_id = _codigo_y_id(cq.get("data", ""))
         if codigo is None:
+            continue
+
+        if codigo == "r":
+            _reenviar_tiktok(cq, guion_id, pendientes)
             continue
 
         chat_id = cq["message"]["chat"]["id"]
