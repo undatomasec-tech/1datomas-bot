@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: read   # para mirar si la corrida anterior tambien fallo
 
 jobs:
   publicar:
@@ -111,3 +112,18 @@ jobs:
           git commit -m "cola: video publicado" || echo "sin cambios"
           git pull --rebase
           git push
+
+      - name: Auto-recuperacion (avisar solo si fallan 2 corridas seguidas)
+        if: failure() || cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          # Un fallo suelto se arregla solo: el guion queda "pendiente" y la siguiente corrida (cron-job.org,
+          # 5 al dia) lo vuelve a intentar. Solo se avisa si la corrida ANTERIOR tambien fallo.
+          ANTERIOR=$(gh run list --workflow daily.yml --status completed -L 2 --json databaseId,conclusion                      -q "[.[] | select(.databaseId != ${{ github.run_id }})][0].conclusion")
+          echo "Corrida anterior: $ANTERIOR"
+          if [ "$ANTERIOR" = "failure" ] || [ "$ANTERIOR" = "cancelled" ] || [ "$ANTERIOR" = "timed_out" ]; then
+            curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage"               --data-urlencode chat_id="$TELEGRAM_CHAT_ID"               --data-urlencode text="⚠️ 1Dato+: fallaron 2 Shorts seguidos en GitHub (no se arreglo solo). Abre Claude Code y escribe: \"revisa los Shorts\". Detalle: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > /dev/null
+          fi

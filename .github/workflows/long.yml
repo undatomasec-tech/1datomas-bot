@@ -14,9 +14,14 @@ on:
         type: choice
         options: [unlisted, public, private]
         default: unlisted
+      reintento:
+        description: "Uso interno: 1 = relanzado solo tras un fallo (no se vuelve a relanzar)"
+        type: string
+        default: "0"
 
 permissions:
   contents: write
+  actions: write   # para relanzarse solo una vez si falla
 
 jobs:
   publicar:
@@ -61,6 +66,7 @@ jobs:
         run: python -u src/main_long.py  # -u: el log muestra el avance en vivo, no vacio hasta el final
 
       - name: Guardar estado de la cola larga
+        if: always()  # si algo falla DESPUES de subir a YouTube, igual hay que guardar "publicado" o el reintento lo duplica
         run: |
           git config user.name "1datomas-bot"
           git config user.email "bot@1datomas"
@@ -68,3 +74,22 @@ jobs:
           git commit -m "cola larga: video publicado" || echo "sin cambios"
           git pull --rebase
           git push
+
+      - name: Auto-recuperacion (relanzar una vez; avisar solo si vuelve a fallar)
+        if: failure() || cancelled()  # cancelled = tambien cuando se pasa del timeout (asi fallo L020)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PRIV: ${{ github.event_name == 'schedule' && 'public' || inputs.privacidad || 'unlisted' }}
+        run: |
+          QUEDAN=$(python -c "import json;print(sum(g['estado']=='pendiente' for g in json.load(open('data/long_queue.json',encoding='utf-8'))))")
+          if [ "$QUEDAN" = "0" ]; then
+            echo "Cola larga vacia: no se relanza (main_long.py ya aviso por Telegram)"; exit 0
+          fi
+          if [ "${{ inputs.reintento }}" != "1" ]; then
+            echo "Primer fallo: relanzo el workflow una vez"
+            gh workflow run long.yml --ref "${{ github.ref_name }}" -f privacidad="$PRIV" -f reintento=1
+          else
+            curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage"               --data-urlencode chat_id="$TELEGRAM_CHAT_ID"               --data-urlencode text="⚠️ 1Dato+: el video largo fallo dos veces seguidas (ya lo reintente solo). Abre Claude Code y escribe: \"revisa el video largo\". Detalle: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > /dev/null
+          fi

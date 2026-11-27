@@ -14,3 +14,10 @@ tmp_pub_*.mp4
 iniciar_telegram_bot.bat
 data/telegram_bot.log
 data/tiktok_envios.jsonl
+data/telegram_bot.log.1
+data/bot_salud.json
+data/avisos_locales.json
+data/reintentos.json
+data/vigilante_estado.json
+token.json.respaldo
+*.tmp
