@@ -79,7 +79,7 @@ jobs:
         with:
           name: video-${{ steps.guion.outputs.id }}
           path: output/${{ steps.guion.outputs.id }}.mp4
-          retention-days: 1
+          retention-days: 2  # 1 dia no alcanzaba para publicar en FB/TikTok al dia siguiente (pasó con el 313); ~10 videos = ~270 MB de los 500 MB gratis
 
       - name: Reporte diario + revision de colas (solo en la corrida de mediodia)
         if: always()
