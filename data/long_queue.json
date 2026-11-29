@@ -3045,7 +3045,7 @@
     "miniatura_segmento": 8,
     "hashtags": "#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
     "descripcion": "30 minutos seguidos de datos curiosos sobre animales, el cuerpo humano, el espacio, la ciencia, el océano, la historia y la tecnología. Datos nuevos, reales y directos, uno detrás de otro, sin pausas.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
-    "estado": "pendiente",
+    "estado": "publicado",
     "segmentos": [
       {
         "texto": "El loro gris africano puede aprender a usar palabras con sentido en el contexto correcto, no solo repetirlas al azar.",
@@ -3799,7 +3799,9 @@
         "texto": "Y con esto llegamos al final de otros treinta minutos de datos curiosos. Gracias por quedarte hasta aquí, y recuerda: siempre hay un dato más.",
         "keyword_pexels": "sunset nature closeup"
       }
-    ]
+    ],
+    "fecha": "2026-11-29T04:26",
+    "youtube_id": "w-9PmyY_JbE"
   },
   {
     "id": "L021",
