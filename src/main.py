@@ -46,8 +46,9 @@ def main(publicar: bool = True):
 
     # Aviso preventivo: el token de YouTube (app en modo Prueba) caduca solo
     # a los 7 dias sin renovar.
+    # Desde el 2026-11-30 la app de Google esta "En produccion" (yt_app_produccion): el token ya no caduca.
     regenerado = avisos.get("yt_token_regenerado")
-    if regenerado:
+    if regenerado and not avisos.get("yt_app_produccion"):
         dias = (datetime.now().date() - datetime.fromisoformat(regenerado).date()).days
         if dias >= 5:
             _avisar_una_vez_por_dia(

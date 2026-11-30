@@ -110,6 +110,12 @@ def revisar_bot(estado: dict):
 
 
 # ------------------------------------------------------------------ 2. token de YouTube
+def _app_yt_en_produccion() -> bool:
+    # La app OAuth paso a "En produccion" el 2026-11-30: su token ya no caduca a los 7 dias,
+    # asi que no hay que renovarlo (solo a mano con --renovar-youtube si Google lo revoca).
+    return bool(leer_json(AVISOS_NUBE, {}).get("yt_app_produccion"))
+
+
 def _dias_token_yt() -> int | None:
     f = leer_json(AVISOS_NUBE, {}).get("yt_token_regenerado")
     return (date.today() - date.fromisoformat(f)).days if f else None
@@ -170,7 +176,10 @@ def resumen() -> str:
     rein = leer_json("data/reintentos.json", [])
     out.append(f"Reintentos pendientes: {len(rein)}"
                + "".join(f"\n  {x['guion_id']}/{x['red']} intento {x['intento']}: {x['ultimo_error'][:120]}" for x in rein))
-    out.append(f"Token YouTube: {_dias_token_yt()} dias (se renueva solo al dia {YT_RENOVAR_DIAS}, vence al 7)")
+    if _app_yt_en_produccion():
+        out.append(f"Token YouTube: {_dias_token_yt()} dias (app en produccion: no caduca)")
+    else:
+        out.append(f"Token YouTube: {_dias_token_yt()} dias (se renueva solo al dia {YT_RENOVAR_DIAS}, vence al 7)")
     for ruta, nombre in (("data/queue.json", "Shorts"), ("data/long_queue.json", "Largos")):
         n = sum(1 for g in leer_json(ruta, []) if g.get("estado") == "pendiente")
         out.append(f"Cola {nombre}: {n} pendientes")
@@ -216,7 +225,8 @@ def main():
     except Exception as e:
         log(f"[vigilante] error revisando el bot: {e}")
     # como mucho un intento cada 6 h: si Google pide login, no abrir el navegador cada 10 minutos
-    if time.time() - estado.get("yt_ultimo_intento", 0) > 6 * 3600 and (_dias_token_yt() or 0) >= YT_RENOVAR_DIAS:
+    if (not _app_yt_en_produccion() and time.time() - estado.get("yt_ultimo_intento", 0) > 6 * 3600
+            and (_dias_token_yt() or 0) >= YT_RENOVAR_DIAS):
         estado["yt_ultimo_intento"] = time.time()
         guardar_json(ESTADO_PATH, estado)
         try:
