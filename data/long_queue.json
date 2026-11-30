@@ -3810,7 +3810,7 @@
     "miniatura_segmento": 45,
     "hashtags": "#quepasariasi #curiosidades #ciencia #cuerpohumano #sueño",
     "descripcion": "Esto es lo que le pasa a tu cuerpo y a tu cerebro si dejas de dormir, hora por hora: de la hora 19 (rindes como si hubieras bebido) a la 72 (alucinaciones), el récord de Randy Gardner de 11 días sin dormir, qué pasó con las ratas de laboratorio y cómo se recupera el cerebro.\n\n¿Cuánto es lo máximo que has aguantado sin dormir? Cuéntamelo en los comentarios.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#quepasariasi #curiosidades #ciencia #cuerpohumano #sueño",
-    "estado": "pendiente",
+    "estado": "publicado",
     "segmentos": [
       {
         "texto": "Ahora mismo, en algún lugar del mundo, alguien lleva más de un día sin dormir. Hoy ese alguien eres tú. Y no vas a dormir. Ni esta noche, ni mañana, ni pasado mañana.",
@@ -4139,7 +4139,9 @@
         "texto": "Suscríbete a 1Dato+ para no perdértelo. Y ahora sí: ve a dormir.",
         "keyword_pexels": "night sky stars bedroom"
       }
-    ]
+    ],
+    "fecha": "2026-11-30T21:29",
+    "youtube_id": "RgiLx_7-rEo"
   },
   {
     "id": "L022",
