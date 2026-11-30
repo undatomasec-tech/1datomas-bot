@@ -33,6 +33,13 @@ def _avisar_telegram(texto: str):
 
 def main(publicar: bool = True):
     cola = json.load(open(QUEUE, encoding="utf-8"))
+    # Turno automatico diario: si ya salio un largo hace menos de 20 h (ej. uno lanzado a mano), se salta
+    # el dia para no publicar dos seguidos. Las corridas a mano no se saltan.
+    if publicar and os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        fechas = [datetime.fromisoformat(g["fecha"]) for g in cola if g.get("estado") == "publicado" and g.get("fecha")]
+        if fechas and (datetime.now() - max(fechas)).total_seconds() < 20 * 3600:
+            print(f"[largo] Ya se publico un largo el {max(fechas)} (hace menos de 20 h): hoy no se publica otro.")
+            return
     guion = next((g for g in cola if g["estado"] == "pendiente"), None)
     if not guion:
         _avisar_telegram("🚨 1Dato+: no quedan guiones de VIDEO LARGO en data/long_queue.json.")
