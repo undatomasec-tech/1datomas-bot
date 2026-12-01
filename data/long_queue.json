@@ -4636,5 +4636,740 @@
         "keyword_pexels": "starry night sky"
       }
     ]
+  },
+  {
+    "id": "L024",
+    "titulo": "¿Qué pasaría si la Luna desapareciera esta noche?",
+    "miniatura_texto": "LA LUNA DESAPARECE",
+    "miniatura_segmento": 0,
+    "hashtags": "#quepasariasi #curiosidades #ciencia #espacio #luna",
+    "descripcion": "Qué pasaría si la Luna desapareciera de un momento a otro: qué notarías esa misma noche, qué les pasaría a los corales y a los leones, por qué las mareas se encogerían a un tercio, el fin de los eclipses y cómo la Tierra podría tambalearse durante millones de años. Además: el mito de la Luna como escudo y por qué quizás sin ella tú no existirías.\n\nSi pudieras elegir, ¿preferirías noches sin Luna, pero con el cielo lleno de estrellas, o todo como está? Cuéntamelo en los comentarios.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#quepasariasi #curiosidades #ciencia #espacio #luna",
+    "segmentos": [
+      {
+        "texto": "Imagina que esta noche sales a mirar el cielo, y la Luna no está. No se escondió detrás de una nube, ni es luna nueva. Simplemente desapareció.",
+        "keyword_pexels": "night sky stars",
+        "imagen": "nasa:Moon"
+      },
+      {
+        "texto": "Hoy vamos a ver qué pasaría si la Luna se esfumara de un momento a otro. Lo que notarías esa misma noche, lo que cambiaría en un mes, y lo que podría pasarle al planeta dentro de millones de años.",
+        "keyword_pexels": "earth from space"
+      },
+      {
+        "texto": "Y te adelanto algo: las noches oscuras serían lo de menos. Al final te cuento por qué, sin la Luna, quizás tú ni siquiera existirías. Empezamos.",
+        "keyword_pexels": "full moon"
+      },
+      {
+        "texto": "Primero, para que tengas una idea de lo que perderíamos. La Luna está a unos trescientos ochenta y cuatro mil kilómetros. Entre ella y la Tierra cabrían todos los planetas del sistema solar, uno al lado del otro.",
+        "keyword_pexels": "moon closeup",
+        "imagen": "nasa:Moon from Earth"
+      },
+      {
+        "texto": "Mide casi tres mil quinientos kilómetros de ancho, más de la cuarta parte de la Tierra. Para el tamaño de nuestro planeta, es una luna enorme.",
+        "keyword_pexels": "moon surface"
+      },
+      {
+        "texto": "Y la mayoría de los científicos cree que nació de un choque. Hace unos cuatro mil quinientos millones de años, un planeta del tamaño de Marte chocó contra la Tierra joven, y los restos que salieron volando se juntaron hasta formar la Luna.",
+        "keyword_pexels": "planet collision space"
+      },
+      {
+        "texto": "Desde entonces nos ha acompañado siempre. Así que vamos a ver qué pasa si un día, de repente, ya no está.",
+        "keyword_pexels": "moonrise"
+      },
+      {
+        "texto": "Segundo uno. La Luna desaparece. Y lo primero que tienes que saber es que no pasaría nada dramático en ese instante. No hay temblores, ni explosiones, ni el cielo se cae.",
+        "keyword_pexels": "night city"
+      },
+      {
+        "texto": "Lo que sí cambia, en ese mismo segundo, es algo que no ves: la fuerza que la Luna hacía sobre la Tierra. Y esa fuerza movía cosas mucho más grandes de lo que imaginas.",
+        "keyword_pexels": "ocean night"
+      },
+      {
+        "texto": "Porque la Tierra y la Luna no giran una alrededor de la otra como crees. Las dos giran alrededor de un punto en común, que está dentro de la Tierra, a unos mil setecientos kilómetros bajo la superficie.",
+        "keyword_pexels": "earth rotating"
+      },
+      {
+        "texto": "Así que la Tierra, en realidad, se tambalea un poquito cada mes. Sin la Luna, ese bamboleo se acaba. Nadie lo notaría, pero el planeta dejaría de bailar.",
+        "keyword_pexels": "globe spinning"
+      },
+      {
+        "texto": "La primera noche. Si vives lejos de una ciudad, lo notas de inmediato. Una luna llena ilumina lo suficiente para caminar por el campo sin linterna. Ahora, en cambio, todas las noches serían como la noche más oscura del mes.",
+        "keyword_pexels": "dark countryside night"
+      },
+      {
+        "texto": "La buena noticia es que verías muchísimas más estrellas, y la Vía Láctea brillaría como nunca. Los astrónomos estarían felices: la luz de la Luna es uno de sus mayores estorbos.",
+        "keyword_pexels": "milky way"
+      },
+      {
+        "texto": "Pero para muchos animales, esa luz no es un estorbo. Es un reloj, una brújula y hasta una alarma.",
+        "keyword_pexels": "owl night"
+      },
+      {
+        "texto": "Por ejemplo, en la Gran Barrera de Coral de Australia, cientos de especies de corales sueltan sus huevos casi al mismo tiempo, una vez al año, unas noches después de la luna llena.",
+        "keyword_pexels": "coral reef",
+        "imagen": "wiki:Coral spawning"
+      },
+      {
+        "texto": "Es uno de los espectáculos más grandes del planeta: el mar se llena de nubes de huevos. Y los corales usan la luz de la Luna, entre otras señales, para ponerse de acuerdo.",
+        "keyword_pexels": "coral underwater"
+      },
+      {
+        "texto": "Sin la Luna, ese reloj se descompone. Si cada coral suelta sus huevos en una noche diferente, es mucho más difícil que se encuentren, y los arrecifes, que ya están en problemas, tendrían menos crías.",
+        "keyword_pexels": "coral reef fish"
+      },
+      {
+        "texto": "Y no son los únicos. Hay peces, gusanos marinos, cangrejos y aves que organizan sus vidas según las fases de la Luna. De pronto, todos perderían su calendario.",
+        "keyword_pexels": "crab beach night"
+      },
+      {
+        "texto": "También pasaría algo con los depredadores. En Tanzania, los científicos descubrieron que los leones cazan con más éxito en las noches más oscuras, cuando sus presas no los ven venir.",
+        "keyword_pexels": "lion night"
+      },
+      {
+        "texto": "Así que, sin la Luna, todas las noches serían buenas noches para los cazadores nocturnos. Y malas para todos los que intentan no ser cazados.",
+        "keyword_pexels": "lion hunting"
+      },
+      {
+        "texto": "Hasta aquí parece algo que la vida podría aguantar. Pero ahora viene el cambio de verdad, y empieza a notarse en las horas siguientes, en las costas de todo el mundo.",
+        "keyword_pexels": "beach waves"
+      },
+      {
+        "texto": "Las primeras horas. Las mareas. Seguro sabes que dos veces al día el mar sube y baja en las playas. Lo que quizás no sabes es que la principal culpable es la Luna.",
+        "keyword_pexels": "tide beach"
+      },
+      {
+        "texto": "Su gravedad jala el agua de los océanos y forma una especie de joroba que la Tierra va recorriendo mientras gira. El Sol también hace mareas, pero la Luna, por estar tan cerca, pesa más del doble.",
+        "keyword_pexels": "ocean aerial"
+      },
+      {
+        "texto": "Sin la Luna, solo quedarían las mareas del Sol. Serían más o menos un tercio de las que hay hoy. El mar seguiría subiendo y bajando, pero mucho menos.",
+        "keyword_pexels": "low tide"
+      },
+      {
+        "texto": "Y eso no es un detalle menor. En la franja de costa que el mar cubre y descubre cada día viven millones de seres: cangrejos, almejas, estrellas de mar, algas, aves que se alimentan ahí.",
+        "keyword_pexels": "tide pool starfish"
+      },
+      {
+        "texto": "Esa franja se volvería mucho más angosta. Muchos de esos ecosistemas se encogerían, y algunos desaparecerían.",
+        "keyword_pexels": "rocky shore"
+      },
+      {
+        "texto": "Y hay algo más raro todavía: la Luna no solo mueve el mar. También estira la roca. El suelo bajo tus pies sube y baja varias decenas de centímetros cada día, y no lo sientes porque todo sube contigo.",
+        "keyword_pexels": "rocky ground"
+      },
+      {
+        "texto": "Pausa rápida. Si te está gustando este viaje sin Luna, dale like y suscríbete, porque lo más extraño todavía no llega.",
+        "keyword_pexels": "night sky"
+      },
+      {
+        "texto": "El primer mes. Ahora piensa en tu calendario. La palabra mes viene, de hecho, de la Luna: una vuelta de la Luna dura unos veintinueve días y medio, y de ahí salió la idea de dividir el año en meses.",
+        "keyword_pexels": "calendar"
+      },
+      {
+        "texto": "Hay calendarios que hasta hoy se guían por ella. El calendario islámico, por ejemplo, empieza cada mes cuando se ve la primera luna creciente. El Año Nuevo chino y la fecha de la Pascua también dependen de la Luna.",
+        "keyword_pexels": "lanterns festival"
+      },
+      {
+        "texto": "Sin ella, millones de personas tendrían que decidir de nuevo cuándo celebran sus fiestas más importantes.",
+        "keyword_pexels": "celebration fireworks"
+      },
+      {
+        "texto": "Y se acabarían para siempre los eclipses de Sol. Esos que se ven poquísimas veces en la vida en un mismo lugar, y que la gente viaja miles de kilómetros para ver.",
+        "keyword_pexels": "solar eclipse",
+        "imagen": "nasa:total solar eclipse"
+      },
+      {
+        "texto": "Lo increíble es que los eclipses totales existen por pura casualidad. El Sol es unas cuatrocientas veces más ancho que la Luna, pero también está unas cuatrocientas veces más lejos. Por eso, en el cielo, se ven casi del mismo tamaño.",
+        "keyword_pexels": "sun"
+      },
+      {
+        "texto": "Y gracias a esa casualidad, en mil novecientos diecinueve, durante un eclipse, los científicos pudieron comprobar que la gravedad del Sol curva la luz de las estrellas, como había dicho Einstein.",
+        "keyword_pexels": "stars telescope"
+      },
+      {
+        "texto": "Sin la Luna, eso nunca se habría visto así. Y muchos otros descubrimientos tampoco.",
+        "keyword_pexels": "telescope night"
+      },
+      {
+        "texto": "Ahora, un mito. Mucha gente cree que la Luna nos protege de los asteroides, como un escudo. Y no: es tan pequeña comparada con el espacio alrededor de la Tierra que casi nunca se interpone en el camino de algo.",
+        "keyword_pexels": "asteroid space"
+      },
+      {
+        "texto": "Esos cráteres que ves en ella están ahí porque no tiene aire que frene las rocas, ni lluvia ni viento que borren las marcas. Por eso guarda cicatrices de miles de millones de años.",
+        "keyword_pexels": "moon craters",
+        "imagen": "nasa:Moon craters"
+      },
+      {
+        "texto": "Así que sin la Luna no nos llovería más asteroides. Ese no sería el problema. El problema de verdad es mucho más lento, y mucho más grande.",
+        "keyword_pexels": "earth from space"
+      },
+      {
+        "texto": "Los primeros mil años. La Luna también frena a la Tierra. Las mareas funcionan como un freno muy suave, que hace que el día se alargue un par de milésimas de segundo cada siglo.",
+        "keyword_pexels": "clock"
+      },
+      {
+        "texto": "Parece nada, pero sumado durante millones de años es muchísimo. Cuando vivían los dinosaurios, hace unos setenta millones de años, un día duraba como media hora menos que hoy.",
+        "keyword_pexels": "dinosaur fossil"
+      },
+      {
+        "texto": "Y la Luna, a cambio, se va alejando. Hoy sabemos que se aleja casi cuatro centímetros cada año. Lo medimos disparándole rayos láser a unos espejos que dejaron ahí los astronautas.",
+        "keyword_pexels": "laser beam night",
+        "imagen": "nasa:Apollo 11 Lunar Laser Ranging"
+      },
+      {
+        "texto": "Sin la Luna, ese freno se debilita muchísimo, porque solo quedaría el del Sol. Nuestro día dejaría de alargarse al ritmo de siempre. Pero eso tampoco es lo más grave.",
+        "keyword_pexels": "sunrise earth"
+      },
+      {
+        "texto": "Lo más grave tiene que ver con algo que das por hecho: las estaciones del año.",
+        "keyword_pexels": "autumn trees"
+      },
+      {
+        "texto": "La Tierra está inclinada unos veintitrés grados y medio. Esa inclinación es la que hace que tengamos verano e invierno.",
+        "keyword_pexels": "seasons"
+      },
+      {
+        "texto": "Pero esa inclinación no está fija para siempre. Los otros planetas, sobre todo Júpiter, jalan a la Tierra y tratan de cambiarla. Y la Luna, con su gravedad, la mantiene bastante estable.",
+        "keyword_pexels": "jupiter planet",
+        "imagen": "nasa:Jupiter"
+      },
+      {
+        "texto": "En los años noventa, unos astrónomos hicieron los cálculos sin la Luna, y el resultado asustó: la inclinación de la Tierra podría volverse caótica, y cambiar muchísimo a lo largo de millones de años.",
+        "keyword_pexels": "chaos storm"
+      },
+      {
+        "texto": "Estudios más recientes dicen que no sería tan extremo ni tan rápido. Pero casi todos coinciden en algo: sin la Luna, la inclinación de la Tierra sería mucho menos estable.",
+        "keyword_pexels": "scientist computer"
+      },
+      {
+        "texto": "Los próximos millones de años. Ahora imagina lo que eso significa. Si la Tierra se inclinara mucho más, los veranos serían abrasadores y los inviernos brutales.",
+        "keyword_pexels": "desert heat"
+      },
+      {
+        "texto": "Y si se inclinara muchísimo, uno de los polos quedaría apuntando casi directo al Sol durante meses, mientras el otro pasaría medio año en la oscuridad total.",
+        "keyword_pexels": "polar night"
+      },
+      {
+        "texto": "El clima cambiaría por completo, una y otra vez. Selvas que se vuelven desiertos, hielos que se derriten y vuelven a formarse en otros lugares. Para la vida, sería como vivir en una montaña rusa muy lenta.",
+        "keyword_pexels": "melting glacier"
+      },
+      {
+        "texto": "La vida probablemente sobreviviría, porque es muy terca. Pero tendría que adaptarse a cambios mucho más bruscos que los que hemos tenido.",
+        "keyword_pexels": "jungle"
+      },
+      {
+        "texto": "Y aquí viene lo que te prometí al principio. Hay científicos que piensan que la Luna tuvo algo que ver con que tú existas.",
+        "keyword_pexels": "baby hands"
+      },
+      {
+        "texto": "Una de las ideas es que, cuando la Luna estaba mucho más cerca, las mareas eran enormes. Y esos charcos de la costa que se llenaban y se secaban una y otra vez podrían haber ayudado a mezclar los ingredientes de la vida.",
+        "keyword_pexels": "tide pools"
+      },
+      {
+        "texto": "Otra idea es que, al darle a la Tierra un clima estable durante tanto tiempo, la Luna le dio a la vida la calma que necesitaba para volverse compleja: peces, dinosaurios, y al final, nosotros.",
+        "keyword_pexels": "fish underwater"
+      },
+      {
+        "texto": "No está demostrado. Son hipótesis. Pero piensa en esto: muchos planetas tienen lunas, y casi ninguno tiene una tan grande como la nuestra.",
+        "keyword_pexels": "planets"
+      },
+      {
+        "texto": "Así que el resumen sería este. Esa misma noche, el cielo se vuelve más oscuro y los corales pierden su calendario. En unas horas, las mareas se encogen a un tercio.",
+        "keyword_pexels": "dark sky"
+      },
+      {
+        "texto": "En un mes, nos quedamos sin eclipses y algunas fiestas sin fecha. Y en millones de años, la Tierra podría tambalearse y volver locas las estaciones.",
+        "keyword_pexels": "earth tilt"
+      },
+      {
+        "texto": "La Luna no es solo una luz bonita en el cielo. Es una pieza de la máquina que hace que este planeta funcione como funciona.",
+        "keyword_pexels": "moon over ocean"
+      },
+      {
+        "texto": "Y fíjate en esto: en la Luna todavía están las huellas de los doce astronautas que caminaron ahí. Como no hay viento ni lluvia, podrían durar millones de años.",
+        "keyword_pexels": "moon footprint",
+        "imagen": "nasa:Apollo 11 bootprint"
+      },
+      {
+        "texto": "Ahora te pregunto: si pudieras elegir, ¿preferirías noches sin Luna, pero con el cielo lleno de estrellas, o todo como está? Escríbelo en los comentarios.",
+        "keyword_pexels": "smartphone typing night"
+      },
+      {
+        "texto": "En el próximo video bajamos del espacio a tu propio cuerpo, con otra pregunta: qué te pasaría si dejaras de beber agua, hora por hora. Y te adelanto que aguantarías mucho menos de lo que crees.",
+        "keyword_pexels": "glass of water"
+      },
+      {
+        "texto": "Suscríbete a 1Dato+ para no perdértelo. Y esta noche, si la ves, mira la Luna un ratito más. Nos tiene más en cuenta de lo que creemos.",
+        "keyword_pexels": "full moon night"
+      }
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "L025",
+    "titulo": "¿Qué pasaría si dejaras de beber agua? Hora por hora",
+    "miniatura_texto": "SIN AGUA",
+    "miniatura_segmento": 3,
+    "hashtags": "#quepasariasi #curiosidades #ciencia #cuerpohumano #agua",
+    "descripcion": "Qué le pasaría a tu cuerpo si dejaras de beber agua, hora por hora: cuándo aparece la sed, cuándo tu cerebro empieza a fallar, por qué no puedes tomar agua de mar y cuánto aguantarías de verdad. Además: el hombre que pasó 18 días olvidado en una celda, el corredor perdido en el Sahara y la mujer que murió por tomar demasiada agua.\n\n¿cuántos vasos de agua tomaste hoy? Cuéntamelo en los comentarios.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#quepasariasi #curiosidades #ciencia #cuerpohumano #agua",
+    "segmentos": [
+      {
+        "texto": "Imagina que hoy, a las ocho de la mañana, te tomas tu último vaso de agua. Desde ese momento, ni una gota más. Ni jugo, ni café, ni sopa. Nada.",
+        "keyword_pexels": "glass of water"
+      },
+      {
+        "texto": "Hoy vamos a ver qué le pasaría a tu cuerpo hora por hora. Cuándo empiezas a sentir sed, cuándo tu cerebro empieza a fallar, y cuánto tiempo podrías aguantar de verdad.",
+        "keyword_pexels": "human body"
+      },
+      {
+        "texto": "Y al final te cuento la historia de un hombre que estuvo dieciocho días encerrado sin agua ni comida, y de una mujer a la que le pasó justo lo contrario: murió por tomar demasiada. Empezamos.",
+        "keyword_pexels": "prison cell"
+      },
+      {
+        "texto": "Primero, cuánta agua tienes. Más o menos el sesenta por ciento de tu cuerpo es agua. Si pesas setenta kilos, llevas encima unos cuarenta litros.",
+        "keyword_pexels": "water drop"
+      },
+      {
+        "texto": "Tu sangre es en su mayor parte agua. Tu cerebro, cerca de las tres cuartas partes. Y hasta tus huesos tienen agua.",
+        "keyword_pexels": "brain"
+      },
+      {
+        "texto": "Y la estás perdiendo todo el tiempo. Ahora mismo, mientras ves esto. Se te va en el sudor, en la orina, y hasta en el aire que sueltas al respirar. Por eso en el frío ves tu aliento: es vapor de agua.",
+        "keyword_pexels": "breath cold"
+      },
+      {
+        "texto": "Normalmente pierdes entre dos y tres litros al día, y los recuperas sin pensarlo, con lo que bebes y con lo que comes. Pero hoy no.",
+        "keyword_pexels": "drinking water"
+      },
+      {
+        "texto": "Hora uno. Nueve de la mañana. No sientes nada. Ese último vaso de agua todavía está pasando de tu estómago a tu sangre.",
+        "keyword_pexels": "morning coffee"
+      },
+      {
+        "texto": "Hora tres. Once de la mañana. Vas al baño, y todo normal. Tus riñones todavía no se han dado cuenta de que viene un problema.",
+        "keyword_pexels": "bathroom"
+      },
+      {
+        "texto": "Pero hay un pequeño detector en tu cerebro, en una zona llamada hipotálamo, que vigila qué tan concentrada está tu sangre. Y ese detector ya empezó a anotar.",
+        "keyword_pexels": "brain scan"
+      },
+      {
+        "texto": "Hora seis. Dos de la tarde. Aparece la sed. Y aquí va algo curioso: cuando sientes sed, ya perdiste más o menos el uno o dos por ciento de tu agua.",
+        "keyword_pexels": "thirsty person"
+      },
+      {
+        "texto": "La sed no es una alarma temprana. Es una alarma que suena cuando el problema ya empezó.",
+        "keyword_pexels": "alarm clock"
+      },
+      {
+        "texto": "Tu cerebro también manda una orden a tus riñones: ahorren agua. Para eso usa una hormona que hace que los riñones recuperen el agua antes de que se vaya en la orina.",
+        "keyword_pexels": "kidney"
+      },
+      {
+        "texto": "Por eso, cuando vuelvas al baño, la orina va a salir más oscura y en menor cantidad. Es tu cuerpo reciclando todo lo que puede.",
+        "keyword_pexels": "yellow liquid glass"
+      },
+      {
+        "texto": "Hora diez. Seis de la tarde. Has perdido cerca del dos por ciento de tu agua, y ya se nota en tu cabeza.",
+        "keyword_pexels": "tired person"
+      },
+      {
+        "texto": "Con esa pérdida, varios estudios encuentran que la atención y la memoria empiezan a empeorar. Te cuesta concentrarte, te sientes cansado y de peor humor.",
+        "keyword_pexels": "student studying"
+      },
+      {
+        "texto": "Si fueras deportista, ahora rendirías bastante menos. Por eso los atletas pesan cuánto sudan, para saber cuánta agua tienen que reponer.",
+        "keyword_pexels": "runner sweat"
+      },
+      {
+        "texto": "Hora catorce. Diez de la noche. Tu boca está seca, porque tu cuerpo produce menos saliva. Y la saliva sirve para mucho más de lo que crees.",
+        "keyword_pexels": "dry lips"
+      },
+      {
+        "texto": "Limpia tus dientes, te ayuda a tragar, y protege tu boca de las bacterias. Con menos saliva, aparece el mal aliento.",
+        "keyword_pexels": "toothbrush"
+      },
+      {
+        "texto": "Vas a dormir. Pero aunque estés dormido, sigues perdiendo agua: con cada respiración se escapa un poco de vapor. Y esa noche no la vas a recuperar.",
+        "keyword_pexels": "sleeping bed"
+      },
+      {
+        "texto": "Pausa rápida. Si quieres saber cuánto aguantarías, dale like y suscríbete, que lo más duro empieza mañana.",
+        "keyword_pexels": "glass of water"
+      },
+      {
+        "texto": "Hora veinticuatro. Ocho de la mañana del día dos. Ha pasado un día completo. Perdiste más o menos el tres o cuatro por ciento de tu agua. Cerca de un litro y medio.",
+        "keyword_pexels": "sunrise window"
+      },
+      {
+        "texto": "Te despiertas con dolor de cabeza. Ese dolor tiene que ver con la falta de agua: tu cuerpo entero está pidiendo ayuda.",
+        "keyword_pexels": "headache"
+      },
+      {
+        "texto": "Y aquí viene algo importante. Todo lo que te estoy contando es para alguien que está tranquilo, a la sombra, con buen clima. Si estuvieras en un desierto, caminando bajo el sol, podrías perder más de un litro en una sola hora de sudor.",
+        "keyword_pexels": "desert heat"
+      },
+      {
+        "texto": "En esas condiciones, todo lo que viene ahora pasaría muchísimo más rápido. En un desierto, sin agua, una persona puede estar en peligro en un solo día.",
+        "keyword_pexels": "desert sand"
+      },
+      {
+        "texto": "Hora treinta. Dos de la tarde del día dos. Tu sangre empieza a ponerse más espesa, porque tiene menos agua. Y a tu corazón le cuesta más moverla.",
+        "keyword_pexels": "heart"
+      },
+      {
+        "texto": "Para compensar, el corazón late más rápido. Si te levantas de golpe, te mareas: hay menos sangre para mandar a tu cabeza.",
+        "keyword_pexels": "dizzy"
+      },
+      {
+        "texto": "Tu piel se vuelve menos elástica. Los médicos hacen una prueba muy simple: pellizcan la piel de la mano, y si tarda en volver a su lugar, la persona está deshidratada.",
+        "keyword_pexels": "hand skin"
+      },
+      {
+        "texto": "Hora treinta y seis. Diez de la noche del día dos. Vas al baño y casi no sale nada. Tus riñones están trabajando al límite.",
+        "keyword_pexels": "night bathroom"
+      },
+      {
+        "texto": "Ellos necesitan un mínimo de agua para sacar los desechos de tu sangre. Si no la tienen, esos desechos empiezan a acumularse.",
+        "keyword_pexels": "kidney model"
+      },
+      {
+        "texto": "Y aquí hay una trampa. Imagina que estás en un bote, en medio del mar, y piensas: hay agua por todas partes. Pero no puedes tomarla.",
+        "keyword_pexels": "boat ocean"
+      },
+      {
+        "texto": "El agua del mar tiene más sal de la que tus riñones pueden sacar. Para eliminar esa sal, tendrías que orinar más agua de la que tomaste. Cada trago te deshidrata todavía más.",
+        "keyword_pexels": "sea water"
+      },
+      {
+        "texto": "Hora cuarenta y ocho. Ocho de la mañana del día tres. Dos días completos. Perdiste cerca del seis o siete por ciento de tu agua.",
+        "keyword_pexels": "sunrise"
+      },
+      {
+        "texto": "Te sientes muy débil. Tienes náuseas. Los ojos se ven hundidos. Y hay un cambio peligroso: tu cuerpo empieza a sudar menos, para no perder agua.",
+        "keyword_pexels": "tired face"
+      },
+      {
+        "texto": "El problema es que el sudor es lo que te enfría. Sin él, tu temperatura puede subir, sobre todo si hace calor. Tu propio cuerpo se empieza a recalentar.",
+        "keyword_pexels": "thermometer"
+      },
+      {
+        "texto": "Hora sesenta. Ocho de la noche del día tres. Tu cerebro empieza a fallar de verdad. Puedes sentirte confundido, irritable, desorientado.",
+        "keyword_pexels": "confused person"
+      },
+      {
+        "texto": "Algunas personas en esta situación, perdidas en el desierto, han contado que veían cosas que no existían. Que oían voces. Que creían ver agua donde no había nada.",
+        "keyword_pexels": "desert mirage"
+      },
+      {
+        "texto": "Hora setenta y dos. Tres días completos. Aquí está el número que muchos conocen: una persona promedio, en condiciones normales, aguanta más o menos tres días sin agua.",
+        "keyword_pexels": "calendar three days"
+      },
+      {
+        "texto": "Algunas personas sobreviven más, quizás una semana, si están quietas, a la sombra y con frío. Otras, mucho menos. Pero en general, alrededor de este punto empieza la zona de peligro grave.",
+        "keyword_pexels": "hospital"
+      },
+      {
+        "texto": "Cuando pierdes cerca del diez por ciento de tu agua, los riñones pueden empezar a fallar. La presión baja. El corazón late muy rápido y muy débil.",
+        "keyword_pexels": "heart monitor"
+      },
+      {
+        "texto": "Y más allá del quince por ciento, el cuerpo entra en un estado llamado choque. Los órganos ya no reciben suficiente sangre. Sin ayuda médica, eso suele ser fatal.",
+        "keyword_pexels": "emergency room"
+      },
+      {
+        "texto": "Pero hay una buena noticia: incluso muy deshidratado, si llegas a tiempo a un hospital, los médicos pueden recuperarte con suero directo a la vena. El cuerpo es increíblemente bueno volviendo a la normalidad.",
+        "keyword_pexels": "iv drip"
+      },
+      {
+        "texto": "Y ahora, las historias que te prometí. En mil novecientos setenta y nueve, en Austria, un joven de dieciocho años llamado Andreas Mihavecz fue detenido por la policía y encerrado en una celda.",
+        "keyword_pexels": "jail cell"
+      },
+      {
+        "texto": "Y se olvidaron de él. Literalmente. Los policías creyeron que otro lo había soltado. Pasó dieciocho días encerrado, sin comida y sin agua.",
+        "keyword_pexels": "locked door"
+      },
+      {
+        "texto": "Se cuenta que sobrevivió lamiendo la humedad que se formaba en las paredes. Cuando lo encontraron, estaba al borde de la muerte. Su caso aparece en el libro Guinness como el más largo sobreviviendo sin comer.",
+        "keyword_pexels": "wet wall"
+      },
+      {
+        "texto": "Otro caso famoso es el del corredor italiano Mauro Prosperi, que en mil novecientos noventa y cuatro se perdió en una carrera por el desierto del Sahara, durante una tormenta de arena.",
+        "keyword_pexels": "sandstorm"
+      },
+      {
+        "texto": "Estuvo perdido unos nueve días. Bebió su propia orina, y llegó a comer murciélagos crudos para sacarles líquido. Lo encontró una familia nómada, en otro país: había caminado hasta Argelia.",
+        "keyword_pexels": "desert nomad"
+      },
+      {
+        "texto": "Pero ojo: tomar orina no es una buena idea. Tiene los desechos que tu cuerpo quería sacar, y cuanto más deshidratado estás, más concentrada sale.",
+        "keyword_pexels": "warning sign"
+      },
+      {
+        "texto": "Y ahora, lo contrario. En dos mil siete, en Estados Unidos, una radio organizó un concurso: el que tomara más agua sin ir al baño ganaba una consola de videojuegos.",
+        "keyword_pexels": "radio studio"
+      },
+      {
+        "texto": "Una mujer de veintiocho años tomó varios litros en pocas horas. Quedó en segundo lugar. Y esa misma tarde murió en su casa.",
+        "keyword_pexels": "water bottles"
+      },
+      {
+        "texto": "Cuando tomas demasiada agua de golpe, la sal de tu sangre se diluye. Las células se hinchan, también las del cerebro, y eso puede matar. Se llama hiponatremia.",
+        "keyword_pexels": "cells microscope"
+      },
+      {
+        "texto": "Entonces, ¿cuánta agua hay que tomar? Seguro escuchaste lo de los ocho vasos al día. La verdad es que no hay una regla mágica: depende de tu tamaño, del calor y de lo que te muevas.",
+        "keyword_pexels": "glasses of water"
+      },
+      {
+        "texto": "Una buena parte del agua que necesitas viene de la comida. La fruta y las verduras, por ejemplo, son casi pura agua. La sandía tiene más del noventa por ciento.",
+        "keyword_pexels": "watermelon"
+      },
+      {
+        "texto": "Y la mejor señal la tienes en el baño: si tu orina es de color amarillo claro, vas bien. Si es oscura, te falta agua.",
+        "keyword_pexels": "glass lemonade"
+      },
+      {
+        "texto": "Así que el resumen sería este. A las seis horas, la sed. A las diez, tu cerebro empieza a rendir menos. Al primer día, dolor de cabeza y boca seca.",
+        "keyword_pexels": "thirsty"
+      },
+      {
+        "texto": "Al segundo día, sangre espesa, mareos y riñones al límite. Y alrededor del tercer día, el cuerpo entra en zona de peligro grave.",
+        "keyword_pexels": "hospital bed"
+      },
+      {
+        "texto": "Puedes aguantar semanas sin comer, pero solo unos días sin agua. Es lo más básico que necesitas, y casi nunca lo piensas.",
+        "keyword_pexels": "water splash"
+      },
+      {
+        "texto": "Ahora te pregunto: ¿cuántos vasos de agua tomaste hoy? Sé sincero, y escríbelo en los comentarios.",
+        "keyword_pexels": "smartphone typing"
+      },
+      {
+        "texto": "En el próximo video hacemos una pregunta todavía más grande: qué pasaría con el planeta si todos los humanos desapareciéramos de un día para otro. Te adelanto que algunas cosas nuestras durarían millones de años.",
+        "keyword_pexels": "abandoned city"
+      },
+      {
+        "texto": "Suscríbete a 1Dato+ para no perdértelo. Y ahora, ve y tómate un vaso de agua. Tu cerebro te lo va a agradecer.",
+        "keyword_pexels": "glass of water"
+      }
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "L026",
+    "titulo": "¿Qué pasaría si todos los humanos desaparecieran?",
+    "miniatura_texto": "SIN HUMANOS",
+    "miniatura_segmento": 0,
+    "hashtags": "#quepasariasi #curiosidades #ciencia #planeta #futuro",
+    "descripcion": "Qué pasaría con el planeta si todos los humanos desapareciéramos de un día para otro: el apagón mundial, el metro de Nueva York inundado, lo que nos enseña Chernóbil, qué animales sobrevivirían y cuáles desaparecerían con nosotros, y cuándo caerían los puentes y los rascacielos. Además: las cosas nuestras que durarían millones de años.\n\nSi pudieras dejar un solo mensaje para quien encuentre la Tierra dentro de un millón de años, ¿qué escribirías? Cuéntamelo en los comentarios.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#quepasariasi #curiosidades #ciencia #planeta #futuro",
+    "segmentos": [
+      {
+        "texto": "Imagina que mañana, a las ocho de la mañana, todos los seres humanos del planeta desaparecen. No hay guerra, ni enfermedad, ni explosión. Simplemente, ya no estamos.",
+        "keyword_pexels": "empty city street"
+      },
+      {
+        "texto": "Los autos se quedan en las calles, las casas siguen con las luces encendidas, los perros esperan en la puerta. Y el planeta sigue girando, pero sin nosotros.",
+        "keyword_pexels": "abandoned car"
+      },
+      {
+        "texto": "Hoy vamos a ver qué pasaría después. Hora por hora, año por año, hasta millones de años en el futuro. Y al final te cuento qué cosas nuestras durarían más que todo lo demás. Empezamos.",
+        "keyword_pexels": "earth from space"
+      },
+      {
+        "texto": "Hora uno. Lo primero que se nota es el silencio. No hay motores, no hay bocinas, no hay aviones. Por primera vez en miles de años, en las ciudades solo se escuchan pájaros y viento.",
+        "keyword_pexels": "empty city"
+      },
+      {
+        "texto": "Los aviones que estaban en el aire siguen volando con el piloto automático, hasta que se les acaba el combustible. Los barcos siguen a la deriva por el océano.",
+        "keyword_pexels": "airplane sky"
+      },
+      {
+        "texto": "Y la electricidad todavía funciona. Pero no por mucho tiempo.",
+        "keyword_pexels": "city lights night"
+      },
+      {
+        "texto": "Las primeras horas. La mayoría de las centrales eléctricas necesitan que alguien las vigile y les dé combustible. Sin nadie, empiezan a apagarse una por una, y como están conectadas, unas arrastran a otras.",
+        "keyword_pexels": "power plant"
+      },
+      {
+        "texto": "En cuestión de horas, o a lo sumo unos pocos días, casi todo el planeta se queda a oscuras. Algunas centrales hidroeléctricas y paneles solares podrían seguir un tiempo, pero sin nadie que los use.",
+        "keyword_pexels": "blackout city"
+      },
+      {
+        "texto": "Si pudieras mirar la Tierra desde el espacio de noche, verías cómo se apagan las luces de las ciudades. Por primera vez en más de un siglo, el planeta de noche estaría casi totalmente negro.",
+        "keyword_pexels": "earth night lights",
+        "imagen": "nasa:Earth at night"
+      },
+      {
+        "texto": "Los dos primeros días. Debajo de Nueva York hay cientos de kilómetros de túneles de metro. Y cada día, unas bombas sacan de ahí millones de litros de agua de lluvia y de ríos subterráneos.",
+        "keyword_pexels": "subway tunnel"
+      },
+      {
+        "texto": "Sin electricidad, las bombas se detienen. Y según los ingenieros, en un par de días varios túneles del metro empezarían a inundarse. Con los años, el agua ablandaría el suelo y algunas calles se hundirían.",
+        "keyword_pexels": "flooded tunnel"
+      },
+      {
+        "texto": "La primera semana. Las centrales nucleares tienen sistemas que las apagan solas cuando algo falla. Hay más de cuatrocientos reactores en el mundo, y la mayoría se apagarían sin explotar.",
+        "keyword_pexels": "nuclear power plant"
+      },
+      {
+        "texto": "Pero el combustible usado se guarda en piscinas de agua que hay que enfriar constantemente. Sin nadie, esa agua se iría evaporando poco a poco, y en algunos lugares podría haber incendios y escapes de radiación.",
+        "keyword_pexels": "cooling tower"
+      },
+      {
+        "texto": "Suena terrible. Pero aquí viene la sorpresa. Tenemos un ejemplo real de lo que le pasa a la naturaleza en una zona radiactiva sin gente: Chernóbil.",
+        "keyword_pexels": "chernobyl"
+      },
+      {
+        "texto": "Después del accidente de mil novecientos ochenta y seis, evacuaron a todo el mundo en un área enorme. Y hoy ahí viven lobos, linces, alces, jabalíes y hasta osos.",
+        "keyword_pexels": "wolf forest"
+      },
+      {
+        "texto": "La radiación les hace daño, pero para los animales, la ausencia de humanos resultó ser más importante que la radiación. Esa zona, sin gente, se volvió una reserva de vida salvaje.",
+        "keyword_pexels": "deer forest"
+      },
+      {
+        "texto": "Pausa rápida. Si quieres saber qué durará más que nosotros, dale like y suscríbete, que esto se pone muy interesante.",
+        "keyword_pexels": "abandoned building"
+      },
+      {
+        "texto": "Las primeras semanas. Ahora piensa en los animales que dependían de nosotros. Miles de millones de vacas, cerdos y gallinas encerrados en granjas, sin nadie que les dé comida ni agua.",
+        "keyword_pexels": "cows farm"
+      },
+      {
+        "texto": "Muchos morirían en los primeros días. Los que estuvieran en el campo abierto tendrían más suerte: las vacas y los caballos pueden volverse salvajes, como ya pasó en varios lugares del mundo.",
+        "keyword_pexels": "wild horses"
+      },
+      {
+        "texto": "¿Y tus mascotas? Los gatos tienen ventaja: siguen siendo buenos cazadores, y muchos podrían arreglárselas solos. Los perros lo tendrían más difícil, pero algunos formarían jaurías y sobrevivirían.",
+        "keyword_pexels": "cat hunting"
+      },
+      {
+        "texto": "Y hay un animal que desaparecería con nosotros, sin remedio: el piojo de la cabeza. Solo puede vivir en el pelo humano. Sin nosotros, no tiene a dónde ir.",
+        "keyword_pexels": "hair closeup"
+      },
+      {
+        "texto": "Y las cucarachas, esas que todos creen que sobrevivirían a todo, también tendrían problemas. La cucaracha más común en las casas viene de climas cálidos, y en los países fríos depende de nuestra calefacción. Sin ella, en el primer invierno muchas morirían.",
+        "keyword_pexels": "cockroach"
+      },
+      {
+        "texto": "El primer año. Las plantas empiezan a ganar. Las semillas caen en las grietas del asfalto, y el pasto crece en medio de las calles.",
+        "keyword_pexels": "grass asphalt crack"
+      },
+      {
+        "texto": "En los lugares fríos, el agua entra en las grietas, se congela, se expande y las agranda. Cada invierno, el pavimento se rompe un poco más.",
+        "keyword_pexels": "cracked road"
+      },
+      {
+        "texto": "Y la Estación Espacial Internacional, que necesita que la empujen cada cierto tiempo para no ir cayendo, empezaría a bajar poco a poco hasta quemarse al entrar en la atmósfera.",
+        "keyword_pexels": "space station",
+        "imagen": "nasa:International Space Station"
+      },
+      {
+        "texto": "Los primeros diez años. Las casas de madera empiezan a pudrirse. Basta con que una gotera no se repare: el agua entra, la madera se pudre, el techo cede, y entra más agua.",
+        "keyword_pexels": "abandoned house"
+      },
+      {
+        "texto": "Los incendios ayudan. Un rayo cae en una ciudad llena de hojas secas, papel y madera, y no hay bomberos. Barrios enteros podrían arder.",
+        "keyword_pexels": "fire building"
+      },
+      {
+        "texto": "Mientras tanto, los animales vuelven. Ciervos caminando por las avenidas, lobos en los suburbios, aves anidando en los rascacielos. Las ciudades se vuelven bosques con edificios.",
+        "keyword_pexels": "deer city"
+      },
+      {
+        "texto": "Hay un ejemplo real de esto también: Prípiat, la ciudad junto a Chernóbil. Sus calles, que hace unas décadas estaban llenas de gente, hoy están tapadas por árboles.",
+        "keyword_pexels": "pripyat",
+        "imagen": "wiki:Pripyat"
+      },
+      {
+        "texto": "Los primeros cien años. Ahora caen los gigantes. Los puentes de acero necesitan que alguien los pinte y los repare constantemente, porque el óxido los va comiendo.",
+        "keyword_pexels": "rusty bridge"
+      },
+      {
+        "texto": "Sin mantenimiento, el óxido avanza. Los pernos se debilitan, y con los años, muchos puentes terminarían cayendo al río.",
+        "keyword_pexels": "bridge collapse"
+      },
+      {
+        "texto": "Los rascacielos aguantarían más, pero el agua que entra por las ventanas rotas oxida el acero que tienen por dentro. Con el tiempo, los edificios empezarían a derrumbarse.",
+        "keyword_pexels": "skyscraper"
+      },
+      {
+        "texto": "Y en el cielo pasa algo raro: muchos de nuestros satélites seguirían dando vueltas a la Tierra durante décadas, siglos o más, apagados, como fantasmas de una civilización que ya no está.",
+        "keyword_pexels": "satellite orbit"
+      },
+      {
+        "texto": "Los primeros mil años. Casi no quedaría nada en pie de nuestras ciudades. Montañas de escombros cubiertas de tierra y plantas. Desde arriba, apenas se notarían unas formas raras debajo del bosque.",
+        "keyword_pexels": "jungle ruins"
+      },
+      {
+        "texto": "El aire estaría mucho más limpio. Pero el dióxido de carbono que lanzamos tardaría miles de años en desaparecer del todo. Nuestro efecto en el clima duraría muchísimo más que nuestras ciudades.",
+        "keyword_pexels": "clean sky"
+      },
+      {
+        "texto": "Ahora, lo que te prometí: lo que dura más. Las pirámides de Egipto ya tienen más de cuatro mil quinientos años, y son tan grandes y tan sólidas que podrían seguir ahí durante muchísimo tiempo más.",
+        "keyword_pexels": "pyramids egypt"
+      },
+      {
+        "texto": "Los rostros del monte Rushmore, en Estados Unidos, están tallados en granito, una roca que se desgasta apenas unos dos centímetros y medio cada diez mil años.",
+        "keyword_pexels": "mount rushmore"
+      },
+      {
+        "texto": "Eso significa que, mucho después de que caigan los rascacielos, esas caras de piedra podrían seguir mirando al horizonte durante cientos de miles de años.",
+        "keyword_pexels": "stone face"
+      },
+      {
+        "texto": "Y luego está el plástico. Una bolsa o una botella pueden tardar cientos de años en romperse en pedacitos, pero esos pedacitos podrían quedar mezclados en el suelo y en el fondo del mar durante muchísimo más.",
+        "keyword_pexels": "plastic bottle beach"
+      },
+      {
+        "texto": "Dentro de millones de años, las rocas que se formen en el fondo del océano podrían tener una capa rara, llena de plástico, concreto y metal. Una firma de que aquí vivió alguien.",
+        "keyword_pexels": "rock layers"
+      },
+      {
+        "texto": "Pero lo que más duraría no está en la Tierra. En la Luna están las huellas de los astronautas, que podrían durar millones de años porque allá no hay viento ni lluvia.",
+        "keyword_pexels": "moon footprint",
+        "imagen": "nasa:Apollo 11 bootprint"
+      },
+      {
+        "texto": "Y las sondas Voyager siguen viajando lejos del Sistema Solar con un disco de oro que lleva saludos en decenas de idiomas, música y sonidos de la Tierra. Podría durar miles de millones de años.",
+        "keyword_pexels": "golden record",
+        "imagen": "nasa:Voyager Golden Record"
+      },
+      {
+        "texto": "Y una cosa más: nuestras señales de radio y televisión siguen viajando por el espacio, a la velocidad de la luz. Ya están a más de cien años luz. Aunque desaparezcamos, nuestra voz sigue viajando.",
+        "keyword_pexels": "radio telescope"
+      },
+      {
+        "texto": "Así que el resumen sería este. En horas, el planeta se apaga. En días, el metro se inunda. En semanas, los animales domésticos se vuelven salvajes o mueren.",
+        "keyword_pexels": "empty city night"
+      },
+      {
+        "texto": "En diez años, las casas se pudren y los animales recuperan las ciudades. En cien, caen los puentes y los edificios. En mil, nuestras ciudades son colinas cubiertas de bosque.",
+        "keyword_pexels": "forest ruins"
+      },
+      {
+        "texto": "Y en millones de años, lo único que quedaría de nosotros serían algunas piedras talladas, una capa de plástico en las rocas, unas huellas en la Luna y un disco de oro perdido entre las estrellas.",
+        "keyword_pexels": "stars space"
+      },
+      {
+        "texto": "La Tierra estaría bien sin nosotros. Lo que pasa es que nosotros no estaríamos bien sin ella.",
+        "keyword_pexels": "earth from space"
+      },
+      {
+        "texto": "Ahora te pregunto: si pudieras dejar un solo mensaje para quien encuentre la Tierra dentro de un millón de años, ¿qué escribirías? Escríbelo en los comentarios.",
+        "keyword_pexels": "writing note"
+      },
+      {
+        "texto": "En el próximo video vamos aún más lejos, con otra pregunta imposible: qué pasaría si el Sol se apagara de repente. Y te adelanto que durante ocho minutos ni siquiera te darías cuenta.",
+        "keyword_pexels": "sunset",
+        "imagen": "nasa:Sun"
+      },
+      {
+        "texto": "Suscríbete a 1Dato+ para no perdértelo. Y la próxima vez que veas pasto creciendo en una grieta de la calle, acuérdate: la naturaleza siempre está esperando su turno.",
+        "keyword_pexels": "grass crack"
+      }
+    ],
+    "estado": "pendiente"
   }
 ]
