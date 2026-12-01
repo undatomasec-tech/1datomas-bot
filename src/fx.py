@@ -174,6 +174,11 @@ def cadena_video(idx: int, tipo: str, inicio: float, dur: float, modo: str, W: i
     tipo 'video': recorta [inicio, inicio+dur] y llena el cuadro. tipo 'imagen': cuadro completo
     sobre su propio fondo difuminado. zoom=0 -> version sin movimiento (respaldo si el ffmpeg
     del equipo no soporta las expresiones con `t`)."""
+    if tipo == "grafico":
+        # Lienzo editorial ya compuesto a la relacion de aspecto final: no
+        # necesita fondo difuminado ni recorte que mueva sus rotulos.
+        return (f"[{idx}:v]trim=duration={dur:.3f},setpts=PTS-STARTPTS,"
+                f"scale={W}:{H},fps=30,setsar=1,format=yuv420p[v{idx}]")
     if tipo == "video":
         base = (f"[{idx}:v]trim=start={inicio:.2f}:duration={dur:.2f},setpts=PTS-STARTPTS,"
                 f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30")

@@ -13,7 +13,7 @@ from build_video import (
     _buscar_clips_pexels, _duracion, _duraciones_por_segmento, _parse_srt, _verificar_video,
 )
 from fx import FONTS_DIR, GRADE, cadena_video, elegir_musica, escribir_ass, mezcla_audio, palabras_srt
-from media import buscar_imagenes
+from media import buscar_imagenes, material_local
 
 W, H = 1920, 1080
 CORTE = 8.0      # segundos por clip (antes 5.0: a esta escala -de hasta 1h- cada clip de mas cuesta
@@ -87,9 +87,15 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
     def _buscar_tramo(i, seg, dur):
         n_cortes = min(MAX_CORTES, max(1, round(dur / CORTE)))
         imgs, rutas = [], []
-        if seg.get("imagen"):
+        local = material_local(seg)
+        if local:
+            if local[0] == "imagen":
+                imgs = [local[1]]
+            else:
+                rutas = [local[1]]
+        elif seg.get("imagen"):
             imgs = buscar_imagenes(seg["imagen"], n_cortes, os.path.join(workdir, f"img{i:02d}"), usados_img)
-        if not imgs:
+        if not imgs and not rutas:
             try:
                 rutas = _buscar_clips_pexels(seg["keyword_pexels"], os.path.join(workdir, f"src{i:02d}"),
                                              n_cortes, usados, orientacion="landscape", alto=H)
@@ -98,7 +104,8 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
         if imgs:
             # una imagen fija aguanta menos cortes que un video: el tramo se reparte entre las que haya
             dur_corte = dur / len(imgs)
-            return i, [("imagen", r, 0.0, dur_corte) for r in imgs]
+            tipo = "grafico" if local and seg.get("lienzo_completo") else "imagen"
+            return i, [(tipo, r, 0.0, dur_corte) for r in imgs]
         if rutas:
             dur_corte = dur / n_cortes
             return i, [("video", rutas[k % len(rutas)], (k // len(rutas)) * dur_corte, dur_corte) for k in range(n_cortes)]
@@ -137,7 +144,7 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
         for p in partes:
             f.write("file '" + os.path.abspath(p).replace(chr(92), "/") + "'\n")
     ass = os.path.join(workdir, "subs.ass")
-    escribir_ass(ass, palabras_srt(srt), W, H, dur_audio, cap_size=94, cap_marginv=100, mayus=False,
+    escribir_ass(ass, palabras_srt(srt), W, H, dur_audio, cap_size=guion.get("subtitulos_tamano", 94), cap_marginv=100, mayus=False,
                  max_palabras=5, max_chars=32)
     ass_ff = ass.replace("\\", "/")
     filtro = (
@@ -162,7 +169,12 @@ def construir_video_largo(guion: dict, mp3: str, srt: str, salida: str, workdir:
     # 3. Miniatura a partir de un corte sin subtitulos. `miniatura_segmento` es el indice del
     # tramo cuyo primer corte se usa (elegir uno vistoso y del tema, no el de la intro).
     miniatura = None
-    if guion.get("miniatura_texto"):
+    if guion.get("miniatura_archivo"):
+        local = material_local({"archivo_local": guion["miniatura_archivo"]})
+        if local[0] != "imagen":
+            raise ValueError("La miniatura debe ser una imagen")
+        miniatura = local[1]
+    elif guion.get("miniatura_texto"):
         tramo = min(guion.get("miniatura_segmento", 2), len(primera_parte) - 1)
         miniatura = crear_miniatura(partes[min(primera_parte[tramo], len(partes) - 1)], guion["miniatura_texto"],
                                     os.path.splitext(salida)[0] + "_thumb.jpg", workdir)

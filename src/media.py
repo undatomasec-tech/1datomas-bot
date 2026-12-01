@@ -17,6 +17,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 UA = "1DatoMasBot/1.0 (canal educativo de curiosidades; https://www.youtube.com/@soy1datomas)"
 CACHE = "data/cache_media"      # imagenes ya descargadas (ignorado por git)
@@ -25,6 +26,28 @@ _bloqueado: set[str] = set()    # fuentes que devolvieron 429 en esta corrida: n
 MIN_ANCHO = 800
 LICENCIAS_OK = ("public domain", "cc0", "pd-", "pd ", "pdm")
 _STOP = {"the", "of", "de", "la", "el", "and", "from", "in", "for", "with", "view", "century", "los", "las"}
+
+
+def material_local(segmento: dict):
+    """Material editorial elegido expresamente, dentro de assets/ del proyecto.
+
+    Un archivo solicitado que falta causa error: nunca sustituir un diagrama
+    cientifico o una imagen concreta por stock ajeno al tema sin avisar.
+    """
+    spec = segmento.get("archivo_local")
+    if not spec:
+        return None
+    raiz = Path(__file__).resolve().parent.parent
+    ruta = (raiz / spec).resolve()
+    if not ruta.is_relative_to((raiz / "assets").resolve()):
+        raise ValueError("archivo_local debe estar dentro de assets/")
+    if not ruta.is_file():
+        raise FileNotFoundError(f"Falta el material editorial: {spec}")
+    if ruta.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}:
+        return "imagen", str(ruta)
+    if ruta.suffix.lower() in {".mp4", ".mov", ".webm"}:
+        return "video", str(ruta)
+    raise ValueError(f"Formato de material local no admitido: {ruta.suffix}")
 
 
 def _norm(t: str) -> str:

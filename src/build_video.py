@@ -14,7 +14,7 @@ import urllib.request
 
 from fx import (GRADE, FONTS_DIR, cadena_video, correr_ffmpeg, elegir_musica, escribir_ass, mezcla_audio,
                 normalizar_parte, palabras_srt)
-from media import buscar_imagenes
+from media import buscar_imagenes, material_local
 
 CLIPS_VETADOS = ("bikini", "swimsuit", "swimwear", "lingerie", "underwear", "nude", "naked", "sexy", "topless",
                  "cleavage", "erotic", "sensual", "seductive", "thong", "bra-", "-bra", "tattooed-woman")
@@ -196,15 +196,12 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
             tipo0, ruta0, _, _ = partes[0]
             partes.append((tipo0, ruta0, 0.0, dur))
             continue
-        if seg.get("archivo_local"):
-            # material editorial elegido expresamente (ej. gancho generado con IA), dentro de assets/
-            raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-            ruta_local = os.path.abspath(os.path.join(raiz, seg["archivo_local"]))
-            if not ruta_local.startswith(os.path.join(raiz, "assets")):
-                raise ValueError("archivo_local debe estar dentro de assets/")
-            if not os.path.isfile(ruta_local):
-                raise FileNotFoundError(f"Falta el material editorial: {seg['archivo_local']}")
-            partes.append(("imagen", ruta_local, 0.0, dur))
+        local = material_local(seg)
+        if local:
+            tipo, ruta = local
+            if tipo == "imagen" and seg.get("lienzo_completo"):
+                tipo = "grafico"
+            partes.append((tipo, ruta, 0.0, dur))
             continue
         piso_cortes = HOOK_CORTES_MIN if i == 0 else 1
         n_cortes = min(MAX_CORTES, max(piso_cortes, round(dur / CORTE)))
@@ -262,8 +259,9 @@ def construir_video(guion: dict, mp3: str, srt: str, salida: str, workdir: str =
     # El CTA va sin audio para no romper el loop, y arriba de la zona que tapa la interfaz de Shorts.
     ass = os.path.join(workdir, "subs.ass")
     escribir_ass(
-        ass, palabras_srt(srt), W, H, dur_audio, cap_size=132, cap_marginv=470, hook_size=190, cta_size=86,
-        hook_texto=(guion.get("hook_texto") or "").strip().upper() or None, hook_fin=HOOK_SEGUNDOS,
+        ass, palabras_srt(srt), W, H, dur_audio,
+        cap_size=guion.get("subtitulos_tamano", 132), cap_marginv=470, hook_size=190, cta_size=86,
+        hook_texto=((guion.get("hook_texto") or "").strip().upper() or None) if guion.get("gancho_animado", True) else None, hook_fin=HOOK_SEGUNDOS,
         cta_texto=guion.get("cta_texto") or CTA_TEXTO, cta_ini=max(dur_audio - CTA_SEGUNDOS, 0),
         cta_marginv=290, flash_ini=duraciones[0] if len(duraciones) > 1 else None)
     ass_ff = ass.replace("\\", "/")

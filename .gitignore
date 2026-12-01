@@ -21,3 +21,4 @@ data/reintentos.json
 data/vigilante_estado.json
 token.json.respaldo
 *.tmp
+assets/miniaturas/*_fondo_*.png

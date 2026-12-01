@@ -36,14 +36,14 @@ ESTILO = ("cinematic photo, photorealistic, natural lighting, vertical compositi
           "high detail, shot on a modern camera")
 
 
-def flux_graph(prompt: str, negative: str, seed: int) -> dict:
+def flux_graph(prompt: str, negative: str, seed: int, ancho: int = W, alto: int = H) -> dict:
     return {
         "1": {"class_type": "UnetLoaderGGUF", "inputs": {"unet_name": UNET}},
         "9": {"class_type": "DualCLIPLoaderGGUF", "inputs": {"clip_name1": CLIP_L, "clip_name2": T5, "type": "flux"}},
         "10": {"class_type": "VAELoader", "inputs": {"vae_name": VAE}},
         "2": {"class_type": "CLIPTextEncode", "inputs": {"text": prompt, "clip": ["9", 0]}},
         "3": {"class_type": "CLIPTextEncode", "inputs": {"text": negative, "clip": ["9", 0]}},
-        "4": {"class_type": "EmptySD3LatentImage", "inputs": {"width": W, "height": H, "batch_size": 1}},
+        "4": {"class_type": "EmptySD3LatentImage", "inputs": {"width": ancho, "height": alto, "batch_size": 1}},
         "5": {"class_type": "KSampler", "inputs": {
             "model": ["1", 0], "positive": ["2", 0], "negative": ["3", 0], "latent_image": ["4", 0],
             "seed": seed, "steps": STEPS, "cfg": CFG, "sampler_name": SAMPLER, "scheduler": SCHEDULER,
@@ -66,12 +66,12 @@ def _req(method: str, path: str, body=None, timeout=30):
                   "(scripts/start_comfyui.ps1) antes de correr esto.")
 
 
-def generar(prompt: str, salida: str, seed: int = 42):
+def generar(prompt: str, salida: str, seed: int = 42, ancho: int = W, alto: int = H, estilo: str = ESTILO):
     """Evitar palabras como 'pitch dark'/'dim' en el prompt: Flux las interpreta muy literal
     y puede devolver un frame casi negro, inutilizable para el video. Mejor pedir
     'dramatic but clearly visible lighting' cuando se quiera un tono oscuro/misterioso."""
     negative = "blurry, low quality, text, watermark, deformed, extra limbs, bad anatomy"
-    graph = flux_graph(f"{prompt}, {ESTILO}", negative, seed)
+    graph = flux_graph(f"{prompt}, {estilo}", negative, seed, ancho, alto)
     t0 = time.time()
     with _req("POST", "/prompt", {"prompt": graph}) as r:
         prompt_id = json.load(r)["prompt_id"]
