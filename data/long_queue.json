@@ -4150,7 +4150,7 @@
     "miniatura_segmento": 0,
     "hashtags": "#quepasariasi #curiosidades #ciencia #espacio #tierra",
     "descripcion": "Qué pasaría si la Tierra dejara de girar, segundo a segundo: vientos supersónicos, océanos entrando en los continentes y un día que dura un año. Y si frenara despacio: dos océanos en los polos y un continente gigante en el ecuador. Además, por qué la Tierra sí se está frenando y el planeta donde un día dura más que un año.\n\nSi un día durara seis meses, ¿qué harías en la noche más larga de tu vida? Cuéntamelo en los comentarios.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#quepasariasi #curiosidades #ciencia #espacio #tierra",
-    "estado": "pendiente",
+    "estado": "publicado",
     "segmentos": [
       {
         "texto": "Ahora mismo te estás moviendo a casi mil setecientos kilómetros por hora. No lo sientes, pero el suelo que pisas gira con la Tierra, y tú giras con él.",
@@ -4395,7 +4395,9 @@
         "keyword_pexels": "sunrise time lapse"
       }
     ],
-    "miniatura_archivo": "assets/miniaturas/L022_a.jpg"
+    "miniatura_archivo": "assets/miniaturas/L022_a.jpg",
+    "fecha": "2026-12-01T23:24",
+    "youtube_id": "EPVww0cWpHg"
   },
   {
     "id": "L023",
