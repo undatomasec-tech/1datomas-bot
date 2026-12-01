@@ -5154,7 +5154,8 @@
         "keyword_pexels": "glass of water"
       }
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "miniatura_archivo": "assets/miniaturas/L025_a.jpg"
   },
   {
     "id": "L026",
@@ -5371,6 +5372,7 @@
         "keyword_pexels": "grass crack"
       }
     ],
-    "estado": "pendiente"
+    "estado": "pendiente",
+    "miniatura_archivo": "assets/miniaturas/L026_a.jpg"
   }
 ]
