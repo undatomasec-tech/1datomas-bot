@@ -18,6 +18,17 @@ on:
         description: "Uso interno: 1 = relanzado solo tras un fallo (no se vuelve a relanzar)"
         type: string
         default: "0"
+      programado:
+        description: "Uso interno: 1 = turno diario disparado por cron-job.org (publico y se salta si ya salio un largo hace <20 h)"
+        type: string
+        default: "0"
+
+# Turno diario: lo dispara cron-job.org a las 23:00 UTC en punto (POST con inputs programado=1, privacidad=public).
+# El `schedule` de abajo queda de RESPALDO (GitHub lo atrasa horas): si cron-job.org ya publico, se salta solo.
+# concurrency: si los dos coinciden, el segundo espera al primero y luego ve que ya salio uno hoy.
+concurrency:
+  group: video-largo
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -62,7 +73,8 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          PRIVACIDAD: ${{ github.event_name == 'schedule' && 'public' || inputs.privacidad || 'unlisted' }}
+          PRIVACIDAD: ${{ (github.event_name == 'schedule' || inputs.programado == '1') && 'public' || inputs.privacidad || 'unlisted' }}
+          PROGRAMADO: ${{ (github.event_name == 'schedule' || inputs.programado == '1') && '1' || '0' }}
         run: python -u src/main_long.py  # -u: el log muestra el avance en vivo, no vacio hasta el final
 
       - name: Guardar estado de la cola larga
@@ -81,7 +93,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          PRIV: ${{ github.event_name == 'schedule' && 'public' || inputs.privacidad || 'unlisted' }}
+          PRIV: ${{ (github.event_name == 'schedule' || inputs.programado == '1') && 'public' || inputs.privacidad || 'unlisted' }}
+          PROG: ${{ (github.event_name == 'schedule' || inputs.programado == '1') && '1' || '0' }}
         run: |
           QUEDAN=$(python -c "import json;print(sum(g['estado']=='pendiente' for g in json.load(open('data/long_queue.json',encoding='utf-8'))))")
           if [ "$QUEDAN" = "0" ]; then
@@ -89,7 +102,7 @@ jobs:
           fi
           if [ "${{ inputs.reintento }}" != "1" ]; then
             echo "Primer fallo: relanzo el workflow una vez"
-            gh workflow run long.yml --ref "${{ github.ref_name }}" -f privacidad="$PRIV" -f reintento=1
+            gh workflow run long.yml --ref "${{ github.ref_name }}" -f privacidad="$PRIV" -f reintento=1 -f programado="$PROG"
           else
             curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage"               --data-urlencode chat_id="$TELEGRAM_CHAT_ID"               --data-urlencode text="⚠️ 1Dato+: el video largo fallo dos veces seguidas (ya lo reintente solo). Abre Claude Code y escribe: \"revisa el video largo\". Detalle: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > /dev/null
           fi
