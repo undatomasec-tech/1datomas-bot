@@ -4406,7 +4406,7 @@
     "miniatura_segmento": 0,
     "hashtags": "#quepasariasi #curiosidades #ciencia #espacio #agujeronegro",
     "descripcion": "Qué te pasaría si cayeras dentro de un agujero negro: la espaguetización, por qué en uno gigante cruzarías el borde sin sentir nada, qué ve un amigo que te mira desde lejos y por qué el tiempo se vuelve tan raro. Además: la apuesta que perdió Stephen Hawking, la primera foto de un agujero negro y cuál es el más cercano a la Tierra.\n\nSi pudieras ver qué hay dentro, pero sin volver jamás, ¿entrarías? Cuéntamelo en los comentarios.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#quepasariasi #curiosidades #ciencia #espacio #agujeronegro",
-    "estado": "pendiente",
+    "estado": "publicado",
     "segmentos": [
       {
         "texto": "Imagina que tu nave se queda sin motor y empieza a caer, despacio al principio, hacia una mancha negra en el espacio. No ves nada dentro. Porque de ahí, ni siquiera la luz puede salir.",
@@ -4639,7 +4639,9 @@
         "keyword_pexels": "starry night sky"
       }
     ],
-    "miniatura_archivo": "assets/miniaturas/L023_a.jpg"
+    "miniatura_archivo": "assets/miniaturas/L023_a.jpg",
+    "fecha": "2026-12-03T00:30",
+    "youtube_id": "aMu8bd5gvxY"
   },
   {
     "id": "L024",
