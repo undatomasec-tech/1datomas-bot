@@ -4908,8 +4908,10 @@
         "keyword_pexels": "full moon night"
       }
     ],
-    "estado": "pendiente",
-    "miniatura_archivo": "assets/miniaturas/L024_a.jpg"
+    "estado": "publicado",
+    "miniatura_archivo": "assets/miniaturas/L024_a.jpg",
+    "fecha": "2026-12-03T22:16",
+    "youtube_id": "USu_AcFzVIM"
   },
   {
     "id": "L025",
