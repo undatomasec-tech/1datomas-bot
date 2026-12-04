@@ -5162,8 +5162,10 @@
         "keyword_pexels": "glass of water"
       }
     ],
-    "estado": "pendiente",
-    "miniatura_archivo": "assets/miniaturas/L025_a.jpg"
+    "estado": "publicado",
+    "miniatura_archivo": "assets/miniaturas/L025_a.jpg",
+    "fecha": "2026-12-04T23:11",
+    "youtube_id": "SelnY8sCfQ0"
   },
   {
     "id": "L026",
