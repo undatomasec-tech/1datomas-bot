@@ -5382,7 +5382,9 @@
         "keyword_pexels": "grass crack"
       }
     ],
-    "estado": "pendiente",
-    "miniatura_archivo": "assets/miniaturas/L026_a.jpg"
+    "estado": "publicado",
+    "miniatura_archivo": "assets/miniaturas/L026_a.jpg",
+    "fecha": "2026-12-05T23:14",
+    "youtube_id": "Rco4HfknzAc"
   }
 ]
