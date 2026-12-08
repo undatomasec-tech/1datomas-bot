@@ -5386,5 +5386,1633 @@
     "miniatura_archivo": "assets/miniaturas/L026_a.jpg",
     "fecha": "2026-12-05T23:14",
     "youtube_id": "Rco4HfknzAc"
+  },
+  {
+    "id": "L027",
+    "titulo": "30 MINUTOS DE DATOS QUE NO SABÍAS QUE QUERÍAS SABER",
+    "miniatura_texto": "30 MIN DE DATOS CURIOSOS",
+    "miniatura_segmento": 8,
+    "hashtags": "#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "descripcion": "30 minutos seguidos de datos curiosos sobre animales, el cuerpo humano, el espacio, la ciencia, el océano, la historia y la tecnología. Datos nuevos, reales y directos, uno detrás de otro, sin pausas.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "segmentos": [
+      {
+        "texto": "Las vacas forman amistades específicas con otras vacas y se estresan si las separan de ellas.",
+        "keyword_pexels": "cows field"
+      },
+      {
+        "texto": "Tu cuerpo reemplaza casi todas sus células con el tiempo, aunque algunas neuronas y las del cristalino del ojo duran toda la vida.",
+        "keyword_pexels": "human cells microscope"
+      },
+      {
+        "texto": "El Sol representa más del noventa y nueve por ciento de toda la masa del sistema solar.",
+        "keyword_pexels": "sun space"
+      },
+      {
+        "texto": "La luz viaja tan rápido que podría dar la vuelta completa a la Tierra varias veces en un solo segundo.",
+        "keyword_pexels": "light speed abstract"
+      },
+      {
+        "texto": "Más del noventa por ciento del espacio habitable del planeta está bajo el agua, en los océanos.",
+        "keyword_pexels": "ocean underwater wide"
+      },
+      {
+        "texto": "La biblioteca de Alejandría se fue perdiendo de a poco a lo largo de varios siglos, no en un solo incendio como suele contarse.",
+        "keyword_pexels": "ancient library books"
+      },
+      {
+        "texto": "El primer videojuego comercial de la historia, llamado Pong, se lanzó a inicios de los años setenta.",
+        "keyword_pexels": "retro arcade game"
+      },
+      {
+        "texto": "El canguro casi no puede caminar hacia atrás por la forma de sus patas traseras y su cola.",
+        "keyword_pexels": "kangaroo"
+      },
+      {
+        "texto": "El ácido del estómago es lo bastante fuerte como para disolver metales, pero el recubrimiento del estómago se renueva constantemente.",
+        "keyword_pexels": "stomach anatomy"
+      },
+      {
+        "texto": "Saturno es tan poco denso que, en teoría, flotaría en una tina de agua lo bastante grande.",
+        "keyword_pexels": "saturn rings"
+      },
+      {
+        "texto": "El vidrio, aunque parece sólido, es técnicamente un material amorfo, sin una estructura cristalina ordenada.",
+        "keyword_pexels": "glass texture"
+      },
+      {
+        "texto": "La fosa de las Marianas es el punto más profundo conocido de todos los océanos, a casi once mil metros.",
+        "keyword_pexels": "deep ocean trench"
+      },
+      {
+        "texto": "El Imperio Romano tenía un sistema de carreteras tan extenso que, unido, habría cubierto distancias comparables a dar la vuelta al mundo varias veces.",
+        "keyword_pexels": "roman road ancient"
+      },
+      {
+        "texto": "Las contraseñas más usadas del mundo siguen siendo combinaciones muy simples, a pesar de los riesgos de seguridad conocidos.",
+        "keyword_pexels": "password keyboard"
+      },
+      {
+        "texto": "La vaca marina de Steller fue cazada hasta la extinción en menos de treinta años tras ser descubierta por científicos europeos.",
+        "keyword_pexels": "arctic ocean coast"
+      },
+      {
+        "texto": "Tus huesos son proporcionalmente más fuertes que el acero en resistencia al peso, gracias a su estructura interna.",
+        "keyword_pexels": "bone xray"
+      },
+      {
+        "texto": "Una cucharadita de materia de una estrella de neutrones pesaría miles de millones de toneladas en la Tierra.",
+        "keyword_pexels": "neutron star space"
+      },
+      {
+        "texto": "Un rayo puede calentar el aire a su alrededor a una temperatura más alta que la superficie del Sol, por una fracción de segundo.",
+        "keyword_pexels": "lightning storm"
+      },
+      {
+        "texto": "El pez linterna produce su propia luz mediante bacterias que vive en su cuerpo, para atraer presas en la oscuridad total.",
+        "keyword_pexels": "lanternfish deep sea"
+      },
+      {
+        "texto": "Los vikingos llegaron a América del Norte casi quinientos años antes que Cristóbal Colón, según evidencia arqueológica en Canadá.",
+        "keyword_pexels": "viking ship ocean"
+      },
+      {
+        "texto": "El primer mensaje de texto, o SMS, se envió en mil novecientos noventa y dos, y decía simplemente feliz navidad.",
+        "keyword_pexels": "old mobile phone"
+      },
+      {
+        "texto": "El okapi, pariente cercano de la jirafa, fue descubierto por la ciencia occidental recién en 1901 y lo llamaron el unicornio africano.",
+        "keyword_pexels": "okapi",
+        "imagen": "wiki:Okapi"
+      },
+      {
+        "texto": "El cuerpo humano produce alrededor de un litro de saliva al día.",
+        "keyword_pexels": "mouth closeup"
+      },
+      {
+        "texto": "Existen más lunas conocidas orbitando otros planetas del sistema solar que planetas en total.",
+        "keyword_pexels": "moons planets space"
+      },
+      {
+        "texto": "El agua es una de las pocas sustancias que se expande, en vez de encogerse, al congelarse.",
+        "keyword_pexels": "ice cube water"
+      },
+      {
+        "texto": "Una sola ballena puede comer varias toneladas de kril en un solo día durante la temporada de alimentación.",
+        "keyword_pexels": "whale feeding ocean"
+      },
+      {
+        "texto": "La Gran Muralla China se construyó a lo largo de varias dinastías distintas, no de una sola vez ni por un solo gobernante.",
+        "keyword_pexels": "great wall china"
+      },
+      {
+        "texto": "Los códigos QR se inventaron originalmente para rastrear piezas en fábricas de autos en Japón, no para menús de restaurantes.",
+        "keyword_pexels": "qr code scan"
+      },
+      {
+        "texto": "Los castores pueden aguantar la respiración más de quince minutos bajo el agua.",
+        "keyword_pexels": "beaver water"
+      },
+      {
+        "texto": "Tu nariz puede distinguir más de un billón de olores diferentes, según estudios recientes.",
+        "keyword_pexels": "nose smelling"
+      },
+      {
+        "texto": "El agujero negro supermasivo en el centro de la Vía Láctea se llama Sagitario A.",
+        "keyword_pexels": "black hole space"
+      },
+      {
+        "texto": "El punto exacto donde el agua hierve cambia según la altitud: en la cima de una montaña alta hierve a menor temperatura.",
+        "keyword_pexels": "boiling water pot"
+      },
+      {
+        "texto": "El coral, aunque parece una planta o una roca, es en realidad una colonia de animales diminutos llamados pólipos.",
+        "keyword_pexels": "coral reef closeup"
+      },
+      {
+        "texto": "El código de Hammurabi, de hace casi cuatro mil años, es uno de los conjuntos de leyes escritas más antiguos conocidos.",
+        "keyword_pexels": "ancient stone tablet"
+      },
+      {
+        "texto": "El primer smartphone con funciones similares a los actuales se lanzó a mediados de los años noventa.",
+        "keyword_pexels": "old smartphone device"
+      },
+      {
+        "texto": "Las cabras tienen pupilas horizontales que les dan casi 320 grados de visión panorámica.",
+        "keyword_pexels": "goat eye closeup"
+      },
+      {
+        "texto": "El esmalte dental es el tejido más duro de todo el cuerpo humano.",
+        "keyword_pexels": "teeth smile"
+      },
+      {
+        "texto": "La luz del Sol tarda poco más de ocho minutos en llegar hasta la Tierra.",
+        "keyword_pexels": "sunlight rays"
+      },
+      {
+        "texto": "Los imanes pierden su magnetismo si se calientan por encima de cierta temperatura, llamada punto de Curie.",
+        "keyword_pexels": "magnet metal"
+      },
+      {
+        "texto": "El agua del mar tarda siglos en circular completamente entre todos los océanos del planeta, en la circulación termohalina.",
+        "keyword_pexels": "ocean currents map"
+      },
+      {
+        "texto": "Cleopatra vivió más cerca en el tiempo de la invención del teléfono que de la construcción de las pirámides de Guiza.",
+        "keyword_pexels": "egypt pyramids"
+      },
+      {
+        "texto": "Las huellas dactilares como método de desbloqueo en teléfonos se popularizaron recién en la década de dos mil diez.",
+        "keyword_pexels": "fingerprint scanner phone"
+      },
+      {
+        "texto": "El pulpo puede desprenderse de un brazo para distraer a un depredador y luego regenerarlo.",
+        "keyword_pexels": "octopus arm"
+      },
+      {
+        "texto": "Tus pulmones tienen una superficie interna tan grande que, desplegada, cubriría casi una cancha de tenis.",
+        "keyword_pexels": "lungs anatomy"
+      },
+      {
+        "texto": "En el espacio, sin la gravedad terrestre, los líquidos flotan formando esferas perfectas por la tensión superficial.",
+        "keyword_pexels": "water droplet space"
+      },
+      {
+        "texto": "La electricidad estática que sientes al tocar una perilla viene de electrones acumulados por la fricción con el aire seco.",
+        "keyword_pexels": "door handle metal"
+      },
+      {
+        "texto": "El calamar gigante tiene los ojos más grandes conocidos de todo el reino animal, casi del tamaño de un plato.",
+        "keyword_pexels": "giant squid eye"
+      },
+      {
+        "texto": "El Imperio Mongol, bajo Genghis Kan, llegó a ser el imperio con territorio continuo más grande de la historia.",
+        "keyword_pexels": "mongolia steppe horses"
+      },
+      {
+        "texto": "El GPS que usas en tu celular depende de señales de satélites que deben ajustar su reloj interno constantemente por la relatividad.",
+        "keyword_pexels": "gps satellite navigation"
+      },
+      {
+        "texto": "El tiburón de Groenlandia puede vivir más de 400 años, el vertebrado más longevo conocido.",
+        "keyword_pexels": "greenland shark"
+      },
+      {
+        "texto": "El hígado es el único órgano interno capaz de regenerar buena parte de su propio tejido tras una lesión.",
+        "keyword_pexels": "liver organ illustration"
+      },
+      {
+        "texto": "Marte tiene las estaciones del año más largas que la Tierra, porque su órbita alrededor del Sol dura casi el doble.",
+        "keyword_pexels": "mars planet"
+      },
+      {
+        "texto": "El efecto Doppler explica por qué el sonido de una sirena cambia de tono mientras el vehículo se acerca o se aleja.",
+        "keyword_pexels": "ambulance siren"
+      },
+      {
+        "texto": "Los arrecifes de coral ocupan menos del uno por ciento del fondo marino, pero albergan una enorme parte de toda la vida marina.",
+        "keyword_pexels": "coral reef fish"
+      },
+      {
+        "texto": "La imprenta de Gutenberg, en el siglo quince, permitió producir libros en una fracción del tiempo que tomaba copiarlos a mano.",
+        "keyword_pexels": "old printing press"
+      },
+      {
+        "texto": "El primer disco duro comercial pesaba cientos de kilos y almacenaba una fracción de lo que cabe hoy en una memoria diminuta.",
+        "keyword_pexels": "old computer hardware"
+      },
+      {
+        "texto": "Las hormigas de fuego pueden unir sus cuerpos para formar una balsa viviente y sobrevivir inundaciones.",
+        "keyword_pexels": "fire ants water"
+      },
+      {
+        "texto": "Tu cuerpo genera suficiente calor en media hora como para hervir casi dos litros de agua.",
+        "keyword_pexels": "body heat thermal"
+      },
+      {
+        "texto": "Hay más árboles en la Tierra que estrellas en toda la Vía Láctea, aunque hay más estrellas en el universo observable que árboles.",
+        "keyword_pexels": "forest trees aerial"
+      },
+      {
+        "texto": "El acero inoxidable no se oxida gracias a una capa invisible de cromo que se forma en su superficie.",
+        "keyword_pexels": "stainless steel"
+      },
+      {
+        "texto": "El pez dragón negro puede producir luz roja, un color que casi ningún otro animal marino puede ver, para cazar sin ser detectado.",
+        "keyword_pexels": "deep sea fish dark"
+      },
+      {
+        "texto": "Los romanos usaban un sistema de calefacción bajo el piso, llamado hipocausto, para calentar baños públicos y casas.",
+        "keyword_pexels": "roman ruins bath"
+      },
+      {
+        "texto": "La conexión wifi conecta tu dispositivo a un router que sí está conectado a la red de internet.",
+        "keyword_pexels": "wifi router"
+      },
+      {
+        "texto": "El pez luna puede poner hasta trescientos millones de huevos de una sola vez.",
+        "keyword_pexels": "ocean sunfish",
+        "imagen": "wiki:Ocean sunfish"
+      },
+      {
+        "texto": "Los recién nacidos no tienen rótulas de hueso sólido, sino de cartílago que se endurece con los años.",
+        "keyword_pexels": "newborn baby feet"
+      },
+      {
+        "texto": "Urano gira casi de costado, con su eje prácticamente apuntando al Sol.",
+        "keyword_pexels": "uranus planet"
+      },
+      {
+        "texto": "Una pluma y una bola de boliche caen a la misma velocidad en el vacío, sin aire que las frene.",
+        "keyword_pexels": "feather falling"
+      },
+      {
+        "texto": "Las profundidades del océano están en completa oscuridad a partir de cierta profundidad, donde ya no llega ni un rayo de sol.",
+        "keyword_pexels": "dark ocean deep"
+      },
+      {
+        "texto": "La peste de Justiniano, siglos antes de la Peste Negra, pudo haber matado a una porción enorme de la población del Mediterráneo.",
+        "keyword_pexels": "ancient city ruins"
+      },
+      {
+        "texto": "El primer control de videojuegos con joystick analógico llegó varias décadas después de los primeros videojuegos.",
+        "keyword_pexels": "game controller retro"
+      },
+      {
+        "texto": "El kiwi, ave de Nueva Zelanda, pone un huevo equivalente a un cuarto de su propio peso corporal.",
+        "keyword_pexels": "kiwi bird"
+      },
+      {
+        "texto": "El cerebro humano usa aproximadamente la misma cantidad de energía que una bombilla pequeña, encendida todo el día.",
+        "keyword_pexels": "light bulb"
+      },
+      {
+        "texto": "Una nave a la velocidad de un avión comercial tardaría cientos de años en llegar a la estrella más cercana al Sol.",
+        "keyword_pexels": "spacecraft stars"
+      },
+      {
+        "texto": "El helio hace que la voz suene más aguda porque el sonido viaja más rápido a través de ese gas que a través del aire normal.",
+        "keyword_pexels": "balloon helium"
+      },
+      {
+        "texto": "El tiburón duende tiene una mandíbula que se proyecta hacia adelante para atrapar a su presa por sorpresa.",
+        "keyword_pexels": "goblin shark",
+        "imagen": "wiki:Goblin shark"
+      },
+      {
+        "texto": "El primer mapa conocido del mundo es una tablilla de arcilla babilónica de hace más de dos mil años.",
+        "keyword_pexels": "ancient map clay"
+      },
+      {
+        "texto": "Las impresoras 3D construyen objetos capa por capa, una tecnología que empezó a desarrollarse ya en los años ochenta.",
+        "keyword_pexels": "3d printer printing"
+      },
+      {
+        "texto": "Los perezosos bajan al suelo solo una vez por semana, aproximadamente, para hacer sus necesidades.",
+        "keyword_pexels": "sloth tree"
+      },
+      {
+        "texto": "Tu intestino delgado mide, estirado, varios metros de largo, mucho más que la altura de tu propio cuerpo.",
+        "keyword_pexels": "intestine illustration"
+      },
+      {
+        "texto": "El cráter de impacto más grande conocido en la Tierra está parcialmente cubierto por hielo en la Antártida.",
+        "keyword_pexels": "antarctica ice"
+      },
+      {
+        "texto": "Los copos de nieve casi nunca tienen exactamente la misma forma, por las condiciones únicas en que se forma cada uno.",
+        "keyword_pexels": "snowflake macro"
+      },
+      {
+        "texto": "Las medusas existen desde antes que los dinosaurios, con fósiles de más de quinientos millones de años.",
+        "keyword_pexels": "jellyfish ocean"
+      },
+      {
+        "texto": "Napoleón perdió gran parte de su ejército en Rusia más por el frío y el hambre que por batallas directas.",
+        "keyword_pexels": "snow battlefield historic"
+      },
+      {
+        "texto": "El término internet de las cosas describe a dispositivos cotidianos, como refrigeradores o focos, conectados a la red.",
+        "keyword_pexels": "smart home devices"
+      },
+      {
+        "texto": "Las abejas pueden aprender el concepto matemático del cero.",
+        "keyword_pexels": "bee flower"
+      },
+      {
+        "texto": "Las uñas de los dedos de las manos crecen más rápido que las de los pies.",
+        "keyword_pexels": "fingernails hand"
+      },
+      {
+        "texto": "Los anillos de Saturno están hechos principalmente de hielo y roca, y algunos fragmentos son del tamaño de una casa.",
+        "keyword_pexels": "saturn rings closeup"
+      },
+      {
+        "texto": "El punto más frío jamás registrado en un laboratorio está muchísimo más cerca del cero absoluto que cualquier lugar natural.",
+        "keyword_pexels": "laboratory cold experiment"
+      },
+      {
+        "texto": "El agua de mar se congela a una temperatura más baja que el agua dulce, por la sal disuelta en ella.",
+        "keyword_pexels": "frozen ocean ice"
+      },
+      {
+        "texto": "La Torre Eiffel fue construida originalmente como una estructura temporal para una exposición, y casi la desmontan después.",
+        "keyword_pexels": "eiffel tower paris"
+      },
+      {
+        "texto": "Los primeros virus informáticos se crearon más como experimentos o bromas que con intención de dañar sistemas.",
+        "keyword_pexels": "computer code screen"
+      },
+      {
+        "texto": "El escarabajo rinoceronte puede cargar hasta 850 veces su propio peso.",
+        "keyword_pexels": "rhinoceros beetle"
+      },
+      {
+        "texto": "El cuerpo humano contiene suficiente hierro como para fabricar un clavo pequeño.",
+        "keyword_pexels": "iron nail metal"
+      },
+      {
+        "texto": "El universo observable tiene un límite porque la luz más antigua que puede llegar a nosotros tiene un tiempo límite.",
+        "keyword_pexels": "deep space galaxies"
+      },
+      {
+        "texto": "El fuego necesita oxígeno para mantenerse encendido; por eso se apaga al taparlo por completo.",
+        "keyword_pexels": "fire flame candle"
+      },
+      {
+        "texto": "El pez murciélago de labios rojos casi no nada; prefiere caminar por el fondo marino con sus aletas modificadas.",
+        "keyword_pexels": "red lipped batfish",
+        "imagen": "wiki:Red-lipped batfish"
+      },
+      {
+        "texto": "El Imperio Austrohúngaro estaba formado por una enorme variedad de idiomas y culturas bajo un mismo gobierno.",
+        "keyword_pexels": "old european map"
+      },
+      {
+        "texto": "El teclado QWERTY se diseñó originalmente para que las teclas de las máquinas de escribir mecánicas no se trabaran.",
+        "keyword_pexels": "typewriter keys"
+      },
+      {
+        "texto": "El pulpo cambia la textura de su piel, no solo el color, para camuflarse mejor.",
+        "keyword_pexels": "octopus camouflage"
+      },
+      {
+        "texto": "Puedes vivir varias semanas sin comer, pero solo unos pocos días sin beber agua.",
+        "keyword_pexels": "glass water"
+      },
+      {
+        "texto": "Júpiter tiene una tormenta, la Gran Mancha Roja, que lleva activa más de tres siglos.",
+        "keyword_pexels": "jupiter great red spot"
+      },
+      {
+        "texto": "La presión del agua aumenta mientras más profundo bajas, incluso en una piscina común.",
+        "keyword_pexels": "swimming pool underwater"
+      },
+      {
+        "texto": "Las corrientes marinas ayudan a regular el clima de regiones enteras, llevando calor de una parte del planeta a otra.",
+        "keyword_pexels": "ocean current satellite"
+      },
+      {
+        "texto": "Los aztecas construyeron su capital, Tenochtitlan, sobre un lago, con canales en vez de muchas calles.",
+        "keyword_pexels": "aztec ruins mexico"
+      },
+      {
+        "texto": "La primera cámara digital comercial para el público llegó al mercado a finales de los años ochenta.",
+        "keyword_pexels": "old digital camera"
+      },
+      {
+        "texto": "La ballena jorobada macho canta canciones que cambian con los años y se contagian entre poblaciones distintas.",
+        "keyword_pexels": "humpback whale"
+      },
+      {
+        "texto": "Los músculos de los ojos son de los que más se mueven en todo el día, incluso sin que lo notes.",
+        "keyword_pexels": "human eye closeup"
+      },
+      {
+        "texto": "Un año en Neptuno equivale a casi ciento sesenta y cinco años terrestres.",
+        "keyword_pexels": "neptune planet"
+      },
+      {
+        "texto": "El arcoíris nunca está realmente en un lugar fijo: su posición depende de dónde estés parado tú mismo.",
+        "keyword_pexels": "rainbow sky"
+      },
+      {
+        "texto": "El cangrejo yeti, descubierto hace poco más de veinte años, tiene las pinzas cubiertas de un pelaje parecido a cerdas.",
+        "keyword_pexels": "yeti crab",
+        "imagen": "wiki:Yeti crab"
+      },
+      {
+        "texto": "El primer tratado de paz documentado de la historia se firmó entre egipcios y hititas, hace más de tres mil años.",
+        "keyword_pexels": "egyptian hieroglyphs"
+      },
+      {
+        "texto": "Los códigos de barras se inventaron pensando primero en supermercados, antes de usarse en casi cualquier producto.",
+        "keyword_pexels": "barcode scanner product"
+      },
+      {
+        "texto": "Los delfines desarrollan un silbido propio que usan casi como un nombre personal.",
+        "keyword_pexels": "dolphins pod"
+      },
+      {
+        "texto": "El corazón humano puede seguir latiendo brevemente fuera del cuerpo si se mantiene con oxígeno y temperatura adecuados.",
+        "keyword_pexels": "heart anatomy model"
+      },
+      {
+        "texto": "Las estrellas no titilan realmente; el parpadeo que ves es causado por la atmósfera terrestre moviéndose frente a ellas.",
+        "keyword_pexels": "night sky stars"
+      },
+      {
+        "texto": "El grafeno, una capa de carbono de un solo átomo de grosor, es uno de los materiales más resistentes jamás medidos.",
+        "keyword_pexels": "carbon material science"
+      },
+      {
+        "texto": "Un pulpo puede cambiar de color en menos de un segundo gracias a células especiales en su piel.",
+        "keyword_pexels": "octopus color change"
+      },
+      {
+        "texto": "La Revolución Industrial cambió más la forma de vivir de las personas en unas pocas décadas que siglos anteriores juntos.",
+        "keyword_pexels": "industrial factory old"
+      },
+      {
+        "texto": "El primer mensaje enviado por internet, entre dos computadoras, se cortó a la mitad por una falla técnica.",
+        "keyword_pexels": "old computer terminal"
+      },
+      {
+        "texto": "El panda gigante pasa hasta catorce horas al día comiendo bambú.",
+        "keyword_pexels": "panda eating bamboo"
+      },
+      {
+        "texto": "Tu piel es el órgano más grande del cuerpo, y se renueva casi por completo cada pocas semanas.",
+        "keyword_pexels": "skin texture closeup"
+      },
+      {
+        "texto": "La Estación Espacial Internacional viaja lo bastante rápido como para dar la vuelta a la Tierra en poco más de hora y media.",
+        "keyword_pexels": "international space station"
+      },
+      {
+        "texto": "La corteza terrestre es proporcionalmente más delgada que la cáscara de una manzana comparada con su interior.",
+        "keyword_pexels": "earth cross section illustration"
+      },
+      {
+        "texto": "Las profundidades oceánicas tienen montañas más altas y cañones más profundos que cualquier cosa visible en tierra firme.",
+        "keyword_pexels": "underwater mountain range"
+      },
+      {
+        "texto": "El Imperio Británico llegó a controlar territorios en todos los continentes habitados.",
+        "keyword_pexels": "old world map colonial"
+      },
+      {
+        "texto": "Las baterías de litio, usadas en casi todos los dispositivos actuales, se desarrollaron comercialmente recién en los años noventa.",
+        "keyword_pexels": "battery lithium"
+      },
+      {
+        "texto": "El quokka, un pequeño marsupial australiano, parece sonreír siempre por la forma de su cara.",
+        "keyword_pexels": "quokka"
+      },
+      {
+        "texto": "El cerebro no puede sentir dolor directamente, por eso ciertas cirugías cerebrales se hacen con el paciente despierto.",
+        "keyword_pexels": "brain scan mri"
+      },
+      {
+        "texto": "El telescopio espacial Hubble lleva más de tres décadas en órbita, mucho más de lo previsto originalmente.",
+        "keyword_pexels": "hubble telescope space"
+      },
+      {
+        "texto": "Un terremoto de la misma magnitud puede sentirse muy distinto según el tipo de suelo sobre el que estés parado.",
+        "keyword_pexels": "earthquake cracked ground"
+      },
+      {
+        "texto": "El pez globo infla su cuerpo tragando agua rápidamente cuando se siente amenazado.",
+        "keyword_pexels": "pufferfish inflated"
+      },
+      {
+        "texto": "La escritura cuneiforme, una de las más antiguas conocidas, se hacía presionando símbolos en tablillas de arcilla húmeda.",
+        "keyword_pexels": "cuneiform tablet"
+      },
+      {
+        "texto": "El primer robot industrial funcional empezó a trabajar en una fábrica de autos a inicios de los años sesenta.",
+        "keyword_pexels": "industrial robot arm"
+      },
+      {
+        "texto": "El pez arquero dispara un chorro de agua con precisión para derribar insectos posados en ramas.",
+        "keyword_pexels": "archerfish"
+      },
+      {
+        "texto": "Y con esto llegamos al final de otros treinta minutos de datos curiosos. Gracias por quedarte hasta aquí, y recuerda: siempre hay un dato más.",
+        "keyword_pexels": "sunset nature closeup"
+      }
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "L028",
+    "titulo": "30 MINUTOS SEGUIDOS DE DATOS QUE TE VAN A VOLAR LA CABEZA",
+    "miniatura_texto": "30 MIN DE DATOS CURIOSOS",
+    "miniatura_segmento": 8,
+    "hashtags": "#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "descripcion": "30 minutos seguidos de datos curiosos sobre animales, el cuerpo humano, el espacio, la ciencia, el océano, la historia y la tecnología. Datos nuevos, reales y directos, uno detrás de otro, sin pausas.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "segmentos": [
+      {
+        "texto": "La araña Pisaura envuelve un regalo de seda para cortejar a la hembra antes de aparearse.",
+        "keyword_pexels": "spider silk"
+      },
+      {
+        "texto": "Produces alrededor de un litro y medio de moco al día, incluso cuando no estás resfriado.",
+        "keyword_pexels": "tissue box"
+      },
+      {
+        "texto": "Mercurio no tiene atmósfera real, así que su superficie pasa de temperaturas extremas de día a heladas de noche.",
+        "keyword_pexels": "mercury planet surface"
+      },
+      {
+        "texto": "El vidrio templado, al romperse, se parte en pedazos redondeados en vez de astillas filosas, por cómo se enfría al fabricarlo.",
+        "keyword_pexels": "broken glass"
+      },
+      {
+        "texto": "Algunas especies de camarones pueden generar una nube de líquido brillante para despistar a un depredador.",
+        "keyword_pexels": "shrimp ocean"
+      },
+      {
+        "texto": "El terremoto y tsunami de Lisboa de mil setecientos cincuenta y cinco cambió buena parte del pensamiento filosófico europeo.",
+        "keyword_pexels": "historic city ruins"
+      },
+      {
+        "texto": "Los emoticones de texto, hechos con signos de puntuación, se propusieron formalmente en los años ochenta.",
+        "keyword_pexels": "keyboard typing"
+      },
+      {
+        "texto": "El tigre tiene la piel rayada igual que su pelaje, no solo pelo de ese color.",
+        "keyword_pexels": "tiger stripes"
+      },
+      {
+        "texto": "Tu cuerpo tarda distinto tiempo en digerir según el tipo de alimento: los líquidos pasan más rápido que las grasas.",
+        "keyword_pexels": "digestive system"
+      },
+      {
+        "texto": "La sonda Voyager 1 es el objeto hecho por humanos que más lejos ha viajado en el espacio.",
+        "keyword_pexels": "voyager probe space"
+      },
+      {
+        "texto": "Un avión que supera la velocidad del sonido genera una onda de choque que se escucha como una explosión desde el suelo.",
+        "keyword_pexels": "jet airplane sky"
+      },
+      {
+        "texto": "El plancton, aunque microscópico, produce una gran parte del oxígeno que respiras cada día.",
+        "keyword_pexels": "plankton microscope"
+      },
+      {
+        "texto": "Los fenicios crearon uno de los primeros alfabetos, base de muchos de los alfabetos que se usan en el mundo hoy.",
+        "keyword_pexels": "ancient alphabet stone"
+      },
+      {
+        "texto": "El primer archivo de música digital comprimido en formato popular se creó a mediados de los años noventa.",
+        "keyword_pexels": "music headphones digital"
+      },
+      {
+        "texto": "El rinoceronte blanco en realidad es gris; su nombre viene de una mala traducción de la palabra ancho en afrikáans.",
+        "keyword_pexels": "white rhino"
+      },
+      {
+        "texto": "El ser humano promedio pasa cerca de un tercio de su vida durmiendo.",
+        "keyword_pexels": "person sleeping bed"
+      },
+      {
+        "texto": "El Sol es tan grande que podrían caber más de un millón de planetas del tamaño de la Tierra dentro de su volumen.",
+        "keyword_pexels": "sun surface closeup"
+      },
+      {
+        "texto": "El magma puede derretir casi cualquier metal común con el que entre en contacto.",
+        "keyword_pexels": "lava volcano"
+      },
+      {
+        "texto": "El pepino de mar se alimenta filtrando sedimento del fondo marino, literalmente comiendo arena para extraer nutrientes.",
+        "keyword_pexels": "sea cucumber"
+      },
+      {
+        "texto": "La Guerra de los Cien Años, a pesar del nombre, en realidad duró más de cien años, con varias pausas incluidas.",
+        "keyword_pexels": "medieval castle"
+      },
+      {
+        "texto": "Las pantallas curvas de los televisores buscan imitar mejor el campo de visión natural del ojo humano.",
+        "keyword_pexels": "curved tv screen"
+      },
+      {
+        "texto": "Los elefantes pueden detectar vibraciones sísmicas a través de las patas y los oídos.",
+        "keyword_pexels": "elephant feet"
+      },
+      {
+        "texto": "Los oídos y la nariz nunca dejan de crecer, aunque sea muy lentamente, durante toda la vida adulta.",
+        "keyword_pexels": "ear closeup"
+      },
+      {
+        "texto": "Existen miles de planetas confirmados fuera del sistema solar, llamados exoplanetas.",
+        "keyword_pexels": "exoplanet illustration"
+      },
+      {
+        "texto": "La luz que ves es solo una pequeña parte de todo el espectro electromagnético, que incluye también ondas de radio y rayos X.",
+        "keyword_pexels": "electromagnetic spectrum prism"
+      },
+      {
+        "texto": "La ballena franca puede identificarse por los patrones únicos de callosidades en su cabeza, como una huella digital.",
+        "keyword_pexels": "right whale ocean"
+      },
+      {
+        "texto": "El Coliseo romano podía llenarse y vaciarse de miles de espectadores en muy poco tiempo, gracias a un sistema organizado de entradas.",
+        "keyword_pexels": "colosseum rome"
+      },
+      {
+        "texto": "El primer buscador de internet apareció antes que muchos de los sitios que hoy indexa.",
+        "keyword_pexels": "search engine screen"
+      },
+      {
+        "texto": "El caballito de mar es el único animal donde el macho queda embarazado y da a luz.",
+        "keyword_pexels": "seahorse"
+      },
+      {
+        "texto": "El cerebro sigue mostrando actividad eléctrica intensa durante el sueño profundo, aunque no estés consciente.",
+        "keyword_pexels": "sleep brain waves"
+      },
+      {
+        "texto": "La galaxia de Andrómeda se está acercando a la Vía Láctea y podrían fusionarse dentro de miles de millones de años.",
+        "keyword_pexels": "andromeda galaxy"
+      },
+      {
+        "texto": "El aluminio alguna vez fue más valioso que el oro, antes de que se descubriera una forma barata de extraerlo del mineral.",
+        "keyword_pexels": "aluminum metal"
+      },
+      {
+        "texto": "El tiburón sierra usa su hocico alargado con dientes laterales para aturdir a sus presas de un golpe.",
+        "keyword_pexels": "sawfish",
+        "imagen": "wiki:Sawfish"
+      },
+      {
+        "texto": "La dinastía egipcia duró miles de años, mucho más tiempo que la distancia histórica entre nosotros y los romanos.",
+        "keyword_pexels": "egypt temple ancient"
+      },
+      {
+        "texto": "Los chips de las tarjetas bancarias añaden una capa de seguridad que las simples bandas magnéticas no tenían.",
+        "keyword_pexels": "credit card chip"
+      },
+      {
+        "texto": "La mantis religiosa puede girar la cabeza casi ciento ochenta grados.",
+        "keyword_pexels": "praying mantis"
+      },
+      {
+        "texto": "Tus pies tienen una de las mayores concentraciones de glándulas de sudor de todo el cuerpo.",
+        "keyword_pexels": "feet closeup"
+      },
+      {
+        "texto": "En el espacio no hay sonido, porque el sonido necesita un medio como el aire para viajar.",
+        "keyword_pexels": "astronaut space silence"
+      },
+      {
+        "texto": "La sal de mesa se consume casi sin procesar desde hace miles de años.",
+        "keyword_pexels": "salt crystals"
+      },
+      {
+        "texto": "Las profundidades del océano Pacífico esconden volcanes submarinos activos que casi nadie ha visto en persona.",
+        "keyword_pexels": "underwater volcano"
+      },
+      {
+        "texto": "El imperio de Alejandro Magno se expandió desde Grecia hasta la India en poco más de una década.",
+        "keyword_pexels": "ancient greek ruins"
+      },
+      {
+        "texto": "La fibra óptica transmite información usando pulsos de luz en vez de electricidad, lo que permite velocidades mucho mayores.",
+        "keyword_pexels": "fiber optic cable light"
+      },
+      {
+        "texto": "El tiburón ballena, el pez más grande del mundo, se alimenta solo de plancton y pequeños peces.",
+        "keyword_pexels": "whale shark"
+      },
+      {
+        "texto": "La sangre tarda menos de un minuto en completar un recorrido por todo tu cuerpo.",
+        "keyword_pexels": "blood vessels illustration"
+      },
+      {
+        "texto": "El planeta enano Plutón tiene una luna, Caronte, casi la mitad de su propio tamaño.",
+        "keyword_pexels": "pluto charon"
+      },
+      {
+        "texto": "El efecto invernadero no es dañino en sí mismo; es el mecanismo natural que mantiene habitable la temperatura del planeta.",
+        "keyword_pexels": "atmosphere earth"
+      },
+      {
+        "texto": "El nautilus, un molusco con concha en espiral, casi no ha cambiado su forma en cientos de millones de años.",
+        "keyword_pexels": "nautilus shell"
+      },
+      {
+        "texto": "La pólvora se inventó en China antes de usarse ampliamente con fines militares en otras partes del mundo.",
+        "keyword_pexels": "fireworks night historic"
+      },
+      {
+        "texto": "El primer asistente de voz comercial para el hogar se lanzó en la década de dos mil diez.",
+        "keyword_pexels": "smart speaker home"
+      },
+      {
+        "texto": "Ciertas ranas de bosque pueden congelarse casi por completo en invierno y revivir en primavera.",
+        "keyword_pexels": "frog winter"
+      },
+      {
+        "texto": "El lado del cerebro que controla el movimiento es el lado contrario del cuerpo que se mueve.",
+        "keyword_pexels": "brain hemispheres"
+      },
+      {
+        "texto": "La atmósfera de Júpiter no tiene una superficie sólida donde aterrizar, es gas y líquido casi hasta el núcleo.",
+        "keyword_pexels": "jupiter clouds"
+      },
+      {
+        "texto": "Un iceberg esconde la mayor parte de su masa bajo el agua, y solo una pequeña fracción sobresale en la superficie.",
+        "keyword_pexels": "iceberg ocean"
+      },
+      {
+        "texto": "Un tsunami en altamar puede ser casi imperceptible, y solo se vuelve gigante al acercarse a aguas poco profundas.",
+        "keyword_pexels": "ocean wave open water"
+      },
+      {
+        "texto": "La Revolución Rusa de mil novecientos diecisiete terminó con siglos de gobierno de los zares en cuestión de meses.",
+        "keyword_pexels": "old russian palace"
+      },
+      {
+        "texto": "Los primeros videojuegos en línea multijugador aparecieron antes de que la mayoría de los hogares tuviera buena conexión a internet.",
+        "keyword_pexels": "computer gaming online"
+      },
+      {
+        "texto": "El colibrí es la única ave que puede volar hacia atrás con control total.",
+        "keyword_pexels": "hummingbird backward"
+      },
+      {
+        "texto": "El cuerpo humano produce suficiente gas intestinal al día como para inflar varios globos pequeños, repartido en muchas ocasiones.",
+        "keyword_pexels": "balloon"
+      },
+      {
+        "texto": "Los astronautas pueden crecer varios centímetros temporalmente mientras están en gravedad cero.",
+        "keyword_pexels": "astronaut floating"
+      },
+      {
+        "texto": "El punto más caliente jamás registrado en la superficie terrestre superó los cincuenta grados centígrados.",
+        "keyword_pexels": "desert heat"
+      },
+      {
+        "texto": "El pez espada puede calentar sus propios ojos y cerebro por encima de la temperatura del agua, para cazar mejor en aguas frías.",
+        "keyword_pexels": "swordfish ocean"
+      },
+      {
+        "texto": "Los incas, sin tener un sistema de escritura tradicional, llevaban registros usando cuerdas anudadas llamadas quipus.",
+        "keyword_pexels": "inca ruins peru"
+      },
+      {
+        "texto": "Las memorias flash, usadas en memorias USB y teléfonos, no pierden la información guardada aunque se queden sin energía.",
+        "keyword_pexels": "usb memory stick"
+      },
+      {
+        "texto": "Algunos pulpos han aprendido a abrir frascos con tapa de rosca en experimentos de laboratorio.",
+        "keyword_pexels": "octopus jar"
+      },
+      {
+        "texto": "Tu pulmón derecho es ligeramente más grande que el izquierdo, para dejar espacio al corazón.",
+        "keyword_pexels": "lungs chest xray"
+      },
+      {
+        "texto": "Una supernova puede, por un breve momento, brillar más que toda una galaxia junta.",
+        "keyword_pexels": "supernova explosion space"
+      },
+      {
+        "texto": "El cuarzo es uno de los minerales más comunes en la arena de playas de todo el mundo.",
+        "keyword_pexels": "sand beach closeup"
+      },
+      {
+        "texto": "Las anguilas eléctricas pueden generar descargas de varios cientos de voltios para aturdir a sus presas.",
+        "keyword_pexels": "electric eel"
+      },
+      {
+        "texto": "La Edad de Bronce terminó de forma bastante repentina en el Mediterráneo oriental, por razones que los historiadores aún debaten.",
+        "keyword_pexels": "bronze age artifact"
+      },
+      {
+        "texto": "El primer reproductor de audio portátil completamente digital llegó al mercado a finales de los años noventa.",
+        "keyword_pexels": "mp3 player retro"
+      },
+      {
+        "texto": "Las luciérnagas producen luz con una eficiencia energética cercana al cien por ciento, casi sin generar calor.",
+        "keyword_pexels": "fireflies night"
+      },
+      {
+        "texto": "El cerebro humano termina de madurar completamente recién alrededor de los veinticinco años.",
+        "keyword_pexels": "young adult thinking"
+      },
+      {
+        "texto": "El cinturón de asteroides entre Marte y Júpiter tiene tanto espacio vacío que las sondas pasan por ahí sin problema casi siempre.",
+        "keyword_pexels": "asteroid belt space"
+      },
+      {
+        "texto": "Existen rayos en bola, un fenómeno eléctrico real durante tormentas, que la ciencia todavía no explica del todo.",
+        "keyword_pexels": "storm clouds dark"
+      },
+      {
+        "texto": "El coral puede vivir cientos de años, y algunas colonias se calculan entre las más longevas del planeta.",
+        "keyword_pexels": "coral colony ocean"
+      },
+      {
+        "texto": "El faro de Alejandría fue considerado una de las siete maravillas del mundo antiguo, y se mantuvo en pie más de mil años.",
+        "keyword_pexels": "ancient lighthouse illustration"
+      },
+      {
+        "texto": "Los códigos de verificación de dos pasos añaden una capa extra de seguridad más allá de la contraseña tradicional.",
+        "keyword_pexels": "phone verification code"
+      },
+      {
+        "texto": "El koala duerme hasta veinte horas al día para ahorrar energía, porque su dieta de eucalipto aporta poco.",
+        "keyword_pexels": "koala sleeping"
+      },
+      {
+        "texto": "Hombres y mujeres nacen con una cantidad similar de folículos pilosos en el cuerpo.",
+        "keyword_pexels": "hair follicle closeup"
+      },
+      {
+        "texto": "La Tierra no es una esfera perfecta: está ligeramente achatada en los polos por su propia rotación.",
+        "keyword_pexels": "earth from space"
+      },
+      {
+        "texto": "Dos piezas de metal extremadamente pulidas pueden soldarse solas en el vacío del espacio, sin calor ni herramientas.",
+        "keyword_pexels": "metal surfaces space"
+      },
+      {
+        "texto": "El fondo marino profundo recibe una lluvia constante de materia orgánica llamada nieve marina, restos que caen desde la superficie.",
+        "keyword_pexels": "marine snow deep ocean"
+      },
+      {
+        "texto": "La independencia de varios países latinoamericanos ocurrió en apenas unas pocas décadas del siglo diecinueve, casi en cadena.",
+        "keyword_pexels": "latin america historic flag"
+      },
+      {
+        "texto": "La primera página web con fines comerciales apareció pocos años después de que internet se abriera al público general.",
+        "keyword_pexels": "old website browser"
+      },
+      {
+        "texto": "Las arañas pueden detectar vibraciones del aire con pelitos sensores en sus patas, casi como si oyeran.",
+        "keyword_pexels": "spider legs closeup"
+      },
+      {
+        "texto": "El corazón cambia ligeramente de posición dentro del pecho cuando te acuestas, comparado con cuando estás de pie.",
+        "keyword_pexels": "person lying down"
+      },
+      {
+        "texto": "Algunos meteoritos que caen a la Tierra son más viejos que el propio planeta.",
+        "keyword_pexels": "meteorite rock"
+      },
+      {
+        "texto": "Las estalactitas de las cuevas pueden tardar miles de años en crecer solo unos centímetros.",
+        "keyword_pexels": "cave stalactites"
+      },
+      {
+        "texto": "El cachalote puede detectar presas en la más completa oscuridad usando ecolocalización, igual que un sonar natural.",
+        "keyword_pexels": "sperm whale diving"
+      },
+      {
+        "texto": "El Imperio Romano de Occidente cayó oficialmente en el año cuatrocientos setenta y seis, aunque el de Oriente siguió existiendo siglos más.",
+        "keyword_pexels": "roman ruins columns"
+      },
+      {
+        "texto": "Los primeros teléfonos móviles pesaban casi un kilo y la batería duraba apenas media hora de llamada continua.",
+        "keyword_pexels": "vintage mobile phone brick"
+      },
+      {
+        "texto": "El pulpo tiene neuronas repartidas en sus brazos, que pueden reaccionar incluso separados del cuerpo.",
+        "keyword_pexels": "octopus tentacles"
+      },
+      {
+        "texto": "Puedes producir lágrimas sin estar llorando: lubrican el ojo constantemente durante todo el día.",
+        "keyword_pexels": "eye tear closeup"
+      },
+      {
+        "texto": "El cometa Halley es visible desde la Tierra cada setenta y seis años aproximadamente.",
+        "keyword_pexels": "comet night sky"
+      },
+      {
+        "texto": "El arco de un violín produce sonido por fricción, haciendo vibrar la cuerda miles de veces por segundo.",
+        "keyword_pexels": "violin music"
+      },
+      {
+        "texto": "Las ballenas grises migran miles de kilómetros cada año, entre las rutas migratorias más largas de cualquier mamífero.",
+        "keyword_pexels": "gray whale migration"
+      },
+      {
+        "texto": "La Ruta de la Seda ayudó a difundir no solo mercancías, sino también enfermedades entre Asia y Europa.",
+        "keyword_pexels": "silk road desert caravan"
+      },
+      {
+        "texto": "El Bluetooth tomó su nombre de un antiguo rey vikingo que unificó tribus escandinavas.",
+        "keyword_pexels": "bluetooth icon devices"
+      },
+      {
+        "texto": "El oso hormiguero no tiene dientes en toda su vida adulta.",
+        "keyword_pexels": "anteater"
+      },
+      {
+        "texto": "Las cejas ayudan a desviar el sudor y la lluvia lejos de los ojos.",
+        "keyword_pexels": "eyebrow closeup"
+      },
+      {
+        "texto": "La temperatura en la cara oscura de la Luna cae muy por debajo de cero, mientras la cara iluminada se calienta intensamente.",
+        "keyword_pexels": "moon surface dark"
+      },
+      {
+        "texto": "Un péndulo, sin fricción ni resistencia del aire, seguiría oscilando para siempre con la misma amplitud.",
+        "keyword_pexels": "pendulum swinging"
+      },
+      {
+        "texto": "El agua de los océanos contiene oro disuelto, aunque en cantidades tan diminutas que extraerlo no sería rentable.",
+        "keyword_pexels": "ocean water sparkle"
+      },
+      {
+        "texto": "El movimiento de independencia de la India se apoyó fuertemente en protestas no violentas, lideradas por Mahatma Gandhi.",
+        "keyword_pexels": "india historic street"
+      },
+      {
+        "texto": "Las redes sociales más antiguas que siguen existiendo hoy se crearon a finales de los años noventa.",
+        "keyword_pexels": "social media icons"
+      },
+      {
+        "texto": "La foca de Weddell puede localizar un agujero de respiración bajo el hielo usando solo el eco de su propia voz.",
+        "keyword_pexels": "weddell seal ice"
+      },
+      {
+        "texto": "El cuerpo pierde calor mucho más rápido en el agua que en el aire a la misma temperatura.",
+        "keyword_pexels": "cold water swimming"
+      },
+      {
+        "texto": "Se ha confirmado agua helada en cráteres permanentemente oscuros de la Luna.",
+        "keyword_pexels": "moon crater"
+      },
+      {
+        "texto": "El punto de ebullición y el de congelación del agua se usaron originalmente para definir la escala completa de los termómetros Celsius.",
+        "keyword_pexels": "thermometer temperature"
+      },
+      {
+        "texto": "El tiburón limón puede dar a luz hasta a una decena de crías vivas, en vez de poner huevos.",
+        "keyword_pexels": "lemon shark"
+      },
+      {
+        "texto": "Las catedrales góticas medievales tardaban, en promedio, varias generaciones en terminar de construirse.",
+        "keyword_pexels": "gothic cathedral"
+      },
+      {
+        "texto": "El primer correo electrónico con archivo adjunto se envió a mediados de los años noventa.",
+        "keyword_pexels": "email inbox screen"
+      },
+      {
+        "texto": "El cuco pone sus huevos en nidos de otras aves para que las críen sin saberlo.",
+        "keyword_pexels": "cuckoo bird nest"
+      },
+      {
+        "texto": "El apéndice podría cumplir una función de refugio para bacterias beneficiosas del intestino, según investigaciones recientes.",
+        "keyword_pexels": "intestine medical illustration"
+      },
+      {
+        "texto": "Un objeto que cayera dentro de un agujero negro no podría salir ni siquiera si viajara a la velocidad de la luz.",
+        "keyword_pexels": "black hole illustration"
+      },
+      {
+        "texto": "La presión atmosférica normal equivale al peso de una columna de aire de varios kilómetros sobre tu cabeza.",
+        "keyword_pexels": "sky clouds atmosphere"
+      },
+      {
+        "texto": "Las profundidades abisales del océano tienen presión suficiente para aplastar la mayoría de los objetos hechos por humanos.",
+        "keyword_pexels": "deep sea submarine"
+      },
+      {
+        "texto": "El Imperio Español llegó a controlar territorio en los cinco continentes durante parte de su historia.",
+        "keyword_pexels": "old spanish galleon"
+      },
+      {
+        "texto": "Los sensores de movimiento de las consolas de videojuegos modernas derivan de tecnología usada originalmente en otros campos, como la aviación.",
+        "keyword_pexels": "motion sensor technology"
+      },
+      {
+        "texto": "Los elefantes marinos machos pueden aguantar más de dos horas sin respirar al bucear en busca de comida.",
+        "keyword_pexels": "elephant seal"
+      },
+      {
+        "texto": "Los bebés reconocen la voz de su madre incluso antes de nacer, desde el útero.",
+        "keyword_pexels": "pregnant woman belly"
+      },
+      {
+        "texto": "La Vía Láctea contiene, según estimaciones, cientos de miles de millones de estrellas.",
+        "keyword_pexels": "milky way galaxy"
+      },
+      {
+        "texto": "Un prisma separa la luz blanca en colores porque cada color se curva un poco distinto al atravesar el vidrio.",
+        "keyword_pexels": "prism light colors"
+      },
+      {
+        "texto": "El pez roca puede vivir más de cien años, mucho más de lo que su tamaño sugeriría.",
+        "keyword_pexels": "rockfish ocean"
+      },
+      {
+        "texto": "La primera universidad de América se fundó en el actual territorio de República Dominicana, en el siglo dieciséis.",
+        "keyword_pexels": "old university building"
+      },
+      {
+        "texto": "La primera computadora personal pensada para el hogar se vendió a mediados de los años setenta.",
+        "keyword_pexels": "vintage home computer"
+      },
+      {
+        "texto": "El pulpo de anillos azules, del tamaño de una pelota de golf, tiene veneno suficiente para matar a varios humanos adultos.",
+        "keyword_pexels": "blue ringed octopus",
+        "imagen": "wiki:Blue-ringed octopus"
+      },
+      {
+        "texto": "El sonido de un látigo al chasquear viene de que la punta rompe, literalmente, la barrera del sonido por un instante.",
+        "keyword_pexels": "whip crack"
+      },
+      {
+        "texto": "La espuma blanca de las olas se forma cuando el aire queda atrapado dentro del agua al romper contra la orilla.",
+        "keyword_pexels": "ocean waves foam"
+      },
+      {
+        "texto": "Los algoritmos de recomendación de video analizan patrones de comportamiento para predecir qué quieres ver después.",
+        "keyword_pexels": "streaming screen interface"
+      },
+      {
+        "texto": "Las termitas construyen torres con un sistema de ventilación que mantiene la temperatura interna casi constante todo el año.",
+        "keyword_pexels": "termite mound"
+      },
+      {
+        "texto": "Y hasta aquí llegaron estos treinta minutos de datos curiosos. Si aprendiste algo nuevo, ya valió la pena, nos vemos en el próximo video.",
+        "keyword_pexels": "sunset nature closeup"
+      }
+    ],
+    "estado": "pendiente"
+  },
+  {
+    "id": "L029",
+    "titulo": "30 MINUTOS DE DATOS CURIOSOS PARA NO PARAR DE APRENDER",
+    "miniatura_texto": "30 MIN DE DATOS CURIOSOS",
+    "miniatura_segmento": 8,
+    "hashtags": "#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "descripcion": "30 minutos seguidos de datos curiosos sobre animales, el cuerpo humano, el espacio, la ciencia, el océano, la historia y la tecnología. Datos nuevos, reales y directos, uno detrás de otro, sin pausas.\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#curiosidades #datoscuriosos #sabiasque #ciencia #shorts",
+    "segmentos": [
+      {
+        "texto": "El dragón de Komodo puede oler carroña a varios kilómetros de distancia gracias a su lengua.",
+        "keyword_pexels": "komodo dragon"
+      },
+      {
+        "texto": "Parpadeas en promedio varias veces por minuto, mucho más de lo que necesitarías solo para lubricar el ojo.",
+        "keyword_pexels": "eye blinking"
+      },
+      {
+        "texto": "El récord de más tiempo seguido en el espacio lo tiene un cosmonauta ruso, con más de cuatrocientos días en una sola misión.",
+        "keyword_pexels": "cosmonaut space suit"
+      },
+      {
+        "texto": "Los materiales conductores como el cobre permiten que la electricidad fluya con mucha facilidad a través de ellos.",
+        "keyword_pexels": "copper wire"
+      },
+      {
+        "texto": "El kril, aunque diminuto, es uno de los animales con mayor biomasa total del planeta, sumando todos los individuos juntos.",
+        "keyword_pexels": "krill swarm ocean"
+      },
+      {
+        "texto": "Los griegos antiguos ya habían calculado, con bastante precisión, el tamaño aproximado de la Tierra usando solo sombras y geometría.",
+        "keyword_pexels": "ancient greek scholar illustration"
+      },
+      {
+        "texto": "El primer navegador web gráfico, con imágenes además de texto, se lanzó a inicios de los años noventa.",
+        "keyword_pexels": "old web browser screen"
+      },
+      {
+        "texto": "El pingüino emperador puede aguantar más de veinte minutos sin respirar bajo el agua.",
+        "keyword_pexels": "emperor penguin"
+      },
+      {
+        "texto": "El cuerpo humano genera una pequeña cantidad de electricidad propia, usada para enviar señales nerviosas.",
+        "keyword_pexels": "nerve cell illustration"
+      },
+      {
+        "texto": "Marte tiene dos lunas pequeñas, Fobos y Deimos, mucho más chicas que la Luna de la Tierra.",
+        "keyword_pexels": "mars moons"
+      },
+      {
+        "texto": "Una olla de presión cocina más rápido porque el agua hierve a una temperatura más alta dentro, gracias a la presión extra.",
+        "keyword_pexels": "pressure cooker kitchen"
+      },
+      {
+        "texto": "Las tortugas marinas pueden contener la respiración por horas mientras descansan en el fondo del mar.",
+        "keyword_pexels": "sea turtle resting"
+      },
+      {
+        "texto": "El imperio Zulú, en el sur de África, desarrolló tácticas militares innovadoras que sorprendieron a los ejércitos europeos del siglo diecinueve.",
+        "keyword_pexels": "african savanna historic"
+      },
+      {
+        "texto": "Las tarjetas de memoria de las cámaras digitales reemplazaron en pocos años a los rollos de película tradicionales.",
+        "keyword_pexels": "camera film roll"
+      },
+      {
+        "texto": "La avispa esmeralda inyecta veneno directo en el cerebro de una cucaracha para controlarla como una marioneta.",
+        "keyword_pexels": "emerald wasp"
+      },
+      {
+        "texto": "El hueso más pequeño de tu cuerpo está dentro del oído, y mide apenas unos milímetros.",
+        "keyword_pexels": "ear bones anatomy"
+      },
+      {
+        "texto": "La luz de algunas estrellas que ves en el cielo salió de ellas hace cientos o miles de años.",
+        "keyword_pexels": "starry sky night"
+      },
+      {
+        "texto": "El efecto fotoeléctrico, explicado por Einstein, es la base de cómo funcionan los paneles solares actuales.",
+        "keyword_pexels": "solar panels"
+      },
+      {
+        "texto": "El pulpo Dumbo de las profundidades puede vivir a más de cuatro mil metros, una de las profundidades más extremas para un pulpo.",
+        "keyword_pexels": "dumbo octopus",
+        "imagen": "wiki:Dumbo octopus"
+      },
+      {
+        "texto": "La Gran Depresión de los años treinta afectó economías en casi todo el mundo, no solo en Estados Unidos.",
+        "keyword_pexels": "old depression era photo"
+      },
+      {
+        "texto": "El primer dron militar, mucho antes de los drones civiles, se desarrolló ya a mediados del siglo veinte.",
+        "keyword_pexels": "military drone vintage"
+      },
+      {
+        "texto": "El oso panda tiene un sexto dedo que en realidad es un hueso de la muñeca adaptado para sujetar el bambú.",
+        "keyword_pexels": "panda paw"
+      },
+      {
+        "texto": "Tu estómago tiene su propia red de neuronas, tan extensa que a veces se le llama el segundo cerebro.",
+        "keyword_pexels": "stomach gut health"
+      },
+      {
+        "texto": "El sistema solar completo tarda unos doscientos treinta millones de años en dar una vuelta alrededor del centro de la Vía Láctea.",
+        "keyword_pexels": "solar system illustration"
+      },
+      {
+        "texto": "El sonido de un trueno llega después del relámpago porque la luz viaja muchísimo más rápido que el sonido.",
+        "keyword_pexels": "thunder lightning storm"
+      },
+      {
+        "texto": "El agua salada del mar Muerto es tan densa que una persona flota en la superficie casi sin esfuerzo.",
+        "keyword_pexels": "dead sea floating"
+      },
+      {
+        "texto": "Los fenicios navegaban distancias enormes del Mediterráneo usando solo las estrellas como guía.",
+        "keyword_pexels": "ancient ship sailing"
+      },
+      {
+        "texto": "Los códigos CAPTCHA se diseñaron para distinguir humanos de programas automáticos en formularios de internet.",
+        "keyword_pexels": "captcha verification screen"
+      },
+      {
+        "texto": "El tiburón martillo puede broncearse bajo el sol, igual que la piel humana.",
+        "keyword_pexels": "hammerhead shark"
+      },
+      {
+        "texto": "Puedes hipar incluso antes de nacer: los bebés tienen hipo dentro del útero.",
+        "keyword_pexels": "ultrasound baby"
+      },
+      {
+        "texto": "En la Luna, por la falta de atmósfera, las huellas de los astronautas podrían durar millones de años sin borrarse.",
+        "keyword_pexels": "moon footprint"
+      },
+      {
+        "texto": "La fricción entre dos superficies siempre genera algo de calor, aunque sea mínimo.",
+        "keyword_pexels": "hands rubbing friction"
+      },
+      {
+        "texto": "La ballena azul tiene el corazón más grande de cualquier animal, del tamaño aproximado de un carro pequeño.",
+        "keyword_pexels": "blue whale ocean"
+      },
+      {
+        "texto": "El Renacimiento europeo revivió el interés por el arte y la ciencia de la antigua Grecia y Roma, tras siglos de otro enfoque.",
+        "keyword_pexels": "renaissance painting art"
+      },
+      {
+        "texto": "La primera transacción de comercio electrónico documentada ocurrió apenas unos años después de la apertura comercial de internet.",
+        "keyword_pexels": "online shopping screen"
+      },
+      {
+        "texto": "Las jirafas machos pelean golpeando el cuello contra el de su rival, un combate llamado necking.",
+        "keyword_pexels": "giraffes fighting"
+      },
+      {
+        "texto": "El cuerpo reemplaza su esqueleto completo, célula por célula, en un período de varios años.",
+        "keyword_pexels": "skeleton anatomy"
+      },
+      {
+        "texto": "El planeta más caliente del sistema solar es Venus, no Mercurio, por su densa atmósfera que atrapa el calor.",
+        "keyword_pexels": "venus planet"
+      },
+      {
+        "texto": "Un gas se puede licuar si se le aplica suficiente presión y frío al mismo tiempo.",
+        "keyword_pexels": "gas cylinder industrial"
+      },
+      {
+        "texto": "El fondo del océano Atlántico se expande unos centímetros cada año, en el límite entre dos placas tectónicas.",
+        "keyword_pexels": "tectonic plates ocean floor"
+      },
+      {
+        "texto": "La abolición de la esclavitud ocurrió en distintos países en momentos muy distintos del siglo diecinueve.",
+        "keyword_pexels": "historic document old"
+      },
+      {
+        "texto": "Los auriculares con cancelación de ruido analizan el sonido externo y generan una onda opuesta para anularlo.",
+        "keyword_pexels": "noise cancelling headphones"
+      },
+      {
+        "texto": "El pulpo puede detectar luz incluso con la piel, sin usar los ojos, según estudios recientes.",
+        "keyword_pexels": "octopus skin"
+      },
+      {
+        "texto": "Tu cerebro procesa las imágenes al revés, y es el propio cerebro el que las reacomoda para que las veas derechas.",
+        "keyword_pexels": "optical illusion"
+      },
+      {
+        "texto": "Hay más de ocho mil satélites artificiales activos orbitando la Tierra actualmente.",
+        "keyword_pexels": "satellites orbit earth"
+      },
+      {
+        "texto": "El mercurio es el único metal que se mantiene líquido a temperatura ambiente normal.",
+        "keyword_pexels": "mercury liquid metal"
+      },
+      {
+        "texto": "El camarón pistola genera una burbuja tan rápida al cerrar su pinza que produce un destello de luz y calor momentáneo.",
+        "keyword_pexels": "pistol shrimp"
+      },
+      {
+        "texto": "El Imperio Maya tuvo un sistema de calendario tan preciso que todavía sorprende a los astrónomos modernos.",
+        "keyword_pexels": "maya ruins temple"
+      },
+      {
+        "texto": "El primer sistema operativo con interfaz gráfica, con ventanas e íconos, llegó al público a inicios de los años ochenta.",
+        "keyword_pexels": "old computer interface"
+      },
+      {
+        "texto": "Las abejas pueden reconocer caras humanas individuales juntando rasgos como si fueran un rompecabezas.",
+        "keyword_pexels": "bee closeup"
+      },
+      {
+        "texto": "La saliva contiene una sustancia que empieza a digerir los carbohidratos desde el primer segundo que masticas.",
+        "keyword_pexels": "bread food"
+      },
+      {
+        "texto": "Una estrella de neutrones puede girar sobre su propio eje varios cientos de veces por segundo.",
+        "keyword_pexels": "pulsar star space"
+      },
+      {
+        "texto": "La capilaridad permite que el agua suba por un tallo de planta en contra de la gravedad.",
+        "keyword_pexels": "plant stem water"
+      },
+      {
+        "texto": "Las focas pueden colapsar parcialmente sus pulmones al bucear, para evitar problemas de presión en las profundidades.",
+        "keyword_pexels": "seal diving ocean"
+      },
+      {
+        "texto": "La construcción del Canal de Panamá tomó varias décadas y costó miles de vidas antes de completarse a inicios del siglo veinte.",
+        "keyword_pexels": "panama canal historic"
+      },
+      {
+        "texto": "Las tarjetas perforadas fueron, durante décadas, uno de los métodos principales para programar computadoras.",
+        "keyword_pexels": "punch card vintage"
+      },
+      {
+        "texto": "El tití león dorado, un primate pequeño de Brasil, casi se extinguió y se recuperó gracias a programas de cría en cautiverio.",
+        "keyword_pexels": "golden lion tamarin",
+        "imagen": "wiki:Golden lion tamarin"
+      },
+      {
+        "texto": "Las huellas dactilares se forman antes de nacer y no cambian durante toda la vida, salvo por el tamaño.",
+        "keyword_pexels": "fingerprint closeup"
+      },
+      {
+        "texto": "El telescopio espacial James Webb observa el universo principalmente en luz infrarroja, no visible.",
+        "keyword_pexels": "james webb telescope"
+      },
+      {
+        "texto": "El sonido grave viaja más lejos que el agudo porque pierde energía más lentamente en el aire.",
+        "keyword_pexels": "speaker sound waves"
+      },
+      {
+        "texto": "El pez payaso de coral puede cambiar de sexo varias veces a lo largo de su vida, según las necesidades del grupo.",
+        "keyword_pexels": "coral reef fish group"
+      },
+      {
+        "texto": "El Imperio Songhai, en África occidental, fue uno de los más grandes del continente antes de la llegada europea.",
+        "keyword_pexels": "west africa historic"
+      },
+      {
+        "texto": "El primer videojuego vendido con una consola doméstica llegó al mercado a inicios de los años setenta.",
+        "keyword_pexels": "retro game console"
+      },
+      {
+        "texto": "El lobo marino de Galápagos regula su temperatura corporal alternando entre el sol y el agua fría varias veces al día.",
+        "keyword_pexels": "galapagos sea lion"
+      },
+      {
+        "texto": "El oído interno controla el equilibrio con pequeños cristales y líquido, no con los ojos.",
+        "keyword_pexels": "balance person"
+      },
+      {
+        "texto": "La sonda New Horizons tardó casi diez años en llegar hasta Plutón desde su lanzamiento.",
+        "keyword_pexels": "pluto surface"
+      },
+      {
+        "texto": "Un espejo invierte la imagen de izquierda a derecha, pero en realidad lo que invierte es de adelante hacia atrás.",
+        "keyword_pexels": "mirror reflection person"
+      },
+      {
+        "texto": "Los arrecifes de coral se consideran, por su biodiversidad, el equivalente marino de las selvas tropicales.",
+        "keyword_pexels": "coral reef colorful"
+      },
+      {
+        "texto": "La primera vuelta al mundo en barco la completó una expedición española, aunque su líder original no sobrevivió para verla terminada.",
+        "keyword_pexels": "old sailing ship map"
+      },
+      {
+        "texto": "Los satélites de comunicación geoestacionarios permanecen siempre sobre el mismo punto de la Tierra.",
+        "keyword_pexels": "communication satellite space"
+      },
+      {
+        "texto": "El ornitorrinco es uno de los pocos mamíferos venenosos, con un espolón en la pata trasera de los machos.",
+        "keyword_pexels": "platypus"
+      },
+      {
+        "texto": "Tu cerebro sigue consumiendo energía incluso en reposo total, más que casi cualquier otro órgano por su tamaño.",
+        "keyword_pexels": "brain energy illustration"
+      },
+      {
+        "texto": "El campo magnético de la Tierra protege al planeta de buena parte de la radiación solar dañina.",
+        "keyword_pexels": "earth magnetic field illustration"
+      },
+      {
+        "texto": "Las auroras boreales se producen cuando partículas del Sol chocan con la atmósfera terrestre cerca de los polos.",
+        "keyword_pexels": "aurora borealis"
+      },
+      {
+        "texto": "El agua de los océanos absorbe gran parte del calor extra atrapado por la atmósfera del planeta.",
+        "keyword_pexels": "ocean surface sunlight"
+      },
+      {
+        "texto": "El movimiento de los derechos civiles en Estados Unidos logró cambios legales importantes en apenas una década de protestas organizadas.",
+        "keyword_pexels": "historic protest march"
+      },
+      {
+        "texto": "La primera impresora láser comercial para oficinas llegó al mercado a finales de los años setenta.",
+        "keyword_pexels": "office printer vintage"
+      },
+      {
+        "texto": "La hiena manchada hembra tiene genitales externos muy similares a los del macho, algo único entre mamíferos.",
+        "keyword_pexels": "spotted hyena"
+      },
+      {
+        "texto": "Algunas personas nacen sin la capacidad de oler nada, una condición llamada anosmia congénita.",
+        "keyword_pexels": "person smelling flower"
+      },
+      {
+        "texto": "Si pudieras caminar hasta el Sol al ritmo normal de una persona, tardarías miles de años en llegar.",
+        "keyword_pexels": "walking path sun"
+      },
+      {
+        "texto": "El agua destilada conduce mucha menos electricidad que el agua del grifo, por la falta de minerales disueltos.",
+        "keyword_pexels": "water glass clear"
+      },
+      {
+        "texto": "El tiburón nodriza puede quedarse quieto en el fondo marino, respirando sin necesidad de nadar constantemente.",
+        "keyword_pexels": "nurse shark resting"
+      },
+      {
+        "texto": "La construcción de las catedrales medievales empleaba a cientos de artesanos especializados que viajaban de ciudad en ciudad.",
+        "keyword_pexels": "cathedral construction historic"
+      },
+      {
+        "texto": "Los códigos de un solo uso que recibes por mensaje expiran rápido para reducir el riesgo si alguien los intercepta.",
+        "keyword_pexels": "phone security code"
+      },
+      {
+        "texto": "La ardilla gris puede recordar la ubicación de miles de nueces escondidas usando puntos de referencia del paisaje.",
+        "keyword_pexels": "squirrel nuts"
+      },
+      {
+        "texto": "El cuerpo humano tiene más bacterias que células humanas propias, en su mayoría beneficiosas.",
+        "keyword_pexels": "bacteria microscope"
+      },
+      {
+        "texto": "Los anillos de Saturno podrían desaparecer, según algunos estudios, dentro de varios cientos de millones de años.",
+        "keyword_pexels": "saturn planet rings"
+      },
+      {
+        "texto": "La ley de la gravedad explica por qué un objeto más pesado no cae más rápido que uno liviano en el vacío.",
+        "keyword_pexels": "gravity falling objects"
+      },
+      {
+        "texto": "Un solo pulpo puede poner hasta cientos de miles de huevos, y la madre deja de comer mientras los cuida hasta que nacen.",
+        "keyword_pexels": "octopus eggs"
+      },
+      {
+        "texto": "El Imperio Kushita, en el actual Sudán, llegó a gobernar también sobre Egipto durante parte de su historia.",
+        "keyword_pexels": "nubia pyramids sudan"
+      },
+      {
+        "texto": "El primer mapa digital de navegación para autos llegó al mercado antes de que existieran los teléfonos inteligentes.",
+        "keyword_pexels": "car gps navigation"
+      },
+      {
+        "texto": "El pez payaso puede cambiar de sexo: todos nacen macho y el dominante del grupo se convierte en hembra.",
+        "keyword_pexels": "clownfish"
+      },
+      {
+        "texto": "Tus dientes no se pueden reparar solos una vez dañado el esmalte, a diferencia de casi cualquier otro tejido del cuerpo.",
+        "keyword_pexels": "tooth dental"
+      },
+      {
+        "texto": "La primera fotografía real de un agujero negro se publicó recién en dos mil diecinueve.",
+        "keyword_pexels": "black hole photo"
+      },
+      {
+        "texto": "El efecto placebo puede generar cambios físicos reales en el cuerpo, aunque el tratamiento no tenga ningún principio activo.",
+        "keyword_pexels": "pills medicine"
+      },
+      {
+        "texto": "El color azul o verdoso del océano depende de los minerales y el plancton presentes en el agua.",
+        "keyword_pexels": "ocean color surface"
+      },
+      {
+        "texto": "La Guerra Fría nunca llegó a un enfrentamiento militar directo entre las dos potencias principales, pero sí a varios conflictos indirectos.",
+        "keyword_pexels": "cold war historic photo"
+      },
+      {
+        "texto": "Las pantallas de los primeros televisores a color eran, en realidad, mucho más caras que las de blanco y negro de la misma época.",
+        "keyword_pexels": "vintage color tv"
+      },
+      {
+        "texto": "El calamar vampiro, a pesar de su nombre, no se alimenta de sangre, sino de partículas orgánicas que flotan en aguas profundas.",
+        "keyword_pexels": "vampire squid",
+        "imagen": "wiki:Vampire squid"
+      },
+      {
+        "texto": "La piel de las palmas de las manos y las plantas de los pies no tiene vello ni las mismas glándulas que el resto del cuerpo.",
+        "keyword_pexels": "palm hand closeup"
+      },
+      {
+        "texto": "El Sol perderá, a lo largo de toda su vida, solo una pequeña fracción de su masa total por la energía que irradia.",
+        "keyword_pexels": "sun flare"
+      },
+      {
+        "texto": "El sonido de romper los nudillos viene de burbujas de gas colapsando dentro del líquido de las articulaciones.",
+        "keyword_pexels": "hand knuckles"
+      },
+      {
+        "texto": "Las orcas pueden coordinarse en grupo para generar olas y voltear témpanos de hielo donde descansan las focas.",
+        "keyword_pexels": "orca pod hunting"
+      },
+      {
+        "texto": "Los polinesios navegaron y poblaron islas del Pacífico separadas por miles de kilómetros, sin instrumentos modernos de navegación.",
+        "keyword_pexels": "polynesian canoe ocean"
+      },
+      {
+        "texto": "El término nube para almacenamiento en internet se popularizó porque los diagramas de redes antiguos dibujaban internet como una nube.",
+        "keyword_pexels": "cloud storage network"
+      },
+      {
+        "texto": "El oso negro americano puede bajar su ritmo cardíaco a solo unos ocho latidos por minuto durante la hibernación.",
+        "keyword_pexels": "black bear"
+      },
+      {
+        "texto": "El cerebro humano no alcanza su tamaño adulto hasta pasados los primeros años de vida, aunque nace con casi todas sus neuronas.",
+        "keyword_pexels": "baby head"
+      },
+      {
+        "texto": "Existen zonas del espacio, llamadas vacíos cósmicos, con muchísima menos materia que el promedio del universo.",
+        "keyword_pexels": "cosmic void space"
+      },
+      {
+        "texto": "La tensión superficial del agua permite que algunos insectos caminen sobre ella sin hundirse.",
+        "keyword_pexels": "water strider insect"
+      },
+      {
+        "texto": "El tiburón ballena puede vivir más de cien años, según estimaciones recientes de los científicos.",
+        "keyword_pexels": "whale shark swimming"
+      },
+      {
+        "texto": "El Imperio Otomano usó durante siglos un sistema propio donde ciertos cargos administrativos los ocupaban antiguos esclavos entrenados especialmente.",
+        "keyword_pexels": "ottoman palace historic"
+      },
+      {
+        "texto": "Los primeros videojuegos portátiles con pantalla propia llegaron al mercado en la década de los años ochenta.",
+        "keyword_pexels": "handheld game console retro"
+      },
+      {
+        "texto": "Las hormigas cortadoras de hojas cultivan su propio hongo como alimento, una forma de agricultura animal.",
+        "keyword_pexels": "leafcutter ants"
+      },
+      {
+        "texto": "El cuerpo produce distintas hormonas del sueño y del hambre que cambian según la luz del día que recibes.",
+        "keyword_pexels": "sunlight window"
+      },
+      {
+        "texto": "Los días en la Tierra se han ido alargando muy lentamente a lo largo de millones de años por la fricción de las mareas.",
+        "keyword_pexels": "ocean tides"
+      },
+      {
+        "texto": "Un reloj de arena mide el tiempo de forma constante porque la cantidad que pasa por el cuello depende solo de su propio peso.",
+        "keyword_pexels": "hourglass sand"
+      },
+      {
+        "texto": "Las profundidades del océano Ártico esconden ecosistemas que apenas empiezan a explorarse bajo el hielo permanente.",
+        "keyword_pexels": "arctic ice underwater"
+      },
+      {
+        "texto": "La Declaración Universal de los Derechos Humanos se firmó apenas unos años después del fin de la Segunda Guerra Mundial.",
+        "keyword_pexels": "united nations historic"
+      },
+      {
+        "texto": "Las actualizaciones de software remotas permiten corregir fallas en dispositivos ya vendidos sin necesidad de repararlos físicamente.",
+        "keyword_pexels": "software update screen"
+      },
+      {
+        "texto": "El pez cebra puede regenerar por completo su aleta, su corazón y parte de su médula espinal tras una lesión.",
+        "keyword_pexels": "zebrafish"
+      },
+      {
+        "texto": "Tu corazón late, en promedio, más de cien mil veces al día sin que lo pienses ni una sola vez.",
+        "keyword_pexels": "heartbeat monitor"
+      },
+      {
+        "texto": "El universo sigue expandiéndose, y esa expansión parece acelerarse con el tiempo.",
+        "keyword_pexels": "galaxies expanding space"
+      },
+      {
+        "texto": "El color del cielo es azul porque la atmósfera dispersa más la luz azul del Sol que los demás colores.",
+        "keyword_pexels": "blue sky clouds"
+      },
+      {
+        "texto": "El atún puede mantener parte de su cuerpo más caliente que el agua que lo rodea, algo inusual entre los peces.",
+        "keyword_pexels": "tuna fish swimming"
+      },
+      {
+        "texto": "El sistema de escritura jeroglífica egipcia se descifró recién en el siglo diecinueve, gracias a la piedra de Rosetta.",
+        "keyword_pexels": "rosetta stone hieroglyphs"
+      },
+      {
+        "texto": "El primer buscador por voz en un teléfono móvil llegó al mercado antes de popularizarse los asistentes virtuales modernos.",
+        "keyword_pexels": "voice assistant phone"
+      },
+      {
+        "texto": "La araña de agua pasa casi toda su vida adulta respirando bajo el agua, dentro de una burbuja de aire que ella misma construye.",
+        "keyword_pexels": "water spider bubble",
+        "imagen": "wiki:Diving bell spider"
+      },
+      {
+        "texto": "El leopardo de las nieves usa su cola larga y gruesa como bufanda para cubrirse la cara del frío mientras duerme.",
+        "keyword_pexels": "snow leopard"
+      },
+      {
+        "texto": "Y con esto cerramos otros treinta minutos de datos curiosos. Gracias por quedarte hasta el final, siempre hay un dato más.",
+        "keyword_pexels": "sunset nature closeup"
+      }
+    ],
+    "estado": "pendiente"
   }
 ]
