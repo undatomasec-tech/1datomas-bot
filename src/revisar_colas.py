@@ -23,7 +23,9 @@ COLAS = [
 
 def revisar(hoy: date) -> list[str]:
     avisos = []
+    from calendario import por_semana as _ritmo
     for ruta, nombre, por_semana, umbral, urgente in COLAS:
+        por_semana = _ritmo("shorts" if "Shorts" in nombre else "largos", por_semana)
         cola = json.load(open(ruta, encoding="utf-8"))
         n = sum(1 for g in cola if g["estado"] == "pendiente")
         if n > umbral:

@@ -41,6 +41,12 @@ def _avisar_una_vez_por_dia(avisos: dict, clave: str, texto: str):
 
 
 def main(publicar: bool = True):
+    if publicar:
+        from calendario import turno_short
+        ok, motivo = turno_short()
+        if not ok:
+            print(f"[main] Turno inactivo segun data/calendario.json ({motivo}): no se publica.")
+            return
     cola = json.load(open(QUEUE, encoding="utf-8"))
     avisos = json.load(open(AVISOS, encoding="utf-8")) if os.path.exists(AVISOS) else {}
 

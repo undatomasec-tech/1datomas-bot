@@ -37,6 +37,11 @@ def main(publicar: bool = True):
     # el dia para no publicar dos seguidos. Turno = schedule de GitHub o cron-job.org (PROGRAMADO=1).
     # Las corridas a mano no se saltan.
     if publicar and (os.environ.get("GITHUB_EVENT_NAME") == "schedule" or os.environ.get("PROGRAMADO") == "1"):
+        from calendario import dia_largo
+        ok, motivo = dia_largo()
+        if not ok:
+            print(f"[largo] Hoy no toca largo segun data/calendario.json ({motivo}).")
+            return
         fechas = [datetime.fromisoformat(g["fecha"]) for g in cola if g.get("estado") == "publicado" and g.get("fecha")]
         if fechas and (datetime.now() - max(fechas)).total_seconds() < 20 * 3600:
             print(f"[largo] Ya se publico un largo el {max(fechas)} (hace menos de 20 h): hoy no se publica otro.")
