@@ -9462,6 +9462,234 @@
     "estado": "pendiente"
   },
   {
+    "id": "L035",
+    "titulo": "9 MORDIDAS de animales, de la más débil a la más PODEROSA (y el monstruo que las supera a todas)",
+    "miniatura_texto": "MORDIDA RÉCORD",
+    "miniatura_segmento": 40,
+    "hashtags": "#animales #curiosidades #ranking #cocodrilo #documental",
+    "descripcion": "Nueve mordidas medidas por científicos, de la más débil a la más poderosa: el perro, la piraña negra, el ser humano, el demonio de Tasmania, la hiena, el león, el hipopótamo, el aligátor y el cocodrilo de agua salada. Y al final, el monstruo extinto que los supera a todos.\n\n¿Qué mordida te sorprendió más? Cuéntamelo en los comentarios.\n\nFuentes: Lindner et al. 1995 (perros); Grubich et al. 2012, Scientific Reports (pirañas); Wroe et al. 2005, Proc. R. Soc. B (demonio de Tasmania); Binder y Van Valkenburgh 2000 (hienas); Wroe et al. 2008, Journal of Zoology (león, tiburón blanco y megalodón); Erickson et al. 2003 (aligátor); Erickson et al. 2012, PLoS ONE (cocodrilos).\n\n👉 Suscríbete a 1Dato+: un dato más cada día.\n\n#animales #curiosidades #ranking #cocodrilo #documental",
+    "segmentos": [
+      {
+        "texto": "Hay un animal que puede cerrar la boca con la fuerza de un auto pequeño cayéndote encima. Y no es el tiburón, ni el león, ni el oso. Hoy vamos a verlo con números reales, medidos por científicos.",
+        "keyword_pexels": "crocodile jaws"
+      },
+      {
+        "texto": "Vamos a ordenar nueve mordidas, de la más débil a la más poderosa. Algunas te van a sorprender, porque hay animales pequeños que muerden muchísimo más fuerte de lo que parecen.",
+        "keyword_pexels": "animal teeth closeup"
+      },
+      {
+        "texto": "Y al final te voy a contar de un monstruo que superaría a todos los de esta lista. Tan fuerte, que los científicos tuvieron que calcular su mordida con una computadora. Empezamos.",
+        "keyword_pexels": "shark underwater"
+      },
+      {
+        "texto": "Antes, un dato para entender los números. La fuerza de una mordida se mide en newtons. Para que sea fácil, voy a traducir todo a kilos: cuánto peso tendrías que poner encima para apretar igual.",
+        "keyword_pexels": "scale weight"
+      },
+      {
+        "texto": "Número nueve: el perro. En mil novecientos noventa y cinco, unos veterinarios pusieron un sensor de fuerza en la boca de veintidós perros de casa, desde siete hasta cincuenta y cinco kilos.",
+        "keyword_pexels": "dog chewing"
+      },
+      {
+        "texto": "El promedio fue de doscientos cincuenta y seis newtons. Eso es como apretar con unos veintiséis kilos encima. Pero más de la mitad de las mordidas fueron bastante suaves, de menos de veinte kilos.",
+        "keyword_pexels": "dog playing toy"
+      },
+      {
+        "texto": "Lo interesante fue el récord. Un solo perro llegó a mil trescientos noventa y cuatro newtons. Unos ciento cuarenta kilos. Cinco veces más que el promedio. Y eso que estaba mordiendo un aparato, no peleando.",
+        "keyword_pexels": "big dog"
+      },
+      {
+        "texto": "Los investigadores notaron algo curioso: la fuerza no dependía solo del tamaño. Influían las ganas de morder, la personalidad y el entrenamiento de cada perro. Un perro motivado muerde muchísimo más.",
+        "keyword_pexels": "dog training"
+      },
+      {
+        "texto": "Número ocho: la piraña negra. Y aquí viene la primera sorpresa, porque es un pez de apenas un kilo. En dos mil doce, un equipo de científicos midió la mordida de quince pirañas negras salvajes en Brasil.",
+        "keyword_pexels": "piranha fish"
+      },
+      {
+        "texto": "La más grande, de un kilo y cien gramos, mordió con trescientos veinte newtons. Más que el promedio de los perros. Es la mordida más fuerte que se había registrado en cualquier pez con huesos.",
+        "keyword_pexels": "amazon river"
+      },
+      {
+        "texto": "Para entenderlo: esa piraña mordió con una fuerza de más de treinta veces su propio peso. Si tú pudieras morder con treinta veces tu peso, podrías apretar con más de dos toneladas.",
+        "keyword_pexels": "piranha teeth"
+      },
+      {
+        "texto": "Y el mismo estudio calculó algo todavía más loco. Una pariente gigante de la piraña, extinta hace millones de años, habría mordido con entre ciento veinte y cuatrocientos ochenta kilos de fuerza.",
+        "keyword_pexels": "fossil"
+      },
+      {
+        "texto": "Número siete: tú. El ser humano. Los estudios de dentistas dicen que un adulto, apretando con las muelas, suele llegar a entre cuatrocientos y seiscientos newtons. Entre cuarenta y sesenta kilos.",
+        "keyword_pexels": "human smile teeth"
+      },
+      {
+        "texto": "Algunas personas llegan a ochocientos o novecientos newtons, casi noventa kilos. O sea, en promedio muerdes más fuerte que un perro de casa. Pero no te emociones, que esto apenas empieza.",
+        "keyword_pexels": "man biting apple"
+      },
+      {
+        "texto": "Además, tu mordida más fuerte está atrás, en las muelas, no en los dientes de adelante. Por eso, cuando algo está muy duro, sin pensarlo lo mueves hacia el fondo de la boca.",
+        "keyword_pexels": "eating nuts"
+      },
+      {
+        "texto": "Pero el siguiente animal es del tamaño de un perro pequeño y tiene una mordida que hizo famosos a los científicos que la estudiaron. Y su nombre ya te dice que no es muy amigable.",
+        "keyword_pexels": "dark forest night"
+      },
+      {
+        "texto": "Número seis: el demonio de Tasmania. Pesa entre seis y doce kilos, como un perro pequeño. Y en dos mil cinco, un estudio comparó la mordida de decenas de carnívoros vivos, teniendo en cuenta el tamaño de cada uno.",
+        "keyword_pexels": "tasmanian devil"
+      },
+      {
+        "texto": "El ganador, para su tamaño, fue el demonio de Tasmania. Ningún mamífero carnívoro vivo de ese estudio mordía tan fuerte en relación a su cuerpo. Se calcula que aprieta con unos cincuenta y cinco kilos.",
+        "keyword_pexels": "tasmanian devil eating"
+      },
+      {
+        "texto": "¿Y para qué necesita tanta fuerza? Porque se come casi todo de un animal muerto. La carne, la piel, el pelo y también los huesos. Sus muelas están hechas para triturarlos.",
+        "keyword_pexels": "bones"
+      },
+      {
+        "texto": "Tanto, que con los años sus dientes se gastan. Un estudio de casi trescientos cráneos mostró que pasan de ser afilados como cuchillos a quedar romos, como pequeñas piedras.",
+        "keyword_pexels": "skull"
+      },
+      {
+        "texto": "Hasta aquí, las mordidas son fuertes, pero de un tamaño que podemos imaginar. A partir del siguiente número, los kilos se multiplican por diez. Y empieza el terreno de los verdaderos rompehuesos.",
+        "keyword_pexels": "savanna sunset"
+      },
+      {
+        "texto": "Número cinco: la hiena manchada. Mucha gente cree que solo come las sobras de otros animales, pero también caza. Y tiene una de las mandíbulas más poderosas de África.",
+        "keyword_pexels": "hyena"
+      },
+      {
+        "texto": "Unos científicos midieron la mordida de hienas en cautiverio con un sensor, y vieron que su fuerza sigue creciendo hasta los cinco o seis años de edad, cuando la hiena ya es adulta.",
+        "keyword_pexels": "hyena pack"
+      },
+      {
+        "texto": "Una hiena adulta llegó a unos cuatro mil quinientos newtons. Unos cuatrocientos sesenta kilos. Más de diez veces tu mordida. Y los investigadores creen que en libertad podrían morder todavía más fuerte.",
+        "keyword_pexels": "hyena teeth"
+      },
+      {
+        "texto": "Con esa fuerza, la hiena rompe huesos de cebra y de ñu, y se come lo que tienen dentro. Por eso, en la sabana, cuando las hienas terminan, casi no queda nada del animal.",
+        "keyword_pexels": "zebra savanna"
+      },
+      {
+        "texto": "Número cuatro: el león. En su caso, los datos más citados no vienen de un sensor en la boca de un león, sino de cálculos hechos con computadora a partir de su cráneo.",
+        "keyword_pexels": "lion"
+      },
+      {
+        "texto": "Un estudio de dos mil ocho estimó que un león africano grande podría morder con unos quinientos sesenta kilos de fuerza. Más que la hiena, aunque la hiena se lleva la fama de rompehuesos.",
+        "keyword_pexels": "lion roar"
+      },
+      {
+        "texto": "Pero el león usa su mordida de otra forma. No rompe huesos: muerde el cuello o la nariz de su presa y aprieta hasta asfixiarla. Lo suyo es sujetar, no triturar.",
+        "keyword_pexels": "lion hunting"
+      },
+      {
+        "texto": "Y aquí hay un dato que poca gente conoce. Entre los grandes felinos, el que muerde más fuerte para su tamaño no es el león, sino el jaguar de América del Sur.",
+        "keyword_pexels": "jaguar"
+      },
+      {
+        "texto": "El jaguar caza caimanes y tortugas. Y como el caimán casi no tiene cuello, el jaguar le muerde directamente el cráneo, atravesando el hueso. Ningún león caza así.",
+        "keyword_pexels": "jaguar river"
+      },
+      {
+        "texto": "Seguimos con un animal que parece tranquilo. Come pasto, pasa el día en el agua y parece sonreír. Pero es uno de los animales más peligrosos de África.",
+        "keyword_pexels": "hippo water"
+      },
+      {
+        "texto": "Número tres: el hipopótamo. Su boca se abre muchísimo, y sus colmillos pueden medir hasta medio metro. Y su mordida la midió un herpetólogo para un documental de televisión.",
+        "keyword_pexels": "hippo yawning"
+      },
+      {
+        "texto": "Brady Barr logró medir la mordida de una hipopótama hembra: unos ocho mil cien newtons. Más de ochocientos kilos. Como si un auto pequeño te apretara entre dos colmillos.",
+        "keyword_pexels": "hippopotamus"
+      },
+      {
+        "texto": "¿Y el macho? Nunca lo pudo medir. Era tan agresivo que acercarle el aparato a la boca era demasiado peligroso. Así que la mordida del macho, probablemente más fuerte, sigue siendo un misterio.",
+        "keyword_pexels": "hippo fight"
+      },
+      {
+        "texto": "El hipopótamo no come carne. Usa esa mordida para defender su territorio y su familia. Y lo hace contra cocodrilos, leones e incluso botes. Por eso los guías en África le tienen tanto respeto.",
+        "keyword_pexels": "boat river africa"
+      },
+      {
+        "texto": "Ya vamos llegando a la cima. Y las dos mordidas que faltan pertenecen a la misma familia de animales: unos reptiles que llevan millones de años casi sin cambiar.",
+        "keyword_pexels": "swamp"
+      },
+      {
+        "texto": "Número dos: el aligátor americano. En dos mil tres, unos científicos midieron la mordida de cuarenta y un aligátores, desde crías recién nacidas hasta adultos enormes.",
+        "keyword_pexels": "alligator"
+      },
+      {
+        "texto": "La diferencia fue gigantesca. Las crías mordían con doce newtons, apenas un kilo. Los adultos llegaron a nueve mil cuatrocientos cincuenta y dos newtons. Casi una tonelada. Ochocientas veces más.",
+        "keyword_pexels": "baby alligator"
+      },
+      {
+        "texto": "Y en otro estudio, un aligátor grande llegó todavía más lejos: trece mil ciento setenta y dos newtons. Más de una tonelada y trescientos kilos apretando en un solo punto.",
+        "keyword_pexels": "alligator jaws"
+      },
+      {
+        "texto": "Pero aquí está lo curioso. Los músculos que cierran la boca del aligátor son brutales, pero los que la abren son muy débiles. Por eso los expertos pueden mantenerle la boca cerrada con las manos.",
+        "keyword_pexels": "alligator wrangler"
+      },
+      {
+        "texto": "Y llegamos al número uno. La mordida más fuerte que la ciencia ha medido en un animal vivo. Pertenece al reptil más grande del planeta.",
+        "keyword_pexels": "saltwater crocodile"
+      },
+      {
+        "texto": "En dos mil doce, el mismo científico de los aligátores, Gregory Erickson, midió la mordida de las veintitrés especies de cocodrilos y caimanes del mundo. Uno por uno.",
+        "keyword_pexels": "crocodile river"
+      },
+      {
+        "texto": "El ganador fue el cocodrilo de agua salada. Un ejemplar de unos cinco metros mordió con dieciséis mil cuatrocientos sesenta newtons. Más de una tonelada y seiscientos kilos.",
+        "keyword_pexels": "crocodile attack"
+      },
+      {
+        "texto": "Para que te hagas una idea: es como si te pusieran encima un auto mediano, y todo ese peso se concentrara en unos pocos dientes. Es la mordida más fuerte jamás medida en un animal vivo.",
+        "keyword_pexels": "car"
+      },
+      {
+        "texto": "Y el estudio descubrió algo inesperado. La fuerza de la mordida no dependía de la forma del hocico ni de lo que comía cada especie. Dependía casi solo del tamaño. Más grande, más fuerte.",
+        "keyword_pexels": "crocodile basking"
+      },
+      {
+        "texto": "Por eso el cocodrilo de agua salada gana. Es el más grande de todos. Y con esa mordida caza búfalos, jabalíes y hasta tiburones que se acercan a la costa.",
+        "keyword_pexels": "buffalo river"
+      },
+      {
+        "texto": "Pero te prometí un monstruo que los supera a todos. Y para encontrarlo, tenemos que meternos al mar. Y viajar millones de años hacia atrás.",
+        "keyword_pexels": "deep ocean"
+      },
+      {
+        "texto": "Primero, el tiburón blanco. Nadie ha medido su mordida directamente. En dos mil ocho, unos científicos australianos hicieron un modelo de su mandíbula en computadora y calcularon cuánto podía apretar.",
+        "keyword_pexels": "great white shark"
+      },
+      {
+        "texto": "El resultado: un tiburón blanco muy grande podría morder con hasta una tonelada y ochocientos kilos. Parecido al cocodrilo. Pero recuerda, es un cálculo, no una medición.",
+        "keyword_pexels": "shark teeth"
+      },
+      {
+        "texto": "Y con el mismo método calcularon la mordida del megalodón, el tiburón gigante extinto que medía como un autobús. El resultado fue entre diez y dieciocho toneladas.",
+        "keyword_pexels": "megalodon"
+      },
+      {
+        "texto": "Diez veces más que el cocodrilo de agua salada. Suficiente para partir una ballena. Por suerte, el megalodón desapareció hace millones de años y solo nos dejó sus dientes, que eran del tamaño de una mano.",
+        "keyword_pexels": "shark tooth fossil"
+      },
+      {
+        "texto": "Repasemos. Perro, piraña, tú, demonio de Tasmania, hiena, león, hipopótamo, aligátor y, en la cima, el cocodrilo de agua salada. Y muy por encima de todos, el megalodón.",
+        "keyword_pexels": "animals collage"
+      },
+      {
+        "texto": "Ahora te pregunto: ¿cuál de estas mordidas te sorprendió más? ¿La piraña de un kilo, o el hipopótamo que nadie se atrevió a medir? Déjamelo en los comentarios, que los leo todos.",
+        "keyword_pexels": "question mark"
+      },
+      {
+        "texto": "Y si quieres más rankings como este, suscríbete a 1Dato+. Cada semana te traigo los datos más increíbles del reino animal. Un dato más, cada día.",
+        "keyword_pexels": "subscribe"
+      }
+    ],
+    "estado": "pendiente",
+    "miniatura_archivo": "assets/miniaturas/L035_a.jpg"
+  },
+  {
     "id": "L033",
     "titulo": "15 MINUTOS DE HEROES ANIMALES REALES QUE CASI NADIE CONOCE",
     "miniatura_archivo": "assets/miniaturas/L033_a.jpg",
