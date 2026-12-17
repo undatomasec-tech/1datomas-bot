@@ -9503,8 +9503,7 @@
       },
       {
         "texto": "Número ocho: la piraña negra. Y aquí viene la primera sorpresa, porque es un pez de apenas un kilo. En dos mil doce, un equipo de científicos midió la mordida de quince pirañas negras salvajes en Brasil.",
-        "keyword_pexels": "piranha fish",
-        "imagen": "wiki:Serrasalmus rhombeus"
+        "keyword_pexels": "piranha fish"
       },
       {
         "texto": "La más grande, de un kilo y cien gramos, mordió con trescientos veinte newtons. Más que el promedio de los perros. Es la mordida más fuerte que se había registrado en cualquier pez con huesos.",
@@ -9537,12 +9536,12 @@
       {
         "texto": "Número seis: el demonio de Tasmania. Pesa entre seis y doce kilos, como un perro pequeño. Y en dos mil cinco, un estudio comparó la mordida de decenas de carnívoros vivos, teniendo en cuenta el tamaño de cada uno.",
         "keyword_pexels": "tasmanian devil",
-        "imagen": "wiki:Tasmanian devil"
+        "archivo_local": "assets/largos/L035/demonio_1.jpg"
       },
       {
         "texto": "El ganador, para su tamaño, fue el demonio de Tasmania. Ningún mamífero carnívoro vivo de ese estudio mordía tan fuerte en relación a su cuerpo. Se calcula que aprieta con unos cincuenta y cinco kilos.",
         "keyword_pexels": "tasmanian devil eating",
-        "imagen": "wiki:Tasmanian devil"
+        "archivo_local": "assets/largos/L035/demonio_cara.jpg"
       },
       {
         "texto": "¿Y para qué necesita tanta fuerza? Porque se come casi todo de un animal muerto. La carne, la piel, el pelo y también los huesos. Sus muelas están hechas para triturarlos.",
@@ -9550,8 +9549,7 @@
       },
       {
         "texto": "Tanto, que con los años sus dientes se gastan. Un estudio de casi trescientos cráneos mostró que pasan de ser afilados como cuchillos a quedar romos, como pequeñas piedras.",
-        "keyword_pexels": "skull",
-        "imagen": "wiki:Tasmanian devil skull"
+        "keyword_pexels": "animal skull"
       },
       {
         "texto": "Hasta aquí, las mordidas son fuertes, pero de un tamaño que podemos imaginar. A partir del siguiente número, los kilos se multiplican por diez. Y empieza el terreno de los verdaderos rompehuesos.",
@@ -9671,8 +9669,7 @@
       },
       {
         "texto": "Y con el mismo método calcularon la mordida del megalodón, el tiburón gigante extinto que medía como un autobús. El resultado fue entre diez y dieciocho toneladas.",
-        "keyword_pexels": "megalodon",
-        "imagen": "wiki:Megalodon"
+        "keyword_pexels": "megalodon"
       },
       {
         "texto": "Diez veces más que el cocodrilo de agua salada. Suficiente para partir una ballena. Por suerte, el megalodón desapareció hace millones de años y solo nos dejó sus dientes, que eran del tamaño de una mano.",
@@ -9681,7 +9678,7 @@
       },
       {
         "texto": "Repasemos. Perro, piraña, tú, demonio de Tasmania, hiena, león, hipopótamo, aligátor y, en la cima, el cocodrilo de agua salada. Y muy por encima de todos, el megalodón.",
-        "keyword_pexels": "animals collage"
+        "keyword_pexels": "crocodile"
       },
       {
         "texto": "Ahora te pregunto: ¿cuál de estas mordidas te sorprendió más? ¿La piraña de un kilo, o el hipopótamo que nadie se atrevió a medir? Déjamelo en los comentarios, que los leo todos.",
