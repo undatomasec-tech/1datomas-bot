@@ -80,10 +80,23 @@ def main(publicar: bool = True):
     guion["fecha"] = datetime.now().isoformat(timespec="minutes")
     guion["youtube_id"] = video_id
     json.dump(cola, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    # Facebook: el mismo largo como video de la pagina (solo si en YouTube salio publico: las pruebas
+    # no listadas no se suben). Si falla, YouTube ya quedo publicado y solo se avisa.
+    fb = ""
+    try:
+        from upload_facebook import facebook_activo, subir_facebook_video
+        if facebook_activo() and (os.environ.get("PRIVACIDAD") or "unlisted") == "public":
+            desc_fb = guion["descripcion"] + f"\n\nTambién en YouTube: https://youtu.be/{video_id}"
+            guion["facebook_id"] = subir_facebook_video(mp4, guion["titulo"], desc_fb, miniatura=miniatura)
+            json.dump(cola, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            fb = "\n📘 Tambien publicado en Facebook."
+    except Exception as e:
+        print(f"[largo] Facebook fallo: {e}")
+        fb = f"\n⚠️ No se pudo subir a Facebook: {str(e)[:200]}"
     _avisar_telegram(
         f"🎬 1Dato+: video largo publicado -> https://youtu.be/{video_id}\n"
         "Pendiente a mano: en YouTube Studio, abre 3 a 5 Shorts del mismo tema -> 'Video relacionado' "
-        "-> elige este video (no hay API para eso).")
+        "-> elige este video (no hay API para eso)." + fb)
     pendientes = sum(1 for g in cola if g["estado"] == "pendiente")
     print(f"[largo] Listo. Quedan {pendientes} guiones largos en cola.")
 

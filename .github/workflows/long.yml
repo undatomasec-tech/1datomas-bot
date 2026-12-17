@@ -73,6 +73,8 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           PRIVACIDAD: ${{ (github.event_name == 'schedule' || inputs.programado == '1') && 'public' || inputs.privacidad || 'unlisted' }}
           PROGRAMADO: ${{ (github.event_name == 'schedule' || inputs.programado == '1') && '1' || '0' }}
         run: python -u src/main_long.py  # -u: el log muestra el avance en vivo, no vacio hasta el final

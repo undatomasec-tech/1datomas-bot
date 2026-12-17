@@ -102,13 +102,23 @@ def main(publicar: bool = True):
         except Exception as e:
             print(f"[main] YouTube fallo: {e}")
 
-        # Facebook queda manual mientras la app espera la revision de Meta:
-        # el alcance de los reels publicados por API queda restringido hasta
-        # que la app pase a modo "Live". Mandamos el video a Telegram para
-        # que se suba a mano desde el celular/PC.
+        # Facebook: automatico si data/calendario.json tiene "facebook_auto": true (desde 2026-12-17).
+        # Solo si YouTube salio bien, para no publicar en Facebook un guion que se va a reintentar.
+        ya = {}
+        try:
+            from upload_facebook import facebook_activo, subir_facebook_reel
+            if youtube_ok and facebook_activo() and not guion.get("facebook_id"):
+                guion["facebook_id"] = subir_facebook_reel(mp4, descripcion)
+                ya["facebook"] = True
+        except Exception as e:
+            print(f"[main] Facebook fallo: {e}")
+            _avisar_una_vez_por_dia(avisos, "ultimo_aviso_facebook",
+                                    f"⚠️ 1Dato+: no se pudo publicar en Facebook automaticamente ({str(e)[:200]}). "
+                                    "El video llega igual por Telegram con el boton de Facebook.")
+        # El video va a Telegram: botones para lo que falte (TikTok, y Facebook si no salio solo).
         try:
             from send_telegram import enviar_video_telegram
-            enviar_video_telegram(mp4, descripcion, guion["id"])
+            enviar_video_telegram(mp4, descripcion, guion["id"], ya)
         except Exception as e:
             print(f"[main] Telegram fallo: {e}")
 
