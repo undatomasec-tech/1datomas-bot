@@ -1,6 +1,8 @@
 {
-  "nota": "Prueba de estrategia 2026-12-16 a 2026-12-30: menos videos y mas cuidados. Para volver a 5 Shorts/dia poner shorts_horas_ecuador [8, 10, 12, 17, 20]; para largo diario poner los 7 dias.",
+  "nota": "Prueba 3 Shorts/dia (16-21 dic) no subio las vistas por Short (~1000 igual), se volvio a 5/dia el 2026-12-21. Largos siguen lun/mie/vie.",
   "shorts_horas_ecuador": [
+    8,
+    10,
     12,
     17,
     20
