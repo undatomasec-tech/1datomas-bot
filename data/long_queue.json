@@ -9692,8 +9692,11 @@
         "keyword_pexels": "subscribe"
       }
     ],
-    "estado": "pendiente",
-    "miniatura_archivo": "assets/miniaturas/L035_a.jpg"
+    "estado": "publicado",
+    "miniatura_archivo": "assets/miniaturas/L035_a.jpg",
+    "fecha": "2026-12-21T23:15",
+    "youtube_id": "FpfgHaUQwTQ",
+    "facebook_id": "2066978097296445"
   },
   {
     "id": "L033",
