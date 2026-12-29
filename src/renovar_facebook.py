@@ -2,11 +2,12 @@
 Token a mano en el Graph API Explorer.
 
 Pasos:
-1. developers.facebook.com/tools/explorer -> selecciona la app 1DatoMas ->
-   "Obtener token de acceso de usuario" -> agrega los permisos
-   pages_show_list, pages_read_engagement, pages_manage_posts,
-   business_management -> Generate Access Token -> en las ventanas de
-   Facebook activa solo la pagina 1Dato+ y el negocio 1DatoMas.
+1. developers.facebook.com/tools/explorer -> en "App de Meta" elige
+   GTA6 En Fuego Publicador (NO 1DatoMas: esa app esta "En desarrollo" y los reels
+   que sube con su token no los ve nadie; pasó del 23-nov al 29-dic-2026) ->
+   permisos pages_show_list, pages_read_engagement, pages_manage_posts ->
+   Generate Access Token -> "Editar configuracion" -> marca la pagina 1Dato+ SIN
+   desmarcar las de GTA 6 (esa app tambien publica ese otro proyecto) -> Guardar.
 2. developers.facebook.com/tools/debug/accesstoken/ -> pega ese token ->
    Depurar -> abajo, "Ampliar token de acceso" -> copia el token NUEVO.
 3. python src/renovar_facebook.py "<token ampliado>"

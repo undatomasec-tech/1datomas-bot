@@ -1,0 +1,54 @@
+# workflow: vuelve a subir a Facebook, de a poco, los reels que quedaron invisibles
+# (23-nov a 29-dic-2026, token de una app en desarrollo). Ver src/resubir_facebook.py.
+# 3 por dia, lejos de los Shorts (8, 10, 12, 17, 20 Ecuador) y del largo (18:00):
+# 13:40, 15:40 y 22:40 Ecuador. Aqui si se usa el "schedule" de GitHub: si se retrasa
+# un rato no pasa nada. Cuando no queden pendientes, cada corrida termina sin hacer nada.
+name: Resubir reels invisibles a Facebook
+
+on:
+  schedule:
+    - cron: "40 18 * * *"
+    - cron: "40 20 * * *"
+    - cron: "40 3 * * *"
+  workflow_dispatch:
+    inputs:
+      n:
+        description: "Cuantos subir en esta corrida"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fb-resubir
+  cancel-in-progress: false
+
+jobs:
+  resubir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install requests
+
+      - name: Resubir el siguiente reel
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python src/resubir_facebook.py --n "${{ github.event.inputs.n || '1' }}"
+
+      - name: Guardar estado
+        if: always()
+        run: |
+          git config user.name "1datomas-bot"
+          git config user.email "bot@1datomas"
+          git add data/fb_resubir.json data/queue.json data/long_queue.json
+          git commit -m "facebook: reel resubido" || echo "sin cambios"
+          git pull --rebase
+          git push
