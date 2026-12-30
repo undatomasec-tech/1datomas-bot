@@ -40,6 +40,16 @@ def _avisar_una_vez_por_dia(avisos: dict, clave: str, texto: str):
         avisos[clave] = hoy
 
 
+def descripcion_facebook(guion: dict) -> str:
+    """Texto del reel en Facebook: sin #shorts ni el @ de YouTube (alla no sirven), con una
+    invitacion a comentar y a seguir la pagina (Facebook premia comentarios y seguidores)."""
+    tags = " ".join(h for h in guion.get("hashtags", "").split() if h.lower() != "#shorts")
+    return (f"{guion['titulo']}\n\n"
+            "¿Qué te pareció esta historia? Cuéntamelo en los comentarios 👇\n\n"
+            "👉 Sigue la página para una historia real cada día.\n\n"
+            f"{tags}").strip()
+
+
 def main(publicar: bool = True):
     if publicar:
         from calendario import turno_short
@@ -108,7 +118,7 @@ def main(publicar: bool = True):
         try:
             from upload_facebook import facebook_activo, subir_facebook_reel
             if youtube_ok and facebook_activo() and not guion.get("facebook_id"):
-                guion["facebook_id"] = subir_facebook_reel(mp4, descripcion)
+                guion["facebook_id"] = subir_facebook_reel(mp4, descripcion_facebook(guion))
                 ya["facebook"] = True
         except Exception as e:
             print(f"[main] Facebook fallo: {e}")

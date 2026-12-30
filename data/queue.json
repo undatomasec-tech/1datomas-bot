@@ -18725,6 +18725,80 @@
     "tema": "historias"
   },
   {
+    "formato": "historia65",
+    "titulo": "El cerdo que nadó desde un barco hundido frente a Chile",
+    "hook_tipo": "historia",
+    "hook_texto": "EL CERDO NÁUFRAGO",
+    "guion": "Mil novecientos quince, frente a las costas de Chile. Un barco de guerra alemán se hunde. Y del agua sale nadando un cerdo. Era el crucero Dresden, cerca de la isla Robinson Crusoe, en pleno Pacífico. Los barcos británicos lo habían alcanzado, y su propia tripulación lo hundió para que no lo capturaran. Los marineros escaparon, pero un cerdo que llevaban a bordo quedó atrás. El cerdo saltó al agua y nadó hacia los barcos enemigos. Pero eso no fue lo más increíble. Un marinero británico se lanzó al mar para rescatarlo. Lo subieron a bordo y lo convirtieron en la mascota del barco. Le pusieron Tirpitz, como el almirante alemán, y en broma le dieron una medalla por quedarse en su puesto. Años después lo subastaron para recaudar dinero para la Cruz Roja. Y su cabeza disecada todavía se exhibe en un museo de Londres. ¿Qué te sorprendió más? Uno: que nadara hacia el enemigo. Dos: que un marinero saltara por él. Tres: que terminara en un museo. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Mil novecientos quince, frente a las costas de Chile.",
+        "imagen": "wiki:SMS Dresden 1915",
+        "keyword_pexels": "old warship"
+      },
+      {
+        "texto": "Un barco de guerra alemán se hunde.",
+        "keyword_pexels": "ship sinking"
+      },
+      {
+        "texto": "Y del agua sale nadando un cerdo.",
+        "keyword_pexels": "pig swimming"
+      },
+      {
+        "texto": "Era el crucero Dresden, cerca de la isla Robinson Crusoe, en pleno Pacífico.",
+        "imagen": "wiki:Robinson Crusoe Island",
+        "keyword_pexels": "island ocean"
+      },
+      {
+        "texto": "Los barcos británicos lo habían alcanzado, y su propia tripulación lo hundió para que no lo capturaran.",
+        "keyword_pexels": "warship sea"
+      },
+      {
+        "texto": "Los marineros escaparon, pero un cerdo que llevaban a bordo quedó atrás.",
+        "keyword_pexels": "pig"
+      },
+      {
+        "texto": "El cerdo saltó al agua y nadó hacia los barcos enemigos.",
+        "keyword_pexels": "ocean waves"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "pig face"
+      },
+      {
+        "texto": "Un marinero británico se lanzó al mar para rescatarlo.",
+        "keyword_pexels": "sailor sea"
+      },
+      {
+        "texto": "Lo subieron a bordo y lo convirtieron en la mascota del barco.",
+        "keyword_pexels": "pig on boat"
+      },
+      {
+        "texto": "Le pusieron Tirpitz, como el almirante alemán, y en broma le dieron una medalla por quedarse en su puesto.",
+        "imagen": "wiki:Tirpitz pig",
+        "keyword_pexels": "pig"
+      },
+      {
+        "texto": "Años después lo subastaron para recaudar dinero para la Cruz Roja.",
+        "keyword_pexels": "auction"
+      },
+      {
+        "texto": "Y su cabeza disecada todavía se exhibe en un museo de Londres.",
+        "imagen": "wiki:Imperial War Museum",
+        "keyword_pexels": "museum london"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: que nadara hacia el enemigo. Dos: que un marinero saltara por él. Tres: que terminara en un museo. Te leo en los comentarios.",
+        "keyword_pexels": "pig sea"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "535",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "historias",
     "titulo": "La hipopótama bebé que paralizó internet",
     "hook_tipo": "historia",
@@ -18764,6 +18838,74 @@
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
     "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
     "id": "485",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "La elefanta que se reconoció en un espejo y llegó a juicio",
+    "hook_tipo": "historia",
+    "hook_texto": "LA ELEFANTA EN JUICIO",
+    "guion": "Una elefanta se mira al espejo. Y se toca una marca en la cabeza. Años después, un tribunal discute si es una persona. Se llama Happy. La capturaron de cría en Asia en los años setenta, y terminó en el zoológico del Bronx, en Nueva York. En dos mil cinco, unos científicos le pintaron una equis en la frente y le pusieron un espejo gigante. Happy se miró, y empezó a tocarse la marca con la trompa, una y otra vez. Fue la primera elefanta en pasar esa prueba, que solo superan animales que se reconocen a sí mismos. Pero eso no fue lo más increíble. Un grupo de abogados pidió a la justicia que la reconociera como persona, para sacarla del zoológico. El caso llegó hasta el tribunal más alto del estado de Nueva York. En dos mil veintidós, los jueces votaron: cinco contra dos. Happy no es una persona ante la ley. El debate sobre los derechos de los animales sigue abierto. ¿Tú qué opinas? Uno: debería tener derechos de persona. Dos: no, pero sí más protección. Tres: el zoológico está bien. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Una elefanta se mira al espejo.",
+        "imagen": "wiki:Happy elephant Bronx Zoo",
+        "keyword_pexels": "asian elephant"
+      },
+      {
+        "texto": "Y se toca una marca en la cabeza.",
+        "keyword_pexels": "elephant head"
+      },
+      {
+        "texto": "Años después, un tribunal discute si es una persona.",
+        "keyword_pexels": "courthouse"
+      },
+      {
+        "texto": "Se llama Happy. La capturaron de cría en Asia en los años setenta, y terminó en el zoológico del Bronx, en Nueva York.",
+        "imagen": "wiki:Bronx Zoo",
+        "keyword_pexels": "zoo"
+      },
+      {
+        "texto": "En dos mil cinco, unos científicos le pintaron una equis en la frente y le pusieron un espejo gigante.",
+        "keyword_pexels": "big mirror"
+      },
+      {
+        "texto": "Happy se miró, y empezó a tocarse la marca con la trompa, una y otra vez.",
+        "keyword_pexels": "elephant trunk"
+      },
+      {
+        "texto": "Fue la primera elefanta en pasar esa prueba, que solo superan animales que se reconocen a sí mismos.",
+        "keyword_pexels": "elephant eye"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "elephant face"
+      },
+      {
+        "texto": "Un grupo de abogados pidió a la justicia que la reconociera como persona, para sacarla del zoológico.",
+        "keyword_pexels": "lawyers"
+      },
+      {
+        "texto": "El caso llegó hasta el tribunal más alto del estado de Nueva York.",
+        "keyword_pexels": "court"
+      },
+      {
+        "texto": "En dos mil veintidós, los jueces votaron: cinco contra dos. Happy no es una persona ante la ley.",
+        "keyword_pexels": "judge gavel"
+      },
+      {
+        "texto": "El debate sobre los derechos de los animales sigue abierto.",
+        "keyword_pexels": "elephant alone"
+      },
+      {
+        "texto": "¿Tú qué opinas? Uno: debería tener derechos de persona. Dos: no, pero sí más protección. Tres: el zoológico está bien. Te leo en los comentarios.",
+        "keyword_pexels": "elephant portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "536",
     "estado": "pendiente",
     "tema": "historias"
   },
@@ -18853,6 +18995,78 @@
     "tema": "historias"
   },
   {
+    "formato": "historia65",
+    "titulo": "El perro callejero que rescató a más de cien personas en Londres",
+    "hook_tipo": "historia",
+    "hook_texto": "RESCATÓ A CIEN",
+    "guion": "Londres, mil novecientos cuarenta. La ciudad está siendo bombardeada. Y un perro callejero se vuelve el mejor rescatista. Un vigilante de los bombardeos encontró a un perro sin dueño entre los escombros, hambriento y solo. Le dio de comer, y el perro se quedó con él. Lo llamaron Rip. Nadie lo entrenó. Pero cada vez que caían las bombas, Rip salía con los rescatistas y empezaba a olfatear entre las ruinas. Pero eso no fue lo más increíble. Cuando se detenía y escarbaba, debajo había alguien. Durante los bombardeos encontró a más de cien personas atrapadas bajo los edificios. Fue, en la práctica, uno de los primeros perros de búsqueda y rescate de la historia. Su éxito inspiró a entrenar más perros para hacer lo mismo. En mil novecientos cuarenta y cinco recibió la medalla Dickin, con una inscripción: por localizar a víctimas atrapadas. ¿Qué te sorprendió más? Uno: que fuera un perro callejero. Dos: que nadie lo entrenara. Tres: que salvara a más de cien. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Londres, mil novecientos cuarenta.",
+        "imagen": "wiki:London Blitz",
+        "keyword_pexels": "london ruins"
+      },
+      {
+        "texto": "La ciudad está siendo bombardeada.",
+        "keyword_pexels": "bombing night"
+      },
+      {
+        "texto": "Y un perro callejero se vuelve el mejor rescatista.",
+        "keyword_pexels": "stray dog"
+      },
+      {
+        "texto": "Un vigilante de los bombardeos encontró a un perro sin dueño entre los escombros, hambriento y solo.",
+        "keyword_pexels": "dog rubble"
+      },
+      {
+        "texto": "Le dio de comer, y el perro se quedó con él. Lo llamaron Rip.",
+        "keyword_pexels": "man feeding dog"
+      },
+      {
+        "texto": "Nadie lo entrenó.",
+        "keyword_pexels": "terrier"
+      },
+      {
+        "texto": "Pero cada vez que caían las bombas, Rip salía con los rescatistas y empezaba a olfatear entre las ruinas.",
+        "keyword_pexels": "rescue workers"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "dog nose"
+      },
+      {
+        "texto": "Cuando se detenía y escarbaba, debajo había alguien.",
+        "keyword_pexels": "dog digging"
+      },
+      {
+        "texto": "Durante los bombardeos encontró a más de cien personas atrapadas bajo los edificios.",
+        "keyword_pexels": "collapsed building"
+      },
+      {
+        "texto": "Fue, en la práctica, uno de los primeros perros de búsqueda y rescate de la historia.",
+        "keyword_pexels": "search dog"
+      },
+      {
+        "texto": "Su éxito inspiró a entrenar más perros para hacer lo mismo.",
+        "keyword_pexels": "dog training"
+      },
+      {
+        "texto": "En mil novecientos cuarenta y cinco recibió la medalla Dickin, con una inscripción: por localizar a víctimas atrapadas.",
+        "imagen": "wiki:Dickin Medal",
+        "keyword_pexels": "medal"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: que fuera un perro callejero. Dos: que nadie lo entrenara. Tres: que salvara a más de cien. Te leo en los comentarios.",
+        "keyword_pexels": "dog portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "537",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "narradas",
     "titulo": "El insecto que se disfraza de flor para cazar",
     "hook_tipo": "contradiccion",
@@ -18894,6 +19108,77 @@
     "id": "488",
     "estado": "pendiente",
     "tema": "narradas"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "Los dos cerdos que escaparon del matadero y se volvieron famosos",
+    "hook_tipo": "historia",
+    "hook_texto": "LOS CERDOS FUGITIVOS",
+    "guion": "Inglaterra, enero de mil novecientos noventa y ocho. Dos cerdos llegan a un matadero. Y se escapan por un hueco de la cerca. Eran hermanos, de una raza llamada Tamworth, de pelo rojizo. Cruzaron nadando un río helado y desaparecieron en los jardines y bosques del pueblo de Malmesbury. Durante una semana nadie pudo atraparlos. Pero eso no fue lo más increíble. La noticia dio la vuelta al mundo. Llegaron periodistas de varios países, y la gente empezó a apoyar a los cerdos. Les pusieron nombres de forajidos del viejo oeste: Butch y Sundance. Cuando por fin los atraparon, ya nadie quería que volvieran al matadero. Un periódico los compró, y los llevaron a un santuario de animales. Vivieron ahí tranquilos más de diez años, hasta morir de viejos. Su historia hasta se convirtió en una película para televisión. ¿Qué te gustó más? Uno: la fuga por la cerca. Dos: que el mundo entero los apoyara. Tres: que murieran de viejos. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Inglaterra, enero de mil novecientos noventa y ocho.",
+        "imagen": "wiki:Tamworth Two",
+        "keyword_pexels": "tamworth pig"
+      },
+      {
+        "texto": "Dos cerdos llegan a un matadero.",
+        "keyword_pexels": "pigs"
+      },
+      {
+        "texto": "Y se escapan por un hueco de la cerca.",
+        "keyword_pexels": "fence"
+      },
+      {
+        "texto": "Eran hermanos, de una raza llamada Tamworth, de pelo rojizo.",
+        "keyword_pexels": "ginger pig"
+      },
+      {
+        "texto": "Cruzaron nadando un río helado y desaparecieron en los jardines y bosques del pueblo de Malmesbury.",
+        "keyword_pexels": "river england"
+      },
+      {
+        "texto": "Durante una semana nadie pudo atraparlos.",
+        "keyword_pexels": "forest"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "pig face"
+      },
+      {
+        "texto": "La noticia dio la vuelta al mundo. Llegaron periodistas de varios países, y la gente empezó a apoyar a los cerdos.",
+        "keyword_pexels": "news reporters"
+      },
+      {
+        "texto": "Les pusieron nombres de forajidos del viejo oeste: Butch y Sundance.",
+        "keyword_pexels": "western"
+      },
+      {
+        "texto": "Cuando por fin los atraparon, ya nadie quería que volvieran al matadero.",
+        "keyword_pexels": "pigs grass"
+      },
+      {
+        "texto": "Un periódico los compró, y los llevaron a un santuario de animales.",
+        "keyword_pexels": "animal sanctuary"
+      },
+      {
+        "texto": "Vivieron ahí tranquilos más de diez años, hasta morir de viejos.",
+        "keyword_pexels": "pig sleeping"
+      },
+      {
+        "texto": "Su historia hasta se convirtió en una película para televisión.",
+        "keyword_pexels": "tv"
+      },
+      {
+        "texto": "¿Qué te gustó más? Uno: la fuga por la cerca. Dos: que el mundo entero los apoyara. Tres: que murieran de viejos. Te leo en los comentarios.",
+        "keyword_pexels": "happy pigs"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "538",
+    "estado": "pendiente",
+    "tema": "historias"
   },
   {
     "formato": "listas",
@@ -18981,6 +19266,77 @@
     "tema": "historias"
   },
   {
+    "formato": "historia65",
+    "titulo": "La ballena que canta en una frecuencia que nadie más usa",
+    "hook_tipo": "historia",
+    "hook_texto": "LA BALLENA SOLITARIA",
+    "guion": "Mil novecientos ochenta y nueve. Los micrófonos submarinos de la marina de Estados Unidos captan un canto. Y no se parece al de ninguna ballena conocida. Sonaba como una ballena, pero a cincuenta y dos hercios, un tono mucho más agudo que el de las demás. Un científico, William Watkins, la siguió durante años por todo el Pacífico. Cada temporada volvía a aparecer, recorriendo miles de kilómetros, siempre sola. Pero eso no fue lo más increíble. Nunca nadie la ha visto. No se sabe de qué especie es. Podría ser una mezcla de dos especies, o tener algo distinto en su cuerpo. Como ninguna otra ballena canta así, la llamaron la ballena más solitaria del mundo. Algunos científicos creen que las demás sí la escuchan, aunque su voz sea distinta. En dos mil veintiuno, una expedición salió a buscarla para un documental. No lograron verla. Sigue ahí, en algún lugar del océano, cantando. ¿Tú qué crees? Uno: está sola de verdad. Dos: las demás la entienden. Tres: hay otras como ella. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Mil novecientos ochenta y nueve.",
+        "imagen": "wiki:52-hertz whale",
+        "keyword_pexels": "whale"
+      },
+      {
+        "texto": "Los micrófonos submarinos de la marina de Estados Unidos captan un canto.",
+        "keyword_pexels": "submarine"
+      },
+      {
+        "texto": "Y no se parece al de ninguna ballena conocida.",
+        "keyword_pexels": "whale underwater"
+      },
+      {
+        "texto": "Sonaba como una ballena, pero a cincuenta y dos hercios, un tono mucho más agudo que el de las demás.",
+        "keyword_pexels": "sound waves"
+      },
+      {
+        "texto": "Un científico, William Watkins, la siguió durante años por todo el Pacífico.",
+        "keyword_pexels": "scientist ocean"
+      },
+      {
+        "texto": "Cada temporada volvía a aparecer, recorriendo miles de kilómetros, siempre sola.",
+        "keyword_pexels": "ocean"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "whale tail"
+      },
+      {
+        "texto": "Nunca nadie la ha visto.",
+        "keyword_pexels": "deep ocean"
+      },
+      {
+        "texto": "No se sabe de qué especie es. Podría ser una mezcla de dos especies, o tener algo distinto en su cuerpo.",
+        "keyword_pexels": "blue whale"
+      },
+      {
+        "texto": "Como ninguna otra ballena canta así, la llamaron la ballena más solitaria del mundo.",
+        "keyword_pexels": "whale alone"
+      },
+      {
+        "texto": "Algunos científicos creen que las demás sí la escuchan, aunque su voz sea distinta.",
+        "keyword_pexels": "whales"
+      },
+      {
+        "texto": "En dos mil veintiuno, una expedición salió a buscarla para un documental. No lograron verla.",
+        "keyword_pexels": "boat ocean"
+      },
+      {
+        "texto": "Sigue ahí, en algún lugar del océano, cantando.",
+        "keyword_pexels": "ocean sunset"
+      },
+      {
+        "texto": "¿Tú qué crees? Uno: está sola de verdad. Dos: las demás la entienden. Tres: hay otras como ella. Te leo en los comentarios.",
+        "keyword_pexels": "whale"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "539",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "narradas",
     "titulo": "El pez que tiene la sangre transparente",
     "hook_tipo": "contradiccion",
@@ -19022,6 +19378,78 @@
     "id": "491",
     "estado": "pendiente",
     "tema": "narradas"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "El chimpancé que criaron como un niño humano",
+    "hook_tipo": "historia",
+    "hook_texto": "CRIADO COMO HUMANO",
+    "guion": "Nueva York, mil novecientos setenta y tres. Un bebé chimpancé llega a vivir con una familia. Para un experimento que buscaba que hablara. Se llamaba Nim, y lo separaron de su madre a los pocos días de nacido. Lo vistieron como un niño, le dieron biberón y le enseñaron lenguaje de señas. Un científico de la Universidad de Columbia quería demostrar si un chimpancé podía formar frases. Nim aprendió más de cien señas: comer, jugar, abrazo. Pero eso no fue lo más increíble. Al final, el científico concluyó que Nim repetía señas, pero no armaba frases de verdad. El experimento terminó, y Nim pasó de una casa a un laboratorio médico. La noticia causó indignación, y lograron rescatarlo y llevarlo a un rancho para animales en Texas. Vivió ahí hasta los veintiséis años, y según sus cuidadores, seguía usando algunas señas. Su historia se volvió un documental y una advertencia. ¿Qué opinas del experimento? Uno: valió la pena. Dos: fue cruel. Tres: las dos cosas. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Nueva York, mil novecientos setenta y tres.",
+        "imagen": "wiki:Nim Chimpsky",
+        "keyword_pexels": "chimpanzee baby"
+      },
+      {
+        "texto": "Un bebé chimpancé llega a vivir con una familia.",
+        "keyword_pexels": "family home"
+      },
+      {
+        "texto": "Para un experimento que buscaba que hablara.",
+        "keyword_pexels": "sign language"
+      },
+      {
+        "texto": "Se llamaba Nim, y lo separaron de su madre a los pocos días de nacido.",
+        "keyword_pexels": "baby chimpanzee"
+      },
+      {
+        "texto": "Lo vistieron como un niño, le dieron biberón y le enseñaron lenguaje de señas.",
+        "keyword_pexels": "baby bottle"
+      },
+      {
+        "texto": "Un científico de la Universidad de Columbia quería demostrar si un chimpancé podía formar frases.",
+        "imagen": "wiki:Columbia University",
+        "keyword_pexels": "university"
+      },
+      {
+        "texto": "Nim aprendió más de cien señas: comer, jugar, abrazo.",
+        "keyword_pexels": "hands sign"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "chimpanzee face"
+      },
+      {
+        "texto": "Al final, el científico concluyó que Nim repetía señas, pero no armaba frases de verdad.",
+        "keyword_pexels": "scientist"
+      },
+      {
+        "texto": "El experimento terminó, y Nim pasó de una casa a un laboratorio médico.",
+        "keyword_pexels": "laboratory"
+      },
+      {
+        "texto": "La noticia causó indignación, y lograron rescatarlo y llevarlo a un rancho para animales en Texas.",
+        "keyword_pexels": "ranch"
+      },
+      {
+        "texto": "Vivió ahí hasta los veintiséis años, y según sus cuidadores, seguía usando algunas señas.",
+        "keyword_pexels": "chimpanzee sitting"
+      },
+      {
+        "texto": "Su historia se volvió un documental y una advertencia.",
+        "keyword_pexels": "documentary"
+      },
+      {
+        "texto": "¿Qué opinas del experimento? Uno: valió la pena. Dos: fue cruel. Tres: las dos cosas. Te leo en los comentarios.",
+        "keyword_pexels": "chimpanzee portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "540",
+    "estado": "pendiente",
+    "tema": "historias"
   },
   {
     "formato": "historias",
@@ -19109,6 +19537,78 @@
     "tema": "listas"
   },
   {
+    "formato": "historia65",
+    "titulo": "El halcón que vivía en el edificio más caro de Nueva York",
+    "hook_tipo": "historia",
+    "hook_texto": "EL HALCÓN DE LA 5TA",
+    "guion": "Nueva York, Quinta Avenida. Un halcón construye su nido en un edificio de lujo. Y los vecinos millonarios lo echan. Era un halcón de cola roja al que los observadores de aves llamaron Pale Male. A principios de los años noventa hizo su nido en la fachada de un edificio frente a Central Park. Ahí crió polluelos año tras año, y cientos de personas iban al parque a verlo con binoculares. Pero en dos mil cuatro, los dueños del edificio retiraron el nido y las púas que lo sostenían. Pero eso no fue lo más increíble. La gente salió a protestar a la calle, con carteles, frente al edificio. La noticia salió en todo el país, y el edificio tuvo que ceder. Instalaron una base especial, y el halcón volvió a anidar ahí. A lo largo de su vida crió decenas de polluelos en plena ciudad. Y se convirtió en el halcón más famoso de Nueva York. ¿Quién crees que tenía razón? Uno: los vecinos del edificio. Dos: la gente que protestó. Tres: el halcón, que no se rindió. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Nueva York, Quinta Avenida.",
+        "imagen": "wiki:Pale Male hawk",
+        "keyword_pexels": "red tailed hawk"
+      },
+      {
+        "texto": "Un halcón construye su nido en un edificio de lujo.",
+        "keyword_pexels": "new york building"
+      },
+      {
+        "texto": "Y los vecinos millonarios lo echan.",
+        "keyword_pexels": "luxury apartment"
+      },
+      {
+        "texto": "Era un halcón de cola roja al que los observadores de aves llamaron Pale Male.",
+        "keyword_pexels": "red tailed hawk"
+      },
+      {
+        "texto": "A principios de los años noventa hizo su nido en la fachada de un edificio frente a Central Park.",
+        "imagen": "wiki:Central Park Fifth Avenue",
+        "keyword_pexels": "central park"
+      },
+      {
+        "texto": "Ahí crió polluelos año tras año, y cientos de personas iban al parque a verlo con binoculares.",
+        "keyword_pexels": "binoculars birdwatching"
+      },
+      {
+        "texto": "Pero en dos mil cuatro, los dueños del edificio retiraron el nido y las púas que lo sostenían.",
+        "keyword_pexels": "hawk nest"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "hawk flying"
+      },
+      {
+        "texto": "La gente salió a protestar a la calle, con carteles, frente al edificio.",
+        "keyword_pexels": "protest street"
+      },
+      {
+        "texto": "La noticia salió en todo el país, y el edificio tuvo que ceder.",
+        "keyword_pexels": "newspaper"
+      },
+      {
+        "texto": "Instalaron una base especial, y el halcón volvió a anidar ahí.",
+        "keyword_pexels": "hawk building"
+      },
+      {
+        "texto": "A lo largo de su vida crió decenas de polluelos en plena ciudad.",
+        "keyword_pexels": "hawk chicks"
+      },
+      {
+        "texto": "Y se convirtió en el halcón más famoso de Nueva York.",
+        "keyword_pexels": "manhattan skyline"
+      },
+      {
+        "texto": "¿Quién crees que tenía razón? Uno: los vecinos del edificio. Dos: la gente que protestó. Tres: el halcón, que no se rindió. Te leo en los comentarios.",
+        "keyword_pexels": "hawk portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "541",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "narradas",
     "titulo": "El animal que pone huevos, tiene veneno y brilla",
     "hook_tipo": "contradiccion",
@@ -19151,6 +19651,77 @@
     "id": "494",
     "estado": "pendiente",
     "tema": "narradas"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "El mapache que escaló un rascacielos y paralizó internet",
+    "hook_tipo": "historia",
+    "hook_texto": "EL MAPACHE ESCALADOR",
+    "guion": "Minnesota, Estados Unidos, junio de dos mil dieciocho. Un mapache empieza a subir por la pared de un edificio. Y no se detiene. El edificio tenía veinticinco pisos, en el centro de la ciudad de Saint Paul. Los empleados lo vieron pasar por las ventanas, pegado a la fachada de piedra. Intentaron rescatarlo, pero el mapache seguía subiendo. Pero eso no fue lo más increíble. Unos periodistas de una radio local empezaron a publicar fotos, y en pocas horas medio mundo estaba mirando. Hubo transmisiones en vivo, y millones de personas siguieron cada paso del mapache. Tardó casi veinte horas, descansando en los bordes de las ventanas. De madrugada llegó a la azotea, donde lo esperaba una trampa con comida para gatos. Lo atraparon sano, y lo liberaron lejos de la ciudad. Hasta hoy, en esa ciudad lo recuerdan como el mapache más famoso del mundo. ¿Qué te sorprendió más? Uno: que subiera veinticinco pisos. Dos: que millones lo vieran en vivo. Tres: la comida para gatos. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Minnesota, Estados Unidos, junio de dos mil dieciocho.",
+        "imagen": "wiki:MPR raccoon",
+        "keyword_pexels": "raccoon"
+      },
+      {
+        "texto": "Un mapache empieza a subir por la pared de un edificio.",
+        "keyword_pexels": "raccoon climbing"
+      },
+      {
+        "texto": "Y no se detiene.",
+        "keyword_pexels": "skyscraper"
+      },
+      {
+        "texto": "El edificio tenía veinticinco pisos, en el centro de la ciudad de Saint Paul.",
+        "keyword_pexels": "office building"
+      },
+      {
+        "texto": "Los empleados lo vieron pasar por las ventanas, pegado a la fachada de piedra.",
+        "keyword_pexels": "office window"
+      },
+      {
+        "texto": "Intentaron rescatarlo, pero el mapache seguía subiendo.",
+        "keyword_pexels": "raccoon"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "raccoon face"
+      },
+      {
+        "texto": "Unos periodistas de una radio local empezaron a publicar fotos, y en pocas horas medio mundo estaba mirando.",
+        "keyword_pexels": "smartphone"
+      },
+      {
+        "texto": "Hubo transmisiones en vivo, y millones de personas siguieron cada paso del mapache.",
+        "keyword_pexels": "live stream"
+      },
+      {
+        "texto": "Tardó casi veinte horas, descansando en los bordes de las ventanas.",
+        "keyword_pexels": "raccoon resting"
+      },
+      {
+        "texto": "De madrugada llegó a la azotea, donde lo esperaba una trampa con comida para gatos.",
+        "keyword_pexels": "rooftop night"
+      },
+      {
+        "texto": "Lo atraparon sano, y lo liberaron lejos de la ciudad.",
+        "keyword_pexels": "forest"
+      },
+      {
+        "texto": "Hasta hoy, en esa ciudad lo recuerdan como el mapache más famoso del mundo.",
+        "keyword_pexels": "city skyline"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: que subiera veinticinco pisos. Dos: que millones lo vieran en vivo. Tres: la comida para gatos. Te leo en los comentarios.",
+        "keyword_pexels": "raccoon portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "542",
+    "estado": "pendiente",
+    "tema": "historias"
   },
   {
     "formato": "historias",
@@ -19238,6 +19809,77 @@
     "tema": "listas"
   },
   {
+    "formato": "historia65",
+    "titulo": "La guerra que Australia le declaró a los emús y perdió",
+    "hook_tipo": "historia",
+    "hook_texto": "GUERRA CONTRA AVES",
+    "guion": "Australia, mil novecientos treinta y dos. El ejército sale a combatir con ametralladoras. Y el enemigo son aves. Unos veinte mil emús habían invadido los campos de trigo del oeste del país, y los granjeros pidieron ayuda. El gobierno mandó a un mayor del ejército, dos soldados, dos ametralladoras y diez mil balas. Parecía fácil. Pero eso no fue lo más increíble. Los emús se dividían en grupos pequeños y corrían en todas direcciones a más de cuarenta kilómetros por hora. Cuando intentaron disparar desde un camión, el terreno era tan malo que no podían apuntar. Tras días de esfuerzo, retiraron a los soldados. Volvieron a intentarlo semanas después, y gastaron casi diez mil balas sin resolver el problema. Los periódicos se burlaron: Australia había perdido una guerra contra unas aves. Al final, los granjeros terminaron usando cercas. ¿Qué te dio más risa? Uno: que mandaran ametralladoras. Dos: que los emús esquivaran todo. Tres: que la solución fuera una cerca. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Australia, mil novecientos treinta y dos.",
+        "imagen": "wiki:Emu War",
+        "keyword_pexels": "emu"
+      },
+      {
+        "texto": "El ejército sale a combatir con ametralladoras.",
+        "keyword_pexels": "old soldiers"
+      },
+      {
+        "texto": "Y el enemigo son aves.",
+        "keyword_pexels": "emus running"
+      },
+      {
+        "texto": "Unos veinte mil emús habían invadido los campos de trigo del oeste del país, y los granjeros pidieron ayuda.",
+        "keyword_pexels": "wheat field"
+      },
+      {
+        "texto": "El gobierno mandó a un mayor del ejército, dos soldados, dos ametralladoras y diez mil balas.",
+        "keyword_pexels": "machine gun"
+      },
+      {
+        "texto": "Parecía fácil.",
+        "keyword_pexels": "emu"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "emu face"
+      },
+      {
+        "texto": "Los emús se dividían en grupos pequeños y corrían en todas direcciones a más de cuarenta kilómetros por hora.",
+        "keyword_pexels": "emu running fast"
+      },
+      {
+        "texto": "Cuando intentaron disparar desde un camión, el terreno era tan malo que no podían apuntar.",
+        "keyword_pexels": "old truck"
+      },
+      {
+        "texto": "Tras días de esfuerzo, retiraron a los soldados.",
+        "keyword_pexels": "outback"
+      },
+      {
+        "texto": "Volvieron a intentarlo semanas después, y gastaron casi diez mil balas sin resolver el problema.",
+        "keyword_pexels": "bullets"
+      },
+      {
+        "texto": "Los periódicos se burlaron: Australia había perdido una guerra contra unas aves.",
+        "keyword_pexels": "old newspaper"
+      },
+      {
+        "texto": "Al final, los granjeros terminaron usando cercas.",
+        "keyword_pexels": "fence outback"
+      },
+      {
+        "texto": "¿Qué te dio más risa? Uno: que mandaran ametralladoras. Dos: que los emús esquivaran todo. Tres: que la solución fuera una cerca. Te leo en los comentarios.",
+        "keyword_pexels": "emu portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "543",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "historias",
     "titulo": "La ballena que se perdió en un río de California",
     "hook_tipo": "historia",
@@ -19276,6 +19918,79 @@
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
     "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
     "id": "497",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "El caballo que fue el único sobreviviente de una batalla",
+    "hook_tipo": "historia",
+    "hook_texto": "EL ÚNICO SOBREVIVIENTE",
+    "guion": "Junio de mil ochocientos setenta y seis. Una batalla en Montana. Y dos días después encuentran a un caballo vivo entre los caídos. Fue la batalla de Little Bighorn, donde las naciones lakota y cheyene derrotaron a las tropas del general Custer. Ninguno de los soldados de Custer en ese lugar sobrevivió. Pero entre los caídos estaba Comanche, el caballo de un capitán, con varias heridas de bala. Pero eso no fue lo más increíble. Lo llevaron herido en un barco por el río, y tardó casi un año en recuperarse. El ejército lo declaró el único sobreviviente de las tropas de Custer, y dio una orden especial: nadie podía volver a montarlo, ni ponerlo a trabajar nunca más. Desfilaba en las ceremonias, ensillado y sin jinete. Murió a los veintinueve años, y hoy se conserva en un museo de la Universidad de Kansas. Su historia sigue siendo una de las más conocidas del viejo oeste. ¿Qué te sorprendió más? Uno: que sobreviviera a esa batalla. Dos: que nadie pudiera volver a montarlo. Tres: que siga en un museo. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Junio de mil ochocientos setenta y seis.",
+        "imagen": "wiki:Comanche horse",
+        "keyword_pexels": "horse"
+      },
+      {
+        "texto": "Una batalla en Montana.",
+        "keyword_pexels": "prairie"
+      },
+      {
+        "texto": "Y dos días después encuentran a un caballo vivo entre los caídos.",
+        "keyword_pexels": "horse field"
+      },
+      {
+        "texto": "Fue la batalla de Little Bighorn, donde las naciones lakota y cheyene derrotaron a las tropas del general Custer.",
+        "imagen": "wiki:Little Bighorn battlefield",
+        "keyword_pexels": "grassland hills"
+      },
+      {
+        "texto": "Ninguno de los soldados de Custer en ese lugar sobrevivió.",
+        "keyword_pexels": "monument"
+      },
+      {
+        "texto": "Pero entre los caídos estaba Comanche, el caballo de un capitán, con varias heridas de bala.",
+        "keyword_pexels": "horse lying"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "horse eye"
+      },
+      {
+        "texto": "Lo llevaron herido en un barco por el río, y tardó casi un año en recuperarse.",
+        "keyword_pexels": "river boat"
+      },
+      {
+        "texto": "El ejército lo declaró el único sobreviviente de las tropas de Custer, y dio una orden especial:",
+        "keyword_pexels": "old soldier"
+      },
+      {
+        "texto": "nadie podía volver a montarlo, ni ponerlo a trabajar nunca más.",
+        "keyword_pexels": "horse running"
+      },
+      {
+        "texto": "Desfilaba en las ceremonias, ensillado y sin jinete.",
+        "keyword_pexels": "parade horse"
+      },
+      {
+        "texto": "Murió a los veintinueve años, y hoy se conserva en un museo de la Universidad de Kansas.",
+        "imagen": "wiki:Comanche horse museum",
+        "keyword_pexels": "museum"
+      },
+      {
+        "texto": "Su historia sigue siendo una de las más conocidas del viejo oeste.",
+        "keyword_pexels": "horse sunset"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: que sobreviviera a esa batalla. Dos: que nadie pudiera volver a montarlo. Tres: que siga en un museo. Te leo en los comentarios.",
+        "keyword_pexels": "horse"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "544",
     "estado": "pendiente",
     "tema": "historias"
   },
@@ -19365,6 +20080,77 @@
     "tema": "listas"
   },
   {
+    "formato": "historia65",
+    "titulo": "El oso que entraba a las casas y resultó ser tres osos",
+    "hook_tipo": "historia",
+    "hook_texto": "EL OSO DE LAS CASAS",
+    "guion": "Lago Tahoe, Estados Unidos, dos mil veintidós. Un oso enorme entra a decenas de casas. Y toda la región lo busca. Lo llamaron Hank, el tanque. Pesaba más de doscientos kilos, y abría puertas, rompía garajes y vaciaba refrigeradores. Las autoridades dijeron que había entrado a decenas de casas. Hasta pensaron en sacrificarlo, y miles de personas protestaron. Pero eso no fue lo más increíble. Analizaron el ADN que dejaba en las casas, y no era de un solo oso. Eran por lo menos tres osos distintos. Hank, el famoso tanque, no era el único culpable. Y el oso más buscado resultó ser una osa, que tenía crías. La capturaron, y la llevaron con sus crías a un santuario, lejos de las casas. El problema real era otro: la basura y la comida que los osos encontraban fácil. ¿Qué te sorprendió más? Uno: que fueran tres osos. Dos: que el tanque fuera hembra. Tres: que el problema fuera la basura. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Lago Tahoe, Estados Unidos, dos mil veintidós.",
+        "imagen": "wiki:Hank the Tank",
+        "keyword_pexels": "black bear"
+      },
+      {
+        "texto": "Un oso enorme entra a decenas de casas.",
+        "keyword_pexels": "house door"
+      },
+      {
+        "texto": "Y toda la región lo busca.",
+        "keyword_pexels": "black bear"
+      },
+      {
+        "texto": "Lo llamaron Hank, el tanque. Pesaba más de doscientos kilos, y abría puertas, rompía garajes y vaciaba refrigeradores.",
+        "keyword_pexels": "kitchen"
+      },
+      {
+        "texto": "Las autoridades dijeron que había entrado a decenas de casas.",
+        "keyword_pexels": "broken door"
+      },
+      {
+        "texto": "Hasta pensaron en sacrificarlo, y miles de personas protestaron.",
+        "keyword_pexels": "protest"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "bear face"
+      },
+      {
+        "texto": "Analizaron el ADN que dejaba en las casas, y no era de un solo oso.",
+        "keyword_pexels": "dna"
+      },
+      {
+        "texto": "Eran por lo menos tres osos distintos.",
+        "keyword_pexels": "three bears"
+      },
+      {
+        "texto": "Hank, el famoso tanque, no era el único culpable.",
+        "keyword_pexels": "black bear forest"
+      },
+      {
+        "texto": "Y el oso más buscado resultó ser una osa, que tenía crías.",
+        "keyword_pexels": "bear cubs"
+      },
+      {
+        "texto": "La capturaron, y la llevaron con sus crías a un santuario, lejos de las casas.",
+        "keyword_pexels": "animal sanctuary"
+      },
+      {
+        "texto": "El problema real era otro: la basura y la comida que los osos encontraban fácil.",
+        "keyword_pexels": "trash"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: que fueran tres osos. Dos: que el tanque fuera hembra. Tres: que el problema fuera la basura. Te leo en los comentarios.",
+        "keyword_pexels": "bear portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "545",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "historias",
     "titulo": "Las perritas que volvieron vivas del espacio",
     "hook_tipo": "historia",
@@ -19404,6 +20190,78 @@
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
     "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
     "id": "500",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "El perro que hizo el primer viaje en auto de costa a costa",
+    "hook_tipo": "historia",
+    "hook_texto": "EL PERRO CON GAFAS",
+    "guion": "Mil novecientos tres. Un hombre apuesta que puede cruzar Estados Unidos en auto. Y su copiloto es un perro con gafas. Se llamaba Horatio Nelson Jackson, era médico, y apostó cincuenta dólares a que lo lograba. En esa época casi no había carreteras, ni gasolineras, ni mapas para autos. Salió de San Francisco con un mecánico, y en el camino compraron un perro bulldog. Lo llamaron Bud. Pero eso no fue lo más increíble. El polvo del camino le irritaba los ojos a Bud, así que le pusieron gafas de conductor. Y la gente salía de sus casas para ver pasar al auto con el perro de gafas. Se quedaron atascados en barro, rompieron piezas, y esperaron repuestos durante días. Sesenta y tres días después llegaron a Nueva York. Fue el primer cruce del país en auto. Bud se volvió una celebridad. Y sus gafas hoy están en un museo de Washington, junto al auto. ¿Qué te gustó más? Uno: la apuesta. Dos: el perro con gafas. Tres: que llegaran en sesenta y tres días. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Mil novecientos tres.",
+        "imagen": "wiki:Bud dog Horatio Nelson Jackson",
+        "keyword_pexels": "bulldog"
+      },
+      {
+        "texto": "Un hombre apuesta que puede cruzar Estados Unidos en auto.",
+        "keyword_pexels": "vintage car"
+      },
+      {
+        "texto": "Y su copiloto es un perro con gafas.",
+        "keyword_pexels": "dog goggles"
+      },
+      {
+        "texto": "Se llamaba Horatio Nelson Jackson, era médico, y apostó cincuenta dólares a que lo lograba.",
+        "keyword_pexels": "old photograph"
+      },
+      {
+        "texto": "En esa época casi no había carreteras, ni gasolineras, ni mapas para autos.",
+        "keyword_pexels": "dirt road"
+      },
+      {
+        "texto": "Salió de San Francisco con un mecánico, y en el camino compraron un perro bulldog. Lo llamaron Bud.",
+        "keyword_pexels": "bulldog"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "dog face"
+      },
+      {
+        "texto": "El polvo del camino le irritaba los ojos a Bud, así que le pusieron gafas de conductor.",
+        "keyword_pexels": "goggles"
+      },
+      {
+        "texto": "Y la gente salía de sus casas para ver pasar al auto con el perro de gafas.",
+        "keyword_pexels": "small town"
+      },
+      {
+        "texto": "Se quedaron atascados en barro, rompieron piezas, y esperaron repuestos durante días.",
+        "keyword_pexels": "mud road"
+      },
+      {
+        "texto": "Sesenta y tres días después llegaron a Nueva York. Fue el primer cruce del país en auto.",
+        "keyword_pexels": "new york vintage"
+      },
+      {
+        "texto": "Bud se volvió una celebridad.",
+        "keyword_pexels": "happy dog"
+      },
+      {
+        "texto": "Y sus gafas hoy están en un museo de Washington, junto al auto.",
+        "imagen": "wiki:Winton car Smithsonian",
+        "keyword_pexels": "museum"
+      },
+      {
+        "texto": "¿Qué te gustó más? Uno: la apuesta. Dos: el perro con gafas. Tres: que llegaran en sesenta y tres días. Te leo en los comentarios.",
+        "keyword_pexels": "dog car window"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "546",
     "estado": "pendiente",
     "tema": "historias"
   },
@@ -19493,6 +20351,78 @@
     "tema": "historias"
   },
   {
+    "formato": "historia65",
+    "titulo": "El caballo pequeño y flojo que venció al campeón",
+    "hook_tipo": "historia",
+    "hook_texto": "EL CABALLO RECHAZADO",
+    "guion": "Era pequeño, tenía las rodillas chuecas y dormía demasiado. Nadie daba nada por él. Y terminó derrotando al mejor caballo del país. Se llamaba Seabiscuit, y en sus primeras carreras perdía casi siempre. En mil novecientos treinta y seis lo compró un empresario, junto a un entrenador callado y un jinete que casi no veía de un ojo. Los tres eran, como el caballo, gente a la que nadie tomaba en serio. Y Seabiscuit empezó a ganar. Pero eso no fue lo más increíble. En mil novecientos treinta y ocho lo enfrentaron a War Admiral, el campeón de la Triple Corona, el favorito de todos. Millones de personas escucharon la carrera por radio. Seabiscuit ganó por cuatro cuerpos de ventaja. Después se lesionó y le dijeron que nunca volvería a correr. Volvió, y ganó la carrera que siempre se le había escapado. En plena crisis económica, se convirtió en el símbolo de que nadie está acabado. ¿Qué te gustó más? Uno: que lo despreciaran al principio. Dos: que venciera al campeón. Tres: que volviera de la lesión. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Era pequeño, tenía las rodillas chuecas y dormía demasiado.",
+        "imagen": "wiki:Seabiscuit",
+        "keyword_pexels": "racehorse"
+      },
+      {
+        "texto": "Nadie daba nada por él.",
+        "keyword_pexels": "horse stable"
+      },
+      {
+        "texto": "Y terminó derrotando al mejor caballo del país.",
+        "keyword_pexels": "horse race"
+      },
+      {
+        "texto": "Se llamaba Seabiscuit, y en sus primeras carreras perdía casi siempre.",
+        "keyword_pexels": "racehorse running"
+      },
+      {
+        "texto": "En mil novecientos treinta y seis lo compró un empresario, junto a un entrenador callado y un jinete que casi no veía de un ojo.",
+        "keyword_pexels": "jockey"
+      },
+      {
+        "texto": "Los tres eran, como el caballo, gente a la que nadie tomaba en serio.",
+        "keyword_pexels": "old photograph"
+      },
+      {
+        "texto": "Y Seabiscuit empezó a ganar.",
+        "keyword_pexels": "horse race track"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "horse face"
+      },
+      {
+        "texto": "En mil novecientos treinta y ocho lo enfrentaron a War Admiral, el campeón de la Triple Corona, el favorito de todos.",
+        "imagen": "wiki:War Admiral",
+        "keyword_pexels": "black horse"
+      },
+      {
+        "texto": "Millones de personas escucharon la carrera por radio.",
+        "keyword_pexels": "old radio"
+      },
+      {
+        "texto": "Seabiscuit ganó por cuatro cuerpos de ventaja.",
+        "keyword_pexels": "horse finish line"
+      },
+      {
+        "texto": "Después se lesionó y le dijeron que nunca volvería a correr. Volvió, y ganó la carrera que siempre se le había escapado.",
+        "keyword_pexels": "horse running"
+      },
+      {
+        "texto": "En plena crisis económica, se convirtió en el símbolo de que nadie está acabado.",
+        "keyword_pexels": "crowd cheering"
+      },
+      {
+        "texto": "¿Qué te gustó más? Uno: que lo despreciaran al principio. Dos: que venciera al campeón. Tres: que volviera de la lesión. Te leo en los comentarios.",
+        "keyword_pexels": "horse sunset"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "547",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "listas",
     "titulo": "¿Cuántas veces baten las alas por segundo?",
     "hook_tipo": "escala",
@@ -19533,6 +20463,77 @@
     "id": "503",
     "estado": "pendiente",
     "tema": "listas"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "El gato que vivió siete semanas escondido dentro de un avión",
+    "hook_tipo": "historia",
+    "hook_texto": "7 SEMANAS VOLANDO",
+    "guion": "Toronto, mil novecientos ochenta y cuatro. Un gato viaja en la bodega de un avión. Y se escapa de su jaula. Se llamaba Hamlet. Su jaula se abrió durante el vuelo, y el gato se escondió detrás de un panel del avión. Cuando aterrizaron, nadie pudo encontrarlo. Y el avión siguió volando, de ciudad en ciudad, con el gato adentro. Pero eso no fue lo más increíble. Hamlet pasó siete semanas escondido así. En ese tiempo, el avión viajó más de quinientos mil kilómetros, más de una vez y media la distancia hasta la Luna. Cuando por fin lo encontraron, estaba flaco y asustado, pero vivo. Nadie sabe bien cómo sobrevivió tanto tiempo. Su viaje entró al libro de los récords Guinness como el del gato que más ha viajado. Sin haberse bajado nunca del avión. ¿Qué te sorprendió más? Uno: las siete semanas escondido. Dos: los quinientos mil kilómetros. Tres: que sobreviviera. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Toronto, mil novecientos ochenta y cuatro.",
+        "imagen": "wiki:Hamlet cat airplane",
+        "keyword_pexels": "cat"
+      },
+      {
+        "texto": "Un gato viaja en la bodega de un avión.",
+        "keyword_pexels": "airplane"
+      },
+      {
+        "texto": "Y se escapa de su jaula.",
+        "keyword_pexels": "cat carrier"
+      },
+      {
+        "texto": "Se llamaba Hamlet. Su jaula se abrió durante el vuelo, y el gato se escondió detrás de un panel del avión.",
+        "keyword_pexels": "airplane cargo"
+      },
+      {
+        "texto": "Cuando aterrizaron, nadie pudo encontrarlo.",
+        "keyword_pexels": "airport"
+      },
+      {
+        "texto": "Y el avión siguió volando, de ciudad en ciudad, con el gato adentro.",
+        "keyword_pexels": "airplane flying"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "cat eyes"
+      },
+      {
+        "texto": "Hamlet pasó siete semanas escondido así.",
+        "keyword_pexels": "cat hiding"
+      },
+      {
+        "texto": "En ese tiempo, el avión viajó más de quinientos mil kilómetros, más de una vez y media la distancia hasta la Luna.",
+        "keyword_pexels": "moon"
+      },
+      {
+        "texto": "Cuando por fin lo encontraron, estaba flaco y asustado, pero vivo.",
+        "keyword_pexels": "thin cat"
+      },
+      {
+        "texto": "Nadie sabe bien cómo sobrevivió tanto tiempo.",
+        "keyword_pexels": "cat close up"
+      },
+      {
+        "texto": "Su viaje entró al libro de los récords Guinness como el del gato que más ha viajado.",
+        "keyword_pexels": "record book"
+      },
+      {
+        "texto": "Sin haberse bajado nunca del avión.",
+        "keyword_pexels": "airplane window"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: las siete semanas escondido. Dos: los quinientos mil kilómetros. Tres: que sobreviviera. Te leo en los comentarios.",
+        "keyword_pexels": "cat portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "548",
+    "estado": "pendiente",
+    "tema": "historias"
   },
   {
     "formato": "narradas",
@@ -19621,6 +20622,77 @@
     "tema": "historias"
   },
   {
+    "formato": "historia65",
+    "titulo": "El perro que ayudó a salvar a noventa y dos náufragos",
+    "hook_tipo": "historia",
+    "hook_texto": "92 NÁUFRAGOS",
+    "guion": "Terranova, Canadá, diciembre de mil novecientos diecinueve. Un barco choca contra las rocas en plena tormenta. Y a bordo hay noventa y dos personas. El barco se llamaba Ethie. Las olas lo arrastraron hasta la costa, pero el mar estaba demasiado bravo para nadar. La única forma de salvarse era llevar una cuerda hasta la orilla. A bordo había un perro terranova, la raza famosa por nadar en aguas heladas. Pero eso no fue lo más increíble. Según los relatos, el perro se lanzó al mar con la cuerda, o la tomó de los rescatistas para llevarla hasta el barco. Con esa cuerda armaron un sistema para pasar a la gente, una por una, sobre el agua. Hasta un bebé cruzó dentro de una bolsa de correo. Los noventa y dos sobrevivieron. Los historiadores aún discuten qué hizo exactamente el perro, al que se recuerda como Tang. Pero en Terranova, su historia se cuenta hasta hoy como la del perro que salvó a todos. ¿Qué te sorprendió más? Uno: que sobrevivieran todos. Dos: el bebé en la bolsa de correo. Tres: el perro nadando en la tormenta. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Terranova, Canadá, diciembre de mil novecientos diecinueve.",
+        "imagen": "wiki:SS Ethie",
+        "keyword_pexels": "old ship"
+      },
+      {
+        "texto": "Un barco choca contra las rocas en plena tormenta.",
+        "keyword_pexels": "storm sea"
+      },
+      {
+        "texto": "Y a bordo hay noventa y dos personas.",
+        "keyword_pexels": "ship passengers"
+      },
+      {
+        "texto": "El barco se llamaba Ethie. Las olas lo arrastraron hasta la costa, pero el mar estaba demasiado bravo para nadar.",
+        "keyword_pexels": "big waves rocks"
+      },
+      {
+        "texto": "La única forma de salvarse era llevar una cuerda hasta la orilla.",
+        "keyword_pexels": "rope"
+      },
+      {
+        "texto": "A bordo había un perro terranova, la raza famosa por nadar en aguas heladas.",
+        "keyword_pexels": "newfoundland dog water"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "dog eyes"
+      },
+      {
+        "texto": "Según los relatos, el perro se lanzó al mar con la cuerda, o la tomó de los rescatistas para llevarla hasta el barco.",
+        "keyword_pexels": "dog swimming"
+      },
+      {
+        "texto": "Con esa cuerda armaron un sistema para pasar a la gente, una por una, sobre el agua.",
+        "keyword_pexels": "rope rescue"
+      },
+      {
+        "texto": "Hasta un bebé cruzó dentro de una bolsa de correo.",
+        "keyword_pexels": "mail bag"
+      },
+      {
+        "texto": "Los noventa y dos sobrevivieron.",
+        "keyword_pexels": "people beach"
+      },
+      {
+        "texto": "Los historiadores aún discuten qué hizo exactamente el perro, al que se recuerda como Tang.",
+        "keyword_pexels": "old photograph"
+      },
+      {
+        "texto": "Pero en Terranova, su historia se cuenta hasta hoy como la del perro que salvó a todos.",
+        "keyword_pexels": "newfoundland coast"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: que sobrevivieran todos. Dos: el bebé en la bolsa de correo. Tres: el perro nadando en la tormenta. Te leo en los comentarios.",
+        "keyword_pexels": "newfoundland dog portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "549",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "listas",
     "titulo": "¿Qué tan grandes son los nidos de estas aves?",
     "hook_tipo": "escala",
@@ -19662,6 +20734,78 @@
     "id": "506",
     "estado": "pendiente",
     "tema": "listas"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "La chimpancé que abrazó a la mujer que la salvó",
+    "hook_tipo": "historia",
+    "hook_texto": "EL ABRAZO",
+    "guion": "Una chimpancé a punto de morir. Años de cuidados. Y un abrazo que vieron millones de personas. Se llamaba Wounda, y llegó a un santuario del Congo muy enferma, casi sin fuerzas. Los cuidadores no sabían si iba a sobrevivir. La alimentaron, la medicaron y la acompañaron día y noche. Durante años vivió en el santuario, rodeada de otros chimpancés huérfanos, y poco a poco se recuperó, hasta estar lista para volver a la selva. En dos mil trece la llevaron a una isla protegida para liberarla. Ahí estaba Jane Goodall, la científica que dedicó su vida a los chimpancés. Pero eso no fue lo más increíble. Wounda salió de su caja, caminó unos pasos hacia la selva, y regresó. Subió a la caja, abrazó a Jane Goodall y se quedó así un largo rato. Después, se fue a la selva. ¿Qué crees que quiso decir ese abrazo? Uno: gracias. Dos: adiós. Tres: las dos cosas. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Una chimpancé a punto de morir.",
+        "imagen": "wiki:Wounda chimpanzee",
+        "keyword_pexels": "chimpanzee"
+      },
+      {
+        "texto": "Años de cuidados.",
+        "keyword_pexels": "chimpanzee baby"
+      },
+      {
+        "texto": "Y un abrazo que vieron millones de personas.",
+        "keyword_pexels": "chimpanzee hug"
+      },
+      {
+        "texto": "Se llamaba Wounda, y llegó a un santuario del Congo muy enferma, casi sin fuerzas.",
+        "keyword_pexels": "chimpanzee sick"
+      },
+      {
+        "texto": "Los cuidadores no sabían si iba a sobrevivir.",
+        "keyword_pexels": "caretaker"
+      },
+      {
+        "texto": "La alimentaron, la medicaron y la acompañaron día y noche.",
+        "keyword_pexels": "chimpanzee eating"
+      },
+      {
+        "texto": "Durante años vivió en el santuario, rodeada de otros chimpancés huérfanos, y poco a poco se recuperó, hasta estar lista para volver a la selva.",
+        "keyword_pexels": "jungle"
+      },
+      {
+        "texto": "En dos mil trece la llevaron a una isla protegida para liberarla.",
+        "keyword_pexels": "river island"
+      },
+      {
+        "texto": "Ahí estaba Jane Goodall, la científica que dedicó su vida a los chimpancés.",
+        "imagen": "wiki:Jane Goodall",
+        "keyword_pexels": "scientist"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "chimpanzee face"
+      },
+      {
+        "texto": "Wounda salió de su caja, caminó unos pasos hacia la selva, y regresó.",
+        "keyword_pexels": "chimpanzee walking"
+      },
+      {
+        "texto": "Subió a la caja, abrazó a Jane Goodall y se quedó así un largo rato.",
+        "keyword_pexels": "chimpanzee arms"
+      },
+      {
+        "texto": "Después, se fue a la selva.",
+        "keyword_pexels": "rainforest"
+      },
+      {
+        "texto": "¿Qué crees que quiso decir ese abrazo? Uno: gracias. Dos: adiós. Tres: las dos cosas. Te leo en los comentarios.",
+        "keyword_pexels": "chimpanzee portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "550",
+    "estado": "pendiente",
+    "tema": "historias"
   },
   {
     "formato": "historias",
@@ -19749,6 +20893,77 @@
     "tema": "narradas"
   },
   {
+    "formato": "historia65",
+    "titulo": "El mono con abrigo que apareció en una tienda de muebles",
+    "hook_tipo": "historia",
+    "hook_texto": "EL MONO CON ABRIGO",
+    "guion": "Toronto, Canadá, diciembre de dos mil doce. La gente compra en una tienda de muebles. Y entre los pasillos camina un mono con abrigo. Era un macaco japonés bebé, de siete meses, y llevaba un abrigo de piel de oveja y un pañal. Se había escapado del auto de su dueña, en el estacionamiento. Los clientes le tomaron fotos, y en pocas horas estaba en todo internet. Pero eso no fue lo más increíble. En esa ciudad era ilegal tener monos de mascota, así que se lo llevaron a un santuario de primates. Su dueña lo reclamó, y fue a juicio para recuperarlo. La jueza decidió que un mono salvaje no es una mascota, y que debía quedarse en el santuario. Se llamaba Darwin, y ahí creció entre otros monos, como un mono de verdad. Hoy es adulto, y sigue viviendo en el santuario. Y su foto con abrigo sigue siendo uno de los memes más famosos de Canadá. ¿Quién crees que tenía razón? Uno: la dueña, que lo quería. Dos: la jueza. Tres: el mono, que solo quería pasear. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Toronto, Canadá, diciembre de dos mil doce.",
+        "imagen": "wiki:IKEA monkey",
+        "keyword_pexels": "macaque"
+      },
+      {
+        "texto": "La gente compra en una tienda de muebles.",
+        "keyword_pexels": "furniture store"
+      },
+      {
+        "texto": "Y entre los pasillos camina un mono con abrigo.",
+        "keyword_pexels": "monkey"
+      },
+      {
+        "texto": "Era un macaco japonés bebé, de siete meses, y llevaba un abrigo de piel de oveja y un pañal.",
+        "keyword_pexels": "baby macaque"
+      },
+      {
+        "texto": "Se había escapado del auto de su dueña, en el estacionamiento.",
+        "keyword_pexels": "parking lot"
+      },
+      {
+        "texto": "Los clientes le tomaron fotos, y en pocas horas estaba en todo internet.",
+        "keyword_pexels": "phone photo"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "monkey face"
+      },
+      {
+        "texto": "En esa ciudad era ilegal tener monos de mascota, así que se lo llevaron a un santuario de primates.",
+        "keyword_pexels": "primate sanctuary"
+      },
+      {
+        "texto": "Su dueña lo reclamó, y fue a juicio para recuperarlo.",
+        "keyword_pexels": "courtroom"
+      },
+      {
+        "texto": "La jueza decidió que un mono salvaje no es una mascota, y que debía quedarse en el santuario.",
+        "keyword_pexels": "judge"
+      },
+      {
+        "texto": "Se llamaba Darwin, y ahí creció entre otros monos, como un mono de verdad.",
+        "keyword_pexels": "macaques"
+      },
+      {
+        "texto": "Hoy es adulto, y sigue viviendo en el santuario.",
+        "keyword_pexels": "adult macaque"
+      },
+      {
+        "texto": "Y su foto con abrigo sigue siendo uno de los memes más famosos de Canadá.",
+        "keyword_pexels": "snow"
+      },
+      {
+        "texto": "¿Quién crees que tenía razón? Uno: la dueña, que lo quería. Dos: la jueza. Tres: el mono, que solo quería pasear. Te leo en los comentarios.",
+        "keyword_pexels": "monkey portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "551",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "listas",
     "titulo": "¿Cuánto viven estos insectos?",
     "hook_tipo": "contradiccion",
@@ -19789,6 +21004,77 @@
     "id": "509",
     "estado": "pendiente",
     "tema": "listas"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "La oveja que se escondió seis años y volvió con veintisiete kilos de lana",
+    "hook_tipo": "historia",
+    "hook_texto": "6 AÑOS ESCONDIDA",
+    "guion": "Nueva Zelanda, dos mil cuatro. Unos pastores encuentran en una cueva algo que parece una bola gigante de lana. Y adentro hay una oveja. Era una oveja merina que había desaparecido seis años antes. Se había escondido en las cuevas de las montañas, y nunca la habían esquilado. Su lana siguió creciendo, y creciendo. Pero eso no fue lo más increíble. Cuando la esquilaron, la lana pesaba veintisiete kilos. Una oveja normal da unos cuatro o cinco. Con esa lana alcanzaba para hacer unos veinte trajes de hombre. La esquila se transmitió en vivo por televisión. La llamaron Shrek, y se volvió tan famosa que hasta conoció a la primera ministra del país. Visitaba hospitales y escuelas, y ayudó a recaudar dinero para niños enfermos. Vivió hasta los dieciséis años, y en Nueva Zelanda la despidieron como a una celebridad. ¿Qué te sorprendió más? Uno: que se escondiera seis años. Dos: los veintisiete kilos de lana. Tres: que conociera a la primera ministra. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Nueva Zelanda, dos mil cuatro.",
+        "imagen": "wiki:Shrek sheep",
+        "keyword_pexels": "merino sheep"
+      },
+      {
+        "texto": "Unos pastores encuentran en una cueva algo que parece una bola gigante de lana.",
+        "keyword_pexels": "cave"
+      },
+      {
+        "texto": "Y adentro hay una oveja.",
+        "keyword_pexels": "sheep"
+      },
+      {
+        "texto": "Era una oveja merina que había desaparecido seis años antes.",
+        "keyword_pexels": "merino sheep"
+      },
+      {
+        "texto": "Se había escondido en las cuevas de las montañas, y nunca la habían esquilado.",
+        "keyword_pexels": "mountains new zealand"
+      },
+      {
+        "texto": "Su lana siguió creciendo, y creciendo.",
+        "keyword_pexels": "wool"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "sheep face"
+      },
+      {
+        "texto": "Cuando la esquilaron, la lana pesaba veintisiete kilos. Una oveja normal da unos cuatro o cinco.",
+        "keyword_pexels": "sheep shearing"
+      },
+      {
+        "texto": "Con esa lana alcanzaba para hacer unos veinte trajes de hombre.",
+        "keyword_pexels": "wool fabric"
+      },
+      {
+        "texto": "La esquila se transmitió en vivo por televisión.",
+        "keyword_pexels": "tv"
+      },
+      {
+        "texto": "La llamaron Shrek, y se volvió tan famosa que hasta conoció a la primera ministra del país.",
+        "keyword_pexels": "sheep farm"
+      },
+      {
+        "texto": "Visitaba hospitales y escuelas, y ayudó a recaudar dinero para niños enfermos.",
+        "keyword_pexels": "children"
+      },
+      {
+        "texto": "Vivió hasta los dieciséis años, y en Nueva Zelanda la despidieron como a una celebridad.",
+        "keyword_pexels": "sheep sunset"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: que se escondiera seis años. Dos: los veintisiete kilos de lana. Tres: que conociera a la primera ministra. Te leo en los comentarios.",
+        "keyword_pexels": "sheep portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "552",
+    "estado": "pendiente",
+    "tema": "historias"
   },
   {
     "formato": "historias",
@@ -19877,6 +21163,79 @@
     "tema": "narradas"
   },
   {
+    "formato": "historia65",
+    "titulo": "La perra que cuidó a sus soldados en medio de una batalla",
+    "hook_tipo": "historia",
+    "hook_texto": "LA PERRA DE GETTYSBURG",
+    "guion": "Julio de mil ochocientos sesenta y tres. La batalla más sangrienta de la guerra civil de Estados Unidos. Y una perra que se niega a abandonar a los suyos. Se llamaba Sallie, y era la mascota de un regimiento de Pensilvania desde que era cachorra. Marchaba con los soldados, y en los desfiles iba al frente de la tropa. En Gettysburg, en medio del caos, se separó de su regimiento. La dieron por perdida. Pero eso no fue lo más increíble. Días después la encontraron en el lugar donde había peleado su unidad. Estaba cuidando a los soldados heridos y caídos de su regimiento. Casi no había comido. Siguió con ellos casi dos años más, hasta poco antes del final de la guerra. Hoy, el monumento de su regimiento en Gettysburg tiene una estatua de bronce de Sallie a sus pies. Es uno de los pocos monumentos de esa guerra dedicados a un animal. ¿Qué te tocó más? Uno: que marchara al frente. Dos: que cuidara a los heridos. Tres: su estatua en el monumento. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Julio de mil ochocientos sesenta y tres.",
+        "imagen": "wiki:Sallie dog Gettysburg",
+        "keyword_pexels": "bull terrier"
+      },
+      {
+        "texto": "La batalla más sangrienta de la guerra civil de Estados Unidos.",
+        "imagen": "wiki:Battle of Gettysburg",
+        "keyword_pexels": "battlefield"
+      },
+      {
+        "texto": "Y una perra que se niega a abandonar a los suyos.",
+        "keyword_pexels": "dog guarding"
+      },
+      {
+        "texto": "Se llamaba Sallie, y era la mascota de un regimiento de Pensilvania desde que era cachorra.",
+        "keyword_pexels": "puppy"
+      },
+      {
+        "texto": "Marchaba con los soldados, y en los desfiles iba al frente de la tropa.",
+        "keyword_pexels": "soldiers marching"
+      },
+      {
+        "texto": "En Gettysburg, en medio del caos, se separó de su regimiento.",
+        "keyword_pexels": "smoke field"
+      },
+      {
+        "texto": "La dieron por perdida.",
+        "keyword_pexels": "empty field"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "dog face"
+      },
+      {
+        "texto": "Días después la encontraron en el lugar donde había peleado su unidad.",
+        "keyword_pexels": "battlefield hill"
+      },
+      {
+        "texto": "Estaba cuidando a los soldados heridos y caídos de su regimiento. Casi no había comido.",
+        "keyword_pexels": "dog lying"
+      },
+      {
+        "texto": "Siguió con ellos casi dos años más, hasta poco antes del final de la guerra.",
+        "keyword_pexels": "old soldiers"
+      },
+      {
+        "texto": "Hoy, el monumento de su regimiento en Gettysburg tiene una estatua de bronce de Sallie a sus pies.",
+        "imagen": "wiki:Sallie monument Gettysburg",
+        "keyword_pexels": "bronze dog statue"
+      },
+      {
+        "texto": "Es uno de los pocos monumentos de esa guerra dedicados a un animal.",
+        "keyword_pexels": "monument"
+      },
+      {
+        "texto": "¿Qué te tocó más? Uno: que marchara al frente. Dos: que cuidara a los heridos. Tres: su estatua en el monumento. Te leo en los comentarios.",
+        "keyword_pexels": "loyal dog"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "553",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "historias",
     "titulo": "El último tigre de Tasmania murió por una puerta cerrada",
     "hook_tipo": "historia",
@@ -19917,6 +21276,77 @@
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
     "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
     "id": "512",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "La perra que nadie quería y terminó salvando a un niño",
+    "hook_tipo": "historia",
+    "hook_texto": "LA PERRA RECHAZADA",
+    "guion": "Una perra es devuelta al refugio una vez. Dos veces. Cinco veces. Se llamaba Ruby, y tenía tanta energía que ninguna familia podía con ella. Estaba a punto de quedarse para siempre en el refugio, cuando la vio un policía de Rhode Island. Él pensó que esa energía era perfecta para buscar personas. La adoptó, y la entrenó como perra de búsqueda. Pero eso no fue lo más increíble. En dos mil diecisiete, un niño de trece años se perdió en un bosque, y llevaban horas sin encontrarlo. Ruby lo encontró. Y cuando la familia del niño conoció a la perra, descubrieron algo: la mamá del niño trabajaba en el refugio de animales que había cuidado a Ruby cuando nadie la quería. Su historia terminó convertida en una película. ¿Qué te tocó más? Uno: que la devolvieran cinco veces. Dos: que salvara al niño. Tres: la conexión con su mamá. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Una perra es devuelta al refugio una vez.",
+        "imagen": "wiki:Ruby rescue dog Rhode Island",
+        "keyword_pexels": "australian shepherd"
+      },
+      {
+        "texto": "Dos veces.",
+        "keyword_pexels": "dog shelter"
+      },
+      {
+        "texto": "Cinco veces.",
+        "keyword_pexels": "sad dog"
+      },
+      {
+        "texto": "Se llamaba Ruby, y tenía tanta energía que ninguna familia podía con ella.",
+        "keyword_pexels": "dog running"
+      },
+      {
+        "texto": "Estaba a punto de quedarse para siempre en el refugio, cuando la vio un policía de Rhode Island.",
+        "keyword_pexels": "police officer"
+      },
+      {
+        "texto": "Él pensó que esa energía era perfecta para buscar personas.",
+        "keyword_pexels": "police dog"
+      },
+      {
+        "texto": "La adoptó, y la entrenó como perra de búsqueda.",
+        "keyword_pexels": "dog training"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "dog face"
+      },
+      {
+        "texto": "En dos mil diecisiete, un niño de trece años se perdió en un bosque, y llevaban horas sin encontrarlo.",
+        "keyword_pexels": "dark forest"
+      },
+      {
+        "texto": "Ruby lo encontró.",
+        "keyword_pexels": "dog forest"
+      },
+      {
+        "texto": "Y cuando la familia del niño conoció a la perra, descubrieron algo:",
+        "keyword_pexels": "family"
+      },
+      {
+        "texto": "la mamá del niño trabajaba en el refugio de animales que había cuidado a Ruby cuando nadie la quería.",
+        "keyword_pexels": "animal shelter"
+      },
+      {
+        "texto": "Su historia terminó convertida en una película.",
+        "keyword_pexels": "movie"
+      },
+      {
+        "texto": "¿Qué te tocó más? Uno: que la devolvieran cinco veces. Dos: que salvara al niño. Tres: la conexión con su mamá. Te leo en los comentarios.",
+        "keyword_pexels": "dog portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "554",
     "estado": "pendiente",
     "tema": "historias"
   },
@@ -20002,6 +21432,77 @@
     "tema": "narradas"
   },
   {
+    "formato": "historia65",
+    "titulo": "La vaca que escapó del matadero y vivió meses en el bosque",
+    "hook_tipo": "historia",
+    "hook_texto": "LA VACA FUGITIVA",
+    "guion": "Alemania, mayo de dos mil once. Una vaca a punto de ir al matadero salta una cerca eléctrica. Y desaparece en el bosque. Se llamaba Yvonne, y durante semanas nadie pudo encontrarla. La vieron cruzar caminos, y las autoridades llegaron a autorizar que le dispararan, por el peligro para los autos. La gente se indignó, y la historia llegó a los noticieros de todo el país. Pero eso no fue lo más increíble. Un santuario de animales la compró para salvarla, pero había que atraparla primero. Probaron llevar a otras vacas para atraerla. Yvonne no se acercó. Hasta probaron con rastreadores. Tampoco funcionó. Pasaron unos tres meses hasta que por fin la atraparon, sana, cerca de una granja. La llevaron al santuario, donde vivió tranquila, sin volver nunca al matadero. Su fuga se volvió un símbolo para muchos alemanes. ¿Qué te gustó más? Uno: el salto de la cerca. Dos: que esquivara a todos. Tres: que terminara salvada. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Alemania, mayo de dos mil once.",
+        "imagen": "wiki:Yvonne cow",
+        "keyword_pexels": "cow"
+      },
+      {
+        "texto": "Una vaca a punto de ir al matadero salta una cerca eléctrica.",
+        "keyword_pexels": "electric fence"
+      },
+      {
+        "texto": "Y desaparece en el bosque.",
+        "keyword_pexels": "forest germany"
+      },
+      {
+        "texto": "Se llamaba Yvonne, y durante semanas nadie pudo encontrarla.",
+        "keyword_pexels": "brown cow"
+      },
+      {
+        "texto": "La vieron cruzar caminos, y las autoridades llegaron a autorizar que le dispararan, por el peligro para los autos.",
+        "keyword_pexels": "forest road"
+      },
+      {
+        "texto": "La gente se indignó, y la historia llegó a los noticieros de todo el país.",
+        "keyword_pexels": "news"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "cow face"
+      },
+      {
+        "texto": "Un santuario de animales la compró para salvarla, pero había que atraparla primero.",
+        "keyword_pexels": "animal sanctuary"
+      },
+      {
+        "texto": "Probaron llevar a otras vacas para atraerla. Yvonne no se acercó.",
+        "keyword_pexels": "cows field"
+      },
+      {
+        "texto": "Hasta probaron con rastreadores. Tampoco funcionó.",
+        "keyword_pexels": "tracker"
+      },
+      {
+        "texto": "Pasaron unos tres meses hasta que por fin la atraparon, sana, cerca de una granja.",
+        "keyword_pexels": "cow farm"
+      },
+      {
+        "texto": "La llevaron al santuario, donde vivió tranquila, sin volver nunca al matadero.",
+        "keyword_pexels": "cow grass"
+      },
+      {
+        "texto": "Su fuga se volvió un símbolo para muchos alemanes.",
+        "keyword_pexels": "cow meadow"
+      },
+      {
+        "texto": "¿Qué te gustó más? Uno: el salto de la cerca. Dos: que esquivara a todos. Tres: que terminara salvada. Te leo en los comentarios.",
+        "keyword_pexels": "cow portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "555",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "historias",
     "titulo": "La rana que cantaba y nadie le respondía",
     "hook_tipo": "historia",
@@ -20040,6 +21541,77 @@
     "cta_texto": "SÍGUEME: UNA HISTORIA REAL QUE NO CONOCÍAS, CADA DÍA",
     "hashtags": "#animales #historiasreales #datoscuriosos #curiosidades #shorts",
     "id": "515",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "La perra que fue registrada oficialmente como prisionera de guerra",
+    "hook_tipo": "historia",
+    "hook_texto": "PRISIONERA DE GUERRA",
+    "guion": "Una perra viaja en un barco de guerra. El barco se hunde. Y ella termina en un campo de prisioneros. Se llamaba Judy, era una perra pointer y vivía en barcos de la marina británica en Asia. En mil novecientos cuarenta y dos su barco fue hundido, y los náufragos llegaron a una isla sin agua. Judy se puso a escarbar en la arena, y encontró agua dulce. Después todos fueron capturados y llevados a un campo de prisioneros en Sumatra. Ahí conoció a Frank Williams, un prisionero que compartía con ella su ración de arroz. Pero eso no fue lo más increíble. Frank logró que los guardias la registraran oficialmente como prisionera, con su propio número. Así no podían sacarla del campo tan fácilmente. Sobrevivieron los dos hasta el final de la guerra, y la sacaron del campo escondida en un saco. Recibió la medalla Dickin, y Frank y Judy vivieron juntos el resto de su vida. ¿Qué te sorprendió más? Uno: que encontrara agua en la isla. Dos: que tuviera número de prisionera. Tres: que escapara en un saco. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Una perra viaja en un barco de guerra.",
+        "imagen": "wiki:Judy dog pointer",
+        "keyword_pexels": "pointer dog"
+      },
+      {
+        "texto": "El barco se hunde.",
+        "keyword_pexels": "ship sinking"
+      },
+      {
+        "texto": "Y ella termina en un campo de prisioneros.",
+        "keyword_pexels": "prison camp"
+      },
+      {
+        "texto": "Se llamaba Judy, era una perra pointer y vivía en barcos de la marina británica en Asia.",
+        "keyword_pexels": "pointer dog"
+      },
+      {
+        "texto": "En mil novecientos cuarenta y dos su barco fue hundido, y los náufragos llegaron a una isla sin agua.",
+        "keyword_pexels": "island beach"
+      },
+      {
+        "texto": "Judy se puso a escarbar en la arena, y encontró agua dulce.",
+        "keyword_pexels": "dog digging sand"
+      },
+      {
+        "texto": "Después todos fueron capturados y llevados a un campo de prisioneros en Sumatra.",
+        "keyword_pexels": "jungle camp"
+      },
+      {
+        "texto": "Ahí conoció a Frank Williams, un prisionero que compartía con ella su ración de arroz.",
+        "keyword_pexels": "rice bowl"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "dog eyes"
+      },
+      {
+        "texto": "Frank logró que los guardias la registraran oficialmente como prisionera, con su propio número.",
+        "keyword_pexels": "old document"
+      },
+      {
+        "texto": "Así no podían sacarla del campo tan fácilmente.",
+        "keyword_pexels": "fence"
+      },
+      {
+        "texto": "Sobrevivieron los dos hasta el final de la guerra, y la sacaron del campo escondida en un saco.",
+        "keyword_pexels": "sack"
+      },
+      {
+        "texto": "Recibió la medalla Dickin, y Frank y Judy vivieron juntos el resto de su vida.",
+        "keyword_pexels": "man and dog"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: que encontrara agua en la isla. Dos: que tuviera número de prisionera. Tres: que escapara en un saco. Te leo en los comentarios.",
+        "keyword_pexels": "pointer dog portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "556",
     "estado": "pendiente",
     "tema": "historias"
   },
@@ -20128,6 +21700,77 @@
     "tema": "historias"
   },
   {
+    "formato": "historia65",
+    "titulo": "Las dos llamas que escaparon y paralizaron un país en vivo",
+    "hook_tipo": "historia",
+    "hook_texto": "LLAMAS FUGITIVAS",
+    "guion": "Arizona, febrero de dos mil quince. Dos llamas se escapan en un barrio. Y millones de personas las siguen en vivo. Una era negra y la otra blanca. Las habían llevado a visitar a abuelos en una residencia, como terapia. Pero en un descuido salieron corriendo por las calles. Los vecinos y la policía intentaron atraparlas, y ellas los esquivaban una y otra vez. Pero eso no fue lo más increíble. Los canales de noticias sacaron helicópteros, y transmitieron la persecución en directo. Las redes explotaron: la gente apostaba por las llamas, como si fuera un partido. La persecución duró casi una hora, entre autos, jardines y semáforos. Al final las atraparon con lazos, sanas y salvas. Volvieron a su granja, y siguieron visitando residencias de ancianos. Ese día, internet las llamó: el drama de las llamas. ¿De qué lado estabas? Uno: de la llama negra. Dos: de la llama blanca. Tres: de la policía. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Arizona, febrero de dos mil quince.",
+        "imagen": "wiki:Llama",
+        "keyword_pexels": "llama"
+      },
+      {
+        "texto": "Dos llamas se escapan en un barrio.",
+        "keyword_pexels": "llamas"
+      },
+      {
+        "texto": "Y millones de personas las siguen en vivo.",
+        "keyword_pexels": "tv news"
+      },
+      {
+        "texto": "Una era negra y la otra blanca. Las habían llevado a visitar a abuelos en una residencia, como terapia.",
+        "keyword_pexels": "black llama"
+      },
+      {
+        "texto": "Pero en un descuido salieron corriendo por las calles.",
+        "keyword_pexels": "suburb street"
+      },
+      {
+        "texto": "Los vecinos y la policía intentaron atraparlas, y ellas los esquivaban una y otra vez.",
+        "keyword_pexels": "llama running"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "llama face"
+      },
+      {
+        "texto": "Los canales de noticias sacaron helicópteros, y transmitieron la persecución en directo.",
+        "keyword_pexels": "helicopter"
+      },
+      {
+        "texto": "Las redes explotaron: la gente apostaba por las llamas, como si fuera un partido.",
+        "keyword_pexels": "social media"
+      },
+      {
+        "texto": "La persecución duró casi una hora, entre autos, jardines y semáforos.",
+        "keyword_pexels": "traffic"
+      },
+      {
+        "texto": "Al final las atraparon con lazos, sanas y salvas.",
+        "keyword_pexels": "lasso"
+      },
+      {
+        "texto": "Volvieron a su granja, y siguieron visitando residencias de ancianos.",
+        "keyword_pexels": "llama farm"
+      },
+      {
+        "texto": "Ese día, internet las llamó: el drama de las llamas.",
+        "keyword_pexels": "white llama"
+      },
+      {
+        "texto": "¿De qué lado estabas? Uno: de la llama negra. Dos: de la llama blanca. Tres: de la policía. Te leo en los comentarios.",
+        "keyword_pexels": "llama portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "557",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "narradas",
     "titulo": "La rana papá que tiene a sus hijos en la boca",
     "hook_tipo": "contradiccion",
@@ -20169,6 +21812,77 @@
     "id": "518",
     "estado": "pendiente",
     "tema": "narradas"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "Las dos elefantas que se reconocieron después de veintidós años",
+    "hook_tipo": "historia",
+    "hook_texto": "22 AÑOS DESPUÉS",
+    "guion": "Dos elefantas trabajan juntas en un circo. Las separan. Y veintidós años después, vuelven a encontrarse. Se llamaban Shirley y Jenny. Se conocieron cuando Jenny era apenas una cría, y Shirley la cuidaba. Después las vendieron a lugares distintos, y no volvieron a verse. Pasaron más de dos décadas. En mil novecientos noventa y nueve, Shirley llegó a un santuario de elefantes en Tennessee, donde ya vivía Jenny. Pero eso no fue lo más increíble. Apenas se vieron, empezaron a barritar y a tocarse con las trompas a través de la reja. Los cuidadores no entendían. Revisaron los registros, y descubrieron que habían estado juntas en el mismo circo. Las dejaron juntas, y desde ese día no se separaron. Años después, cuando Jenny enfermó, Shirley se quedó a su lado. Los elefantes recuerdan a sus amigas durante décadas. ¿Qué te tocó más? Uno: que se reconocieran después de veintidós años. Dos: el barrito al verse. Tres: que Shirley la acompañara hasta el final. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Dos elefantas trabajan juntas en un circo.",
+        "imagen": "wiki:The Elephant Sanctuary Tennessee",
+        "keyword_pexels": "elephant"
+      },
+      {
+        "texto": "Las separan.",
+        "keyword_pexels": "elephant alone"
+      },
+      {
+        "texto": "Y veintidós años después, vuelven a encontrarse.",
+        "keyword_pexels": "two elephants"
+      },
+      {
+        "texto": "Se llamaban Shirley y Jenny. Se conocieron cuando Jenny era apenas una cría, y Shirley la cuidaba.",
+        "keyword_pexels": "baby elephant"
+      },
+      {
+        "texto": "Después las vendieron a lugares distintos, y no volvieron a verse.",
+        "keyword_pexels": "elephant chain"
+      },
+      {
+        "texto": "Pasaron más de dos décadas.",
+        "keyword_pexels": "old elephant"
+      },
+      {
+        "texto": "En mil novecientos noventa y nueve, Shirley llegó a un santuario de elefantes en Tennessee, donde ya vivía Jenny.",
+        "keyword_pexels": "elephant sanctuary"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "elephant eye"
+      },
+      {
+        "texto": "Apenas se vieron, empezaron a barritar y a tocarse con las trompas a través de la reja.",
+        "keyword_pexels": "elephant trunk"
+      },
+      {
+        "texto": "Los cuidadores no entendían. Revisaron los registros, y descubrieron que habían estado juntas en el mismo circo.",
+        "keyword_pexels": "documents"
+      },
+      {
+        "texto": "Las dejaron juntas, y desde ese día no se separaron.",
+        "keyword_pexels": "elephants walking"
+      },
+      {
+        "texto": "Años después, cuando Jenny enfermó, Shirley se quedó a su lado.",
+        "keyword_pexels": "elephants together"
+      },
+      {
+        "texto": "Los elefantes recuerdan a sus amigas durante décadas.",
+        "keyword_pexels": "elephant herd"
+      },
+      {
+        "texto": "¿Qué te tocó más? Uno: que se reconocieran después de veintidós años. Dos: el barrito al verse. Tres: que Shirley la acompañara hasta el final. Te leo en los comentarios.",
+        "keyword_pexels": "elephant portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "558",
+    "estado": "pendiente",
+    "tema": "historias"
   },
   {
     "formato": "listas",
@@ -20257,6 +21971,77 @@
     "tema": "historias"
   },
   {
+    "formato": "historia65",
+    "titulo": "El ganso que vivió veinticuatro años junto a un cisne",
+    "hook_tipo": "historia",
+    "hook_texto": "EL GANSO Y EL CISNE",
+    "guion": "Nueva Zelanda. Un ganso blanco y un cisne negro. Juntos durante veinticuatro años. El ganso se llamaba Thomas, y el cisne, Henry. Vivían en una laguna de un pueblo llamado Waikanae. Nadaban juntos, comían juntos y se defendían de cualquiera que se acercara. La gente del pueblo los conocía como una pareja inseparable. Pero eso no fue lo más increíble. Un día, Henry conoció a una cisne hembra, y tuvieron crías. Todos pensaron que Thomas se alejaría. Pero se quedó con ellos, y ayudó a criar a las crías, como si fueran suyas. Cuando Henry murió, Thomas quedó solo, ya muy viejo y casi ciego. Lo llevaron a un refugio, donde vivió hasta los cuarenta años, una edad enorme para un ganso. Su historia de lealtad es famosa en todo el país. ¿Qué te tocó más? Uno: los veinticuatro años juntos. Dos: que criara a las crías. Tres: que viviera cuarenta años. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Nueva Zelanda.",
+        "imagen": "wiki:Thomas goose Waikanae",
+        "keyword_pexels": "white goose"
+      },
+      {
+        "texto": "Un ganso blanco y un cisne negro.",
+        "keyword_pexels": "black swan"
+      },
+      {
+        "texto": "Juntos durante veinticuatro años.",
+        "keyword_pexels": "lake"
+      },
+      {
+        "texto": "El ganso se llamaba Thomas, y el cisne, Henry. Vivían en una laguna de un pueblo llamado Waikanae.",
+        "keyword_pexels": "pond"
+      },
+      {
+        "texto": "Nadaban juntos, comían juntos y se defendían de cualquiera que se acercara.",
+        "keyword_pexels": "goose swimming"
+      },
+      {
+        "texto": "La gente del pueblo los conocía como una pareja inseparable.",
+        "keyword_pexels": "village"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "goose face"
+      },
+      {
+        "texto": "Un día, Henry conoció a una cisne hembra, y tuvieron crías.",
+        "keyword_pexels": "swan cygnets"
+      },
+      {
+        "texto": "Todos pensaron que Thomas se alejaría.",
+        "keyword_pexels": "goose alone"
+      },
+      {
+        "texto": "Pero se quedó con ellos, y ayudó a criar a las crías, como si fueran suyas.",
+        "keyword_pexels": "goose and swans"
+      },
+      {
+        "texto": "Cuando Henry murió, Thomas quedó solo, ya muy viejo y casi ciego.",
+        "keyword_pexels": "old goose"
+      },
+      {
+        "texto": "Lo llevaron a un refugio, donde vivió hasta los cuarenta años, una edad enorme para un ganso.",
+        "keyword_pexels": "bird sanctuary"
+      },
+      {
+        "texto": "Su historia de lealtad es famosa en todo el país.",
+        "keyword_pexels": "new zealand"
+      },
+      {
+        "texto": "¿Qué te tocó más? Uno: los veinticuatro años juntos. Dos: que criara a las crías. Tres: que viviera cuarenta años. Te leo en los comentarios.",
+        "keyword_pexels": "goose portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "559",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "narradas",
     "titulo": "El gusano gigante que se esconde en la arena",
     "hook_tipo": "contradiccion",
@@ -20298,6 +22083,78 @@
     "id": "521",
     "estado": "pendiente",
     "tema": "narradas"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "El perro que atacó un nido de ametralladoras para salvar a su unidad",
+    "hook_tipo": "historia",
+    "hook_texto": "EL PERRO SOLDADO",
+    "guion": "Sicilia, julio de mil novecientos cuarenta y tres. Unos soldados desembarcan en una playa. Y una ametralladora les dispara desde una choza. Entre ellos estaba Chips, un perro mezcla de pastor alemán que una familia de Nueva York había donado al ejército. Ese día, Chips se soltó de su guía y corrió directo hacia la choza. Pero eso no fue lo más increíble. Entró, y al rato salieron cuatro soldados enemigos con las manos en alto. Chips tenía heridas y quemaduras, pero siguió trabajando, y esa misma noche ayudó a capturar a diez más. Le dieron dos condecoraciones del ejército de Estados Unidos. Pero se las quitaron poco después, porque las reglas decían que los animales no podían recibirlas. Al final de la guerra volvió con su familia en Nueva York. Y en dos mil dieciocho, setenta y cinco años después, por fin recibió la medalla Dickin, el mayor honor para animales en guerra. Su historia se volvió hasta una película de Disney. ¿Qué te parece más injusto? Uno: que le quitaran las medallas. Dos: que esperara setenta y cinco años. Tres: nada, al final lo honraron. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Sicilia, julio de mil novecientos cuarenta y tres.",
+        "imagen": "wiki:Chips dog",
+        "keyword_pexels": "german shepherd mix"
+      },
+      {
+        "texto": "Unos soldados desembarcan en una playa.",
+        "keyword_pexels": "beach landing"
+      },
+      {
+        "texto": "Y una ametralladora les dispara desde una choza.",
+        "keyword_pexels": "old hut"
+      },
+      {
+        "texto": "Entre ellos estaba Chips, un perro mezcla de pastor alemán que una familia de Nueva York había donado al ejército.",
+        "keyword_pexels": "german shepherd"
+      },
+      {
+        "texto": "Ese día, Chips se soltó de su guía y corrió directo hacia la choza.",
+        "keyword_pexels": "dog running"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "dog eyes"
+      },
+      {
+        "texto": "Entró, y al rato salieron cuatro soldados enemigos con las manos en alto.",
+        "keyword_pexels": "soldiers surrender"
+      },
+      {
+        "texto": "Chips tenía heridas y quemaduras, pero siguió trabajando, y esa misma noche ayudó a capturar a diez más.",
+        "keyword_pexels": "dog night"
+      },
+      {
+        "texto": "Le dieron dos condecoraciones del ejército de Estados Unidos.",
+        "keyword_pexels": "medals"
+      },
+      {
+        "texto": "Pero se las quitaron poco después, porque las reglas decían que los animales no podían recibirlas.",
+        "keyword_pexels": "documents"
+      },
+      {
+        "texto": "Al final de la guerra volvió con su familia en Nueva York.",
+        "keyword_pexels": "family dog"
+      },
+      {
+        "texto": "Y en dos mil dieciocho, setenta y cinco años después, por fin recibió la medalla Dickin, el mayor honor para animales en guerra.",
+        "imagen": "wiki:Dickin Medal",
+        "keyword_pexels": "medal"
+      },
+      {
+        "texto": "Su historia se volvió hasta una película de Disney.",
+        "keyword_pexels": "movie"
+      },
+      {
+        "texto": "¿Qué te parece más injusto? Uno: que le quitaran las medallas. Dos: que esperara setenta y cinco años. Tres: nada, al final lo honraron. Te leo en los comentarios.",
+        "keyword_pexels": "german shepherd portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "560",
+    "estado": "pendiente",
+    "tema": "historias"
   },
   {
     "formato": "historias",
@@ -20386,6 +22243,77 @@
     "tema": "listas"
   },
   {
+    "formato": "historia65",
+    "titulo": "La orca que pasó doce años completamente sola",
+    "hook_tipo": "historia",
+    "hook_texto": "LA ORCA MÁS SOLA",
+    "guion": "Islandia, mil novecientos setenta y nueve. Capturan a una orca joven. Y la llevan a un parque acuático en Canadá. Se llamaba Kiska, y pasó más de cuarenta años en ese parque, haciendo espectáculos. Las orcas viven en familias muy unidas, y en el mar recorren cientos de kilómetros al día. Kiska tuvo cinco crías. Ninguna sobrevivió. Pero eso no fue lo más increíble. Una a una, las demás orcas del parque murieron, y desde dos mil once Kiska quedó completamente sola. Doce años sin otra orca con quien comunicarse. En dos mil veintiuno, un video la mostró golpeándose la cabeza contra la pared del tanque, y dio la vuelta al mundo. La llamaron la orca más solitaria del mundo, y miles pidieron que la llevaran a un santuario. No llegó a tiempo. Murió en dos mil veintitrés. Fue la última orca en cautiverio de Canadá, que ya había prohibido tenerlas para espectáculos. ¿Qué opinas? Uno: los parques no deberían tener orcas. Dos: depende de cómo las cuiden. Tres: hay que llevarlas a santuarios. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Islandia, mil novecientos setenta y nueve.",
+        "imagen": "wiki:Kiska orca",
+        "keyword_pexels": "orca"
+      },
+      {
+        "texto": "Capturan a una orca joven.",
+        "keyword_pexels": "orca"
+      },
+      {
+        "texto": "Y la llevan a un parque acuático en Canadá.",
+        "keyword_pexels": "aquarium pool"
+      },
+      {
+        "texto": "Se llamaba Kiska, y pasó más de cuarenta años en ese parque, haciendo espectáculos.",
+        "keyword_pexels": "orca show"
+      },
+      {
+        "texto": "Las orcas viven en familias muy unidas, y en el mar recorren cientos de kilómetros al día.",
+        "keyword_pexels": "orcas wild"
+      },
+      {
+        "texto": "Kiska tuvo cinco crías. Ninguna sobrevivió.",
+        "keyword_pexels": "baby orca"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "orca eye"
+      },
+      {
+        "texto": "Una a una, las demás orcas del parque murieron, y desde dos mil once Kiska quedó completamente sola.",
+        "keyword_pexels": "empty pool"
+      },
+      {
+        "texto": "Doce años sin otra orca con quien comunicarse.",
+        "keyword_pexels": "orca alone"
+      },
+      {
+        "texto": "En dos mil veintiuno, un video la mostró golpeándose la cabeza contra la pared del tanque, y dio la vuelta al mundo.",
+        "keyword_pexels": "orca tank"
+      },
+      {
+        "texto": "La llamaron la orca más solitaria del mundo, y miles pidieron que la llevaran a un santuario.",
+        "keyword_pexels": "protest"
+      },
+      {
+        "texto": "No llegó a tiempo. Murió en dos mil veintitrés.",
+        "keyword_pexels": "ocean sunset"
+      },
+      {
+        "texto": "Fue la última orca en cautiverio de Canadá, que ya había prohibido tenerlas para espectáculos.",
+        "keyword_pexels": "orcas ocean"
+      },
+      {
+        "texto": "¿Qué opinas? Uno: los parques no deberían tener orcas. Dos: depende de cómo las cuiden. Tres: hay que llevarlas a santuarios. Te leo en los comentarios.",
+        "keyword_pexels": "orca portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "561",
+    "estado": "pendiente",
+    "tema": "historias"
+  },
+  {
     "formato": "narradas",
     "titulo": "El calamar vampiro que no chupa sangre",
     "hook_tipo": "mito",
@@ -20427,6 +22355,78 @@
     "id": "524",
     "estado": "pendiente",
     "tema": "narradas"
+  },
+  {
+    "formato": "historia65",
+    "titulo": "El único gorila blanco del mundo que se volvió estrella en Barcelona",
+    "hook_tipo": "historia",
+    "hook_texto": "EL GORILA BLANCO",
+    "guion": "Guinea Ecuatorial, mil novecientos sesenta y seis. Unos campesinos encuentran a un bebé gorila. Y es completamente blanco. Era albino: piel rosada, pelo blanco y ojos azules. El único gorila albino conocido en el mundo. Lo llevaron al zoológico de Barcelona, y lo llamaron Copito de Nieve. Se volvió el símbolo de la ciudad. Salía en postales, revistas y portadas de todo el mundo. Tuvo más de veinte crías, pero ninguna nació blanca. Pero eso no fue lo más increíble. Ya mayor, le diagnosticaron un cáncer de piel, por el sol que su piel sin color no podía resistir. Murió en dos mil tres, y miles de personas fueron a despedirse de él. Años después, los científicos estudiaron su ADN y resolvieron el misterio de su color. Sus padres eran parientes cercanos, probablemente tío y sobrina, y los dos le pasaron el mismo gen. Hoy, en Barcelona, todavía lo recuerdan como el gorila más famoso del mundo. ¿Qué te sorprendió más? Uno: que fuera el único gorila blanco conocido. Dos: que ninguna cría naciera blanca. Tres: el secreto de su ADN. Te leo en los comentarios.",
+    "segmentos": [
+      {
+        "texto": "Guinea Ecuatorial, mil novecientos sesenta y seis.",
+        "imagen": "wiki:Snowflake gorilla",
+        "keyword_pexels": "gorilla"
+      },
+      {
+        "texto": "Unos campesinos encuentran a un bebé gorila.",
+        "keyword_pexels": "jungle africa"
+      },
+      {
+        "texto": "Y es completamente blanco.",
+        "keyword_pexels": "white gorilla"
+      },
+      {
+        "texto": "Era albino: piel rosada, pelo blanco y ojos azules. El único gorila albino conocido en el mundo.",
+        "keyword_pexels": "albino animal"
+      },
+      {
+        "texto": "Lo llevaron al zoológico de Barcelona, y lo llamaron Copito de Nieve.",
+        "imagen": "wiki:Barcelona Zoo",
+        "keyword_pexels": "zoo"
+      },
+      {
+        "texto": "Se volvió el símbolo de la ciudad. Salía en postales, revistas y portadas de todo el mundo.",
+        "keyword_pexels": "postcard"
+      },
+      {
+        "texto": "Tuvo más de veinte crías, pero ninguna nació blanca.",
+        "keyword_pexels": "baby gorilla"
+      },
+      {
+        "texto": "Pero eso no fue lo más increíble.",
+        "keyword_pexels": "gorilla face"
+      },
+      {
+        "texto": "Ya mayor, le diagnosticaron un cáncer de piel, por el sol que su piel sin color no podía resistir.",
+        "keyword_pexels": "sun"
+      },
+      {
+        "texto": "Murió en dos mil tres, y miles de personas fueron a despedirse de él.",
+        "keyword_pexels": "crowd"
+      },
+      {
+        "texto": "Años después, los científicos estudiaron su ADN y resolvieron el misterio de su color.",
+        "keyword_pexels": "dna"
+      },
+      {
+        "texto": "Sus padres eran parientes cercanos, probablemente tío y sobrina, y los dos le pasaron el mismo gen.",
+        "keyword_pexels": "gorilla family"
+      },
+      {
+        "texto": "Hoy, en Barcelona, todavía lo recuerdan como el gorila más famoso del mundo.",
+        "keyword_pexels": "barcelona"
+      },
+      {
+        "texto": "¿Qué te sorprendió más? Uno: que fuera el único gorila blanco conocido. Dos: que ninguna cría naciera blanca. Tres: el secreto de su ADN. Te leo en los comentarios.",
+        "keyword_pexels": "gorilla portrait"
+      }
+    ],
+    "cta_texto": "SÍGUEME: UNA HISTORIA REAL CADA DÍA",
+    "hashtags": "#animales #historiasreales #historiasdeanimales #curiosidades #shorts",
+    "id": "562",
+    "estado": "pendiente",
+    "tema": "historias"
   },
   {
     "formato": "historias",
